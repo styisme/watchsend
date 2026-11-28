@@ -1,0 +1,389 @@
+cancel	Batal
+ui_size_large	Besar
+service_guard	Penjaga layanan
+all_deleted	Semua dihapus
+year_suffix	/
+cn_status_prepare_failed	Gagal menyiapkan
+recv_request	Permintaan terima
+set_name	Nama perangkat
+shape_auto	Optimasi bulat (otomatis)
+shape_square	Paksa persegi
+record	Riwayat penerimaan
+quick_save_off	Tanya setiap kali
+silent_install_desc	Memerlukan Root/Shizuku
+save_album_desc	Simpan foto/video ke galeri
+recv_done	Diterima! Disimpan ke Download
+toast_input_pin	Masukkan PIN 6 digit
+unzip_fail	Ekstrak gagal
+direct_send	Kirim langsung
+fingerprint_label	Sidik jari
+folder_prefix	[Folder] 
+folder	Folder
+stop	Hentikan
+size	Ukuran
+selected_files_fmt	%d berkas dipilih (%s)
+connect_recv_btn	Hubungkan dan terima
+lang_title	Pengaturan bahasa
+sending_title	Mengirim berkas
+delete_all	Hapus semua
+filter_dialog_title	Blokir ekstensi
+fingerprint_phrase	Frasa verifikasi
+export_log	Ekspor log
+pin_code	Kode PIN
+send_done	Terkirim!
+service_running	WatchSend berjalan
+filter_updated	Filter diperbarui
+auto_start	Mulai saat boot
+removed_from_list	Dihapus dari daftar
+input_direct_ip	IP:port pihak lain
+size_label	Ukuran: 
+select_file_gen_pin	Pilih berkas dan buat PIN
+https_enable_desc	Dapat memengaruhi perangkat lama
+close	Tutup
+low_perf_desc	Kurangi animasi antarmuka
+resume	Resume
+transfer_success	Berhasil
+swipe_back	Aktifkan kembali dalam aplikasi
+copy_fingerprint	Salin alamat
+about_title	Tentang
+battery_stop_desc	Berhenti di bawah 15% tanpa cas
+share_failed	Gagal berbagi
+about_desc_watchsend	Penulis: styisme\nBerbantuan AI\nLisensi MIT\n\nKompatibel dengan LocalSend v2.2
+resend_queue	Menunggu kirim ulang
+cn_status_upnp_req	Meminta pemetaan port UPnP...
+remove_favorite	Hapus dari favorit
+input_pin_hint	Masukkan PIN 6 digit
+language	Bahasa
+quick_save_on	Terima semua otomatis
+cn_read_failed	Gagal membaca
+quick_save_paired	Terima favorit
+settings_title	Pengaturan
+log_empty	Belum ada log
+unzip_ok	Ekstrak berhasil
+quick_save	Simpan cepat
+recv_loc_album	Save to album
+theme_dark	Tema gelap
+stun_fail	STUN gagal (NAT simetris)
+favorite_removed	Dihapus dari favorit
+add	Tambah
+port_dialog_title	Port
+auto_wifi	Mulai otomatis menurut Wi-Fi
+cn_upnp_rejected_fmt	Gagal: router menolak pemetaan (%d).
+modify_pin	Ubah PIN
+low_perf_mode	Performa rendah
+recv_failed	Gagal menerima: 
+stun_probe_btn	Uji STUN
+port	Port
+recv_file_title	Terima berkas
+day_yesterday	Kemarin
+receiving_prefix	Menerima... 
+share_file	Bagikan berkas
+cn_direct_invalid	Masukkan IP publik dan port pihak lain
+total_size_fmt	Total %s
+cn_status_direct_read	Membaca berkas untuk kirim langsung...
+device_server	Server
+cn_status_recv_done	Diterima! Diekstrak ke Download
+geek_mode	Mode geek
+chin_padding_desc	Untuk jam bulat berdagu (mis. Moto 360)
+packing	Mengemas berkas...
+timeout	Batas waktu pencarian
+getting	Mengambil...
+transferring	Mentransfer...
+ipv6_none	IPv6 lokal: tidak ditemukan. Hanya LAN atau tunnel
+send_success	Terkirim
+received_empty	No received files yet
+sending_percent	Mengirim 
+clear_all	Bersihkan semua
+label	Label
+ip_address	Alamat IP
+silent_install	Pemasangan senyap
+backup_import	Impor dari papan klip
+low_space_refused	Ruang penyimpanan kurang, penerimaan ditolak
+contributors	Kontributor
+save_dir_label	Simpan ke: 
+backup	Cadangkan / Pulihkan
+unknown_file	Berkas tidak dikenal
+auto_save	Simpan otomatis
+remove_device_fmt	Ketuk untuk menghapus (%d)
+clipboard	Papan klip
+day_suffix	
+select_app	Pilih aplikasi (APK)
+send_n_files	Kirim %1 berkas
+nat_addr	Alamat NAT
+back_prev	Kembali
+action	Tindakan
+text	Teks
+files_suffix	 berkas\n
+battery_opt	Battery optimization whitelist
+transfer_settings	Transfer
+recv_loc_received	Unified inbox
+clipboard_empty	Papan klip kosong
+add_whitelist	Tambah daftar putih
+edit_btn	Ubah
+swipe_back_toast	Geser untuk kembali
+quiet_end	Sunyi sampai
+backup_export	Ekspor ke papan klip
+ip_prefix	IP 
+sending_prefix	Mengirim... 
+about_desc	WatchSend adalah alat transfer berkas geek yang melanggar kebiasaan.\n1. Sepenuhnya kompatibel dengan protokol LAN LocalSend, mendukung Android 2.3+.\n2. Transfer di jaringan luas dengan kata sandi asli 6 digit, melampaui batas LAN.\n3. Mendukung koneksi langsung P2P publik, kecepatan dan keamanan di tangan Anda.\nTanpa server, lintas platform.\n\nDibuat dengan bantuan AI, sumber terbuka: lisensi MIT.
+dynamic_color_desc	Ikuti warna wallpaper sistem
+other	Lainnya
+auto_save_desc	Terima berkas otomatis
+manage_acl_desc	Kelola perangkat tepercaya
+selected_files	Berkas dipilih
+theme_light	Tema terang
+cn_status_packing	Menyiapkan berkas...
+no_record	Tidak ada catatan
+file	Berkas
+dark_mode	Tema gelap
+start_service	Mulai
+wants_to_send_you	Ingin mengirim berkas ke Anda
+sending	Mengirim...
+backup_title	Cadangkan dan pulihkan
+timeout_dialog_title	Batas waktu (ms)
+removed	Dihapus
+voice_unsupported	Input suara tidak didukung
+device_mobile	Ponsel
+filter_ext_title	Blokir ekstensi berbahaya
+restart_tip	Bahasa diubah
+send_all_devices	Kirim ke semua perangkat
+recv_location	Receive location
+pin_prefix	PIN: 
+save_dir_prefix	Simpan ke: 
+ui_scale_dialog_title	Skala antarmuka
+battery_opt_off	Tap to open system settings
+device_headless	Layanan
+failed_prefix	Gagal: 
+web_enable	Aktifkan berbagi web
+cn_status_send_done	Terkirim! Menunggu pihak lain.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Gagal menerima: %s
+direct_send_done	Kirim langsung selesai!
+pair_qr	Pairing QR
+compress_image	Kompres gambar sebelum kirim
+cn_upnp_exception_fmt	Kesalahan: %s
+settings	Pengaturan
+ui_size_small	Kecil
+round_screen_opt_desc	Mencegah tepi terpotong
+author	Penulis
+interrupted	Terputus
+auto_wifi_list	Wi-Fi tersimpan
+input_ip	IP manual
+cn_status_send_failed_fmt	Gagal mengirim: %s
+timeout_settings	Batas waktu pencarian
+not_selected	Belum ada berkas dipilih
+ipv6_local	IPv6 lokal: [%s]:53317 (koneksi langsung)
+gen_pin_send	Buat PIN dan kirim
+files_count_fmt	%d berkas
+remove_whitelist	Hapus daftar putih
+prepare_failed	Gagal menyiapkan
+saved_to_dir_toast	Disimpan ke Galeri/Download
+media	Media
+send_completed	Terkirim
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Ingin mengirim berkas ke Anda
+battery_stop	Jeda saat baterai lemah
+running	Berjalan
+pin_on	PIN saat ini: 
+empty_scanning	Memindai...
+month_suffix	/
+protocol_label	Protokol
+probing	Menguji...
+pin_off	PIN: Nonaktif
+use_pin	Aktifkan PIN
+use_pin_desc	Tingkatkan keamanan penerimaan
+quiet_start	Sunyi mulai
+device_desktop	PC
+receiving_title	Menerima berkas
+manage_acl	Kelola daftar putih/hitam
+web_enable_desc	Transfer lewat browser
+blacklist_title	Daftar hitam
+recv_completed	Diterima
+about	Tentang WatchSend
+swipe_back_desc	Aktif: tombol kembali sistem diblokir dan kembali dengan geser di layar. Nonaktif: kembali sistem pulih
+view_blacklist	Lihat daftar hitam
+not_set	Belum diatur
+cn_upnp_api_err	Gagal: kesalahan API UPnP router.
+unzipping	Mengekstrak...
+direct_mode	Mode P2P langsung
+slow_mode_desc	Batasi transfer 1,5 MB/s agar tidak panas dan boros
+save_album	Simpan ke galeri
+acl_dialog_title	Daftar putih/hitam
+app	Aplikasi
+web_qr	URL web
+input_text	Kirim teks
+cross_net_desc	Tidak perlu Wi-Fi sama: koneksi langsung geek.
+edit	Ubah
+auto_start_desc	Berjalan di latar belakang
+voice_input	🎤 Suara
+received	Diterima
+completed	Selesai
+remaining	Tersisa
+accept	Terima
+add_btn	+ Tambah
+direct_failed	Direct gagal: 
+remark_label	Nama panggilan
+preparing_direct	Menyiapkan direct...
+anim	Animasi antarmuka
+device	Perangkat
+nearby_devices	Perangkat terdekat
+send_file	Kirim berkas
+ipv6_not_found	IPv6 publik tidak ditemukan
+scan	Pindai
+share_log_missing	Berkas log tidak ditemukan
+cross_net	Lintas jaringan
+filter_ext_hint	Ekstensi yang diblokir (pisahkan koma, kosong = nonaktif)
+devices_nearby	Perangkat terdekat
+save_fail	Gagal menyimpan
+screen_shape	Bentuk layar
+manual_device	Perangkat manual
+no_device_scan	Tidak ada perangkat, ketuk untuk memindai
+recv_unzipping	Diterima, mengekstrak...
+file_count	Berkas: %d
+receive	Terima
+stopped	Dihentikan
+cn_direct_send	Kirim langsung yang dipilih
+https_enable	Aktifkan HTTPS
+added_to_list	Ditambahkan ke daftar
+manage_list	Kelola daftar
+confirm	OK
+stop_service	Hentikan
+open_file	Buka berkas
+pin_title_dialog	Ubah PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	IPv6 lokal: [%s]:53317 (koneksi langsung)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Kirim berkas
+selected_prefix	Dipilih 
+round_screen_opt	Optimasi layar bulat
+clear_all_files	Hapus semua
+cn_upnp_notfound	Gagal: tidak ada router UPnP ditemukan.
+input_address	Masukkan alamat
+select_folder_send	>> [Kirim folder ini] <<
+service_ready	Transfer LAN siap, ketuk untuk kembali
+about_credits	Penulis\nstyisme\n\nKontributor\nAsisten AI (LLM)
+clear_all_files_btn	Bersihkan semua berkas
+install_apk	Pasang
+from_device	Dari perangkat
+add_ip	Tambah IP
+auto_whitelist_desc	Hanya perangkat daftar putih
+remove_blacklist	Hapus daftar hitam
+nat_public_untested	Alamat NAT publik: belum diuji
+direct_sending	Kirim langsung...
+stun_probe	Uji STUN
+read_failed	Gagal membaca
+file_not_found	Berkas tidak ditemukan
+favorite_added	Ditambahkan ke favorit
+send_failed	Gagal mengirim
+speed	Kecepatan
+cn_status_packaged	Siap, membuka kanal...
+cn_gen_pin_send	Buat PIN dan kirim
+theme_auto	Ikuti sistem
+cn_status_direct_send	Mengirim via direct publik...
+device_security	Perangkat dan keamanan
+theme_mode	Tema
+recv_by_date	Split by date
+add_files	Tambah berkas
+start	Mulai
+dynamic_color	Warna dinamis
+calculating	Menghitung...
+manage	Kelola
+cn_status_direct_done	Kirim langsung selesai!
+compress_image_desc	Perkecil gambar di atas 720 px
+auto_whitelist	Simpan favorit otomatis
+stun_wait	Menguji STUN...
+shape_round	Paksa bulat
+select_title_desc	Pilih konten
+save_history_desc	Catat log transfer
+packed_connecting	Dikemas, menghubungkan...
+cn_selected_fmt	%d berkas dipilih, total %s
+current_file	Berkas saat ini
+list_empty	Daftar kosong
+pin_incorrect	PIN salah, coba lagi
+ui_size	Ukuran antarmuka
+cn_status_connecting	Menghubungkan...
+import_ok	Diimpor
+delete_confirm	Delete this file?
+view_whitelist	Lihat daftar putih
+add_favorite	Tambah ke favorit
+received_files	Received files
+delete_record	Hapus catatan
+ip_format_error	Format IP tidak valid
+slow_mode	Mode lambat
+cn_upnp_off	Gagal: router mungkin menonaktifkan UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Terima via notifikasi
+resend_queue_fmt	%d berkas gagal terkirim tadi. Kirim ulang sekarang?
+port_settings	Pengaturan port
+service_guard_desc	Menjalankan ulang layanan jika sistem menghentikannya (cek tiap ~15 menit)
+log	Log
+unzip	Ekstrak ke folder ini
+enter_pin	Masukkan PIN penerima
+receive_request	Permintaan menerima berkas
+select_title	Pilih
+cn_status_direct_pct_fmt	Kirim langsung... %d%% (%s/%s KB)
+receive_history	Riwayat penerimaan
+copied_hint	Disalin ke papan klip
+no_app	Tidak ada aplikasi
+export_ok	Diekspor
+no_device	Tidak ada perangkat, ketuk untuk memindai
+receive_notif_desc	Memerlukan izin sistem
+download_share_desc	Izinkan perangkat LAN mengambil berkas dari folder OldSend via LocalSend
+upnp_punch	UPnP otomatis
+empty_folder	Folder kosong
+cn_status_self	Tidak bisa terhubung ke diri sendiri, gunakan perangkat lain.
+connecting	Menghubungkan...
+cn_status_direct_failed_fmt	Kirim langsung gagal: %s
+device_web	Web
+select_lang	Pilih bahasa
+stun_ok	Alamat NAT publik: 
+files_count_prefix	Berkas: 
+cn_pin_invalid	Masukkan PIN 6 digit
+return_to_devices	↩ Kembali ke perangkat
+device_details	Detail perangkat
+unknown_size	Ukuran tidak diketahui
+local_ipv6	IPv6 lokal
+quiet_hours	Jam sunyi
+cross_net_title	Transfer lintas jaringan
+dark_mode_desc	Tema hitam/putih
+unknown_device	Perangkat tidak dikenal
+web_qr_desc	Ketik URL ini di browser PC Anda
+favorites_empty	Belum ada favorit, tekan lama perangkat untuk menambah
+cannot_open	Tidak dapat membuka
+whitelist_title	Daftar putih
+device_name_title	Nama perangkat
+failed	Gagal
+pause	Pause
+preparing	Menyiapkan...
+lang_switched	Bahasa diubah
+auto_wifi_desc	Mulai mendengarkan di jaringan tersimpan, jeda saat pergi
+cn_status_receiving_fmt	Menerima... %s KB
+send	Kirim
+download_share	Bagikan untuk unduhan
+chin_padding	Padding dagu
+favorites	Perangkat favorit
+advanced_tip	Tips: gabungkan dengan FRP/Ngrok atau ZeroTier lalu masukkan alamat publik di Koneksi langsung.
+toast_input_ip	Masukkan IP dan port pihak lain
+cn_upnp_ok_fmt	Terbuka! Alamat publik Anda: %s\nMinta pihak lain memasukkannya.
+update_success	Diperbarui
+cn_status_recv_unzip	Diterima, mengekstrak...
+saved_to_local	Disimpan lokal
+stun_tip	Alamat NAT: ketuk uji di kanan
+save_history	Simpan ke riwayat
+ui_size_medium	Sedang
+network	Jaringan dan otomatisasi
+general	Umum
+select_mode	Pilih mode transfer
+direct_self	Tidak bisa terhubung ke diri sendiri.
+gen_pin_btn	Pilih berkas dan buat PIN
+reject	Tolak
+total_progress	Kemajuan
+send_folder	>> [Kirim folder ini] <<
+quiet_hours_desc	Jeda penerimaan pada rentang itu, lanjut otomatis setelahnya
+clear	Bersihkan
+add_blacklist	Tambah daftar hitam
+follow_system	Ikuti sistem
+not_probed	Belum diuji
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Mengirim... %s KB terkirim

@@ -1,0 +1,389 @@
+cancel	Anulare
+ui_size_large	Mare
+service_guard	Gardianul serviciului
+all_deleted	Toate deschise
+year_suffix	/
+cn_status_prepare_failed	Pregătiţi eşecul
+recv_request	Primirea cererii
+set_name	Nume dispozitivului:
+shape_auto	Rond Opt (Auto)
+shape_square	Piaţa Forţei
+record	Primeste istoria
+quick_save_off	Întrebaţi de fiecare dată
+silent_install_desc	Require Root/Shizuku
+save_album_desc	Salvați fotografii/videouri în galerie
+recv_done	Am primit, am salvat.
+toast_input_pin	Vă rugăm să introduceți PIN-ul de 6 cifre
+unzip_fail	Deschide unzip eșuat
+direct_send	Trimite direct
+fingerprint_label	Amprentele digitale
+folder_prefix	Dosar
+folder	Dosar
+stop	Oprește
+size	Dimensiune:
+selected_files_fmt	Fișierele selectate %d (%s)
+connect_recv_btn	Conectaţi şi primiţi
+lang_title	Setări de limbă
+sending_title	Trimitere de fişiere
+delete_all	Șterge tot
+filter_dialog_title	Blocuri externe
+fingerprint_phrase	Verifică fraza
+export_log	Înregistrarea exportului
+pin_code	Codul PIN
+send_done	Trimite!
+service_running	WatchSend Running
+filter_updated	Filtru actualizat
+auto_start	Auto Start pe boot
+removed_from_list	Îndepărtat din listă
+input_direct_ip	IP-ul de tip peer:Port
+size_label	Dimensiune:
+select_file_gen_pin	Selectaţi Fişier & Gen PIN
+https_enable_desc	Poate afecta dispozitivele vechi
+close	Închide
+low_perf_desc	Reducerea animațiilor UI
+resume	Resume
+transfer_success	Succesul
+swipe_back	Activează întoarcerea în aplicație
+copy_fingerprint	Adresa copiată
+about_title	Despre
+battery_stop_desc	Se oprește sub 15% fără încărcare
+share_failed	Partea a eşuat
+about_desc_watchsend	Autor: styisme \\n AI Asisted \\n MIT Licență \\n \\n Compatibil cu LocalSend v2.2
+resend_queue	În așteptare pentru retrimitere
+cn_status_upnp_req	Cer să se facă o cartografie a portului UPnP...
+remove_favorite	Scoate din preferate
+input_pin_hint	Introduceți PIN de 6 cifre
+language	Limba
+quick_save_on	Automat acceptă toate
+cn_read_failed	Fișiere de citire eșuate
+quick_save_paired	Acceptă automat preferatele
+settings_title	Setări
+log_empty	Jurnal gol
+unzip_ok	Succesul de deschide
+quick_save	Salvare rapidă
+recv_loc_album	Save to album
+theme_dark	Modul întunecat
+stun_fail	STUN eșuat (NAT simetric)
+favorite_removed	Îndepărtat din preferatele
+add	Adaugă
+port_dialog_title	Portul
+auto_wifi	Pornire automată după Wi-Fi
+cn_upnp_rejected_fmt	Eșecul: routerul a respins cartografierea (%d).
+modify_pin	Modificarea PIN-ului
+low_perf_mode	Performanță scăzută
+recv_failed	Recepţia a eşuat:
+stun_probe_btn	Probe STUN
+port	Portul
+recv_file_title	Primirea fișierului
+day_yesterday	Ieri .
+receiving_prefix	Primesc...
+share_file	Partajează fişiere
+cn_direct_invalid	Introduceți IP-ul public peer și portul
+total_size_fmt	%s total
+cn_status_direct_read	Citirea fişierelor pentru trimitere directă...
+device_server	Serverul
+cn_status_recv_done	Înregistrare:
+geek_mode	Modul de geek
+chin_padding_desc	Pentru ceasuri rotunde cu bărbie (de exemplu, Moto 360)
+packing	- Împachetarea dosarelor...
+timeout	Expirare descoperire
+getting	Să...
+transferring	Transmiterea...
+ipv6_none	IPv6 local: Nu s-a găsit. LAN sau tunel numai
+send_success	Trimit
+received_empty	No received files yet
+sending_percent	Trimitere
+clear_all	Deschide totul
+label	Etichetă
+ip_address	Adresă IP
+silent_install	Instalarea tăcută
+backup_import	Import de la clipboard
+low_space_refused	Spațiu insuficient, recepție refuzată
+contributors	Contribuitori
+save_dir_label	Salvaţi la:
+backup	Backup / restabilire
+unknown_file	Fișier necunoscut
+auto_save	Salvare automată
+remove_device_fmt	Atingeți pentru a elimina (%d)
+clipboard	Clipboard
+day_suffix	
+select_app	Selectați aplicația (APK)
+send_n_files	Trimiteți fișiere %1 (s)
+nat_addr	Administraţia Naţională
+back_prev	Du-te înapoi.
+action	Acţiune
+text	Text
+files_suffix	Fișiere
+battery_opt	Battery optimization whitelist
+transfer_settings	Transfer
+recv_loc_received	Unified inbox
+clipboard_empty	Tabla de clip este goală.
+add_whitelist	Adăugați lista albă
+edit_btn	Editează
+swipe_back_toast	Aruncaţi-vă înapoi
+quiet_end	Liniște până la
+backup_export	Exportul la clipboard
+ip_prefix	IP
+sending_prefix	Trimite...
+about_desc	WatchSend este un instrument de transfer de fișiere de nivel geek care sparge convențiile. \\n 1. Compatibil complet cu protocolul LocalSend LAN, care suportă Android 2.3+. \\n 2. Transferul de parolă de 6 cifre originală între rețele, spargând limitele LAN. \\n 3. Suportează conexiunea P2P directă publică, viteza și securitatea în mâinile tale. \\n Nu este necesar un server, multiplataformă. \\n \\n generație asistată de AI, sursă deschisă: MIT Licență.
+dynamic_color_desc	Urmăreşte culoarea sistemului de tapet
+other	Altele
+auto_save_desc	Acceptă automată fișiere
+manage_acl_desc	Gestionarea dispozitivelor de încredere
+selected_files	Fișiere selectate
+theme_light	Modul luminii
+cn_status_packing	- Împachetarea dosarelor...
+no_record	Niciun dosar
+file	Fișier
+dark_mode	Modul întunecat
+start_service	Pornește
+wants_to_send_you	Vrea să vă trimită fişiere
+sending	Trimite...
+backup_title	Backup & Restore
+timeout_dialog_title	Timp de încheiere
+removed	Îndepărtat
+voice_unsupported	Intrarea vocală nu este susținută
+device_mobile	Mobile
+filter_ext_title	Blocați externe periculoase
+restart_tip	Limba a schimbat
+send_all_devices	Trimite tuturor dispozitivelor
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Salvaţi la:
+ui_scale_dialog_title	Interfața de utilizare a scării
+battery_opt_off	Tap to open system settings
+device_headless	Servicii
+failed_prefix	Eșuat
+web_enable	Abilitarea partajării pe web
+cn_status_send_done	Aşteaptă peer.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Recepție eșuată: %s
+direct_send_done	Trimitere directă completă!
+pair_qr	Pairing QR
+compress_image	Comprimă imagini înainte de trimitere
+cn_upnp_exception_fmt	Erore: %s
+settings	Setări
+ui_size_small	Mic
+round_screen_opt_desc	Prevenirea tăieturii margine
+author	Autor
+interrupted	Interruţi
+auto_wifi_list	Rețele Wi-Fi memorate
+input_ip	IP manual
+cn_status_send_failed_fmt	Trimite nu reușit: %s
+timeout_settings	Căutare Timeout
+not_selected	Niciun fişier selectat
+ipv6_local	IPv6 local: [%s]:53317 (conectare directă)
+gen_pin_send	Generați PIN & trimite
+files_count_fmt	%d Fișiere
+remove_whitelist	Scoateţi lista albă
+prepare_failed	Pregătiţi eşecul
+saved_to_dir_toast	Salvate în album/descărcări
+media	Media
+send_completed	Trimit
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Vrea să vă trimită fişiere
+battery_stop	Pauză la baterie slabă
+running	Rulează
+pin_on	PIN-ul actual:
+empty_scanning	Scanează...
+month_suffix	/
+protocol_label	Protocolul
+probing	Cercetare...
+pin_off	PIN: dezactivat
+use_pin	Activaţi PIN-ul
+use_pin_desc	Îmbunătăţirea securităţii
+quiet_start	Liniște de la
+device_desktop	PC
+receiving_title	Fişierul de primire
+manage_acl	Gestionarea listei albe/negre
+web_enable_desc	Transferul prin browser
+blacklist_title	Lista neagră
+recv_completed	Început
+about	Despre
+swipe_back_desc	Activat: întoarcerea de sistem este blocată, se revine prin glisare în interfață. Dezactivat: revine întoarcerea de sistem
+view_blacklist	Vedeți lista neagră
+not_set	Nu este setat
+cn_upnp_api_err	Eșecul: ERROR UPnP API.
+unzipping	Deschide...
+direct_mode	Modul direct P2P
+slow_mode_desc	Limitează transferul la 1,5 MB/s pentru mai puțină căldură și consum
+save_album	Salvează în album
+acl_dialog_title	Lista albă/lista neagră
+app	Aplicație
+web_qr	URL-ul web
+input_text	Trimiteţi mesaje
+cross_net_desc	Nu e nevoie de aceeaşi conexiune Wi-Fi, canal de direct.
+edit	Editează
+auto_start_desc	Fă-o în fundal
+voice_input	Vocea
+received	Început
+completed	Finalizat
+remaining	ETA
+accept	Acceptă
+add_btn	+ Adăugați
+direct_failed	Efect direct:
+remark_label	Numele de poreclă
+preparing_direct	Pregătesc direct...
+anim	Animație UI
+device	Dispozitiv
+nearby_devices	Dispozitive din apropiere
+send_file	Trimite fişiere
+ipv6_not_found	IPv6 public nu a fost găsit
+scan	Scanare
+share_log_missing	Fișierul de log nu a fost găsit
+cross_net	Rețeaua transversală
+filter_ext_hint	Extensiuni de blocuri (separate cu comă, goale până la dezactivare)
+devices_nearby	Dispozitive din apropiere
+save_fail	Salvare eșuată
+screen_shape	Forma ecranului
+manual_device	Dispozitiv manual
+no_device_scan	Fără dispozitive, tacti pentru scanare
+recv_unzipping	Am primit, am extrag...
+file_count	Fișiere: %d
+receive	Primire
+stopped	Oprit
+cn_direct_send	Trimite direct Select
+https_enable	Activați HTTPS
+added_to_list	Adăugată la listă
+manage_list	Manager de liste
+confirm	Confirmă
+stop_service	Oprește
+open_file	Deschide fișierul
+pin_title_dialog	Modificarea PIN-ului
+cn_pin_prefix_fmt	Numele PIN: %s
+ipv6_format_direct	IPv6 local: [%s]:53317 (conectare directă)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Trimite fişiere
+selected_prefix	A fost selectat .
+round_screen_opt	Optarea ecranului rotund
+clear_all_files	Șterge tot
+cn_upnp_notfound	Nu a fost găsit router UPnP.
+input_address	Adresa de intrare
+select_folder_send	>> [Send acest dosar] <<
+service_ready	Transferul de fișiere LAN gata, tacti pentru a întoarce
+about_credits	Autor \\n styisme \\n \\n Contribuitori \\n AI Asistent (LLM)
+clear_all_files_btn	Curată toate fişierele
+install_apk	Instalarea
+from_device	Din dispozitiv
+add_ip	Adăugați IP
+auto_whitelist_desc	Doar dispozitive cu listă albă
+remove_blacklist	Scoate lista neagră
+nat_public_untested	Address public NAT: Ne-a testat
+direct_sending	Trimitere directă...
+stun_probe	Probe STUN
+read_failed	Citirea a eşuat
+file_not_found	Fișier nu a fost găsit
+favorite_added	Adăugată la favorite
+send_failed	Trimite eșuat
+speed	Viteza
+cn_status_packaged	Am împachetat, am stabilit un canal...
+cn_gen_pin_send	Generarea PIN-ului şi trimiterea
+theme_auto	Sistemul de urmărire
+cn_status_direct_send	Trimiterea prin direct public...
+device_security	Dispozitivul & securitatea
+theme_mode	Modul tematic
+recv_by_date	Split by date
+add_files	Aplicaţi fişiere
+start	Pornește
+dynamic_color	Culoare dinamică
+calculating	Calculând...
+manage	Gestionarea
+cn_status_direct_done	Trimitere directă completă!
+compress_image_desc	Micșorează imaginile peste 720 px
+auto_whitelist	Auto salva preferințele
+stun_wait	- Sondaj de stânga...
+shape_round	Rondul de forţă
+select_title_desc	Selectaţi conţinutul
+save_history_desc	Înregistrări înregistrate
+packed_connecting	Împachetat, conectare...
+cn_selected_fmt	Fișiere %d selectate, total %s
+current_file	Fişier curent
+list_empty	Lista e goală.
+pin_incorrect	PIN-ul nu e corect, încerca din nou.
+ui_size	Dimensiunea UI
+cn_status_connecting	Conectarea...
+import_ok	Importate
+delete_confirm	Delete this file?
+view_whitelist	Vezi lista albă
+add_favorite	Adaugă la favorite
+received_files	Received files
+delete_record	Ștergeți înregistrarea
+ip_format_error	Formatul IP nu valabil
+slow_mode	Mod lent
+cn_upnp_off	Eșecul: routerul poate avea UPnP dezactivat.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Primirea prin notificare
+resend_queue_fmt	%d fișiere au eșuat data trecută. Retrimite acum?
+port_settings	Setări de port
+service_guard_desc	Repornește serviciul dacă sistemul îl închide (verificare la ~15 min)
+log	Jurnal
+unzip	Deschide-ţi în direcţia curentă
+enter_pin	Introduceţi PIN-ul receptorului
+receive_request	Cererea de fişiere venită
+select_title	Selectează
+cn_status_direct_pct_fmt	Trimitere directă... %d%% (%s/%s KB)
+receive_history	Istoric primiri
+copied_hint	Copiat în Clipboard
+no_app	Fără aplicaţii
+export_ok	Exportate
+no_device	Nu există dispozitive — atingeți pentru scanare
+receive_notif_desc	Require permisiunea sistemului
+download_share_desc	Lasă dispozitivele LAN să extragă fișiere din dosarele OldSend prin LocalSend
+upnp_punch	Automat UPnP
+empty_folder	Ordinea goală
+cn_status_self	Nu se poate conecta direct la sine, foloseşte un alt dispozitiv.
+connecting	Conectarea...
+cn_status_direct_failed_fmt	S-a înșelat trimiterea directă: %s
+device_web	Web
+select_lang	Alegeţi limba
+stun_ok	Adresa publică:
+files_count_prefix	Fișiere
+cn_pin_invalid	Introduceți PIN de 6 cifre
+return_to_devices	Întoarcerea la dispozitive
+device_details	Detalii dispozitiv
+unknown_size	Dimensiunea necunoscută
+local_ipv6	IPv6 local
+quiet_hours	Ore liniştite
+cross_net_title	Transferul transfrontalier
+dark_mode_desc	Tema alb/negru
+unknown_device	Dispozitiv necunoscut
+web_qr_desc	Tipă acest URL în browserul PC-ului
+favorites_empty	Nu sunt încă favorite, apăsaţi mult un dispozitiv pentru a adăuga
+cannot_open	Nu se poate deschide.
+whitelist_title	Lista albă
+device_name_title	Nume dispozitivului:
+failed	Eșuat
+pause	Pause
+preparing	Pregătesc...
+lang_switched	Limba a schimbat
+auto_wifi_desc	Începe pe rețeaua memorată, pauză la plecare
+cn_status_receiving_fmt	Primirea... %s KB
+send	Trimite
+download_share	Partajarea pentru descărcare
+chin_padding	Padding cu cârna
+favorites	Dispozitive preferate
+advanced_tip	Sfatul pro: Combinați cu FRP/Ngrok sau ZeroTier și completați adresa publică generată în Direct Connect.
+toast_input_ip	Vă rugăm să introduceți IP-ul și portul pear
+cn_upnp_ok_fmt	Address public: %s \\n Lasă-l peer să completeze acest lucru.
+update_success	Actualizate
+cn_status_recv_unzip	Am primit, am extrag...
+saved_to_local	Salvate local
+stun_tip	Accesorul la sonda de la dreapta
+save_history	Salvează în istoric
+ui_size_medium	Mediu
+network	Rețea
+general	General
+select_mode	Selectaţi modul de transfer
+direct_self	Nu se poate conecta la sine.
+gen_pin_btn	Selectaţi Fişier & Gen PIN
+reject	Refuz
+total_progress	Progresul
+send_folder	>> [Send acest dosar] <<
+quiet_hours_desc	Suspendă recepția în acel interval și reia automat
+clear	Curat
+add_blacklist	Adăugați lista neagră
+follow_system	Urmează sistemul
+not_probed	Nu sunt sondate
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Trimite... %s KB trimis

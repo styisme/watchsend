@@ -1,0 +1,389 @@
+cancel	Ghairi
+ui_size_large	Kubwa
+service_guard	Mlinzi wa huduma
+all_deleted	Yote wazi
+year_suffix	/
+cn_status_prepare_failed	Kuandaa kutofaulu
+recv_request	Kupokea Ombi
+set_name	Jina la kifaa
+shape_auto	Round Opt (Auto)
+shape_square	Nguvu Square
+record	Pata Historia
+quick_save_off	Uliza kila wakati
+silent_install_desc	Hitaji la Mzizi/Shizuku
+save_album_desc	Hifadhi picha/viduu kwenye maktaba
+recv_done	Imepokelewa!
+toast_input_pin	Tafadhali ingiza PIN ya tarakimu 6
+unzip_fail	Unzip kushindwa
+direct_send	Tuma moja kwa moja
+fingerprint_label	Vipande vya kidole
+folder_prefix	[Kidongo]
+folder	Folda
+stop	Simamisha
+size	Ukubwa
+selected_files_fmt	Faili zilizochaguliwa %d (%s)
+connect_recv_btn	Unganisha na Upate
+lang_title	Mipangilio ya Lugha
+sending_title	Kutuma Faili
+delete_all	Futa Yote
+filter_dialog_title	Block Exts
+fingerprint_phrase	Thibitisha Maneno
+export_log	Usafirishaji Log
+pin_code	PIN
+send_done	Kutumwa!
+service_running	WatchSend Running
+filter_updated	Filter updated
+auto_start	Auto Kuanza kwenye Boot
+removed_from_list	Imeondolewa kwenye orodha
+input_direct_ip	Peer IP:Port
+size_label	Ukubwa:
+select_file_gen_pin	Chagua faili & PIN ya kizazi
+https_enable_desc	Inaweza kuathiri vifaa vya zamani
+close	Funga
+low_perf_desc	Punguza Uhuishaji wa UI
+resume	Resume
+transfer_success	Mafanikio
+swipe_back	Washa kurudi ndani ya programu
+copy_fingerprint	Anwani ya nakala
+about_title	Kuhusu
+battery_stop_desc	Husimama chini ya 15% bila kuchaji
+share_failed	Kushiriki kushindwa
+about_desc_watchsend	Mwandishi: styisme \\n AI Assisted \\n MIT Leseni \\n \\n Sambamba na LocalSend v2.2
+resend_queue	Inasubiri kutuma tena
+cn_status_upnp_req	Kuomba ramani ya bandari ya UPnP...
+remove_favorite	Ondoa kutoka kwenye vipendwa
+input_pin_hint	Ingiza PIN ya tarakimu 6
+language	Lugha
+quick_save_on	Auto kukubali yote
+cn_read_failed	Kusoma faili kushindwa
+quick_save_paired	Auto kukubali favorites
+settings_title	Mipangilio
+log_empty	Kumbukumbu tupu
+unzip_ok	Kuondoa zip mafanikio
+quick_save	Hifadhi Haraka
+recv_loc_album	Save to album
+theme_dark	Njia ya Giza
+stun_fail	STUN Kushindwa (Symmetric NAT)
+favorite_removed	Imeondolewa kwenye vipendwa
+add	Ongeza
+port_dialog_title	Bandari
+auto_wifi	Anza kiotomatiki kwa Wi-Fi
+cn_upnp_rejected_fmt	Kushindwa: router kukataa ramani (%d).
+modify_pin	Badilisha PIN
+low_perf_mode	Utendaji wa chini
+recv_failed	Kupokea kushindwa:
+stun_probe_btn	STUN Probe
+port	Bandari
+recv_file_title	Kupokea faili
+day_yesterday	Jana
+receiving_prefix	Kupokea...
+share_file	Kushiriki Faili
+cn_direct_invalid	Ingiza IP ya umma na bandari
+total_size_fmt	Jumla ya %s
+cn_status_direct_read	Kusoma faili kwa ajili ya kutuma moja kwa moja...
+device_server	Server
+cn_status_recv_done	Imepokewa!
+geek_mode	Njia ya Geek
+chin_padding_desc	Kwa saa za mviringo na kinyonga (kwa mfano Moto 360)
+packing	Pakiti faili...
+timeout	Wakati wa Kupata
+getting	Kupata...
+transferring	Kuhamisha...
+ipv6_none	IPv6 ya ndani: Haipatikani. LAN au bandari tu
+send_success	Kutumwa
+received_empty	No received files yet
+sending_percent	Kutuma
+clear_all	Futa yote
+label	Lebo
+ip_address	Anwani ya IP
+silent_install	Kuweka kimya
+backup_import	Uagizaji kutoka Clipboard
+low_space_refused	Nafasi haitoshi, upokeaji umekataliwa
+contributors	Washiriki
+save_dir_label	Kuokoa kwa:
+backup	Backup / Rejesha
+unknown_file	Faili haijulikani
+auto_save	Hifadhi otomatiki
+remove_device_fmt	Bonyeza ili kuondoa (%d)
+clipboard	Kibao cha kupakua
+day_suffix	
+select_app	Chagua App (APK)
+send_n_files	Tuma faili %1 (s)
+nat_addr	NAT Addr
+back_prev	Rudi
+action	Hatua
+text	Maandishi
+files_suffix	faili \\n
+battery_opt	Battery optimization whitelist
+transfer_settings	Uhamisho
+recv_loc_received	Unified inbox
+clipboard_empty	Clipboard ni tupu
+add_whitelist	Ongeza Orodha Nyeupe
+edit_btn	Hariri
+swipe_back_toast	Swipe kurudi
+quiet_end	Utulivu hadi
+backup_export	Uagizaji kwa Clipboard
+ip_prefix	IP
+sending_prefix	Kutuma...
+about_desc	WatchSend ni zana ya uhamisho wa faili ya kiwango cha geek ambayo huvunja mikataba. \\n 1. Inapatana kabisa na itifaki ya LocalSend LAN, inasaidia Android 2.3+. \\n 2. Uhamisho wa mtandao wa nambari 6 za asili, ukivunja mipaka ya LAN. \\n 3. Inasaidia uhusiano wa moja kwa moja wa umma wa P2P, kasi na usalama mikononi mwako. \\n Hakuna seva inayohitajika, jukwaa la msalaba. \\n \\n AI-inasaidia kizazi, chanzo wazi: Leseni ya MIT.
+dynamic_color_desc	Fuata mfumo rangi ya karatasi ya ukuta
+other	Nyingine
+auto_save_desc	Auto kukubali faili
+manage_acl_desc	Kusimamia vifaa vinavyotegemeka
+selected_files	Faili zilizochaguliwa
+theme_light	Njia ya Mwanga
+cn_status_packing	Pakiti faili...
+no_record	Hakuna rekodi
+file	Faili
+dark_mode	Njia ya Giza
+start_service	Kuanza
+wants_to_send_you	Anataka kutuma faili yako
+sending	Kutuma...
+backup_title	Kuhifadhi na Kurudisha
+timeout_dialog_title	Muda wa muda ((ms)
+removed	Kuondolewa
+voice_unsupported	Kuingia kwa sauti hakutambuliwa
+device_mobile	Simu
+filter_ext_title	Kuzuia viumbe hatari
+restart_tip	Lugha ilibadilika
+send_all_devices	Tuma kwa vifaa vyote
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Kuokoa kwa:
+ui_scale_dialog_title	UI ya kiwango
+battery_opt_off	Tap to open system settings
+device_headless	Huduma
+failed_prefix	Kushindwa:
+web_enable	Weka Web Sharing
+cn_status_send_done	Kutumwa, kusubiri kwa wenzake.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Kupokea kushindwa: %s
+direct_send_done	Kutuma moja kwa moja kamili!
+pair_qr	Pairing QR
+compress_image	Bana picha kabla ya kutuma
+cn_upnp_exception_fmt	Kosa: %s
+settings	Mipangilio
+ui_size_small	Kiwango cha chini
+round_screen_opt_desc	Kuzuia kukata makali
+author	Mwandishi
+interrupted	Kuvunjika
+auto_wifi_list	Wi-Fi zilizokumbukwa
+input_ip	IP ya mwongozo
+cn_status_send_failed_fmt	Kutuma kushindwa: %s
+timeout_settings	Kutafuta Wakati wa Kuondoka
+not_selected	Hakuna faili iliyochaguliwa
+ipv6_local	IPv6 ya ndani: [%s]:53317 (Uunganisho wa moja kwa moja)
+gen_pin_send	Kuzalisha PIN & Tuma
+files_count_fmt	%d Faili
+remove_whitelist	Ondoa Orodha ya Wazungu
+prepare_failed	Kuandaa kutofaulu
+saved_to_dir_toast	Kuhifadhiwa kwa Albamu/Vipande
+media	Vyombo vya habari
+send_completed	Kutumwa
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Anataka kutuma faili yako
+battery_stop	Sitisha kwa betri chini
+running	Inaendelea
+pin_on	PIN ya sasa:
+empty_scanning	Scan...
+month_suffix	/
+protocol_label	Mkataba
+probing	Kuchunguza...
+pin_off	PIN: imezimwa
+use_pin	Kuwezesha PIN
+use_pin_desc	Kuongeza kupata usalama
+quiet_start	Utulivu kuanzia
+device_desktop	PC
+receiving_title	Kupokea faili
+manage_acl	Kusimamia White/Blacklist
+web_enable_desc	Browser uhamisho
+blacklist_title	Orodha Nyeusi
+recv_completed	Kupokea
+about	Kuhusu
+swipe_back_desc	Imewashwa: kurudi kwa mfumo kimezuiwa na kurudi hufanywa kwa kutelezesha kwenye skrini. Imezimwa: kurudi kwa mfumo hurudi
+view_blacklist	Tazama Orodha Nyeusi
+not_set	Haujatengwa
+cn_upnp_api_err	Kushindwa: router UPnP API kosa.
+unzipping	Kufungua...
+direct_mode	Njia ya moja kwa moja ya P2P
+slow_mode_desc	Punguza uhamishaji hadi 1.5 MB/s ili upunguze joto na betri
+save_album	Hifadhi kwenye albamu
+acl_dialog_title	Orodha Nyeupe/Orodha Nyeusi
+app	Programu
+web_qr	URL ya Mtandao
+input_text	Tuma ujumbe
+cross_net_desc	Hakuna haja ya Wi-Fi sawa, geek channel moja kwa moja uhusiano.
+edit	Hariri
+auto_start_desc	Kuendesha katika background
+voice_input	Sauti
+received	Kupokea
+completed	Imekamilika
+remaining	ETA
+accept	Kubali
+add_btn	+ Ongeza
+direct_failed	Moja kwa moja kukosa:
+remark_label	Jina la utani
+preparing_direct	Kuandaa moja kwa moja...
+anim	UI Animation
+device	Kifaa
+nearby_devices	Vifaa Vilivyo Karibu
+send_file	Tuma faili
+ipv6_not_found	IPv6 ya umma haijulikani
+scan	Scan
+share_log_missing	Faili ya rekodi haijulikani
+cross_net	Mtandao wa msalaba
+filter_ext_hint	Upanuzi block (comma kutengwa, tupu kwa disable)
+devices_nearby	Vifaa Vilivyo Karibu
+save_fail	Save kushindwa
+screen_shape	Sura ya skrini
+manual_device	Kifaa cha Kusaidia
+no_device_scan	Hakuna vifaa, bonyeza ili kuchambua
+recv_unzipping	Kupokea, kuondoa...
+file_count	Faili: %d
+receive	Pokea
+stopped	Imesimama
+cn_direct_send	Tuma moja kwa moja Kuchaguliwa
+https_enable	Kuwezesha HTTPS
+added_to_list	Kuongezwa kwenye orodha
+manage_list	Msimamizi wa Orodha
+confirm	Thibitisha
+stop_service	Acha
+open_file	Fungua faili
+pin_title_dialog	Badilisha PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	IPv6 ya ndani: [%s]:53317 (Uunganisho wa moja kwa moja)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Tuma faili
+selected_prefix	Kuchaguliwa
+round_screen_opt	Screen Round Opt
+clear_all_files	Futa Yote
+cn_upnp_notfound	Kushindwa: hakuna router UPnP kupatikana.
+input_address	Anwani ya Kuingia
+select_folder_send	>> [Tuma folda hii] <<
+service_ready	LAN faili ya uhamisho tayari, bonyeza kurudi
+about_credits	Mwandishi \\n styisme \\n \\n Washiriki \\n AI Msaidizi (LLM)
+clear_all_files_btn	Ondoa Faili Zote
+install_apk	Kuweka
+from_device	Kutoka kwa Kifaa
+add_ip	Ongeza IP
+auto_whitelist_desc	Vifaa tu vilivyoorodheshwa
+remove_blacklist	Ondoa Orodha Nyeusi
+nat_public_untested	NAT Addr umma: Untested
+direct_sending	Kutuma moja kwa moja...
+stun_probe	STUN Probe
+read_failed	Kusoma kushindwa
+file_not_found	Faili haipatikani
+favorite_added	Kuongezwa kwenye favorites
+send_failed	Kutuma Kushindwa
+speed	Kasi
+cn_status_packaged	Pakiti, kuanzisha kituo...
+cn_gen_pin_send	Kuzalisha PIN na Kutuma
+theme_auto	Kufuatilia Mfumo
+cn_status_direct_send	Kutuma kwa njia ya umma moja kwa moja...
+device_security	Kifaa & Usalama
+theme_mode	Njia ya Mandhari
+recv_by_date	Split by date
+add_files	Ongeza Faili
+start	Anza
+dynamic_color	Rangi ya Nguvu
+calculating	Kuhesabu...
+manage	Kusimamia
+cn_status_direct_done	Kutuma moja kwa moja kamili!
+compress_image_desc	Punguza picha zaidi ya 720 px
+auto_whitelist	Auto Hifadhi favorites
+stun_wait	STUN Kuchunguza...
+shape_round	Nguvu Round
+select_title_desc	Chagua Yaliyomo
+save_history_desc	Rekodi za kuhamisha rekodi
+packed_connecting	Pakiti, kuunganisha...
+cn_selected_fmt	%d faili zilizochaguliwa, jumla ya %s
+current_file	Faili ya sasa
+list_empty	Orodha ni tupu
+pin_incorrect	PIN sahihi, jaribu tena
+ui_size	Ukubwa wa UI
+cn_status_connecting	Kuunganisha...
+import_ok	Uagizaji
+delete_confirm	Delete this file?
+view_whitelist	Tazama Orodha ya Wazungu
+add_favorite	Ongeza kwenye favorites
+received_files	Received files
+delete_record	Futa Rekodi
+ip_format_error	Fomati ya IP isiyofaa
+slow_mode	Hali ya polepole
+cn_upnp_off	Kushindwa: router inaweza kuwa UPnP imelemazwa.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Kupokea kupitia Ujumbe
+resend_queue_fmt	Faili %d hazikufanikiwa mara ya mwisho. Tuma tena sasa?
+port_settings	Mipangilio ya Bandari
+service_guard_desc	Huanzisha huduma tena ikiwa mfumo umeifunga (hukagua kila dakika ~15)
+log	Kumbukumbu
+unzip	Unzip kwa sasa dir
+enter_pin	Ingiza PIN ya Mpokeaji
+receive_request	Maombi ya Faili Inayokuja
+select_title	Chagua
+cn_status_direct_pct_fmt	Kutuma moja kwa moja... %d%% (%s/%s KB)
+receive_history	Historia ya Upokeaji
+copied_hint	Kope kwenye clipboard
+no_app	Hakuna programu
+export_ok	Uagizaji
+no_device	Hakuna kifaa — gusa ili kuchanganua
+receive_notif_desc	Inahitaji ruhusa ya mfumo
+download_share_desc	Acha vifaa vya LAN kuvuta faili kutoka OldSend folda yako kupitia LocalSend
+upnp_punch	Auto UPnP
+empty_folder	Folda tupu
+cn_status_self	Haiwezi kuungana moja kwa moja na mwenyewe, kutumia kifaa kingine.
+connecting	Kuunganisha...
+cn_status_direct_failed_fmt	Kutuma moja kwa moja kushindwa: %s
+device_web	Mtandao
+select_lang	Chagua Lugha
+stun_ok	NAT Waziri wa Umma:
+files_count_prefix	Faili:
+cn_pin_invalid	Ingiza PIN ya tarakimu 6
+return_to_devices	Kurudi kwenye Vifaa
+device_details	Maelezo ya Kifaa
+unknown_size	Ukubwa usiojulikana
+local_ipv6	IPv6 ya ndani
+quiet_hours	Saa za utulivu
+cross_net_title	Uhamisho wa mtandao
+dark_mode_desc	Mandhari nyeusi/nyeupe
+unknown_device	Kifaa kisichojulikana
+web_qr_desc	Andika URL hii katika browser yako PC
+favorites_empty	Hakuna favorites bado, long-press kifaa kuongeza
+cannot_open	Haiwezi kufunguliwa
+whitelist_title	Orodha ya Wazungu
+device_name_title	Jina la kifaa
+failed	Kushindwa
+pause	Pause
+preparing	Kuandaa...
+lang_switched	Lugha ilibadilika
+auto_wifi_desc	Huanza kwenye mtandao uliokumbukwa, husimama unapoondoka
+cn_status_receiving_fmt	Kupokea... %s KB
+send	Tuma
+download_share	Kushiriki kwa ajili ya kupakua
+chin_padding	Kinyunyizi cha Chin
+favorites	Vifaa vya kupendwa
+advanced_tip	Pro Tip: Jumuisha na FRP / Ngrok au ZeroTier, na kujaza generated anwani ya umma katika Direct Connect.
+toast_input_ip	Tafadhali kuingia IP peer na bandari
+cn_upnp_ok_fmt	Wamepigwa! Addr yako ya umma: %s \\n Hebu Peer kujaza hii.
+update_success	Urejesho
+cn_status_recv_unzip	Kupokea, kuondoa...
+saved_to_local	Kuhifadhiwa ndani
+stun_tip	NAT Addr: Bonyeza probe kwenye kulia
+save_history	Kuhifadhiwa Katika Historia
+ui_size_medium	Kati
+network	Mtandao
+general	Mkuu
+select_mode	Chagua Njia ya Uhamisho
+direct_self	Hawezi kuungana na nafsi.
+gen_pin_btn	Chagua faili & PIN ya kizazi
+reject	Kukataa
+total_progress	Maendeleo
+send_folder	>> [Tuma folda hii] <<
+quiet_hours_desc	Husimamisha kupokea katika kipindi hiki na kuendelea yenyewe baadaye
+clear	Safi
+add_blacklist	Ongeza orodha nyeusi
+follow_system	Fuata mfumo
+not_probed	Hazijagunduliwa
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Kutuma... %s KB kutuma

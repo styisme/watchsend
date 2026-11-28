@@ -1,0 +1,394 @@
+cancel	キャンセル
+ui_size_large	大
+service_guard	サービス自動復旧
+all_deleted	すべてクリア
+year_suffix	年
+cn_status_prepare_failed	Prepare failed
+recv_request	受信リクエスト
+set_name	デバイス名
+shape_auto	自動検出
+shape_square	角型を強制
+record	受信履歴
+quick_save_off	毎回確認
+silent_install_desc	RootまたはShizukuが必要
+save_album_desc	ギャラリーに保存
+recv_done	受信完了！ダウンロードに保存しました。
+toast_input_pin	6桁の数字PINを入力してください
+unzip_fail	解凍失敗
+direct_send	直結送信
+fingerprint_label	指紋
+folder_prefix	[フォルダ] 
+folder	フォルダ
+stop	停止
+size	Size
+selected_files_fmt	%d 個のファイルを選択 (%s)
+connect_recv_btn	接続して受信
+lang_title	言語設定
+sending_title	ファイルを送信中
+delete_all	すべて削除
+filter_dialog_title	拡張子ブロック
+fingerprint_phrase	照合フレーズ
+export_log	ログをエクスポート
+pin_code	PIN Code
+send_done	送信完了！
+service_running	WatchSend 実行中
+filter_updated	Filter updated
+auto_start	起動時に自動開始
+removed_from_list	Removed from list
+input_direct_ip	相手のIP:ポート
+size_label	サイズ: 
+select_file_gen_pin	ファイルを選択してPINを生成
+https_enable_desc	古い端末に影響する可能性
+close	閉じる
+low_perf_desc	UIアニメーションを減らす
+resume	再開
+transfer_success	転送成功
+swipe_back	アプリ内戻るを有効化
+copy_fingerprint	アドレスをコピー
+resend	再送信
+about_title	情報
+battery_stop_desc	充電していない状態で 15% 以下になると停止します
+share_failed	Share failed
+choose_device_to_send	デバイスをタップして送信
+about_desc_watchsend	作者: styisme\nAI アシスト\nMIT License\n\nLocalSend v2.2 互換
+resend_queue	再送待ち
+cn_status_upnp_req	Requesting UPnP port mapping...
+remove_favorite	お気に入りから削除
+input_pin_hint	6桁のPINを入力
+language	言語
+quick_save_on	すべて自動受信
+cn_read_failed	Read files failed
+quick_save_paired	お気に入りのみ自動受信
+settings_title	設定
+log_empty	ログはまだありません
+unzip_ok	解凍完了
+quick_save	クイック保存
+recv_loc_album	アルバムに保存
+theme_dark	ダークモード
+stun_fail	STUN 失敗 (対称型 NAT)
+favorite_removed	お気に入りから削除しました
+add	追加
+port_dialog_title	ポート
+auto_wifi	Wi-Fi で自動起動
+cn_upnp_rejected_fmt	Failed: router rejected mapping (%d).
+modify_pin	PINを変更
+low_perf_mode	低パフォーマンス
+recv_failed	受信失敗: 
+stun_probe_btn	STUN Probe
+port	ポート
+recv_file_title	ファイルを受信
+day_yesterday	昨日
+receiving_prefix	受信中... 
+share_file	ファイルを共有
+cn_direct_invalid	相手の公衆IPとポートを入力してください
+total_size_fmt	合計 %s
+cn_status_direct_read	Reading files for direct send...
+device_server	サーバー
+cn_status_recv_done	受信完了！Downloadに解凍しました
+geek_mode	ギークモード
+chin_padding_desc	Moto 360など、画面下部に黒い縁がある丸型時計用
+packing	パッキング中...
+timeout	検索タイムアウト
+getting	取得中...
+transferring	転送中...
+ipv6_none	ローカル IPv6: 見つかりません。LAN またはトンネルのみ
+send_success	Sent
+received_empty	まだ受信していません
+sending_percent	送信中 
+clear_all	すべてのリストをクリア
+label	ラベル
+ip_address	IPアドレス
+silent_install	サイレントインストール
+backup_import	クリップボードからインポート
+low_space_refused	空き容量が足りないため受信を拒否しました
+contributors	貢献者
+save_dir_label	保存先: 
+backup	バックアップ / 復元
+unknown_file	不明なファイル
+auto_save	自動保存
+remove_device_fmt	Tap to remove (%d)
+clipboard	クリップボード
+day_suffix	日
+select_app	アプリ選択 (APK)
+send_n_files	%1 件のファイルを送信
+nat_addr	NAT パブリックアドレス
+back_prev	戻る
+action	操作
+text	テキスト
+files_suffix	個のファイル\n
+battery_opt	バッテリー最適化の除外
+transfer_settings	転送
+recv_loc_received	受信トレイに統一
+clipboard_empty	クリップボードは空です
+add_whitelist	ホワイトリストに追加
+edit_btn	編集
+swipe_back_toast	スワイプして戻る
+quiet_end	終了時刻
+backup_export	クリップボードにエクスポート
+ip_prefix	IP 
+sending_prefix	送信中... 
+about_desc	WatchSend は常識を超えたファイル転送ツールです。\n1. LocalSend LAN プロトコル完全対応（Android 2.3+）。\n2. 独自 6 桁パスワードでネットワーク越し転送。\n3. 公衆 P2P 直結に対応。\nサーバー不要、クロスプラットフォーム。\n\nAI 支援生成、オープンソース: MIT License。
+dynamic_color_desc	システムの壁紙の色に従う
+other	その他
+auto_save_desc	自動的に受け入れる
+manage_acl_desc	信頼済みデバイスの管理
+selected_files	送信するファイル
+theme_light	ライトモード
+cn_status_packing	パッキング中...
+no_record	履歴なし
+file	ファイル
+dark_mode	ダークモード
+start_service	開始
+wants_to_send_you	ファイルを送信したい
+sending	Sending...
+backup_title	バックアップと復元
+timeout_dialog_title	タイムアウト(ms)
+removed	削除しました
+voice_unsupported	音声入力は非対応です
+device_mobile	スマホ
+filter_ext_title	危険な拡張子をブロック
+restart_tip	言語を変更しました
+send_all_devices	すべてのデバイスに送信
+recv_location	保存先
+pin_prefix	PIN: 
+save_dir_prefix	保存先: 
+ui_scale_dialog_title	UIスケール
+battery_opt_off	システム設定で追加
+device_headless	サービス
+failed_prefix	失敗: 
+web_enable	Web共有を有効化
+cn_status_send_done	送信完了！相手の受信を待っています。
+battery_opt_on	除外済み
+cn_status_recv_failed_fmt	Receive failed: %s
+direct_send_done	直接送信完了！
+pair_qr	ペアリングQR
+compress_image	送信前に画像を圧縮
+cn_upnp_exception_fmt	Error: %s
+settings	設定
+ui_size_small	小
+round_screen_opt_desc	端の見切れを防ぐ
+author	作者
+interrupted	中断
+auto_wifi_list	登録済みの Wi-Fi
+input_ip	手動IP入力
+cn_status_send_failed_fmt	Send failed: %s
+timeout_settings	検索タイムアウト
+not_selected	ファイル未選択
+ipv6_local	ローカル IPv6: [%s]:53317 (直接接続可能)
+gen_pin_send	PIN を生成して送信
+files_count_fmt	%d 個のファイル
+remove_whitelist	ホワイトリストから削除
+prepare_failed	準備失敗
+saved_to_dir_toast	アルバム/ダウンロードに保存しました
+media	メディア
+send_completed	送信完了
+recv_loc_auto	自動分類
+delete	削除
+wants_to_send	ファイルを送信したい
+battery_stop	低電力時に一時停止
+running	実行中
+pin_on	現在のPIN: 
+empty_scanning	スキャン中...
+month_suffix	月
+protocol_label	プロトコル
+probing	プローブ中...
+pin_off	PIN: 無効
+use_pin	PINを有効化
+use_pin_desc	セキュリティを強化
+quiet_start	開始時刻
+device_desktop	PC
+receiving_title	ファイルを受信中
+manage_acl	ホワイト/ブラックリスト管理
+web_enable_desc	ブラウザ転送
+blacklist_title	ブラックリスト
+recv_completed	受信完了
+about	WatchSendについて
+swipe_back_desc	オンでシステム戻るを無効にし画面内スワイプで戻る。オフでシステム戻るを復元しスワイプを奪わない
+view_blacklist	ブラックリストを表示/削除
+not_set	未設定
+cn_upnp_api_err	Failed: router UPnP API error.
+unzipping	解凍中...
+direct_mode	直接P2Pモード
+slow_mode_desc	1.5 MB/s に制限し、発熱と消費電力を抑えます
+save_album	アルバムに保存
+acl_dialog_title	ホワイト/ブラックリスト
+app	アプリ
+web_qr	ウェブアドレス
+input_text	テキスト送信
+cross_net_desc	同じWi-Fiに接続する必要はありません。ギークチャネル直接接続。
+edit	編集
+auto_start_desc	バックグラウンド実行
+voice_input	🎤 音声
+received	Received
+completed	完了
+remaining	残り
+accept	受け入れる
+add_btn	+ 追加
+direct_failed	直接送信失敗: 
+remark_label	ニックネーム
+preparing_direct	直接接続の準備中...
+anim	UIアニメーション
+device	デバイス
+nearby_devices	近くのデバイス
+send_file	ファイル送信
+ipv6_not_found	パブリックIPv6が見つかりません
+scan	スキャン
+share_log_missing	Log file not found
+cross_net	クロスネット
+filter_ext_hint	Block extensions (comma separated, empty to disable)
+devices_nearby	近くのデバイス
+save_fail	保存に失敗しました
+screen_shape	画面の形状
+save_to_dir	保存先: 
+manual_device	手動デバイス
+no_device_scan	デバイスなし、スキャンしてください
+recv_unzipping	受信完了、解凍中...
+file_count	ファイル: %d
+receive	受信
+stopped	停止
+cn_direct_send	直接送信 (選択済み)
+https_enable	HTTPSを有効化
+idle_stop_server	消灯時にサービスを一時停止
+added_to_list	リストに追加しました
+manage_list	リスト管理
+confirm	OK
+stop_service	停止
+open_file	ファイルを開く
+pin_title_dialog	PIN変更
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Local IPv6: [%s]:53317 (Direct connect)
+pair_qr_desc	アドレス・ポート・PINを1つのコードに
+send_file_title	ファイルを送信
+selected_prefix	選択済み 
+round_screen_opt	丸型画面最適化
+clear_all_files	すべて削除
+cn_upnp_notfound	Failed: no UPnP router found.
+input_address	アドレスを入力
+select_folder_send	>> [このフォルダを送信] <<
+service_ready	LAN 転送の準備ができました。タップで戻る
+about_credits	Author\nstyisme\n\nContributors\nAI Assistant (LLM)
+clear_all_files_btn	すべてのファイルを消去
+install_apk	インストール
+from_device	送信元デバイス
+add_ip	IP追加
+auto_whitelist_desc	ホワイトリストのみ
+remove_blacklist	ブラックリストから削除
+nat_public_untested	NAT Public Addr: Untested
+direct_sending	直接送信中...
+stun_probe	STUN プローブ
+read_failed	読み取り失敗
+file_not_found	ファイルが見つかりません
+favorite_added	お気に入りに追加しました
+send_failed	送信に失敗しました
+speed	速度
+cn_status_packaged	Packed, establishing channel...
+cn_gen_pin_send	パスワード生成して送信
+idle_stop_server_desc	消灯から3分後に待ち受けを停止して省電力。点灯で自動再開。相手からの送信を取り逃す場合があります
+theme_auto	システムに従う
+cn_status_direct_send	Sending via public direct...
+device_security	デバイスとセキュリティ
+theme_mode	テーマモード
+recv_by_date	日付別フォルダー
+add_files	ファイルを追加
+start	開始
+dynamic_color	ダイナミックカラー
+calculating	計算中...
+manage	管理
+cn_status_direct_done	Direct send complete!
+compress_image_desc	長辺 720px を超える画像を縮小します
+auto_whitelist	お気に入りからの自動保存
+stun_wait	STUN プローブ中...
+shape_round	丸型を強制
+select_title_desc	コンテンツを選択
+save_history_desc	履歴を記録する
+packed_connecting	パッキング完了、接続中...
+cn_selected_fmt	%d files selected, total %s
+current_file	現在のファイル
+list_empty	リストは空です
+pin_incorrect	PINが間違っています
+ui_size	UIサイズ
+cn_status_connecting	接続中...
+import_ok	インポートしました
+delete_confirm	このファイルを削除しますか？
+view_whitelist	ホワイトリストを表示/削除
+add_favorite	お気に入りに追加
+received_files	受信したファイル
+delete_record	記録を削除
+ip_format_error	IP アドレスの形式が不正です
+slow_mode	低速モード
+cn_upnp_off	Failed: router may have UPnP disabled.
+recv_by_date_desc	受信ファイルを日付ごとのサブフォルダーに保存
+receive_notif	通知から受信
+resend_queue_fmt	前回送れなかったファイルが %d 件あります。今すぐ再送しますか？
+port_settings	ポート設定
+service_guard_desc	システムに終了されても自動で再起動します（約15分ごとに確認）
+log	ログ
+unzip	解凍
+enter_pin	受信者のPINを入力
+receive_request	ファイル受信リクエスト
+select_title	選択
+cn_status_direct_pct_fmt	Direct sending... %d%% (%s/%s KB)
+receive_history	受信履歴
+copied_hint	クリップボードにコピーしました
+no_app	アプリなし
+export_ok	エクスポートしました
+no_device	デバイスなし、スキャンしてください
+receive_notif_desc	システム権限が必要
+download_share_desc	LAN 内の端末が LocalSend 経由で OldSend のフォルダを取得できます
+upnp_punch	自動UPnP
+empty_folder	空のフォルダ
+cn_status_self	Cannot direct-connect to self, use another device.
+connecting	接続中...
+cn_status_direct_failed_fmt	Direct send failed: %s
+device_web	Web
+select_lang	言語を選択
+stun_ok	NAT パブリックアドレス: 
+files_count_prefix	ファイル: 
+cn_pin_invalid	6桁の数字パスワードを入力してください
+return_to_devices	↩ デバイスに戻る
+device_details	デバイス詳細
+unknown_size	不明なサイズ
+local_ipv6	ローカル IPv6
+quiet_hours	夜間サイレント
+cross_net_title	クロスネット転送
+dark_mode_desc	白黒テーマ切替
+unknown_device	不明なデバイス
+web_qr_desc	PCのブラウザでこのアドレスを入力してください
+favorites_empty	お気に入りはまだありません。端末を長押しで追加
+cannot_open	開けません
+whitelist_title	ホワイトリスト
+device_name_title	デバイス名
+failed	Failed
+pause	一時停止
+preparing	準備中...
+lang_switched	言語を変更しました
+auto_wifi_desc	登録したネットワークに接続すると待ち受けを開始し、離れると一時停止します
+cn_status_receiving_fmt	Receiving... %s KB
+send	送信
+download_share	ダウンロード共有
+chin_padding	底部の余白
+favorites	お気に入り端末
+advanced_tip	プロのヒント: FRP/Ngrok または ZeroTier と組み合わせ、生成されたパブリックアドレスを直接接続に入力してください。
+toast_input_ip	相手のIPとポートを入力してください
+cn_upnp_ok_fmt	Punched! Your public addr: %s\nLet peer fill this in.
+update_success	Updated
+cn_status_recv_unzip	Received, extracting...
+saved_to_local	ローカルに保存されました
+stun_tip	NAT アドレス: 右側のプローブをクリック
+save_history	履歴に保存
+ui_size_medium	標準
+network	ネットワークと自動化
+general	一般
+select_mode	Select Transfer Mode
+direct_self	直接接続失敗: 自分自身には接続できません。
+gen_pin_btn	ファイルを選択して6桁のPINを生成
+reject	拒否
+total_progress	進捗
+send_folder	>> [Send this folder] <<
+quiet_hours_desc	設定時間は受信を停止し、時間が来たら自動で再開します
+clear	クリア
+add_blacklist	ブラックリストに追加
+follow_system	システムに従う
+not_probed	未プローブ
+clear_all_confirm	すべての受信ファイルを消去しますか？元に戻せません
+cn_status_sending_fmt	Sending... %s KB sent

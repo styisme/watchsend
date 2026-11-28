@@ -50,15 +50,28 @@ public class DownloadShare {
     public static List<File> listFiles() {
         List<File> out = new ArrayList<File>();
         for (File dir : dirs()) {
-            if (dir == null || !dir.isDirectory()) continue;
-            File[] files = dir.listFiles();
-            if (files == null) continue;
-            for (int i = 0; i < files.length; i++) {
-                File f = files[i];
-                if (f != null && f.isFile() && f.length() > 0) out.add(f);
-            }
+            collect(dir, out, 2);
         }
         return out;
+    }
+
+    /**
+     * 递归两层：1.13.0 起接收文件可能落在「按日期」子目录（Pictures/WatchSend/2026-11-28/），
+     * 只扫一层的话这些文件在网页端/协议下载里会凭空消失。两层足够，也避免扫穿整个存储。
+     */
+    private static void collect(File dir, List<File> out, int depth) {
+        if (dir == null || depth < 0 || !dir.isDirectory()) return;
+        File[] files = dir.listFiles();
+        if (files == null) return;
+        for (int i = 0; i < files.length; i++) {
+            File f = files[i];
+            if (f == null) continue;
+            if (f.isFile()) {
+                if (f.length() > 0) out.add(f);
+            } else if (depth > 0) {
+                collect(f, out, depth - 1);
+            }
+        }
     }
 
     /** 按文件名在共享目录里查找（下载 API 的 fileId 由文件名派生，见 idFor）。 */

@@ -31,6 +31,12 @@ public class FileSaver {
      */
     public static File createResumeTarget(String fileName, boolean saveAlbum, long expectedSize) {
         File dir = getTargetDir(fileName, saveAlbum);
+        // 1.13.0：按日期分子目录（默认关）。放在按类型/相册分的目录之下，
+        // 例如 Pictures/WatchSend/2026-11-28/，便于按天清理，也不会打乱相册结构。
+        if (isByDateEnabled()) {
+            java.text.SimpleDateFormat fmt = new java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US);
+            dir = new File(dir, fmt.format(new java.util.Date()));
+        }
         if (!dir.exists()) dir.mkdirs();
         String safe = sanitize(fileName);
         File f = new File(dir, safe);
@@ -92,9 +98,37 @@ public class FileSaver {
      * - save_album 打开且 API < 29 → 沿用公共目录（Download/Pictures/Movies/Music）
      * - save_album 打开且 API >= 29 → 应用外部私有目录 + 写入后 MediaScanner 通知相册索引
      */
+    private static android.content.SharedPreferences prefs() {
+        android.content.Context ctx = org.watchsend.OldSendService.getContext();
+        if (ctx == null) return null;
+        return ctx.getSharedPreferences("oldsend", android.content.Context.MODE_PRIVATE);
+    }
+
+    /** 按日期分子目录（recv_by_date，默认关）。 */
+    public static boolean isByDateEnabled() {
+        android.content.SharedPreferences p = prefs();
+        return p != null && p.getBoolean("recv_by_date", false);
+    }
+
+    /**
+     * 接收位置（recv_location）：auto = 现状（图片视频进对应公共目录、其余进 Download，API 29+ 落应用外部私有）；
+     * received = 一律进应用外部私有 Received 目录（不进相册、便于隐私）；
+     * album = 尽量进公共媒体目录（受分区存储限制时回退到私有）。
+     */
+    private static String recvLocation() {
+        android.content.SharedPreferences p = prefs();
+        return p == null ? "auto" : p.getString("recv_location", "auto");
+    }
+
     private static File getTargetDir(String name, boolean saveAlbum) {
         String lower = name.toLowerCase();
         android.content.Context ctx = org.watchsend.OldSendService.getContext();
+        // 统一收到 Receive 目录：不看媒体类型，也不进相册
+        if ("received".equals(recvLocation())) {
+            File base = ctx != null ? ctx.getExternalFilesDir(null) : null;
+            if (base == null) base = ctx != null ? ctx.getFilesDir() : new File(Environment.getExternalStorageDirectory(), "WatchSend");
+            return new File(base, "Received");
+        }
         boolean privateOk = ctx != null && android.os.Build.VERSION.SDK_INT >= 29;
         if (!saveAlbum || privateOk) {
             File base = null;

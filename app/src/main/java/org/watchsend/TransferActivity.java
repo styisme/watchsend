@@ -64,7 +64,7 @@ public class TransferActivity extends Activity {
 
     private TextView tvFileName, tvFileIcon, tvFileStatus, tvPercent, tvSpeedSize;
     private ProgressBar pbFile, pbTotal;
-    private Button btnAccept, btnReject, btnCancel, btnDone;
+    private Button btnAccept, btnReject, btnCancel, btnDone, btnPause;
     
     // 息屏模式监听
     private BroadcastReceiver screenReceiver = new BroadcastReceiver() {
@@ -333,7 +333,29 @@ public class TransferActivity extends Activity {
         container.addView(totalCard);
 
         addSection(I18nManager.get("action"));
-        
+
+        // 暂停 / 继续（1.13.0）：只对发送生效，接收侧由对端控制节奏，本地停不了；
+        // 暂停时保持连接、已发字节不回退，继续后从下一块接着发。
+        if (mode != 1) {
+            btnPause = createButton("⏸ " + I18nManager.get("pause"), isDark ? 0xFF2C2C2E : 0xFFEEEEEE, 0xFF1976D2);
+            LinearLayout.LayoutParams pauseLp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(48));
+            pauseLp.bottomMargin = dp(8);
+            btnPause.setLayoutParams(pauseLp);
+            btnPause.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    WatchHardwareUtils.vibrate(TransferActivity.this, WatchHardwareUtils.HAPTIC_LIGHT);
+                    if (Uploader.isPaused()) {
+                        Uploader.resumeCurrent();
+                        btnPause.setText("⏸ " + I18nManager.get("pause"));
+                    } else {
+                        Uploader.pauseCurrent();
+                        btnPause.setText("▶ " + I18nManager.get("resume"));
+                    }
+                }
+            });
+            container.addView(btnPause);
+        }
+
         btnCancel = createButton("✕ " + I18nManager.get("cancel"), isDark ? 0xFF2C2C2E : 0xFFEEEEEE, 0xFFD32F2F);
         LinearLayout.LayoutParams cancelLp = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(48));
         cancelLp.bottomMargin = dp(8);
@@ -686,6 +708,7 @@ public class TransferActivity extends Activity {
         WatchHardwareUtils.vibrate(this, ok ? WatchHardwareUtils.HAPTIC_SUCCESS : WatchHardwareUtils.HAPTIC_ERROR);
 
         btnCancel.setVisibility(View.GONE);
+        if (btnPause != null) btnPause.setVisibility(View.GONE);
         btnDone.setVisibility(View.VISIBLE);
         
         if (ok) {

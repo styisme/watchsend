@@ -1,0 +1,389 @@
+cancel	Zrušit
+ui_size_large	Velké
+service_guard	Hlídání služby
+all_deleted	Vše je čisté.
+year_suffix	/
+cn_status_prepare_failed	Připravte se neúspěšně
+recv_request	Přijměte žádost
+set_name	Alias:
+shape_auto	Ronde Opt (Auto)
+shape_square	Síla náměstí
+record	Přijměte historii
+quick_save_off	Zeptej se pořád .
+silent_install_desc	Potřebuje Root/Shizuku
+save_album_desc	Uložte fotografie/vidéky do galerie
+recv_done	Připravená, uložená na stahování.
+toast_input_pin	Prosím zadávejte 6 číselný PIN
+unzip_fail	Zrušení odstavení
+direct_send	Přímé zasílání
+fingerprint_label	Odtisk prstů
+folder_prefix	Složka
+folder	Složka
+stop	Zastavit
+size	Velikost:
+selected_files_fmt	Vybrané soubory %d (%s)
+connect_recv_btn	Spojte a přijměte
+lang_title	Nastavení jazyka
+sending_title	Posílání souboru
+delete_all	Smazat vše
+filter_dialog_title	Block Exts
+fingerprint_phrase	Zkontrolovat frázi
+export_log	Vývozní deník
+pin_code	PIN kód
+send_done	Posláno!
+service_running	SledujteSend Running
+filter_updated	Aktualizován filtr
+auto_start	Automatický start na odbočku
+removed_from_list	Odstraňované z seznamu
+input_direct_ip	IP:Port
+size_label	Velikost:
+select_file_gen_pin	Vyberte kód souboru a generátor PIN
+https_enable_desc	Může ovlivnit staré zařízení
+close	Zavřít
+low_perf_desc	Snížení animací v uživatelském styku
+resume	Resume
+transfer_success	Úspěch
+swipe_back	Zapnout návrat v aplikaci
+copy_fingerprint	Kopírovací adresa
+about_title	O
+battery_stop_desc	Pozastaví pod 15 % bez nabíjení
+share_failed	Neúspěch
+about_desc_watchsend	Autor: styisme \\n AI Assisted \\n MIT Licence \\n \\n Kompatibilní s LocalSend v2.2
+resend_queue	Čeká na opětovné odeslání
+cn_status_upnp_req	Žádám o mapování přístavu UPnP...
+remove_favorite	Odstraňte z oblíbených
+input_pin_hint	Vlož 6 číselný PIN
+language	Jazyk
+quick_save_on	Automaticky přijímáme všechny
+cn_read_failed	Přečítání souborů selhalo
+quick_save_paired	Automaticky přijímá oblíbené
+settings_title	Nastavení
+log_empty	Protokol je prázdný
+unzip_ok	Úspěch odstraňování
+quick_save	Rychlé uložení
+recv_loc_album	Save to album
+theme_dark	Temný režim
+stun_fail	STUN selhal (Symetrický NAT)
+favorite_removed	Z oblíbených
+add	Přidat
+port_dialog_title	Přístav
+auto_wifi	Automatické spuštění podle Wi-Fi
+cn_upnp_rejected_fmt	Neúspěch: router zamítl mapování (%d).
+modify_pin	Změna PIN
+low_perf_mode	Nízké výkonnosti
+recv_failed	Přijetí neúspěšné:
+stun_probe_btn	STUN Probe
+port	Přístav
+recv_file_title	Příjem souboru
+day_yesterday	Včera .
+receiving_prefix	Přijímám...
+share_file	Sdílení souboru
+cn_direct_invalid	Vložte IP a port v rámci veřejného systému
+total_size_fmt	Celkové %s
+cn_status_direct_read	Čtení souborů pro přímé zasílání...
+device_server	Server
+cn_status_recv_done	Připravená!
+geek_mode	V režimu geek
+chin_padding_desc	Pro okruhové hodinky s bradou (např. Moto 360)
+packing	- Zbalení souborů...
+timeout	Časový limit zjišťování
+getting	- Získám...
+transferring	Přenášel...
+ipv6_none	Lokální IPv6: Ne nalezeno.
+send_success	Poslána
+received_empty	No received files yet
+sending_percent	Posílání
+clear_all	Všechno vyčistit.
+label	Etička
+ip_address	IP Adresa
+silent_install	Tajné instalace
+backup_import	Dovoz z desky
+low_space_refused	Málo místa, příjem odmítnut
+contributors	Přispěvatelé
+save_dir_label	Ušetřit:
+backup	Záložní / obnovit
+unknown_file	Neznámý soubor
+auto_save	Automatické ukládání
+remove_device_fmt	Klepněte na odstranění (%d)
+clipboard	Plocha
+day_suffix	
+select_app	Vyberte aplikaci (APK)
+send_n_files	Poslat soubor %1 (s)
+nat_addr	NAT Addr
+back_prev	Vrať se zpátky.
+action	Akce
+text	Text
+files_suffix	Soubory
+battery_opt	Battery optimization whitelist
+transfer_settings	Převod
+recv_loc_received	Unified inbox
+clipboard_empty	Plocha je prázdná.
+add_whitelist	Přidání Bílého seznamu
+edit_btn	Upravit
+swipe_back_toast	Přepněte se zpátky.
+quiet_end	Ticho do
+backup_export	Vývoz do desky
+ip_prefix	IP
+sending_prefix	Posílám...
+about_desc	WatchSend je nástroj pro přenos souborů na úrovni geeků, který porušuje konvence. \\n 1. Úplně kompatibilní s protokolem LocalSend LAN, podporující Android 2.3+. \\n 2. Originální 6-ciferný heslo přesměrová sítě, porušování LAN omezení. \\n 3. Podporuje veřejné P2P přímé připojení, rychlost a bezpečnost v rukou. \\n Žádný server potřebný, cross-platform. \\n \\n AI-assistido generace, open source: MIT License.
+dynamic_color_desc	Sledujte barvy tapety systému
+other	Ostatní
+auto_save_desc	Automaticky přijímá soubory
+manage_acl_desc	Správněte důvěryhodné zařízení
+selected_files	Vybrané soubory
+theme_light	Světlový režim
+cn_status_packing	- Zbalení souborů...
+no_record	Žádné záznamy
+file	Soubor
+dark_mode	Temný režim
+start_service	Spustit
+wants_to_send_you	Chce vám poslat soubory
+sending	Posílám...
+backup_title	Záložní záloha a obnovení
+timeout_dialog_title	Časová doba
+removed	Odstraněno
+voice_unsupported	Hlasové vstupy nepodporovány
+device_mobile	Mobilní
+filter_ext_title	Zablokovat nebezpečné ex-ty
+restart_tip	Změna jazyka
+send_all_devices	Odeslat všem zařízením
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Ušetřit:
+ui_scale_dialog_title	Vstupní UI
+battery_opt_off	Tap to open system settings
+device_headless	Služba
+failed_prefix	Selhalo
+web_enable	Umožněte sdílení na webu
+cn_status_send_done	Posláni, čekají na svého vrstevníka.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Neúspěch přijetí: %s
+direct_send_done	Přímá posílka je kompletní!
+pair_qr	Pairing QR
+compress_image	Komprimovat obrázky před odesláním
+cn_upnp_exception_fmt	Chyby: %s
+settings	Nastavení
+ui_size_small	Malý
+round_screen_opt_desc	Způsobení přerušení okraje
+author	Autor
+interrupted	Přerušená
+auto_wifi_list	Uložené sítě Wi-Fi
+input_ip	Manuální IP
+cn_status_send_failed_fmt	Posílání selhalo: %s
+timeout_settings	Hledání časového výkazu
+not_selected	Žádný soubor nevybraný
+ipv6_local	Lokální IPv6: [%s]:53317 (Přímo připojení)
+gen_pin_send	Vytvořit PIN a zaslat
+files_count_fmt	Soubory %d
+remove_whitelist	Odstraňte seznam
+prepare_failed	Připravte se neúspěšně
+saved_to_dir_toast	Uloženo na album/stáhnutí
+media	Média
+send_completed	Poslána
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Chce vám poslat soubory
+battery_stop	Pozastavit při slabé baterii
+running	Běží
+pin_on	Současný PIN:
+empty_scanning	Skenování...
+month_suffix	/
+protocol_label	Protokol
+probing	Zkoumání...
+pin_off	PIN: vypnuto
+use_pin	Vypnout PIN
+use_pin_desc	Zlepšení zabezpečení
+quiet_start	Ticho od
+device_desktop	PC
+receiving_title	Příjem souboru
+manage_acl	Správně se řídí bílý/černý seznam
+web_enable_desc	Přenos prohlížeče
+blacklist_title	Seznam zakázaných
+recv_completed	Příjem
+about	O aplikaci
+swipe_back_desc	Zapnuto: systémové zpět je blokováno, zpět se vrací tažením v rozhraní. Vypnuto: systémové zpět funguje
+view_blacklist	Zobrazit Černý seznam
+not_set	Neustanovený
+cn_upnp_api_err	Neúspěch: chyba API router UPnP.
+unzipping	Odhalování...
+direct_mode	Přímo P2P režim
+slow_mode_desc	Omezit přenos na 1,5 MB/s kvůli menšímu zahřívání a spotřebě
+save_album	Uložit do alba
+acl_dialog_title	Bílý/černý seznam
+app	Aplikace
+web_qr	Webový adresář
+input_text	Posílejte text
+cross_net_desc	Nepotřebujete stejný Wi-Fi, přímé spojení s geek kanálem.
+edit	Upravit
+auto_start_desc	Vystupovat v pozadí
+voice_input	Hlas
+received	Příjem
+completed	Dokončeno
+remaining	Doručení
+accept	Přijmout
+add_btn	+ Přidání
+direct_failed	Přímý selhání:
+remark_label	Jméno
+preparing_direct	Připravuji přímé...
+anim	Animování UI
+device	Přístroj
+nearby_devices	Zařízení v okolí
+send_file	Poslat soubor
+ipv6_not_found	Veřejný IPv6 nenalezena
+scan	Scanování
+share_log_missing	Soubor protokolu nenalezena
+cross_net	Překročení sítě
+filter_ext_hint	Rozšiřování bloků (oddělená víromou, prázdná až deaktivovaná)
+devices_nearby	Zařízení v okolí
+save_fail	Zrušení
+screen_shape	tvar obrazovky
+manual_device	Ruční zařízení
+no_device_scan	Žádné zařízení, nalepněte na skenování
+recv_unzipping	Přijímaná, extrahovaná...
+file_count	Soubory: %d
+receive	Příjmout
+stopped	Zastaveno
+cn_direct_send	Přímé zasílání vybrané
+https_enable	Vypnout HTTPS
+added_to_list	Přidáno do seznamu
+manage_list	Správce seznamů
+confirm	Potvrdit
+stop_service	Zastavit
+open_file	Otevřít soubor
+pin_title_dialog	Změna PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Lokální IPv6: [%s]:53317 (Přímo připojení)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Poslat soubor
+selected_prefix	Vybraný
+round_screen_opt	Optování okruhého obrazovky
+clear_all_files	Smazat vše
+cn_upnp_notfound	Neúspěšný: žádný router UPnP nalezen.
+input_address	Přístupní adresa
+select_folder_send	>> [Poslat tento složku] <<
+service_ready	Přenos LAN souborů připraven, klikněte na návrat
+about_credits	Autor \\n stylizmus \\n \\n Přispěvatelé \\n AI asistent (LLM)
+clear_all_files_btn	Vymažte všechny soubory
+install_apk	Instalace
+from_device	Z zařízení
+add_ip	Přidání IP
+auto_whitelist_desc	Pouze zařízení na bílý seznam
+remove_blacklist	Odstraňování Černého seznamu
+nat_public_untested	NAT Public Addr: Neotestované
+direct_sending	Přímé zasílání...
+stun_probe	STUN Probe
+read_failed	Čtení selhalo
+file_not_found	Soubor nenalezena
+favorite_added	Přidalo se k oblíbeným
+send_failed	Poslat neúspěšně
+speed	Rychlost
+cn_status_packaged	- Zbalený, vytvářící kanál...
+cn_gen_pin_send	Vytvořit PIN a zaslat
+theme_auto	Sledujte systém
+cn_status_direct_send	Posílání přes veřejnou přímou...
+device_security	Přístroj a bezpečnost
+theme_mode	Tématický režim
+recv_by_date	Split by date
+add_files	Přidání souborů
+start	Spustit
+dynamic_color	Dynamická barva
+calculating	- Výpočet...
+manage	Udržujte
+cn_status_direct_done	Přímá posílka je kompletní!
+compress_image_desc	Zmenší obrázky nad 720 px
+auto_whitelist	Auto ušetřit oblíbené
+stun_wait	STUN probing...
+shape_round	Silový kruh
+select_title_desc	Vyberte obsah
+save_history_desc	Záznamové přenosové záznamy
+packed_connecting	- Nabalené, spojující...
+cn_selected_fmt	Vybrané soubory %d, celkové %s
+current_file	Soubor současného
+list_empty	Seznam je prázdný .
+pin_incorrect	Nepravý PIN, zkus znovu.
+ui_size	Rozsah UI
+cn_status_connecting	Spojení...
+import_ok	Dovoz
+delete_confirm	Delete this file?
+view_whitelist	Zobrazit Bílý seznam
+add_favorite	Přidat k oblíbeným
+received_files	Received files
+delete_record	Zmazat záznam
+ip_format_error	Neplatný IP formát
+slow_mode	Pomalý režim
+cn_upnp_off	Neúspěch: router může mít vypnutý UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Příjem prostřednictvím oznámení
+resend_queue_fmt	%d souborů se minule nepodařilo odeslat. Odeslat znovu?
+port_settings	Nastavení přístavů
+service_guard_desc	Restartuje službu, pokud ji systém ukončí (kontrola zhruba každých 15 min)
+log	Protokol
+unzip	Odklonování od současného
+enter_pin	Vložte PIN přijímače
+receive_request	Přijíždějící žádost o soubor
+select_title	Vybrat
+cn_status_direct_pct_fmt	Přímé zasílání... %d%% (%s/%s KB)
+receive_history	Historie příjmu
+copied_hint	Zkopírováno do schránky
+no_app	Žádné aplikace
+export_ok	Vývoz
+no_device	Žádná zařízení — klepněte pro skenování
+receive_notif_desc	Vyžaduje systémové povolení
+download_share_desc	Ať zařízení LAN vytáhnou soubory z složek OldSend prostřednictvím LocalSend
+upnp_punch	Automatická UPnP
+empty_folder	Prázdný složka
+cn_status_self	Nemůžeš se přímo připojit k sobě, použij jiný přístroj.
+connecting	Spojení...
+cn_status_direct_failed_fmt	Přímé zasílání selhalo: %s
+device_web	Web
+select_lang	Vyberte jazyk
+stun_ok	NAT Public Addr:
+files_count_prefix	Soubory
+cn_pin_invalid	Vlož 6 číselný PIN
+return_to_devices	Zpět k přístrojům
+device_details	Podrobnosti o zařízení
+unknown_size	Neznámá velikost
+local_ipv6	Lokální IPv6
+quiet_hours	Tiché hodiny
+cross_net_title	Přeprava přes síť
+dark_mode_desc	Černobílé téma
+unknown_device	Neznámé zařízení
+web_qr_desc	Vložte tento URL do prohlížeče počítače
+favorites_empty	Zatím žádné oblíbené, stiskněte zařízení k přidání
+cannot_open	Nemůžu otevřít.
+whitelist_title	Seznam povolených
+device_name_title	Alias:
+failed	Selhalo
+pause	Pause
+preparing	Připravuji...
+lang_switched	Změna jazyka
+auto_wifi_desc	Začne naslouchat na uložené síti, po odchodu pauza
+cn_status_receiving_fmt	Přijímá se... %s KB
+send	Odeslat
+download_share	Sdílet pro stažení
+chin_padding	Číňkové pády
+favorites	Oblíbené zařízení
+advanced_tip	Tip pro: Spojte s FRP/Ngrok nebo ZeroTier a vyplňte generovanou veřejnou adresu do Direct Connect.
+toast_input_ip	Prosím, zadávejte IP a port
+cn_upnp_ok_fmt	Vaše veřejná adresa: %s \\n Nechte to vyplnit.
+update_success	Aktualizované
+cn_status_recv_unzip	Přijímaná, extrahovaná...
+saved_to_local	Ušetřeno místně
+stun_tip	NAT Addr: Klikněte na sondy vpravo
+save_history	Uložit do historie
+ui_size_medium	střední
+network	Síť
+general	Všeobecné
+select_mode	Vyberte režim přenosu
+direct_self	Nemůžu se spojit s sebou.
+gen_pin_btn	Vyberte kód souboru a generátor PIN
+reject	Odmítnutí
+total_progress	Pokrok
+send_folder	>> [Poslat tento složku] <<
+quiet_hours_desc	V daném rozmezí pozastaví příjem a poté se automaticky obnoví
+clear	Jasně
+add_blacklist	Přidání Černého seznamu
+follow_system	Podle systému
+not_probed	Neprozkoumáno
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Posílání... %s KB zasílání

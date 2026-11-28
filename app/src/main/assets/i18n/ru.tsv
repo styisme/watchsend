@@ -1,0 +1,394 @@
+cancel	Отмена
+ui_size_large	Большой
+service_guard	Сторож службы
+all_deleted	Все очищено
+year_suffix	 г.
+cn_status_prepare_failed	Prepare failed
+recv_request	Запрос на получение
+set_name	Имя устройства
+shape_auto	Авто-определение
+shape_square	Квадратный принудительно
+record	История
+quick_save_off	Спрашивать всегда
+silent_install_desc	Требуется Root или Shizuku
+save_album_desc	Сохранить в галерею
+recv_done	Получено! Сохранено в Загрузки.
+toast_input_pin	Введите 6-значный PIN
+unzip_fail	Ошибка распаковки
+direct_send	Прямая отправка
+fingerprint_label	Отпечаток
+folder_prefix	[Папка] 
+folder	Папка
+stop	Стоп
+size	Size
+selected_files_fmt	Выбрано %d файлов (%s)
+connect_recv_btn	Подключиться и получить
+lang_title	Настройки языка
+sending_title	Отправка файла
+delete_all	Удалить всё
+filter_dialog_title	Блокировать расширения
+fingerprint_phrase	Фраза для сверки
+export_log	Экспорт журнала
+pin_code	PIN Code
+send_done	Отправлено!
+service_running	WatchSend работает
+filter_updated	Filter updated
+auto_start	Автозапуск
+removed_from_list	Removed from list
+input_direct_ip	IP:Порт пира
+size_label	Размер: 
+select_file_gen_pin	Выбрать файл и создать PIN
+https_enable_desc	Может повлиять на старые устройства
+close	Закрыть
+low_perf_desc	Меньше анимаций
+resume	Продолжить
+transfer_success	Успех
+swipe_back	Включить возврат в приложении
+copy_fingerprint	Копировать адрес
+resend	Отправить снова
+about_title	О программе
+battery_stop_desc	Останавливается ниже 15% без зарядки
+share_failed	Share failed
+choose_device_to_send	Нажмите на устройство для отправки
+about_desc_watchsend	Автор: styisme\nС поддержкой ИИ\nMIT License\n\nСовместимо с LocalSend v2.2
+resend_queue	Ожидают повторной отправки
+cn_status_upnp_req	Requesting UPnP port mapping...
+remove_favorite	Убрать из избранного
+input_pin_hint	Введите 6-значный PIN
+language	Язык
+quick_save_on	Принимать всё
+cn_read_failed	Read files failed
+quick_save_paired	Принимать только избранные
+settings_title	Настройки
+log_empty	Записей нет
+unzip_ok	Успешно распаковано
+quick_save	Быстрое сохранение
+recv_loc_album	Сохранять в галерею
+theme_dark	Темная тема
+stun_fail	Ошибка STUN (Симметричный NAT)
+favorite_removed	Удалено из избранного
+add	Добавить
+port_dialog_title	Порт
+auto_wifi	Автозапуск по Wi-Fi
+cn_upnp_rejected_fmt	Failed: router rejected mapping (%d).
+modify_pin	Изменить PIN
+low_perf_mode	Низкая производительность
+recv_failed	Ошибка получения: 
+stun_probe_btn	STUN Probe
+port	Порт
+recv_file_title	Получить файл
+day_yesterday	Вчера
+receiving_prefix	Получение... 
+share_file	Поделиться файлом
+cn_direct_invalid	Введите публичный IP и порт
+total_size_fmt	Всего %s
+cn_status_direct_read	Reading files for direct send...
+device_server	Сервер
+cn_status_recv_done	Получено! Распаковано в Download
+geek_mode	Гик-режим
+chin_padding_desc	Для круглых часов с подбородком (например, Moto 360)
+packing	Упаковка файлов...
+timeout	Таймаут поиска
+getting	Получение...
+transferring	Передача...
+ipv6_none	Локальный IPv6: Не найден. Только LAN или туннель
+send_success	Sent
+received_empty	Пока ничего не получено
+sending_percent	Отправка 
+clear_all	Очистить все списки
+label	Метка
+ip_address	IP-адрес
+silent_install	Тихая установка
+backup_import	Импорт из буфера
+low_space_refused	Недостаточно места, приём отклонён
+contributors	Участники
+save_dir_label	Сохранить в: 
+backup	Резервная копия
+unknown_file	Неизвестный файл
+auto_save	Автосохранение
+remove_device_fmt	Tap to remove (%d)
+clipboard	Буфер
+day_suffix	
+select_app	Выбрать приложение (APK)
+send_n_files	Отправить %1 файл(ов)
+nat_addr	Адрес NAT
+back_prev	Назад
+action	Действие
+text	Текст
+files_suffix	файлов\n
+battery_opt	Оптимизация батареи
+transfer_settings	Передача
+recv_loc_received	Единая папка
+clipboard_empty	Буфер обмена пуст
+add_whitelist	В белый список
+edit_btn	Изменить
+swipe_back_toast	Свайп для возврата
+quiet_end	Тихо до
+backup_export	Экспорт в буфер
+ip_prefix	IP 
+sending_prefix	Отправка... 
+about_desc	WatchSend — инструмент передачи файлов без условностей.\n1. Полная совместимость с LAN-протоколом LocalSend (Android 2.3+).\n2. Собственный 6-значный пароль для передачи между сетями.\n3. Прямое публичное P2P-соединение.\nБез сервера, кроссплатформенно.\n\nСоздано с помощью ИИ, открытый код: MIT License.
+dynamic_color_desc	Следовать цветам обоев системы
+other	Другое
+auto_save_desc	Автоматически принимать
+manage_acl_desc	Управление доверенными устройствами
+selected_files	Выбранные файлы
+theme_light	Светлая тема
+cn_status_packing	Упаковка файлов...
+no_record	Нет записей
+file	Файл
+dark_mode	Темная тема
+start_service	Старт
+wants_to_send_you	Хочет отправить тебе файлы
+sending	Sending...
+backup_title	Резервное копирование
+timeout_dialog_title	Таймаут(мс)
+removed	Удалено
+voice_unsupported	Голосовой ввод не поддерживается
+device_mobile	Телефон
+filter_ext_title	Блокировать опасные расширения
+restart_tip	Язык изменен
+send_all_devices	Отправить всем устройствам
+recv_location	Место сохранения
+pin_prefix	PIN: 
+save_dir_prefix	Сохранить в: 
+ui_scale_dialog_title	Масштаб UI
+battery_opt_off	Добавить в настройках
+device_headless	Служба
+failed_prefix	Ошибка: 
+web_enable	Веб-обмен
+cn_status_send_done	Отправлено! Ждём получателя.
+battery_opt_on	Уже в списке
+cn_status_recv_failed_fmt	Receive failed: %s
+direct_send_done	Прямая отправка завершена!
+pair_qr	QR для сопряжения
+compress_image	Сжимать изображения перед отправкой
+cn_upnp_exception_fmt	Error: %s
+settings	Настройки
+ui_size_small	Маленький
+round_screen_opt_desc	Предотвратить обрезку краев
+author	Автор
+interrupted	Прервано
+auto_wifi_list	Запомненные сети Wi-Fi
+input_ip	Ввести IP
+cn_status_send_failed_fmt	Send failed: %s
+timeout_settings	Таймаут поиска
+not_selected	Файл не выбран
+ipv6_local	Локальный IPv6: [%s]:53317 (Прямое подключение)
+gen_pin_send	Создать PIN и отправить
+files_count_fmt	%d файлов
+remove_whitelist	Из белого списка
+prepare_failed	Ошибка подготовки
+saved_to_dir_toast	Сохранено в Альбом/Загрузки
+media	Медиа
+send_completed	Отправлено
+recv_loc_auto	Автоматически
+delete	Удалить
+wants_to_send	Хочет отправить тебе файлы
+battery_stop	Пауза при низком заряде
+running	Работает
+pin_on	Текущий PIN: 
+empty_scanning	Сканирование...
+month_suffix	.
+protocol_label	Протокол
+probing	Проверка...
+pin_off	PIN: Выкл
+use_pin	Включить PIN
+use_pin_desc	Повысить безопасность
+quiet_start	Тихо с
+device_desktop	ПК
+receiving_title	Получение файла
+manage_acl	Управление белым/черным списком
+web_enable_desc	Передача через браузер
+blacklist_title	Черный список
+recv_completed	Получено
+about	О WatchSend
+swipe_back_desc	Вкл.: системный возврат блокируется, назад — свайпом внутри приложения. Выкл.: системный возврат работает, свайп не перехватывается
+view_blacklist	Просмотр/Удаление черного списка
+not_set	Не задано
+cn_upnp_api_err	Failed: router UPnP API error.
+unzipping	Распаковка...
+direct_mode	Прямой режим P2P
+slow_mode_desc	Ограничить передачу 1,5 МБ/с, чтобы снизить нагрев и расход
+save_album	В альбом
+acl_dialog_title	Белый/Черный список
+app	Прил.
+web_qr	Веб-адрес
+input_text	Отправить текст
+cross_net_desc	Не нужно подключаться к тому же Wi-Fi, прямое подключение гик-канала.
+edit	Изменить
+auto_start_desc	Работать в фоне
+voice_input	🎤 Голос
+received	Received
+completed	Готово
+remaining	Осталось
+accept	Принять
+add_btn	+ Добавить
+direct_failed	Ошибка прямого подключения: 
+remark_label	Псевдоним
+preparing_direct	Подготовка прямого подключения...
+anim	Анимации
+device	Устройство
+nearby_devices	Устройства рядом
+send_file	Отправить файл
+ipv6_not_found	Публичный IPv6 не найден
+scan	Сканировать
+share_log_missing	Log file not found
+cross_net	Кросс-сеть
+filter_ext_hint	Block extensions (comma separated, empty to disable)
+devices_nearby	Устройства рядом
+save_fail	Не удалось сохранить
+screen_shape	Форма экрана
+save_to_dir	Сохранить в: 
+manual_device	Устройство вручную
+no_device_scan	Нет устройств, сканируйте
+recv_unzipping	Получено, распаковка...
+file_count	Файлы: %d
+receive	Получить
+stopped	Остановлен
+cn_direct_send	Прямая отправка выбранного
+https_enable	Включить HTTPS
+idle_stop_server	Пауза службы в простое
+added_to_list	Добавлено в список
+manage_list	Управление списками
+confirm	ОК
+stop_service	Стоп
+open_file	Открыть файл
+pin_title_dialog	Изменить PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Local IPv6: [%s]:53317 (Direct connect)
+pair_qr_desc	Адрес, порт и PIN в одном коде
+send_file_title	Отправить файл
+selected_prefix	Выбрано 
+round_screen_opt	Опт. круглого экрана
+clear_all_files	Удалить всё
+cn_upnp_notfound	Failed: no UPnP router found.
+input_address	Введите адрес
+select_folder_send	>> [Отправить эту папку] <<
+service_ready	Передача в LAN готова, нажмите для возврата
+about_credits	Author\nstyisme\n\nContributors\nAI Assistant (LLM)
+clear_all_files_btn	Очистить все файлы
+install_apk	Установить
+from_device	От устройства
+add_ip	Добавить IP
+auto_whitelist_desc	Только из белого списка
+remove_blacklist	Из черного списка
+nat_public_untested	NAT Public Addr: Untested
+direct_sending	Прямая отправка...
+stun_probe	STUN-зонд
+read_failed	Ошибка чтения
+file_not_found	Файл не найден
+favorite_added	Добавлено в избранное
+send_failed	Отправка не удалась
+speed	Скорость
+cn_status_packaged	Packed, establishing channel...
+cn_gen_pin_send	Создать PIN и отправить
+idle_stop_server_desc	Прекращает прослушивание через 3 мин после выключения экрана для экономии; возобновляется при включении. Входящие отправки могут быть пропущены
+theme_auto	Следовать системе
+cn_status_direct_send	Sending via public direct...
+device_security	Устройство и безопасность
+theme_mode	Режим темы
+recv_by_date	По датам
+add_files	Добавить файлы
+start	Старт
+dynamic_color	Динамический цвет
+calculating	Вычисление...
+manage	Управление
+cn_status_direct_done	Direct send complete!
+compress_image_desc	Уменьшать изображения больше 720 px
+auto_whitelist	Автосохранение из избранного
+stun_wait	STUN-зондирование...
+shape_round	Круглый принудительно
+select_title_desc	Выбрать контент
+save_history_desc	Записывать историю
+packed_connecting	Упаковано, подключение...
+cn_selected_fmt	%d files selected, total %s
+current_file	Текущий файл
+list_empty	Список пуст
+pin_incorrect	Неверный PIN
+ui_size	Размер интерфейса
+cn_status_connecting	Подключение...
+import_ok	Импортировано
+delete_confirm	Удалить этот файл?
+view_whitelist	Просмотр/Удаление белого списка
+add_favorite	В избранное
+received_files	Полученные файлы
+delete_record	Удалить запись
+ip_format_error	Неверный формат IP
+slow_mode	Медленный режим
+cn_upnp_off	Failed: router may have UPnP disabled.
+recv_by_date_desc	Раскладывать по дате получения
+receive_notif	Через уведомление
+resend_queue_fmt	%d файл(ов) не удалось отправить. Отправить снова?
+port_settings	Настройки порта
+service_guard_desc	Перезапускает службу, если система её завершила (проверка примерно раз в 15 мин)
+log	Журнал
+unzip	Распаковать
+enter_pin	Введите PIN получателя
+receive_request	Запрос на получение файла
+select_title	Выбрать
+cn_status_direct_pct_fmt	Direct sending... %d%% (%s/%s KB)
+receive_history	История
+copied_hint	Скопировано в буфер обмена
+no_app	Нет приложений
+export_ok	Экспортировано
+no_device	Нет устройств, сканируйте
+receive_notif_desc	Требуется разрешение
+download_share_desc	Устройства в LAN могут скачивать папки OldSend через LocalSend
+upnp_punch	Авто UPnP
+empty_folder	Пустая папка
+cn_status_self	Cannot direct-connect to self, use another device.
+connecting	Подключение...
+cn_status_direct_failed_fmt	Direct send failed: %s
+device_web	Веб
+select_lang	Выбрать язык
+stun_ok	Публичный адрес NAT: 
+files_count_prefix	Файлы: 
+cn_pin_invalid	Введите 6-значный PIN
+return_to_devices	↩ К устройствам
+device_details	Сведения об устройстве
+unknown_size	Неизвестный размер
+local_ipv6	Локальный IPv6
+quiet_hours	Тихие часы
+cross_net_title	Кросс-сетевая передача
+dark_mode_desc	Черно-белая тема
+unknown_device	Неизвестное устройство
+web_qr_desc	Введите этот адрес в браузере ПК
+favorites_empty	Избранного нет. Удерживайте устройство
+cannot_open	Не удается открыть
+whitelist_title	Белый список
+device_name_title	Имя устройства
+failed	Failed
+pause	Пауза
+preparing	Подготовка...
+lang_switched	Язык изменен
+auto_wifi_desc	Начинает слушать в запомненной сети, при выходе пауза
+cn_status_receiving_fmt	Receiving... %s KB
+send	Отправить
+download_share	Общий доступ к скачиванию
+chin_padding	Отступ снизу
+favorites	Избранные устройства
+advanced_tip	Совет профи: Объедините с FRP/Ngrok или ZeroTier и введите сгенерированный публичный адрес в Прямое подключение.
+toast_input_ip	Введите IP и порт пира
+cn_upnp_ok_fmt	Punched! Your public addr: %s\nLet peer fill this in.
+update_success	Updated
+cn_status_recv_unzip	Received, extracting...
+saved_to_local	Сохранено локально
+stun_tip	Адрес NAT: Нажмите на зонд справа
+save_history	В историю
+ui_size_medium	Средний
+network	Сеть и Автоматизация
+general	Общие
+select_mode	Select Transfer Mode
+direct_self	Ошибка: Нельзя подключиться к себе.
+gen_pin_btn	Выбрать файл и сгенерировать PIN
+reject	Отклонить
+total_progress	Прогресс
+send_folder	>> [Send this folder] <<
+quiet_hours_desc	Приём приостанавливается в заданное время и включается автоматически
+clear	Очистить
+add_blacklist	В черный список
+follow_system	Системный
+not_probed	Не проверено
+clear_all_confirm	Удалить все полученные файлы? Необратимо
+cn_status_sending_fmt	Sending... %s KB sent

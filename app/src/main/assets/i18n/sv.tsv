@@ -1,0 +1,389 @@
+cancel	Avbryt
+ui_size_large	Stor
+service_guard	Tjänstevakt
+all_deleted	Allt klarat.
+year_suffix	/
+cn_status_prepare_failed	Förbered misslyckats
+recv_request	Ta emot en begäran
+set_name	Enhetsnamn:
+shape_auto	Runda Opt (Auto)
+shape_square	Kraftsfält
+record	Ta emot historien
+quick_save_off	Fråga varje gång
+silent_install_desc	Förbehåller Root/Shizuku
+save_album_desc	Spara bilder/videor till galleriet
+recv_done	-Försökt för nedladdning.
+toast_input_pin	Vänligen ange en 6-siffrig PIN-kod
+unzip_fail	Unzip misslyckats
+direct_send	Direkt sändning
+fingerprint_label	Fingeravtryck
+folder_prefix	Mapp
+folder	Mapp
+stop	Stoppa
+size	Storlek:
+selected_files_fmt	Väljade %d-filer (%s)
+connect_recv_btn	Anslut och ta emot
+lang_title	Språkinställningar
+sending_title	Skicka fil
+delete_all	Ta bort alla
+filter_dialog_title	Block Exts
+fingerprint_phrase	Kontrollera frasen
+export_log	Exportlogg
+pin_code	PIN-kod
+send_done	- Sänd!
+service_running	WatchSend Running
+filter_updated	Filter uppdaterad
+auto_start	Autostart på start
+removed_from_list	Avlägsnas från förteckningen
+input_direct_ip	IP:Port
+size_label	Storlek:
+select_file_gen_pin	Välj fil och generera PIN
+https_enable_desc	Kan påverka gamla enheter
+close	Stäng
+low_perf_desc	Reducera användargränssnittets animationer
+resume	Resume
+transfer_success	Framgång
+swipe_back	Aktivera tillbaka i appen
+copy_fingerprint	Kopian av adress
+about_title	Om
+battery_stop_desc	Pausar under 15 % utan laddning
+share_failed	Del misslyckades
+about_desc_watchsend	Författare: styisme \\n AI Assisted \\n MIT Licens \\n \\n Kompatibel med LocalSend v2.2
+resend_queue	Väntar på att skickas igen
+cn_status_upnp_req	- Jag begär uppdatering av UPnP-port...
+remove_favorite	Ta bort från favoriter
+input_pin_hint	Ange en 6-siffrig PIN-kod
+language	Språk
+quick_save_on	Automatiskt acceptera alla
+cn_read_failed	Läsa filer misslyckats
+quick_save_paired	Automatiskt acceptera favoriter
+settings_title	Inställningar
+log_empty	Loggen är tom
+unzip_ok	Unzip framgång
+quick_save	Snabbsparning
+recv_loc_album	Save to album
+theme_dark	Mörkläge
+stun_fail	STUN misslyckades (symmetrisk NAT)
+favorite_removed	Avlägsnas från favorit
+add	Lägg till
+port_dialog_title	Port
+auto_wifi	Autostart efter Wi-Fi
+cn_upnp_rejected_fmt	Misslyckad: router avvisade kartläggning (%d).
+modify_pin	Ändra PIN-nummer
+low_perf_mode	Låga prestanda
+recv_failed	Inkommit fel:
+stun_probe_btn	STUN-prov
+port	Port
+recv_file_title	Ta emot filen
+day_yesterday	- Igår.
+receiving_prefix	- Jag tar emot...
+share_file	Dela fil
+cn_direct_invalid	Ange IP och port
+total_size_fmt	Sammanlagt %s
+cn_status_direct_read	Läs filerna för direkt sändning...
+device_server	Server
+cn_status_recv_done	Avlägsnat för nedladdning
+geek_mode	Geek Mode
+chin_padding_desc	För runda klockor med kin (t.ex. Moto 360)
+packing	- Packa filer...
+timeout	Tidsgräns för enhetssökning
+getting	- Jag ska...
+transferring	- Överföring...
+ipv6_none	Lokal IPv6: Inte hittat.
+send_success	Sänd
+received_empty	No received files yet
+sending_percent	Skicka
+clear_all	- Rengör allt.
+label	Etikett
+ip_address	IP-adress
+silent_install	Stille installation
+backup_import	Import från klippbord
+low_space_refused	Otillräckligt lagringsutrymme, mottagning nekades
+contributors	Bidragsgivare
+save_dir_label	Spara till:
+backup	Bakgrund / återställning
+unknown_file	Okänd fil
+auto_save	Automatisk sparning
+remove_device_fmt	Tryck för att ta bort (%d)
+clipboard	Klippan
+day_suffix	
+select_app	Välj App (APK)
+send_n_files	Skicka %1 fil (s)
+nat_addr	NAT Addr
+back_prev	Gå tillbaka
+action	Handling
+text	Text
+files_suffix	Filer
+battery_opt	Battery optimization whitelist
+transfer_settings	Överföring
+recv_loc_received	Unified inbox
+clipboard_empty	- Skärmbordet är tomt.
+add_whitelist	Lägg till en vitlista
+edit_btn	Redigera
+swipe_back_toast	Sving för att gå tillbaka
+quiet_end	Tyst till
+backup_export	Export till klippbrädan
+ip_prefix	IP
+sending_prefix	- Jag skickar...
+about_desc	WatchSend är ett filöverföringsverktyg på geeknivå som bryter konventioner. \\n 1. Fullt kompatibel med LocalSend LAN-protokoll, som stöder Android 2.3+. \\n 2. Original 6-siffrig lösenord över nätverk, som bryter LAN-gränser. \\n 3. Stöttar offentlig P2P direkt anslutning, hastighet och säkerhet i dina händer. \\n Ingen server behövs, plattform. \\n \\n AI-assisterad generation, öppen källkod: MIT-licens.
+dynamic_color_desc	Följ system tapeter färger
+other	Övrigt
+auto_save_desc	Automavtala filer
+manage_acl_desc	Hantera pålitliga enheter
+selected_files	Utvalda filer
+theme_light	Ljusläge
+cn_status_packing	- Packa filer...
+no_record	Inga poster
+file	Fil
+dark_mode	Mörkläge
+start_service	Starta
+wants_to_send_you	Vill skicka filer till dig.
+sending	- Jag skickar...
+backup_title	Backup & återställ
+timeout_dialog_title	Tidsavbrott
+removed	Avlägsnas
+voice_unsupported	Stominmatning inte stödd
+device_mobile	Mobil
+filter_ext_title	Blockera farliga exter
+restart_tip	Språk förändrats
+send_all_devices	Skicka till alla enheter
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Spara till:
+ui_scale_dialog_title	Skala UI
+battery_opt_off	Tap to open system settings
+device_headless	Tjänst
+failed_prefix	Misslyckades
+web_enable	Aktivera webbdelning
+cn_status_send_done	- Vi väntar på en kamrat.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Avslutat mottag: %s
+direct_send_done	Direkt skickning fullständig!
+pair_qr	Pairing QR
+compress_image	Komprimera bilder före sändning
+cn_upnp_exception_fmt	Felet: %s
+settings	Inställningar
+ui_size_small	Lilla
+round_screen_opt_desc	Förhindra bränns avbrott
+author	Upphovsperson
+interrupted	Avbruten
+auto_wifi_list	Sparade Wi-Fi-nätverk
+input_ip	Manuell IP
+cn_status_send_failed_fmt	Skicka misslyckats: %s
+timeout_settings	Sök tid
+not_selected	Ingen fil vald
+ipv6_local	Lokal IPv6: [%s]:53317 (direkta anslutning)
+gen_pin_send	Generera PIN och skicka
+files_count_fmt	%d-filer
+remove_whitelist	Ta bort Whiteelist
+prepare_failed	Förbered misslyckats
+saved_to_dir_toast	Spara till album/laddningar
+media	Medier
+send_completed	Sänd
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Vill skicka filer till dig.
+battery_stop	Pausa vid lågt batteri
+running	Körs
+pin_on	Klassisk PIN:
+empty_scanning	- Skanning...
+month_suffix	/
+protocol_label	Protokoll
+probing	- Det är en sond...
+pin_off	PIN: Inaktiverad
+use_pin	Aktiva PIN-nummer
+use_pin_desc	Förbättra mottagande säkerhet
+quiet_start	Tyst från
+device_desktop	PC
+receiving_title	Att ta emot fil
+manage_acl	Hantera vit/svart lista
+web_enable_desc	Browseröverföring
+blacklist_title	Blockeringslista
+recv_completed	Förhandsförfaranden
+about	Om
+swipe_back_desc	På: systemets tillbaka blockeras och man går tillbaka genom att dra i skärmen. Av: systemets tillbaka fungerar igen
+view_blacklist	Visa svartlista
+not_set	Inte inställd
+cn_upnp_api_err	Misslyckad: router UPnP API-fel.
+unzipping	- Att öppna...
+direct_mode	Direkt P2P-läge
+slow_mode_desc	Begränsa överföringen till 1,5 MB/s för mindre värme och batteri
+save_album	Spara i album
+acl_dialog_title	Världsförteckning/Svartlista
+app	App
+web_qr	Webb-adress
+input_text	Skicka text
+cross_net_desc	Ingen behov av samma Wi-Fi, geek kanal direkt anslutning.
+edit	Redigera
+auto_start_desc	Kör i bakgrunden
+voice_input	röst
+received	Förhandsförfaranden
+completed	Klart
+remaining	Ankomstdatum
+accept	Acceptera
+add_btn	+ Lägg till
+direct_failed	Direkt misslyckats:
+remark_label	Förnamn
+preparing_direct	- Förberedelserna direkt...
+anim	Animasjon av användargränssnittet
+device	Anordning
+nearby_devices	Närbelägna enheter
+send_file	Skicka fil
+ipv6_not_found	Allmänna IPv6 hittades inte
+scan	Skanning
+share_log_missing	Loggfil hittades inte
+cross_net	Övergripande nät
+filter_ext_hint	Blockförlängningar (komma separerat, tomt till inaktiverad)
+devices_nearby	Närbelägna enheter
+save_fail	Spara misslyckats
+screen_shape	Skärmform
+manual_device	Handhandsutrustning
+no_device_scan	Inga enheter, tryck på för att skanna
+recv_unzipping	-Förbörd, utvinning...
+file_count	Filer: %d
+receive	Ta emot
+stopped	Stoppad
+cn_direct_send	Direkt skicka utvalda
+https_enable	Aktivera HTTPS
+added_to_list	Listan läggs till
+manage_list	Listan Manager
+confirm	Bekräfta
+stop_service	Stoppa
+open_file	Öppna fil
+pin_title_dialog	Ändra PIN-nummer
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Lokal IPv6: [%s]:53317 (direkta anslutning)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Skicka fil
+selected_prefix	Utvalda
+round_screen_opt	Runda skärmen
+clear_all_files	Ta bort alla
+cn_upnp_notfound	Misslyckad: ingen UPnP-router hittades.
+input_address	Inmatningsadress
+select_folder_send	>> [Sänd den här mappen] <<
+service_ready	LAN-filöverföring redo, tryck på att returnera
+about_credits	Författare \\n styisme \\n \\n Bidragsgivare \\n AI Assistant (LLM)
+clear_all_files_btn	Tvätta alla filer
+install_apk	Installation
+from_device	Från en enhet
+add_ip	Lägg till IP
+auto_whitelist_desc	Endast apparater som är på en vitlista
+remove_blacklist	Ta bort svartlista
+nat_public_untested	NAT Public Addr: Oprovad
+direct_sending	Direkt sändning...
+stun_probe	STUN-prov
+read_failed	Läs misslyckats
+file_not_found	Filer hittades inte
+favorite_added	Likas till favorit
+send_failed	Skicka misslyckade
+speed	Hjärtfart
+cn_status_packaged	- Förpackade, etablerande kanal...
+cn_gen_pin_send	Generera PIN och skicka
+theme_auto	Följ systemet
+cn_status_direct_send	- Vi skickar via allmänheten direkt...
+device_security	Anordning & säkerhet
+theme_mode	Tematläge
+recv_by_date	Split by date
+add_files	Lägg till filer
+start	Starta
+dynamic_color	Den dynamiska färgen
+calculating	- Jag räknar...
+manage	Förvalta
+cn_status_direct_done	Direkt skickning fullständig!
+compress_image_desc	Skala ner bilder över 720 px
+auto_whitelist	Autospecka favoriter
+stun_wait	- Stun-undersökning...
+shape_round	Kraftsrunda
+select_title_desc	Välj innehåll
+save_history_desc	Registreringsöverföringsloggar
+packed_connecting	-Packed, anslutning...
+cn_selected_fmt	Väljade %d-filer, totalt %s
+current_file	Aktuell fil
+list_empty	Listan är tom.
+pin_incorrect	Falska PIN, försök igen.
+ui_size	Gräns för användargränsen
+cn_status_connecting	- Förbindelse...
+import_ok	Import
+delete_confirm	Delete this file?
+view_whitelist	Se vittlista
+add_favorite	Lägg till i favoriter
+received_files	Received files
+delete_record	Ta bort registret
+ip_format_error	Oegent IP-format
+slow_mode	Långsamt läge
+cn_upnp_off	Misslyckad: Router kan ha UPnP inaktiverad.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Anmälan
+resend_queue_fmt	%d fil(er) misslyckades förra gången. Skicka igen nu?
+port_settings	Portinställningar
+service_guard_desc	Startar tjänsten igen om systemet stänger den (kontroll var ~15 min)
+log	Logg
+unzip	Avzippa till nuvarande dir
+enter_pin	Ange mottagarens PIN
+receive_request	Inkommande filförfrågan
+select_title	Välj
+cn_status_direct_pct_fmt	Direkt sändning... %d%% (%s/%s KB)
+receive_history	Mottagningshistorik
+copied_hint	Kopierat till urklipp
+no_app	Inga appar
+export_ok	Exporterad
+no_device	Inga enheter — tryck för att skanna
+receive_notif_desc	Behöver systemtillstånd
+download_share_desc	Låt LAN-enheter ta ut filer från dina OldSend-mappar via LocalSend
+upnp_punch	Avtomat UPNP
+empty_folder	Tull mapp
+cn_status_self	Kan inte direkt ansluta till mig själv, använd en annan enhet.
+connecting	- Förbindelse...
+cn_status_direct_failed_fmt	Direkt utsändning misslyckades: %s
+device_web	Webb
+select_lang	Välj språk
+stun_ok	NAT Public Addr:
+files_count_prefix	Filer
+cn_pin_invalid	Ange en 6-siffrig PIN-kod
+return_to_devices	Tillbaka till apparater
+device_details	Enhetsdetaljer
+unknown_size	Okänd storlek
+local_ipv6	Lokal IPv6
+quiet_hours	Tysta timmar
+cross_net_title	Överföring över nätet
+dark_mode_desc	Svarta/vita teman
+unknown_device	Okänd enhet
+web_qr_desc	Skriv in denna URL i din dator webbläsare
+favorites_empty	Ingen favorit ännu, tryck på en enhet för att lägga till
+cannot_open	Kan inte öppna
+whitelist_title	Tillåtelselista
+device_name_title	Enhetsnamn:
+failed	Misslyckades
+pause	Pause
+preparing	- Förberedelser...
+lang_switched	Språk förändrats
+auto_wifi_desc	Börjar på sparat nätverk, pausar när du lämnar
+cn_status_receiving_fmt	Mottagande... %s KB
+send	Skicka
+download_share	Dela för nedladdning
+chin_padding	Kinnpaddning
+favorites	Favoritapparater
+advanced_tip	Pro Tips: Kombinera med FRP/Ngrok eller ZeroTier och fylla i den genererade offentliga adressen i Direct Connect.
+toast_input_ip	Vänligen ange IP- och port
+cn_upnp_ok_fmt	Din offentliga adress: %s \\n Låt peer fylla i detta.
+update_success	Uppdaterad
+cn_status_recv_unzip	-Förbörd, utvinning...
+saved_to_local	Lagrat lokalt
+stun_tip	Klicka på sonden till höger
+save_history	Spara i historiken
+ui_size_medium	Medelvärde
+network	Nätverk
+general	Allmänt
+select_mode	Välj överföringsläge
+direct_self	Kan inte ansluta till mig själv.
+gen_pin_btn	Välj fil och generera PIN
+reject	Avvisar
+total_progress	Framsteg
+send_folder	>> [Sänd den här mappen] <<
+quiet_hours_desc	Pausar mottagning under tidsfönstret och återupptar automatiskt
+clear	- Det är klart.
+add_blacklist	Lägg till svartlista
+follow_system	Följ systemet
+not_probed	Inte undersökt
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Skicka... %s KB skickat

@@ -216,7 +216,27 @@ zh.put("save_dir_label", "保存目录: ");
         zh.put("low_space_refused", "存储空间不足，已拒绝接收");
         zh.put("resend_queue", "待重发");
         zh.put("resend_queue_fmt", "有 %d 个文件上次没发成功，现在重发？");
-        dict.put("zh", zh);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        zh.put("pause", "暂停");
+        zh.put("resume", "继续");
+        zh.put("recv_location", "接收位置");
+        zh.put("recv_loc_auto", "自动分类");
+        zh.put("recv_loc_received", "统一收件夹");
+        zh.put("recv_loc_album", "保存到相册");
+        zh.put("recv_by_date", "按日期分目录");
+        zh.put("recv_by_date_desc", "接收的文件按收到日期放入子目录");
+        zh.put("received_files", "已接收文件");
+        zh.put("received_empty", "还没有收到文件");
+        zh.put("delete", "删除");
+        zh.put("delete_confirm", "确定删除这个文件？");
+        zh.put("clear_all_confirm", "确定清空所有已接收文件？此操作不可撤销");
+        zh.put("battery_opt", "电池优化白名单");
+        zh.put("battery_opt_on", "已加入白名单");
+        zh.put("battery_opt_off", "点击前往系统设置加入");
+        // 1.13.0 配对二维码
+        zh.put("pair_qr", "配对二维码");
+        zh.put("pair_qr_desc", "扫码即得地址、端口与 PIN");
+dict.put("zh", zh);
 
                 // ============ 繁体中文 (zh_TW) ============
         Map<String, String> zhTW = new HashMap<>();
@@ -333,7 +353,27 @@ zh.put("save_dir_label", "保存目录: ");
         zhTW.put("low_space_refused", "儲存空間不足，已拒絕接收");
         zhTW.put("resend_queue", "待重發");
         zhTW.put("resend_queue_fmt", "有 %d 個檔案上次沒發成功，現在重發？");
-        dict.put("zh_TW", zhTW);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        zhTW.put("pause", "暫停");
+        zhTW.put("resume", "繼續");
+        zhTW.put("recv_location", "接收位置");
+        zhTW.put("recv_loc_auto", "自動分類");
+        zhTW.put("recv_loc_received", "統一收件匣");
+        zhTW.put("recv_loc_album", "儲存到相簿");
+        zhTW.put("recv_by_date", "按日期分目錄");
+        zhTW.put("recv_by_date_desc", "接收的檔案依日期放入子目錄");
+        zhTW.put("received_files", "已接收檔案");
+        zhTW.put("received_empty", "還沒有收到檔案");
+        zhTW.put("delete", "刪除");
+        zhTW.put("delete_confirm", "確定刪除這個檔案？");
+        zhTW.put("clear_all_confirm", "確定清空所有已接收檔案？此操作無法復原");
+        zhTW.put("battery_opt", "電池優化白名單");
+        zhTW.put("battery_opt_on", "已加入白名單");
+        zhTW.put("battery_opt_off", "點擊前往系統設定加入");
+        // 1.13.0 配对二维码
+        zhTW.put("pair_qr", "配對二維碼");
+        zhTW.put("pair_qr_desc", "掃碼即得位址、連接埠與 PIN");
+dict.put("zh_TW", zhTW);
 // ============ 英语 (en) ============
         Map<String, String> en = new HashMap<>();
         en.put("running", "Running"); en.put("stopped", "Stopped"); en.put("start", "Start"); en.put("stop", "Stop");
@@ -539,7 +579,27 @@ en.put("save_dir_label", "Save to: ");
         en.put("low_space_refused", "Not enough storage, transfer refused");
         en.put("resend_queue", "Pending resend");
         en.put("resend_queue_fmt", "%d file(s) failed last time. Resend now?");
-        dict.put("en", en);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        en.put("pause", "Pause");
+        en.put("resume", "Resume");
+        en.put("recv_location", "Receive location");
+        en.put("recv_loc_auto", "Automatic");
+        en.put("recv_loc_received", "Unified inbox");
+        en.put("recv_loc_album", "Save to album");
+        en.put("recv_by_date", "Split by date");
+        en.put("recv_by_date_desc", "Put received files into date subfolders");
+        en.put("received_files", "Received files");
+        en.put("received_empty", "No received files yet");
+        en.put("delete", "Delete");
+        en.put("delete_confirm", "Delete this file?");
+        en.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        en.put("battery_opt", "Battery optimization whitelist");
+        en.put("battery_opt_on", "Already whitelisted");
+        en.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        en.put("pair_qr", "Pairing QR");
+        en.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("en", en);
 
         // ============ 日语 (ja) ============
         Map<String, String> ja = new HashMap<>(en);
@@ -761,7 +821,27 @@ ja.put("chin_padding", "底部の余白"); ja.put("chin_padding_desc", "Moto 360
         ja.put("low_space_refused", "空き容量が足りないため受信を拒否しました");
         ja.put("resend_queue", "再送待ち");
         ja.put("resend_queue_fmt", "前回送れなかったファイルが %d 件あります。今すぐ再送しますか？");
-        dict.put("ja", ja);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        ja.put("pause", "一時停止");
+        ja.put("resume", "再開");
+        ja.put("recv_location", "保存先");
+        ja.put("recv_loc_auto", "自動分類");
+        ja.put("recv_loc_received", "受信トレイに統一");
+        ja.put("recv_loc_album", "アルバムに保存");
+        ja.put("recv_by_date", "日付別フォルダー");
+        ja.put("recv_by_date_desc", "受信ファイルを日付ごとのサブフォルダーに保存");
+        ja.put("received_files", "受信したファイル");
+        ja.put("received_empty", "まだ受信していません");
+        ja.put("delete", "削除");
+        ja.put("delete_confirm", "このファイルを削除しますか？");
+        ja.put("clear_all_confirm", "すべての受信ファイルを消去しますか？元に戻せません");
+        ja.put("battery_opt", "バッテリー最適化の除外");
+        ja.put("battery_opt_on", "除外済み");
+        ja.put("battery_opt_off", "システム設定で追加");
+        // 1.13.0 配对二维码
+        ja.put("pair_qr", "ペアリングQR");
+        ja.put("pair_qr_desc", "アドレス・ポート・PINを1つのコードに");
+dict.put("ja", ja);
 
         // ============ 韩语 (ko) ============
         Map<String, String> ko = new HashMap<>(en);
@@ -983,7 +1063,27 @@ ko.put("chin_padding", "하단 여백"); ko.put("chin_padding_desc", "Moto 360�
         ko.put("low_space_refused", "저장 공간이 부족해 수신을 거부했습니다");
         ko.put("resend_queue", "재전송 대기");
         ko.put("resend_queue_fmt", "지난번에 실패한 파일이 %d개 있습니다. 지금 재전송할까요?");
-        dict.put("ko", ko);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        ko.put("pause", "일시정지");
+        ko.put("resume", "계속");
+        ko.put("recv_location", "저장 위치");
+        ko.put("recv_loc_auto", "자동 분류");
+        ko.put("recv_loc_received", "통합 받은 편지함");
+        ko.put("recv_loc_album", "앨범에 저장");
+        ko.put("recv_by_date", "날짜별 폴더");
+        ko.put("recv_by_date_desc", "받은 파일을 날짜별 하위 폴더에 저장");
+        ko.put("received_files", "받은 파일");
+        ko.put("received_empty", "아직 받은 파일이 없습니다");
+        ko.put("delete", "삭제");
+        ko.put("delete_confirm", "이 파일을 삭제할까요?");
+        ko.put("clear_all_confirm", "받은 파일을 모두 지울까요? 되돌릴 수 없습니다");
+        ko.put("battery_opt", "배터리 최적화 예외");
+        ko.put("battery_opt_on", "예외 목록에 있음");
+        ko.put("battery_opt_off", "시스템 설정에서 추가");
+        // 1.13.0 配对二维码
+        ko.put("pair_qr", "페어링 QR");
+        ko.put("pair_qr_desc", "주소·포트·PIN을 하나의 코드로");
+dict.put("ko", ko);
 
         // ============ 德语 (de) ============
         Map<String, String> de = new HashMap<>(en);
@@ -1205,7 +1305,27 @@ de.put("chin_padding", "Kinn-Polsterung"); de.put("chin_padding_desc", "Für run
         de.put("low_space_refused", "Zu wenig Speicher, Übertragung abgelehnt");
         de.put("resend_queue", "Warten auf erneutes Senden");
         de.put("resend_queue_fmt", "%d Datei(en) sind letztes Mal fehlgeschlagen. Jetzt erneut senden?");
-        dict.put("de", de);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        de.put("pause", "Pause");
+        de.put("resume", "Fortsetzen");
+        de.put("recv_location", "Empfangsort");
+        de.put("recv_loc_auto", "Automatisch");
+        de.put("recv_loc_received", "Posteingang");
+        de.put("recv_loc_album", "In Galerie speichern");
+        de.put("recv_by_date", "Nach Datum trennen");
+        de.put("recv_by_date_desc", "Empfangene Dateien nach Datum ablegen");
+        de.put("received_files", "Empfangene Dateien");
+        de.put("received_empty", "Noch keine Dateien");
+        de.put("delete", "Löschen");
+        de.put("delete_confirm", "Diese Datei löschen?");
+        de.put("clear_all_confirm", "Alle empfangenen Dateien löschen? Nicht rückgängig");
+        de.put("battery_opt", "Akku-Optimierung");
+        de.put("battery_opt_on", "Bereits ausgenommen");
+        de.put("battery_opt_off", "In Systemeinstellungen hinzufügen");
+        // 1.13.0 配对二维码
+        de.put("pair_qr", "Kopplungs-QR");
+        de.put("pair_qr_desc", "Adresse, Port und PIN in einem Code");
+dict.put("de", de);
 
         // ============ 法语 (fr) ============
         Map<String, String> fr = new HashMap<>(en);
@@ -1427,7 +1547,27 @@ fr.put("chin_padding", "Remplissage du menton"); fr.put("chin_padding_desc", "Po
         fr.put("low_space_refused", "Stockage insuffisant, réception refusée");
         fr.put("resend_queue", "En attente de renvoi");
         fr.put("resend_queue_fmt", "%d fichier(s) ont échoué la dernière fois. Renvoyer maintenant ?");
-        dict.put("fr", fr);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        fr.put("pause", "Pause");
+        fr.put("resume", "Reprendre");
+        fr.put("recv_location", "Emplacement");
+        fr.put("recv_loc_auto", "Automatique");
+        fr.put("recv_loc_received", "Boîte de réception");
+        fr.put("recv_loc_album", "Enregistrer dans l'album");
+        fr.put("recv_by_date", "Trier par date");
+        fr.put("recv_by_date_desc", "Classer par date de réception");
+        fr.put("received_files", "Fichiers reçus");
+        fr.put("received_empty", "Aucun fichier reçu");
+        fr.put("delete", "Supprimer");
+        fr.put("delete_confirm", "Supprimer ce fichier ?");
+        fr.put("clear_all_confirm", "Supprimer tous les fichiers reçus ? Irréversible");
+        fr.put("battery_opt", "Optimisation de la batterie");
+        fr.put("battery_opt_on", "Déjà exempté");
+        fr.put("battery_opt_off", "Ajouter dans les réglages");
+        // 1.13.0 配对二维码
+        fr.put("pair_qr", "QR d'appairage");
+        fr.put("pair_qr_desc", "Adresse, port et PIN en un code");
+dict.put("fr", fr);
 
         // ============ 西班牙语 (es) ============
         Map<String, String> es = new HashMap<>(en);
@@ -1649,7 +1789,27 @@ es.put("chin_padding", "Relleno inferior"); es.put("chin_padding_desc", "Para re
         es.put("low_space_refused", "Espacio insuficiente, recepción rechazada");
         es.put("resend_queue", "Pendiente de reenvío");
         es.put("resend_queue_fmt", "%d archivo(s) fallaron la última vez. ¿Reenviar ahora?");
-        dict.put("es", es);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        es.put("pause", "Pausar");
+        es.put("resume", "Reanudar");
+        es.put("recv_location", "Ubicación");
+        es.put("recv_loc_auto", "Automático");
+        es.put("recv_loc_received", "Bandeja unificada");
+        es.put("recv_loc_album", "Guardar en álbum");
+        es.put("recv_by_date", "Separar por fecha");
+        es.put("recv_by_date_desc", "Guardar por fecha de recepción");
+        es.put("received_files", "Archivos recibidos");
+        es.put("received_empty", "Aún no hay archivos");
+        es.put("delete", "Eliminar");
+        es.put("delete_confirm", "¿Eliminar este archivo?");
+        es.put("clear_all_confirm", "¿Borrar todos los recibidos? Irreversible");
+        es.put("battery_opt", "Optimización de batería");
+        es.put("battery_opt_on", "Ya excluido");
+        es.put("battery_opt_off", "Añadir en ajustes");
+        // 1.13.0 配对二维码
+        es.put("pair_qr", "QR de emparejamiento");
+        es.put("pair_qr_desc", "Dirección, puerto y PIN en un código");
+dict.put("es", es);
 
         // ============ 俄语 (ru) ============
         Map<String, String> ru = new HashMap<>(en);
@@ -1871,7 +2031,27 @@ ru.put("chin_padding", "Отступ снизу"); ru.put("chin_padding_desc", "
         ru.put("low_space_refused", "Недостаточно места, приём отклонён");
         ru.put("resend_queue", "Ожидают повторной отправки");
         ru.put("resend_queue_fmt", "%d файл(ов) не удалось отправить. Отправить снова?");
-        dict.put("ru", ru);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        ru.put("pause", "Пауза");
+        ru.put("resume", "Продолжить");
+        ru.put("recv_location", "Место сохранения");
+        ru.put("recv_loc_auto", "Автоматически");
+        ru.put("recv_loc_received", "Единая папка");
+        ru.put("recv_loc_album", "Сохранять в галерею");
+        ru.put("recv_by_date", "По датам");
+        ru.put("recv_by_date_desc", "Раскладывать по дате получения");
+        ru.put("received_files", "Полученные файлы");
+        ru.put("received_empty", "Пока ничего не получено");
+        ru.put("delete", "Удалить");
+        ru.put("delete_confirm", "Удалить этот файл?");
+        ru.put("clear_all_confirm", "Удалить все полученные файлы? Необратимо");
+        ru.put("battery_opt", "Оптимизация батареи");
+        ru.put("battery_opt_on", "Уже в списке");
+        ru.put("battery_opt_off", "Добавить в настройках");
+        // 1.13.0 配对二维码
+        ru.put("pair_qr", "QR для сопряжения");
+        ru.put("pair_qr_desc", "Адрес, порт и PIN в одном коде");
+dict.put("ru", ru);
 
         // ============ 葡萄牙语 (pt) ============
         Map<String, String> pt = new HashMap<>(en);
@@ -2093,7 +2273,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         pt.put("low_space_refused", "Armazenamento insuficiente, receção recusada");
         pt.put("resend_queue", "A aguardar reenvio");
         pt.put("resend_queue_fmt", "%d ficheiro(s) falharam da última vez. Reenviar agora?");
-        dict.put("pt", pt);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        pt.put("pause", "Pausar");
+        pt.put("resume", "Retomar");
+        pt.put("recv_location", "Local de receção");
+        pt.put("recv_loc_auto", "Automático");
+        pt.put("recv_loc_received", "Caixa unificada");
+        pt.put("recv_loc_album", "Guardar no álbum");
+        pt.put("recv_by_date", "Separar por data");
+        pt.put("recv_by_date_desc", "Guardar por data de receção");
+        pt.put("received_files", "Ficheiros recebidos");
+        pt.put("received_empty", "Ainda sem ficheiros");
+        pt.put("delete", "Eliminar");
+        pt.put("delete_confirm", "Eliminar este ficheiro?");
+        pt.put("clear_all_confirm", "Eliminar todos os recebidos? Sem retorno");
+        pt.put("battery_opt", "Otimização de bateria");
+        pt.put("battery_opt_on", "Já isento");
+        pt.put("battery_opt_off", "Adicionar nas definições");
+        // 1.13.0 配对二维码
+        pt.put("pair_qr", "QR de emparelhamento");
+        pt.put("pair_qr_desc", "Endereço, porta e PIN num código");
+dict.put("pt", pt);
 
         installExtra1();
         installExtra2();
@@ -2333,7 +2533,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "المساحة غير كافية، رُفض الاستقبال");
         b.put("resend_queue", "بانتظار إعادة الإرسال");
         b.put("resend_queue_fmt", "%d ملفات فشل إرسالها آخر مرة. إعادة الإرسال الآن؟");
-        dict.put("ar", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("ar", b);
     }
     /** az 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullAz() {
@@ -2446,7 +2666,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Yer kifayət deyil, qəbul rədd edildi");
         b.put("resend_queue", "Yenidən göndərilməsi gözlənilir");
         b.put("resend_queue_fmt", "Keçən dəfə %d fayl göndərilmədi. İndi yenidən göndərilsin?");
-        dict.put("az", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("az", b);
     }
     /** bg 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullBg() {
@@ -2559,7 +2799,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Няма достатъчно място, приемането е отказано");
         b.put("resend_queue", "Чака повторно изпращане");
         b.put("resend_queue_fmt", "%d файла не бяха изпратени последния път. Да се изпратят отново?");
-        dict.put("bg", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("bg", b);
     }
     /** bn 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullBn() {
@@ -2672,7 +2932,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "জায়গা যথেষ্ট নয়, গ্রহণ প্রত্যাখ্যাত");
         b.put("resend_queue", "পুনরায় পাঠানোর অপেক্ষায়");
         b.put("resend_queue_fmt", "%d ফাইল গতবার যায়নি। এখনই আবার পাঠাবেন?");
-        dict.put("bn", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("bn", b);
     }
     /** bs 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullBs() {
@@ -2785,7 +3065,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Nema dovoljno prostora, prijem odbijen");
         b.put("resend_queue", "Čeka ponovno slanje");
         b.put("resend_queue_fmt", "%d datoteka nije poslano prošli put. Poslati ponovo?");
-        dict.put("bs", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("bs", b);
     }
     /** ca 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullCa() {
@@ -2898,7 +3198,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Espai insuficient, recepció rebutjada");
         b.put("resend_queue", "Pendent de reenviament");
         b.put("resend_queue_fmt", "%d fitxers van fallar l'última vegada. Reenviar ara?");
-        dict.put("ca", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("ca", b);
     }
     /** cs 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullCs() {
@@ -3011,7 +3331,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Málo místa, příjem odmítnut");
         b.put("resend_queue", "Čeká na opětovné odeslání");
         b.put("resend_queue_fmt", "%d souborů se minule nepodařilo odeslat. Odeslat znovu?");
-        dict.put("cs", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("cs", b);
     }
     /** da 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullDa() {
@@ -3124,7 +3464,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Ikke nok plads, modtagelse afvist");
         b.put("resend_queue", "Venter på gensendelse");
         b.put("resend_queue_fmt", "%d fil(er) fejlede sidst. Send igen nu?");
-        dict.put("da", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("da", b);
     }
     /** el 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullEl() {
@@ -3237,7 +3597,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Ανεπαρκής χώρος, η λήψη απορρίφθηκε");
         b.put("resend_queue", "Αναμονή επαναποστολής");
         b.put("resend_queue_fmt", "%d αρχεία απέτυχαν την προηγούμενη φορά. Επαναποστολή τώρα;");
-        dict.put("el", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("el", b);
     }
     /** et 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullEt() {
@@ -3350,7 +3730,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Salvestusruum ei ole piisav, vastuvõtt keelatud");
         b.put("resend_queue", "Ootab uuesti saatmist");
         b.put("resend_queue_fmt", "%d faili ei õnnestunud eelmisel korral saata. Saata uuesti?");
-        dict.put("et", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("et", b);
     }
     /** eu 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullEu() {
@@ -3463,7 +3863,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Leku gutxi, harrera ukatu da");
         b.put("resend_queue", "Berriz bidaltzeko zain");
         b.put("resend_queue_fmt", "%d fitxategik huts egin zuten azken aldian. Berriz bidali orain?");
-        dict.put("eu", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("eu", b);
     }
     /** fa 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullFa() {
@@ -3576,7 +3996,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "فضای کافی نیست، دریافت رد شد");
         b.put("resend_queue", "در انتظار ارسال دوباره");
         b.put("resend_queue_fmt", "%d فایل بار قبل ارسال نشد. الان دوباره ارسال شود؟");
-        dict.put("fa", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("fa", b);
     }
     /** fi 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullFi() {
@@ -3689,7 +4129,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Tallennustila ei riitä, vastaanotto hylättiin");
         b.put("resend_queue", "Odottaa uudelleenlähetystä");
         b.put("resend_queue_fmt", "%d tiedostoa epäonnistui viime kerralla. Lähetetäänkö uudelleen?");
-        dict.put("fi", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("fi", b);
     }
     /** fil 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullFil() {
@@ -3802,7 +4262,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Kulang ang storage, tinanggihan ang pagtanggap");
         b.put("resend_queue", "Naghihintay ng muling pagpapadala");
         b.put("resend_queue_fmt", "%d file ang nabigo noong nakaraan. Ipadala muli ngayon?");
-        dict.put("fil", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("fil", b);
     }
     /** he 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullHe() {
@@ -3915,7 +4395,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "אין מספיק מקום, הקבלה נדחתה");
         b.put("resend_queue", "ממתין לשליחה חוזרת");
         b.put("resend_queue_fmt", "%d קבצים נכשלו בפעם הקודמת. לשלוח שוב עכשיו?");
-        dict.put("he", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("he", b);
     }
     /** hi 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullHi() {
@@ -4028,7 +4528,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "जगह कम है, प्राप्ति अस्वीकृत");
         b.put("resend_queue", "दोबारा भेजने की प्रतीक्षा");
         b.put("resend_queue_fmt", "%d फ़ाइलें पिछली बार नहीं गईं। अभी दोबारा भेजें?");
-        dict.put("hi", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("hi", b);
     }
     /** hr 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullHr() {
@@ -4141,7 +4661,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Nema dovoljno prostora, prijem odbijen");
         b.put("resend_queue", "Čeka ponovno slanje");
         b.put("resend_queue_fmt", "%d datoteka nije poslano prošli put. Poslati ponovno?");
-        dict.put("hr", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("hr", b);
     }
     /** hu 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullHu() {
@@ -4254,7 +4794,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Nincs elég hely, fogadás elutasítva");
         b.put("resend_queue", "Újraküldésre vár");
         b.put("resend_queue_fmt", "%d fájl nem ment át legutóbb. Újraküldi most?");
-        dict.put("hu", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("hu", b);
     }
     /** is 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullIs() {
@@ -4367,7 +4927,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Ekki nóg pláss, móttöku hafnað");
         b.put("resend_queue", "Bíður endursendingar");
         b.put("resend_queue_fmt", "%d skrár mistókust síðast. Senda aftur núna?");
-        dict.put("is", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("is", b);
     }
     /** lt 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullLt() {
@@ -4480,7 +5060,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Nepakanka vietos, priėmimas atmestas");
         b.put("resend_queue", "Laukia pakartotinio siuntimo");
         b.put("resend_queue_fmt", "%d failų praėjusį kartą nepavyko išsiųsti. Siųsti dar kartą?");
-        dict.put("lt", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("lt", b);
     }
     /** lv 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullLv() {
@@ -4593,7 +5193,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Nepietiek vietas, uztveršana noraidīta");
         b.put("resend_queue", "Gaida atkārtotu sūtīšanu");
         b.put("resend_queue_fmt", "%d faili pagājušoreiz netika nosūtīti. Sūtīt vēlreiz?");
-        dict.put("lv", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("lv", b);
     }
     /** mk 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullMk() {
@@ -4706,7 +5326,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Нема доволно простор, приемот е одбиен");
         b.put("resend_queue", "Чека повторно испраќање");
         b.put("resend_queue_fmt", "%d датотеки не беа испратени минатиот пат. Испрати повторно?");
-        dict.put("mk", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("mk", b);
     }
     /** ms 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullMs() {
@@ -4819,7 +5459,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Ruang tidak cukup, penerimaan ditolak");
         b.put("resend_queue", "Menunggu hantar semula");
         b.put("resend_queue_fmt", "%d fail gagal dihantar kali lalu. Hantar semula sekarang?");
-        dict.put("ms", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("ms", b);
     }
     /** nb 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullNb() {
@@ -4932,7 +5592,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Ikke nok plass, mottak avvist");
         b.put("resend_queue", "Venter på ny sending");
         b.put("resend_queue_fmt", "%d fil(er) feilet sist. Sende på nytt nå?");
-        dict.put("nb", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("nb", b);
     }
     /** ne 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullNe() {
@@ -5045,7 +5725,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "ठाउँ पर्याप्त छैन, प्राप्ति अस्वीकृत");
         b.put("resend_queue", "पुनः पठाउने प्रतीक्षामा");
         b.put("resend_queue_fmt", "%d फाइल अघिल्लो पटक गएनन्। अहिले फेरि पठाउने?");
-        dict.put("ne", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("ne", b);
     }
     /** ro 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullRo() {
@@ -5158,7 +5858,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Spațiu insuficient, recepție refuzată");
         b.put("resend_queue", "În așteptare pentru retrimitere");
         b.put("resend_queue_fmt", "%d fișiere au eșuat data trecută. Retrimite acum?");
-        dict.put("ro", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("ro", b);
     }
     /** sk 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullSk() {
@@ -5271,7 +5991,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Málo miesta, príjem odmietnutý");
         b.put("resend_queue", "Čaká na opätovné odoslanie");
         b.put("resend_queue_fmt", "%d súborov sa minule nepodarilo odoslať. Odoslať znova?");
-        dict.put("sk", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("sk", b);
     }
     /** sl 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullSl() {
@@ -5384,7 +6124,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Premalo prostora, sprejem zavrnjen");
         b.put("resend_queue", "Čaka na ponovno pošiljanje");
         b.put("resend_queue_fmt", "%d datotek ni bilo mogoče poslati. Poslati znova?");
-        dict.put("sl", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("sl", b);
     }
     /** sq 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullSq() {
@@ -5497,7 +6257,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Hapësirë e pamjaftueshme, pritja u refuzua");
         b.put("resend_queue", "Në pritje për ridërgim");
         b.put("resend_queue_fmt", "%d skedarë dështuan herën e kaluar. Të ridërgohen tani?");
-        dict.put("sq", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("sq", b);
     }
     /** sr 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullSr() {
@@ -5610,7 +6390,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Нема довољно простора, пријем је одбијен");
         b.put("resend_queue", "Чека поновно слање");
         b.put("resend_queue_fmt", "%d датотека није послато прошли пут. Послати поново?");
-        dict.put("sr", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("sr", b);
     }
     /** sv 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullSv() {
@@ -5723,7 +6523,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Otillräckligt lagringsutrymme, mottagning nekades");
         b.put("resend_queue", "Väntar på att skickas igen");
         b.put("resend_queue_fmt", "%d fil(er) misslyckades förra gången. Skicka igen nu?");
-        dict.put("sv", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("sv", b);
     }
     /** sw 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullSw() {
@@ -5836,7 +6656,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Nafasi haitoshi, upokeaji umekataliwa");
         b.put("resend_queue", "Inasubiri kutuma tena");
         b.put("resend_queue_fmt", "Faili %d hazikufanikiwa mara ya mwisho. Tuma tena sasa?");
-        dict.put("sw", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("sw", b);
     }
     /** th 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullTh() {
@@ -5949,7 +6789,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "พื้นที่เก็บข้อมูลไม่พอ ปฏิเสธการรับ");
         b.put("resend_queue", "รอส่งซ้ำ");
         b.put("resend_queue_fmt", "คราวก่อนมี %d ไฟล์ส่งไม่สำเร็จ ส่งซ้ำตอนนี้ไหม");
-        dict.put("th", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("th", b);
     }
     /** uk 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullUk() {
@@ -6062,7 +6922,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Недостатньо місця, приймання відхилено");
         b.put("resend_queue", "Очікує повторного надсилання");
         b.put("resend_queue_fmt", "%d файл(ів) не вдалося надіслати. Надіслати знову?");
-        dict.put("uk", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("uk", b);
     }
     /** ur 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullUr() {
@@ -6175,7 +7055,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "جگہ کم ہے، وصولی مسترد");
         b.put("resend_queue", "دوبارہ بھیجنے کا انتظار");
         b.put("resend_queue_fmt", "%d فائلیں پچھلی بار نہیں گئیں۔ ابھی دوبارہ بھیجیں؟");
-        dict.put("ur", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("ur", b);
     }
     /** uz 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
     private static void installFullUz() {
@@ -6288,7 +7188,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Joy yetarli emas, qabul rad etildi");
         b.put("resend_queue", "Qayta yuborishni kutmoqda");
         b.put("resend_queue_fmt", "O'tgan safar %d fayl yuborilmadi. Hozir qayta yuborilsinmi?");
-        dict.put("uz", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("uz", b);
     }
     /** it 全量词条（353 条，不再继承英文，避免中英混排）。 */
     private static void installFullIt() {
@@ -6401,7 +7321,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Spazio insufficiente, ricezione rifiutata");
         b.put("resend_queue", "In attesa di rinvio");
         b.put("resend_queue_fmt", "%d file non sono stati inviati l'ultima volta. Rinviare ora?");
-        dict.put("it", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("it", b);
     }
     /** nl 全量词条（353 条，不再继承英文，避免中英混排）。 */
     private static void installFullNl() {
@@ -6514,7 +7454,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Onvoldoende opslag, ontvangst geweigerd");
         b.put("resend_queue", "Wacht op opnieuw verzenden");
         b.put("resend_queue_fmt", "%d bestand(en) zijn vorige keer mislukt. Nu opnieuw verzenden?");
-        dict.put("nl", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("nl", b);
     }
     /** pl 全量词条（353 条，不再继承英文，避免中英混排）。 */
     private static void installFullPl() {
@@ -6627,7 +7587,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Za mało miejsca, odmówiono odbioru");
         b.put("resend_queue", "Czeka na ponowne wysłanie");
         b.put("resend_queue_fmt", "%d plik(ów) nie udało się wysłać. Wysłać ponownie?");
-        dict.put("pl", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("pl", b);
     }
     /** tr 全量词条（353 条，不再继承英文，避免中英混排）。 */
     private static void installFullTr() {
@@ -6740,7 +7720,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Depolama yetersiz, alma reddedildi");
         b.put("resend_queue", "Yeniden gönderim bekliyor");
         b.put("resend_queue_fmt", "Geçen sefer %d dosya gönderilemedi. Şimdi yeniden gönderilsin mi?");
-        dict.put("tr", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("tr", b);
     }
     /** id 全量词条（353 条，不再继承英文，避免中英混排）。 */
     private static void installFullId() {
@@ -6853,7 +7853,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Ruang penyimpanan kurang, penerimaan ditolak");
         b.put("resend_queue", "Menunggu kirim ulang");
         b.put("resend_queue_fmt", "%d berkas gagal terkirim tadi. Kirim ulang sekarang?");
-        dict.put("id", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("id", b);
     }
     /** vi 全量词条（353 条，不再继承英文，避免中英混排）。 */
     private static void installFullVi() {
@@ -6966,7 +7986,27 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("low_space_refused", "Không đủ dung lượng, đã từ chối nhận");
         b.put("resend_queue", "Chờ gửi lại");
         b.put("resend_queue_fmt", "%d tệp lần trước gửi thất bại. Gửi lại ngay?");
-        dict.put("vi", b);
+                // 1.13.0 新增：暂停/接收位置/文件管理/电池优化（长尾语言沿用英文回退）
+        b.put("pause", "Pause");
+        b.put("resume", "Resume");
+        b.put("recv_location", "Receive location");
+        b.put("recv_loc_auto", "Automatic");
+        b.put("recv_loc_received", "Unified inbox");
+        b.put("recv_loc_album", "Save to album");
+        b.put("recv_by_date", "Split by date");
+        b.put("recv_by_date_desc", "Put received files into date subfolders");
+        b.put("received_files", "Received files");
+        b.put("received_empty", "No received files yet");
+        b.put("delete", "Delete");
+        b.put("delete_confirm", "Delete this file?");
+        b.put("clear_all_confirm", "Clear all received files? This cannot be undone");
+        b.put("battery_opt", "Battery optimization whitelist");
+        b.put("battery_opt_on", "Already whitelisted");
+        b.put("battery_opt_off", "Tap to open system settings");
+        // 1.13.0 配对二维码
+        b.put("pair_qr", "Pairing QR");
+        b.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+dict.put("vi", b);
     }
     public static String get(String key) {
         // 开发者模式：直接显示 Key

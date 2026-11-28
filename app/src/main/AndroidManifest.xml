@@ -77,6 +77,10 @@
             android:grantUriPermissions="true" />
             <activity android:name=".watch.WatchSettingsActivity"
             android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
+        <!-- 1.13.0 已接收文件管理器 -->
+        <activity android:name=".watch.ReceivedFilesActivity"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
     
         <!-- 仅针对 Android 7.0+ 的磁贴服务，老设备自动忽略 -->
         <service

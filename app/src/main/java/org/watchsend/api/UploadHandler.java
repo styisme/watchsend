@@ -22,6 +22,9 @@ public class UploadHandler implements Router.Handler {
     public UploadHandler(SessionStore store) { this.store = store; }
 
     public HttpResponse handle(HttpRequest req) throws Exception {
+        // 1.13.0 断点续传：发送方在重试前先问一句"你收到多少了"。
+        // 只支持 GET，字段与 POST 相同（sessionId/fileId/token），对官方客户端无影响。
+        if ("GET".equalsIgnoreCase(req.method)) return probeReceived(req);
         if (!"POST".equalsIgnoreCase(req.method)) return HttpResponse.status(405);
         // 计入"传输进行中"，空闲停服时不会把传到一半的请求掐断
         OldSendService.beginTransfer();
@@ -30,6 +33,31 @@ public class UploadHandler implements Router.Handler {
         } finally {
             OldSendService.endTransfer();
         }
+    }
+
+    /** 返回该文件已落盘的可续传字节数（不含"已传完"的情况：传完返回 0，让对方决定跳过或重传）。 */
+    private HttpResponse probeReceived(HttpRequest req) throws Exception {
+        Map<String, String> q = req.getQueryParams();
+        String sessionId = q.get("sessionId");
+        String fileId = q.get("fileId");
+        String token = q.get("token");
+        if (sessionId == null || fileId == null || token == null) return HttpResponse.status(400);
+        UploadSession session = store.get(sessionId);
+        if (session == null) return HttpResponse.status(400);
+        UploadSession.FileEntry entry = session.getFile(fileId);
+        if (entry == null || !entry.token.equals(token)) return HttpResponse.status(403);
+        long have = 0;
+        try {
+            File dst = FileSaver.createResumeTarget(entry.fileName,
+                    OldSendService.getPrefBooleanGlobal("save_album", true), entry.size);
+            if (dst != null && dst.isFile()) have = dst.length();
+        } catch (Throwable ignored) {
+        }
+        if (entry.size > 0 && have >= entry.size) have = 0;
+        JSONObject o = new JSONObject();
+        o.put("received", have);
+        o.put("size", entry.size);
+        return HttpResponse.json(o.toString());
     }
 
     private HttpResponse handleLocked(HttpRequest req) throws Exception {
@@ -69,9 +97,54 @@ public class UploadHandler implements Router.Handler {
         MessageDigest digest = null;
         try { digest = MessageDigest.getInstance("SHA-256"); } catch (Exception ignored) {}
 
+        // 1.13.0：发送方可以用 &offset=N 声明"前 N 字节已在你这儿，我从 N 开始发"，
+        // 这样断点重连时不必把整个文件重发一遍（官方客户端不带这个参数，走下面的 skip 兼容路径）。
+        long clientOffset = -1;
+        try {
+            String offStr = q.get("offset");
+            if (offStr != null) clientOffset = Long.parseLong(offStr);
+        } catch (Throwable ignored) {
+        }
+        if (clientOffset > 0) {
+            if (entry.size > 0 && clientOffset > entry.size) return HttpResponse.status(400);
+            // 与本地实际长度对不上：说明期间被改动过，让发送方重新探测，别把两份数据拼成坏文件
+            if (clientOffset != existingSize) {
+                OldSendService.log("续传偏移不匹配: 客户端 " + clientOffset + " / 本地 " + existingSize);
+                return HttpResponse.status(409);
+            }
+        }
+
         // 如果存在并且大小小于总大小，则断点续传（追加模式）
         FileOutputStream fos = new FileOutputStream(target, existingSize > 0);
         try {
+            if (clientOffset > 0) {
+                if (digest != null) feedDigest(digest, target, clientOffset);
+                written = clientOffset;
+                long remaining = req.contentLength > 0 ? req.contentLength
+                        : (entry.size > 0 ? entry.size - clientOffset : Long.MAX_VALUE);
+                InputStream in = req.body;
+                byte[] buf = new byte[65536];
+                org.watchsend.util.TransferThrottle throttle =
+                        org.watchsend.util.TransferThrottle.create(OldSendService.getContext());
+                if (remaining <= 0) remaining = Long.MAX_VALUE;
+                while (remaining > 0) {
+                    int max = (int) Math.min(buf.length, remaining);
+                    int n = in.read(buf, 0, max);
+                    if (n <= 0) break;
+                    fos.write(buf, 0, n);
+                    throttle.onBytes(n);
+                    if (digest != null) digest.update(buf, 0, n);
+                    written += n;
+                    android.content.Intent intent = new android.content.Intent("org.watchsend.UPDATE_PROGRESS");
+                    intent.putExtra("current", written);
+                    intent.putExtra("total", entry.size > 0 ? entry.size : clientOffset + remaining);
+                    intent.putExtra("fileName", entry.fileName);
+                    OldSendService.getContext().sendBroadcast(intent);
+                    remaining -= n;
+                }
+                OldSendService.log("断点续传: 从 " + clientOffset + " 字节继续，本次写入 "
+                        + (written - clientOffset) + " 字节");
+            } else {
             long remaining = req.contentLength > 0 ? req.contentLength : entry.size;
             if (existingSize > 0 && remaining > 0) {
                 OldSendService.log("断点续传追加: 已存在 " + existingSize + " 字节");
@@ -106,6 +179,7 @@ public class UploadHandler implements Router.Handler {
                 intent.putExtra("fileName", entry.fileName);
                 OldSendService.getContext().sendBroadcast(intent);
                 remaining -= n;
+            }
             }
         } finally {
             try { fos.close(); } catch (Exception ignored) {}

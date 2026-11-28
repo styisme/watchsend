@@ -112,6 +112,9 @@ public class PrepareUploadHandler implements Router.Handler {
 
         UploadSession session = store.create(req.remoteAddress.getHostAddress());
         JSONObject respFiles = new JSONObject();
+        // 1.13.0 发送端断点续传：把"目标位置已存在多少字节"告诉发送方（WatchSend↔WatchSend 才认这个字段，
+        // 官方客户端会忽略未知字段）。已有部分比声明大小还大时不复用，按 0 算（接收端会另起 "(1)" 文件）。
+        JSONObject existingObj = new JSONObject();
         Iterator<?> it = files.keys();
         while (it.hasNext()) {
             String fileId = (String) it.next();
@@ -138,11 +141,21 @@ public class PrepareUploadHandler implements Router.Handler {
             String preview = f.optString("preview", null);
             session.addFile(fileId, fileName, size, token, sha, modified, preview);
             respFiles.put(fileId, token);
+
+            long have = 0;
+            try {
+                java.io.File dst = FileSaver.createResumeTarget(fileName,
+                        OldSendService.getPrefBooleanGlobal("save_album", true), size);
+                if (dst != null && dst.isFile()) have = dst.length();
+            } catch (Throwable ignored) {
+            }
+            existingObj.put(fileId, (size > 0 && have > 0 && have < size) ? have : 0);
         }
 
         JSONObject resp = new JSONObject();
         resp.put("sessionId", session.sessionId);
         resp.put("files", respFiles);
+        resp.put("existing", existingObj);
         return HttpResponse.json(resp.toString());
     }
 }

@@ -1,0 +1,389 @@
+cancel	Hủy
+ui_size_large	Lớn
+service_guard	Canh dịch vụ
+all_deleted	Đã xóa tất cả
+year_suffix	/
+cn_status_prepare_failed	Chuẩn bị thất bại
+recv_request	Yêu cầu nhận
+set_name	Tên thiết bị
+shape_auto	Tối ưu tròn (tự động)
+shape_square	Buộc vuông
+record	Lịch sử nhận
+quick_save_off	Hỏi mỗi lần
+silent_install_desc	Cần Root/Shizuku
+save_album_desc	Lưu ảnh/video vào thư viện
+recv_done	Đã nhận! Đã lưu vào Download
+toast_input_pin	Nhập PIN 6 chữ số
+unzip_fail	Giải nén thất bại
+direct_send	Gửi trực tiếp
+fingerprint_label	Vân tay
+folder_prefix	[Thư mục] 
+folder	Thư mục
+stop	Dừng
+size	Kích thước
+selected_files_fmt	Đã chọn %d tệp (%s)
+connect_recv_btn	Kết nối và nhận
+lang_title	Cài đặt ngôn ngữ
+sending_title	Đang gửi tệp
+delete_all	Xóa tất cả
+filter_dialog_title	Chặn phần mở rộng
+fingerprint_phrase	Cụm từ xác minh
+export_log	Xuất nhật ký
+pin_code	Mã PIN
+send_done	Đã gửi!
+service_running	WatchSend đang chạy
+filter_updated	Đã cập nhật bộ lọc
+auto_start	Tự khởi động
+removed_from_list	Đã xóa khỏi danh sách
+input_direct_ip	IP:cổng bên kia
+size_label	Kích thước: 
+select_file_gen_pin	Chọn tệp và tạo PIN
+https_enable_desc	Có thể ảnh hưởng thiết bị cũ
+close	Đóng
+low_perf_desc	Giảm hiệu ứng giao diện
+resume	Resume
+transfer_success	Thành công
+swipe_back	Bật quay lại trong ứng dụng
+copy_fingerprint	Sao chép địa chỉ
+about_title	Giới thiệu
+battery_stop_desc	Dừng dưới 15% khi không sạc
+share_failed	Chia sẻ thất bại
+about_desc_watchsend	Tác giả: styisme\nCó hỗ trợ AI\nGiấy phép MIT\n\nTương thích LocalSend v2.2
+resend_queue	Chờ gửi lại
+cn_status_upnp_req	Đang yêu cầu ánh xạ cổng UPnP...
+remove_favorite	Xóa khỏi yêu thích
+input_pin_hint	Nhập PIN 6 chữ số
+language	Ngôn ngữ
+quick_save_on	Tự động nhận tất cả
+cn_read_failed	Đọc thất bại
+quick_save_paired	Nhận mục yêu thích
+settings_title	Cài đặt
+log_empty	Chưa có nhật ký
+unzip_ok	Giải nén thành công
+quick_save	Lưu nhanh
+recv_loc_album	Save to album
+theme_dark	Chủ đề tối
+stun_fail	STUN thất bại (NAT đối xứng)
+favorite_removed	Đã xóa khỏi yêu thích
+add	Thêm
+port_dialog_title	Cổng
+auto_wifi	Tự khởi động theo Wi-Fi
+cn_upnp_rejected_fmt	Thất bại: router từ chối ánh xạ (%d).
+modify_pin	Đổi PIN
+low_perf_mode	Hiệu năng thấp
+recv_failed	Nhận thất bại: 
+stun_probe_btn	Thử STUN
+port	Cổng
+recv_file_title	Nhận tệp
+day_yesterday	Hôm qua
+receiving_prefix	Đang nhận... 
+share_file	Chia sẻ tệp
+cn_direct_invalid	Nhập IP công khai và cổng của bên kia
+total_size_fmt	Tổng %s
+cn_status_direct_read	Đang đọc tệp để gửi trực tiếp...
+device_server	Máy chủ
+cn_status_recv_done	Đã nhận! Đã giải nén vào Download
+geek_mode	Chế độ geek
+chin_padding_desc	Cho đồng hồ tròn có cằm (ví dụ Moto 360)
+packing	Đang đóng gói tệp...
+timeout	Thời gian tìm kiếm
+getting	Đang lấy...
+transferring	Đang truyền...
+ipv6_none	IPv6 cục bộ: không tìm thấy. Chỉ LAN hoặc đường hầm
+send_success	Đã gửi
+received_empty	No received files yet
+sending_percent	Đang gửi 
+clear_all	Xóa tất cả
+label	Nhãn
+ip_address	Địa chỉ IP
+silent_install	Cài đặt im lặng
+backup_import	Nhập từ bộ nhớ tạm
+low_space_refused	Không đủ dung lượng, đã từ chối nhận
+contributors	Người đóng góp
+save_dir_label	Lưu vào: 
+backup	Sao lưu / Khôi phục
+unknown_file	Tệp không xác định
+auto_save	Tự động lưu
+remove_device_fmt	Chạm để xóa (%d)
+clipboard	Bộ nhớ tạm
+day_suffix	
+select_app	Chọn ứng dụng (APK)
+send_n_files	Gửi %1 tệp
+nat_addr	Địa chỉ NAT
+back_prev	Quay lại
+action	Hành động
+text	Văn bản
+files_suffix	 tệp\n
+battery_opt	Battery optimization whitelist
+transfer_settings	Truyền tệp
+recv_loc_received	Unified inbox
+clipboard_empty	Bộ nhớ tạm trống
+add_whitelist	Thêm danh sách trắng
+edit_btn	Sửa
+swipe_back_toast	Vuốt để quay lại
+quiet_end	Yên tĩnh đến
+backup_export	Xuất vào bộ nhớ tạm
+ip_prefix	IP 
+sending_prefix	Đang gửi... 
+about_desc	WatchSend là công cụ truyền tệp kiểu geek, phá vỡ lối mòn.\n1. Hoàn toàn tương thích giao thức LAN LocalSend, hỗ trợ Android 2.3+.\n2. Truyền trong mạng mở rộng với mật khẩu gốc 6 chữ số, vượt giới hạn LAN.\n3. Hỗ trợ kết nối trực tiếp P2P công khai, tốc độ và an toàn trong tay bạn.\nKhông cần máy chủ, đa nền tảng.\n\nTạo ra với sự hỗ trợ của AI, mã nguồn mở: giấy phép MIT.
+dynamic_color_desc	Theo màu hình nền hệ thống
+other	Khác
+auto_save_desc	Tự động nhận tệp
+manage_acl_desc	Quản lý thiết bị tin cậy
+selected_files	Tệp đã chọn
+theme_light	Chủ đề sáng
+cn_status_packing	Đang chuẩn bị tệp...
+no_record	Không có bản ghi
+file	Tệp
+dark_mode	Chủ đề tối
+start_service	Bắt đầu
+wants_to_send_you	Muốn gửi tệp cho bạn
+sending	Đang gửi...
+backup_title	Sao lưu và khôi phục
+timeout_dialog_title	Thời gian chờ (ms)
+removed	Đã xóa
+voice_unsupported	Không hỗ trợ nhập giọng nói
+device_mobile	Điện thoại
+filter_ext_title	Chặn phần mở rộng nguy hiểm
+restart_tip	Đã đổi ngôn ngữ
+send_all_devices	Gửi tới mọi thiết bị
+recv_location	Receive location
+pin_prefix	PIN: 
+save_dir_prefix	Lưu vào: 
+ui_scale_dialog_title	Tỷ lệ giao diện
+battery_opt_off	Tap to open system settings
+device_headless	Dịch vụ
+failed_prefix	Thất bại: 
+web_enable	Bật chia sẻ web
+cn_status_send_done	Đã gửi! Đang chờ phía bên kia.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Nhận thất bại: %s
+direct_send_done	Gửi trực tiếp hoàn tất!
+pair_qr	Pairing QR
+compress_image	Nén ảnh trước khi gửi
+cn_upnp_exception_fmt	Lỗi: %s
+settings	Cài đặt
+ui_size_small	Nhỏ
+round_screen_opt_desc	Ngăn cắt mép viền
+author	Tác giả
+interrupted	Bị ngắt
+auto_wifi_list	Wi-Fi đã lưu
+input_ip	IP thủ công
+cn_status_send_failed_fmt	Gửi thất bại: %s
+timeout_settings	Thời gian tìm kiếm
+not_selected	Chưa chọn tệp
+ipv6_local	IPv6 cục bộ: [%s]:53317 (kết nối trực tiếp)
+gen_pin_send	Tạo PIN và gửi
+files_count_fmt	%d tệp
+remove_whitelist	Gỡ danh sách trắng
+prepare_failed	Chuẩn bị thất bại
+saved_to_dir_toast	Đã lưu vào Thư viện/Download
+media	Phương tiện
+send_completed	Đã gửi
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Muốn gửi tệp cho bạn
+battery_stop	Tạm dừng khi pin yếu
+running	Đang chạy
+pin_on	PIN hiện tại: 
+empty_scanning	Đang quét...
+month_suffix	/
+protocol_label	Giao thức
+probing	Đang thử...
+pin_off	PIN: Đã tắt
+use_pin	Bật PIN
+use_pin_desc	Tăng bảo mật khi nhận
+quiet_start	Yên tĩnh từ
+device_desktop	PC
+receiving_title	Đang nhận tệp
+manage_acl	Quản lý danh sách trắng/đen
+web_enable_desc	Truyền qua trình duyệt
+blacklist_title	Danh sách đen
+recv_completed	Đã nhận
+about	Giới thiệu WatchSend
+swipe_back_desc	Bật: chặn nút quay lại hệ thống và quay lại bằng vuốt trong giao diện. Tắt: nút quay lại hệ thống hoạt động lại
+view_blacklist	Xem danh sách đen
+not_set	Chưa đặt
+cn_upnp_api_err	Thất bại: lỗi API UPnP của router.
+unzipping	Đang giải nén...
+direct_mode	Chế độ P2P trực tiếp
+slow_mode_desc	Giới hạn truyền 1,5 MB/s để giảm nóng và hao pin
+save_album	Lưu vào thư viện ảnh
+acl_dialog_title	Danh sách trắng/đen
+app	Ứng dụng
+web_qr	URL web
+input_text	Gửi văn bản
+cross_net_desc	Không cần cùng Wi-Fi: kết nối trực tiếp kiểu geek.
+edit	Sửa
+auto_start_desc	Chạy nền
+voice_input	🎤 Giọng nói
+received	Đã nhận
+completed	Hoàn tất
+remaining	Còn lại
+accept	Chấp nhận
+add_btn	+ Thêm
+direct_failed	Direct thất bại: 
+remark_label	Biệt danh
+preparing_direct	Đang chuẩn bị direct...
+anim	Hiệu ứng giao diện
+device	Thiết bị
+nearby_devices	Thiết bị gần đây
+send_file	Gửi tệp
+ipv6_not_found	Không tìm thấy IPv6 công khai
+scan	Quét
+share_log_missing	Không tìm thấy tệp nhật ký
+cross_net	Xuyên mạng
+filter_ext_hint	Phần mở rộng cần chặn (cách nhau bằng dấu phẩy, trống = tắt)
+devices_nearby	Thiết bị gần đây
+save_fail	Lưu thất bại
+screen_shape	Hình dạng màn hình
+manual_device	Thiết bị thủ công
+no_device_scan	Không có thiết bị, chạm để quét
+recv_unzipping	Đã nhận, đang giải nén...
+file_count	Tệp: %d
+receive	Nhận
+stopped	Đã dừng
+cn_direct_send	Gửi trực tiếp mục đã chọn
+https_enable	Bật HTTPS
+added_to_list	Đã thêm vào danh sách
+manage_list	Quản lý danh sách
+confirm	OK
+stop_service	Dừng
+open_file	Mở tệp
+pin_title_dialog	Đổi PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	IPv6 cục bộ: [%s]:53317 (kết nối trực tiếp)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Gửi tệp
+selected_prefix	Đã chọn 
+round_screen_opt	Tối ưu màn hình tròn
+clear_all_files	Xóa tất cả
+cn_upnp_notfound	Thất bại: không tìm thấy router UPnP.
+input_address	Nhập địa chỉ
+select_folder_send	>> [Gửi thư mục này] <<
+service_ready	Truyền LAN sẵn sàng, chạm để quay lại
+about_credits	Tác giả\nstyisme\n\nNgười đóng góp\nTrợ lý AI (LLM)
+clear_all_files_btn	Xóa toàn bộ tệp
+install_apk	Cài đặt
+from_device	Từ thiết bị
+add_ip	Thêm IP
+auto_whitelist_desc	Chỉ thiết bị trong danh sách trắng
+remove_blacklist	Gỡ danh sách đen
+nat_public_untested	Địa chỉ NAT công khai: chưa thử
+direct_sending	Đang gửi trực tiếp...
+stun_probe	Thử STUN
+read_failed	Đọc thất bại
+file_not_found	Không tìm thấy tệp
+favorite_added	Đã thêm vào yêu thích
+send_failed	Gửi thất bại
+speed	Tốc độ
+cn_status_packaged	Đã đóng gói, đang mở kênh...
+cn_gen_pin_send	Tạo PIN và gửi
+theme_auto	Theo hệ thống
+cn_status_direct_send	Đang gửi qua direct công khai...
+device_security	Thiết bị và bảo mật
+theme_mode	Chủ đề
+recv_by_date	Split by date
+add_files	Thêm tệp
+start	Bắt đầu
+dynamic_color	Màu động
+calculating	Đang tính...
+manage	Quản lý
+cn_status_direct_done	Gửi trực tiếp hoàn tất!
+compress_image_desc	Thu nhỏ ảnh trên 720 px
+auto_whitelist	Tự động lưu mục yêu thích
+stun_wait	Đang thử STUN...
+shape_round	Buộc tròn
+select_title_desc	Chọn nội dung
+save_history_desc	Ghi nhật ký truyền
+packed_connecting	Đã đóng gói, đang kết nối...
+cn_selected_fmt	Đã chọn %d tệp, tổng %s
+current_file	Tệp hiện tại
+list_empty	Danh sách trống
+pin_incorrect	PIN sai, thử lại
+ui_size	Cỡ giao diện
+cn_status_connecting	Đang kết nối...
+import_ok	Đã nhập
+delete_confirm	Delete this file?
+view_whitelist	Xem danh sách trắng
+add_favorite	Thêm vào yêu thích
+received_files	Received files
+delete_record	Xóa bản ghi
+ip_format_error	Định dạng IP không hợp lệ
+slow_mode	Chế độ chậm
+cn_upnp_off	Thất bại: router có thể đã tắt UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Nhận qua thông báo
+resend_queue_fmt	%d tệp lần trước gửi thất bại. Gửi lại ngay?
+port_settings	Cài đặt cổng
+service_guard_desc	Khởi động lại dịch vụ nếu hệ thống dừng nó (kiểm tra mỗi ~15 phút)
+log	Nhật ký
+unzip	Giải nén vào thư mục hiện tại
+enter_pin	Nhập PIN của người nhận
+receive_request	Yêu cầu nhận tệp
+select_title	Chọn
+cn_status_direct_pct_fmt	Gửi trực tiếp... %d%% (%s/%s KB)
+receive_history	Lịch sử nhận
+copied_hint	Đã sao chép vào bộ nhớ tạm
+no_app	Không có ứng dụng
+export_ok	Đã xuất
+no_device	Không có thiết bị, chạm để quét
+receive_notif_desc	Cần quyền hệ thống
+download_share_desc	Cho thiết bị LAN tải tệp từ thư mục OldSend qua LocalSend
+upnp_punch	UPnP tự động
+empty_folder	Thư mục trống
+cn_status_self	Không thể kết nối với chính mình, hãy dùng thiết bị khác.
+connecting	Đang kết nối...
+cn_status_direct_failed_fmt	Gửi trực tiếp thất bại: %s
+device_web	Web
+select_lang	Chọn ngôn ngữ
+stun_ok	Địa chỉ NAT công khai: 
+files_count_prefix	Tệp: 
+cn_pin_invalid	Nhập PIN 6 chữ số
+return_to_devices	↩ Quay lại thiết bị
+device_details	Chi tiết thiết bị
+unknown_size	Kích thước không rõ
+local_ipv6	IPv6 cục bộ
+quiet_hours	Giờ yên tĩnh
+cross_net_title	Truyền xuyên mạng
+dark_mode_desc	Chủ đề đen/trắng
+unknown_device	Thiết bị không xác định
+web_qr_desc	Nhập URL này vào trình duyệt trên máy tính
+favorites_empty	Chưa có mục yêu thích, nhấn giữ thiết bị để thêm
+cannot_open	Không thể mở
+whitelist_title	Danh sách trắng
+device_name_title	Tên thiết bị
+failed	Thất bại
+pause	Pause
+preparing	Đang chuẩn bị...
+lang_switched	Đã đổi ngôn ngữ
+auto_wifi_desc	Bắt đầu lắng nghe trên mạng đã lưu, tạm dừng khi rời đi
+cn_status_receiving_fmt	Đang nhận... %s KB
+send	Gửi
+download_share	Chia sẻ để tải
+chin_padding	Đệm cằm
+favorites	Thiết bị yêu thích
+advanced_tip	Mẹo: kết hợp với FRP/Ngrok hoặc ZeroTier rồi nhập địa chỉ công khai vào Kết nối trực tiếp.
+toast_input_ip	Nhập IP và cổng của bên kia
+cn_upnp_ok_fmt	Đã mở! Địa chỉ công khai của bạn: %s\nHãy bảo bên kia nhập địa chỉ này.
+update_success	Đã cập nhật
+cn_status_recv_unzip	Đã nhận, đang giải nén...
+saved_to_local	Đã lưu cục bộ
+stun_tip	Địa chỉ NAT: chạm vào nút thử bên phải
+save_history	Lưu vào lịch sử
+ui_size_medium	Vừa
+network	Mạng và tự động hóa
+general	Chung
+select_mode	Chọn chế độ truyền
+direct_self	Không thể kết nối với chính mình.
+gen_pin_btn	Chọn tệp và tạo PIN
+reject	Từ chối
+total_progress	Tiến độ
+send_folder	>> [Gửi thư mục này] <<
+quiet_hours_desc	Tạm dừng nhận trong khung giờ đã đặt, hết giờ tự động chạy lại
+clear	Xóa
+add_blacklist	Thêm danh sách đen
+follow_system	Theo hệ thống
+not_probed	Chưa thử
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Đang gửi... đã gửi %s KB

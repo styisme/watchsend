@@ -1,0 +1,389 @@
+cancel	Mégse
+ui_size_large	Nagy
+service_guard	Szolgálatőr
+all_deleted	Minden rendben.
+year_suffix	/
+cn_status_prepare_failed	Készülj fel, nem sikerült.
+recv_request	Kérés megvétel
+set_name	Álnév:
+shape_auto	A választás (autó)
+shape_square	Erőpálya
+record	Kapd a történelmet
+quick_save_off	Kérdezd meg mindig.
+silent_install_desc	Root/Shizuku-t igényel
+save_album_desc	A fotókat/videókat tárolja a galériába
+recv_done	Megkaptam!
+toast_input_pin	Kérjük, adja be a 6 számjegyű PIN-számot.
+unzip_fail	A kikapcsoló nem sikerült
+direct_send	Közvetlen küldés
+fingerprint_label	Ujjlenyomat
+folder_prefix	Mappa
+folder	Mappa
+stop	Leállítás
+size	Méret:
+selected_files_fmt	Választott %d fájlok (%s)
+connect_recv_btn	Kapcsolat & Kapcsolat
+lang_title	Nyelv beállításai
+sending_title	Küldő fájl
+delete_all	Összes törlése
+filter_dialog_title	A blokk-exts
+fingerprint_phrase	A kifejezés ellenőrizése
+export_log	Export napló
+pin_code	PIN kód
+send_done	Küldött!
+service_running	WatchSend Running
+filter_updated	Frissített szűrő
+auto_start	Autóindítás a booton
+removed_from_list	A listáról eltávolították
+input_direct_ip	A társ IP:Port
+size_label	Méret:
+select_file_gen_pin	Válassza a fájl és generációs PIN-t
+https_enable_desc	Hathat régi eszközökre
+close	Bezár
+low_perf_desc	Csökkentse a felhasználói felhasználói felhasználói felhasználói felhasználói animációkat
+resume	Resume
+transfer_success	Siker
+swipe_back	Alkalmazáson belüli vissza bekapcsolása
+copy_fingerprint	Másolási cím
+about_title	A következőkről:
+battery_stop_desc	15% alatt töltés nélkül leáll
+share_failed	A részesedés nem sikerült
+about_desc_watchsend	Forgatókönyvíró: styisme \\n AI Segített \\n MIT License \\n \\n LocalSend v2.2 kompatibilis
+resend_queue	Újraküldésre vár
+cn_status_upnp_req	Kérem, hogy a UPnP portot térképezzék...
+remove_favorite	A kedvencből távolítsa el
+input_pin_hint	Adjon be a 6 számjegyű PIN-számot
+language	Nyelv
+quick_save_on	Automatikusan elfogadjuk.
+cn_read_failed	A fájlok olvasása nem sikerült
+quick_save_paired	Automatikus elfogadás kedvenc
+settings_title	Beállítások
+log_empty	A napló üres
+unzip_ok	A kiírás siker
+quick_save	Autom. mentés
+recv_loc_album	Save to album
+theme_dark	Sötét mód
+stun_fail	STUN nem sikerült (szimmetrikus NAT)
+favorite_removed	A kedvencből eltávolították
+add	Hozzáad
+port_dialog_title	A kikötő
+auto_wifi	Automatikus indítás Wi-Fi szerint
+cn_upnp_rejected_fmt	Nem sikerült: a router elutasította a térképzést (%d).
+modify_pin	A PIN-cím módosítása
+low_perf_mode	Alacsony teljesítmény
+recv_failed	A felvétel nem sikerült:
+stun_probe_btn	STUN-vizsgálat
+port	A kikötő
+recv_file_title	Kapcsolja meg a fájlt
+day_yesterday	Tegnap.
+receiving_prefix	- Kaptam...
+share_file	A fájl megosztása
+cn_direct_invalid	Be kell írnia a társas nyilvános IP-t és a portot
+total_size_fmt	Összesen %s
+cn_status_direct_read	- Olvasó fájlok...
+device_server	Szerver
+cn_status_recv_done	Megkaptam!
+geek_mode	A geek mód
+chin_padding_desc	A kőszálú kerek órákhoz (pl. Moto 360)
+packing	- A csomagolási fájlokat...
+timeout	Felfedezési időtúllépés
+getting	- Megkaptam...
+transferring	Áthelyezés...
+ipv6_none	Helyi IPv6: Nem talált. Csak LAN vagy alagút
+send_success	Küldöttek
+received_empty	No received files yet
+sending_percent	Küldés
+clear_all	Mindenki tisztára.
+label	Értékelés
+ip_address	IP cím
+silent_install	Csendes telepítés
+backup_import	Clipboardból import
+low_space_refused	Nincs elég hely, fogadás elutasítva
+contributors	Közreműködők
+save_dir_label	A következőkhez:
+backup	Támogatás / helyreállítás
+unknown_file	Nem ismert fájl
+auto_save	Automatikus mentés
+remove_device_fmt	Nyomás a eltávolításhoz (%d)
+clipboard	A felvételi táblázat
+day_suffix	
+select_app	Válassza ki az App (APK)
+send_n_files	Küldje el a %1 fájlot (s)
+nat_addr	NAT Addr
+back_prev	Menj vissza!
+action	Cselekvés
+text	Szöveg
+files_suffix	Fájlok
+battery_opt	Battery optimization whitelist
+transfer_settings	Átviteli
+recv_loc_received	Unified inbox
+clipboard_empty	A lemezcsomag üres.
+add_whitelist	Hozzon a fehérlistát
+edit_btn	Szerkeszt
+swipe_back_toast	A visszamegyek
+quiet_end	Csend eddig
+backup_export	A lemezekre történő export
+ip_prefix	IP
+sending_prefix	Küldöm...
+about_desc	A WatchSend egy geek szintű fájlátviteli eszköz, amely eltör a konvenciókat. \\n 1. Teljesen kompatibilis a LocalSend LAN protokolllal, támogatja az Android 2.3 + \\n 2. eredeti 6 számjegyű jelszó átviteli hálózati határokat, eltörve a LAN határokat. \\n 3. Támogatja a nyilvános P2P közvetlen kapcsolatot, sebességet és biztonságot a kezében. \\n Nincs szükség szerverre, többplatform. \\n \\n AI-segített generáció, nyílt forráskód: MIT License.
+dynamic_color_desc	Kövesse a rendszer fallap színeket
+other	Egyéb
+auto_save_desc	Automatikusan fogadja el a fájlt
+manage_acl_desc	A megbízható eszközök kezelése
+selected_files	Választott fájlok
+theme_light	Fény mód
+cn_status_packing	- A csomagolási fájlokat...
+no_record	Nem szerepel
+file	Fájl
+dark_mode	Sötét mód
+start_service	Kezdje
+wants_to_send_you	Adományokat küld.
+sending	Küldöm...
+backup_title	Támogatás és helyreállítás
+timeout_dialog_title	Időszak (ms)
+removed	A leállítás
+voice_unsupported	Hírbevitel nem támogatott
+device_mobile	Mobil
+filter_ext_title	A veszélyes ex-tárgyakat blokkolják
+restart_tip	A nyelv megváltozott
+send_all_devices	Küldés minden eszközre
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	A következőkhez:
+ui_scale_dialog_title	Skala UI
+battery_opt_off	Tap to open system settings
+device_headless	Szolgáltatás
+failed_prefix	Sikertelen
+web_enable	A weboldalon való megosztás
+cn_status_send_done	- A társaid várják.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	A felvétel nem sikerült: %s
+direct_send_done	Közvetlen küldés teljes!
+pair_qr	Pairing QR
+compress_image	Képek tömörítése küldés előtt
+cn_upnp_exception_fmt	Hibás: %s
+settings	Beállítások
+ui_size_small	Kis
+round_screen_opt_desc	A szél kivágása megelőzése
+author	Szerző
+interrupted	Átszakítás
+auto_wifi_list	Mentett Wi-Fi hálózatok
+input_ip	Kézi IP
+cn_status_send_failed_fmt	Küldés nem sikerült: %s
+timeout_settings	Keresés Időszak
+not_selected	Nem választott fájl
+ipv6_local	Helyi IPv6: [%s]:53317 (Szélén csatlakozni)
+gen_pin_send	PIN-t generálj és küldj
+files_count_fmt	%d fájlok
+remove_whitelist	A fehérlistát eltávolítsák
+prepare_failed	Készülj fel, nem sikerült.
+saved_to_dir_toast	A lemezekhez/leszállításokhoz mentett
+media	Média
+send_completed	Küldöttek
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Adományokat küld.
+battery_stop	Szünetelés alacsony akkumulátornál
+running	Fut
+pin_on	Jelenleges PIN:
+empty_scanning	Skannézköd...
+month_suffix	/
+protocol_label	Protokol
+probing	- A nyomozás...
+pin_off	PIN: kikapcsolva
+use_pin	Beállítsa a PIN-t
+use_pin_desc	A biztonság növelése
+quiet_start	Csend ettől
+device_desktop	PC
+receiving_title	Adatfogadás
+manage_acl	Kezdd a fehér/fekete listát
+web_enable_desc	Bátoló átviteli
+blacklist_title	Tiltólista
+recv_completed	Megkapott
+about	Névjegy
+swipe_back_desc	Be: a rendszer vissza tiltva, vissza a felületen húzva. Ki: a rendszer vissza újra működik
+view_blacklist	Nézz a fekete listát
+not_set	Nem állított
+cn_upnp_api_err	Nem sikerült: router UPnP API hiba.
+unzipping	- Felfedezem...
+direct_mode	Közvetlen P2P mód
+slow_mode_desc	Aktarás korlátozása 1,5 MB/s-ra a melegedés és fogyasztás csökkentésére
+save_album	Mentés az albumra
+acl_dialog_title	Fehér jegyzék/Fekete jegyzék
+app	Alkalmazás
+web_qr	Web URL
+input_text	Küldj SMS-t
+cross_net_desc	Nincs szükség ugyanazon Wi-Fi, geek csatorna közvetlen csatlakozására.
+edit	Szerkeszt
+auto_start_desc	A háttérben fut
+voice_input	Hang
+received	Megkapott
+completed	Kész
+remaining	Időpont
+accept	Elfogad
+add_btn	+ Adja
+direct_failed	Közvetlen hiba:
+remark_label	Hír
+preparing_direct	- Készítek közvetlen...
+anim	A felhasználói felhasználói felhasználói felhasználói felhasználói animáció
+device	A készülék
+nearby_devices	Közeli eszközök
+send_file	Küldj fájlt
+ipv6_not_found	Közönséges IPv6 nem talált
+scan	Szanálás
+share_log_missing	Részletfájlok nem találtak
+cross_net	A hálózati hálózat
+filter_ext_hint	A blokk kiterjesztések (szűk, üres, deaktiválandó)
+devices_nearby	Közeli eszközök
+save_fail	A mentés nem sikerült
+screen_shape	A képernyő alakja
+manual_device	Kézi eszköz
+no_device_scan	Nincs eszköz, nyomja meg a szkennelést.
+recv_unzipping	- Megkaptam, kivontam...
+file_count	Dátékok: %d
+receive	Fogadás
+stopped	Leállítva
+cn_direct_send	Közvetlen küldés kiválasztott
+https_enable	HTTPS beállítása
+added_to_list	A listára
+manage_list	Listázó
+confirm	OK
+stop_service	Állj meg!
+open_file	Fájl megnyitás
+pin_title_dialog	A PIN-cím módosítása
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Helyi IPv6: [%s]:53317 (Szélén csatlakozni)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Küldj fájlt
+selected_prefix	Választott
+round_screen_opt	Körkörös képernyő
+clear_all_files	Összes törlése
+cn_upnp_notfound	Nem sikerült: nincs UPnP útválasztó.
+input_address	Beadási cím
+select_folder_send	>> [Oldítsd el ezt a mappát] <<
+service_ready	LAN fájlátviteli kész, nyomja vissza
+about_credits	Író \\n styisme \\n \\n hozzájárulók \\n AI asszisztens (LLM)
+clear_all_files_btn	Takarítsd ki az összes fájlt
+install_apk	Feltöltés
+from_device	A készülékből
+add_ip	Adjon IP-t
+auto_whitelist_desc	Csak a fehérlistájú eszközök
+remove_blacklist	A fekete listát eltávolítani
+nat_public_untested	NAT közszolgáltató: Nem tesztelt
+direct_sending	Közvetlen küldés...
+stun_probe	STUN-vizsgálat
+read_failed	A felolvasás nem sikerült
+file_not_found	Nem talált fájl
+favorite_added	A kedvencek közé
+send_failed	Hódítatlan küldés
+speed	Gyors
+cn_status_packaged	- Becsomagolt, csatorna.
+cn_gen_pin_send	PIN-t generálunk és elküldjük
+theme_auto	Következő rendszer
+cn_status_direct_send	Közönséges közvetlen közvetítésen...
+device_security	Felszerelés & Biztonsági
+theme_mode	Témás mód
+recv_by_date	Split by date
+add_files	Adatokat
+start	Indítás
+dynamic_color	Dinamikus szín
+calculating	Számítás...
+manage	A kezelés
+cn_status_direct_done	Közvetlen küldés teljes!
+compress_image_desc	720 px-nél nagyobb képek kicsinyítése
+auto_whitelist	Automatikus mentés kedvenc
+stun_wait	STUN-vizsgálat...
+shape_round	Erőkör
+select_title_desc	Válassza ki a tartalmat
+save_history_desc	A nyilvántartás-átviteli naplók
+packed_connecting	- Becsomagoltam, összekötöttem...
+cn_selected_fmt	%d fájl kiválasztása, összesen %s
+current_file	Jelenleges fájlok
+list_empty	A lista üres.
+pin_incorrect	Rossz PIN, próbáld meg újra.
+ui_size	A felhasználói felhasználói felhasználói felhasználói felhasználói felhasználói felhasználói felhasználói méret
+cn_status_connecting	Összekapcsolódás...
+import_ok	Behozott
+delete_confirm	Delete this file?
+view_whitelist	Nézz a fehérlistát
+add_favorite	Hozzáadás a kedvencekhez
+received_files	Received files
+delete_record	Törölje a rekordot
+ip_format_error	Hivatalos IP formátum
+slow_mode	Lassú mód
+cn_upnp_off	Nem sikerült: a routernek lehet, hogy le van kapcsolva a UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Jelentés útján érkezik
+resend_queue_fmt	%d fájl nem ment át legutóbb. Újraküldi most?
+port_settings	A kikötő beállításai
+service_guard_desc	Újraindítja a szolgáltatást, ha a rendszer leállítja (ellenőrzés ~15 percenként)
+log	Napló
+unzip	Kiszállás a jelenlegi zárt
+enter_pin	Adja be a kapó PIN-t
+receive_request	Beérkező fájlkérés
+select_title	Válasszon
+cn_status_direct_pct_fmt	Közvetlen küldés... %d%% (%s/%s KB)
+receive_history	Fogadási előzmények
+copied_hint	Másolva a vágólapra
+no_app	Nincs alkalmazás
+export_ok	Exportálva
+no_device	Nincs eszköz — koppints a kereséshez
+receive_notif_desc	Szükséges rendszerengedély
+download_share_desc	A LAN eszközöknek a LocalSend segítségével ki kell vonniuk a OldSend mappájukból a fájlokat
+upnp_punch	Autó UPnP
+empty_folder	Üres mappát
+cn_status_self	Nem tud közvetlen kapcsolatot kötni önmagával, használjon egy másik eszközt.
+connecting	Összekapcsolódás...
+cn_status_direct_failed_fmt	Közvetlen küldés nem sikerült: %s
+device_web	Web
+select_lang	Válasszon ki a nyelvet
+stun_ok	NAT Közszámvevőszék:
+files_count_prefix	Fájlok
+cn_pin_invalid	Adjon be a 6 számjegyű PIN-számot
+return_to_devices	Visszatérjünk a készülékekre
+device_details	Eszköz részletei
+unknown_size	Nem ismert méret
+local_ipv6	Helyi IPv6
+quiet_hours	Csendes órák
+cross_net_title	A hálózatokon átnyúló átvitel
+dark_mode_desc	Fekete/fehér téma
+unknown_device	Nem ismert eszköz
+web_qr_desc	Írja be ezt az URL-t a számítógép böngészőjében
+favorites_empty	Még nincs kedvenc, nyomd meg egy készüléket, hogy hozzáadj
+cannot_open	Nem nyithatom.
+whitelist_title	Fehérlista
+device_name_title	Álnév:
+failed	Sikertelen
+pause	Pause
+preparing	Készültem...
+lang_switched	A nyelv megváltozott
+auto_wifi_desc	Elindul a mentett hálózaton, távozáskor szünetel
+cn_status_receiving_fmt	Kaptam... %s KB
+send	Küldés
+download_share	Készítők a letöltésre
+chin_padding	A szálpárcsás
+favorites	Kedvenc készülékek
+advanced_tip	Pro Tipp: Kombináld FRP/Ngrok vagy ZeroTier-t, és töltsd be a generált nyilvános címet a Direct Connect-be.
+toast_input_ip	Kérjük, adja be a társ IP-t és a portot
+cn_upnp_ok_fmt	A nyilvános cím: %s \\n Hagyja a társait töltsék be.
+update_success	Frissített
+cn_status_recv_unzip	- Megkaptam, kivontam...
+saved_to_local	A helyileg mentett
+stun_tip	A NAT Addr: A sondát jobbra kattintva
+save_history	Mentés az előzmények közé
+ui_size_medium	Közép
+network	Hálózat
+general	Általános
+select_mode	Válassza ki a továbbítási módot
+direct_self	Nem tud kapcsolatba lépni önmagával.
+gen_pin_btn	Válassza a fájl és generációs PIN-t
+reject	Elutasítja
+total_progress	A fejlődés
+send_folder	>> [Oldítsd el ezt a mappát] <<
+quiet_hours_desc	A megadott időben szünetel a fogadás, majd magától újraindul
+clear	Nyilvánvaló
+add_blacklist	Fontos a Fekete Listára
+follow_system	Rendszer követése
+not_probed	Nem vizsgált
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Küldés... %s KB küldött

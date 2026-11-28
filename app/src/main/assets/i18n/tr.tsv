@@ -1,0 +1,389 @@
+cancel	İptal
+ui_size_large	Büyük
+service_guard	Servis nöbetçisi
+all_deleted	Tümü silindi
+year_suffix	/
+cn_status_prepare_failed	Hazırlık başarısız
+recv_request	Alma isteği
+set_name	Cihaz adı
+shape_auto	Yuvarlak iyileştir (oto)
+shape_square	Kareyi zorla
+record	Alma geçmişi
+quick_save_off	Her seferinde sor
+silent_install_desc	Root/Shizuku gerekir
+save_album_desc	Fotoğraf/videoları galeriye kaydet
+recv_done	Alındı! Download klasörüne kaydedildi
+toast_input_pin	6 haneli PIN girin
+unzip_fail	Çıkarma başarısız
+direct_send	Doğrudan gönder
+fingerprint_label	Parmak izi
+folder_prefix	[Klasör] 
+folder	Klasör
+stop	Durdur
+size	Boyut
+selected_files_fmt	%d dosya seçildi (%s)
+connect_recv_btn	Bağlan ve al
+lang_title	Dil ayarları
+sending_title	Dosya gönderiliyor
+delete_all	Tümünü sil
+filter_dialog_title	Uzantıları engelle
+fingerprint_phrase	Doğrulama ifadesi
+export_log	Günlüğü dışa aktar
+pin_code	PIN kodu
+send_done	Gönderildi!
+service_running	WatchSend çalışıyor
+filter_updated	Filtre güncellendi
+auto_start	Açılışta başlat
+removed_from_list	Listeden kaldırıldı
+input_direct_ip	Karşı taraf IP:port
+size_label	Boyut: 
+select_file_gen_pin	Dosya seç ve PIN oluştur
+https_enable_desc	Eski cihazları etkileyebilir
+close	Kapat
+low_perf_desc	Arayüz animasyonlarını azalt
+resume	Resume
+transfer_success	Başarılı
+swipe_back	Uygulama içi geri dönüşü aç
+copy_fingerprint	Adresi kopyala
+about_title	Hakkında
+battery_stop_desc	Şarj yokken %15 altında durur
+share_failed	Paylaşım başarısız
+about_desc_watchsend	Yazar: styisme\nYapay zekâ destekli\nMIT lisansı\n\nLocalSend v2.2 ile uyumlu
+resend_queue	Yeniden gönderim bekliyor
+cn_status_upnp_req	UPnP bağlantı noktası eşlemesi isteniyor...
+remove_favorite	Favorilerden çıkar
+input_pin_hint	6 haneli PIN girin
+language	Dil
+quick_save_on	Tümünü otomatik kabul et
+cn_read_failed	Okuma başarısız
+quick_save_paired	Favorileri kabul et
+settings_title	Ayarlar
+log_empty	Henüz kayıt yok
+unzip_ok	Çıkarma başarılı
+quick_save	Hızlı kaydet
+recv_loc_album	Save to album
+theme_dark	Koyu tema
+stun_fail	STUN başarısız (simetrik NAT)
+favorite_removed	Favorilerden çıkarıldı
+add	Ekle
+port_dialog_title	Port
+auto_wifi	Wi-Fi ile otomatik başlat
+cn_upnp_rejected_fmt	Başarısız: yönlendirici eşlemeyi reddetti (%d).
+modify_pin	PIN'i değiştir
+low_perf_mode	Düşük performans
+recv_failed	Alma başarısız: 
+stun_probe_btn	STUN dene
+port	Bağlantı noktası
+recv_file_title	Dosya al
+day_yesterday	Dün
+receiving_prefix	Alınıyor... 
+share_file	Dosyayı paylaş
+cn_direct_invalid	Karşı tarafın genel IP ve bağlantı noktasını girin
+total_size_fmt	Toplam %s
+cn_status_direct_read	Doğrudan gönderim için dosyalar okunuyor...
+device_server	Sunucu
+cn_status_recv_done	Alındı! Download klasörüne çıkarıldı
+geek_mode	Geek modu
+chin_padding_desc	Çeneli yuvarlak saatler için (ör. Moto 360)
+packing	Dosyalar paketleniyor...
+timeout	Arama zaman aşımı
+getting	Alınıyor...
+transferring	Aktarılıyor...
+ipv6_none	Yerel IPv6: bulunamadı. Yalnızca LAN veya tünel
+send_success	Gönderildi
+received_empty	No received files yet
+sending_percent	Gönderiliyor 
+clear_all	Tümünü temizle
+label	Etiket
+ip_address	IP adresi
+silent_install	Sessiz yükleme
+backup_import	Panodan içe aktar
+low_space_refused	Depolama yetersiz, alma reddedildi
+contributors	Katkıda bulunanlar
+save_dir_label	Kayıt yeri: 
+backup	Yedekle / Geri yükle
+unknown_file	Bilinmeyen dosya
+auto_save	Otomatik kaydet
+remove_device_fmt	Kaldırmak için dokun (%d)
+clipboard	Pano
+day_suffix	
+select_app	Uygulama seç (APK)
+send_n_files	%1 dosya gönder
+nat_addr	NAT adresi
+back_prev	Geri
+action	İşlem
+text	Metin
+files_suffix	 dosya\n
+battery_opt	Battery optimization whitelist
+transfer_settings	Aktarım
+recv_loc_received	Unified inbox
+clipboard_empty	Pano boş
+add_whitelist	Beyaz listeye ekle
+edit_btn	Düzenle
+swipe_back_toast	Dönmek için kaydır
+quiet_end	Sessiz bitiş
+backup_export	Panoya aktar
+ip_prefix	IP 
+sending_prefix	Gönderiliyor... 
+about_desc	WatchSend, kalıpları yıkan bir geek dosya aktarım aracıdır.\n1. LocalSend LAN protokolüyle tam uyumlu, Android 2.3+ destekler.\n2. Geniş ağda özgün 6 haneli şifre ile aktarım, LAN sınırlarının ötesinde.\n3. Genel P2P doğrudan bağlantı desteği, hız ve güvenlik sizin elinizde.\nSunucu gerekmez, çok platformlu.\n\nYapay zekâ desteğiyle oluşturuldu, açık kaynak: MIT lisansı.
+dynamic_color_desc	Sistem duvar kağıdı renklerini izle
+other	Diğer
+auto_save_desc	Dosyaları otomatik kabul et
+manage_acl_desc	Güvenilen cihazları yönet
+selected_files	Seçilen dosyalar
+theme_light	Açık tema
+cn_status_packing	Dosyalar hazırlanıyor...
+no_record	Kayıt yok
+file	Dosya
+dark_mode	Koyu tema
+start_service	Başlat
+wants_to_send_you	Size dosya göndermek istiyor
+sending	Gönderiliyor...
+backup_title	Yedekleme ve geri yükleme
+timeout_dialog_title	Zaman aşımı (ms)
+removed	Kaldırıldı
+voice_unsupported	Sesle giriş desteklenmiyor
+device_mobile	Telefon
+filter_ext_title	Tehlikeli uzantıları engelle
+restart_tip	Dil değiştirildi
+send_all_devices	Tüm cihazlara gönder
+recv_location	Receive location
+pin_prefix	PIN: 
+save_dir_prefix	Kayıt yeri: 
+ui_scale_dialog_title	Arayüz ölçeği
+battery_opt_off	Tap to open system settings
+device_headless	Servis
+failed_prefix	Başarısız: 
+web_enable	Web paylaşımını aç
+cn_status_send_done	Gönderildi! Karşı taraf bekleniyor.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Alma başarısız: %s
+direct_send_done	Doğrudan gönderim tamamlandı!
+pair_qr	Pairing QR
+compress_image	Göndermeden önce görselleri sıkıştır
+cn_upnp_exception_fmt	Hata: %s
+settings	Ayarlar
+ui_size_small	Küçük
+round_screen_opt_desc	Kenarların kesilmesini önler
+author	Yazar
+interrupted	Kesildi
+auto_wifi_list	Kayıtlı Wi-Fi ağları
+input_ip	Elle IP
+cn_status_send_failed_fmt	Gönderme başarısız: %s
+timeout_settings	Arama zaman aşımı
+not_selected	Dosya seçilmedi
+ipv6_local	Yerel IPv6: [%s]:53317 (doğrudan bağlantı)
+gen_pin_send	PIN oluştur ve gönder
+files_count_fmt	%d dosya
+remove_whitelist	Beyaz listeden çıkar
+prepare_failed	Hazırlık başarısız
+saved_to_dir_toast	Galeri/Download'a kaydedildi
+media	Medya
+send_completed	Gönderildi
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Size dosya göndermek istiyor
+battery_stop	Düşük pilde duraklat
+running	Çalışıyor
+pin_on	Geçerli PIN: 
+empty_scanning	Taranıyor...
+month_suffix	/
+protocol_label	Protokol
+probing	Deneniyor...
+pin_off	PIN: Kapalı
+use_pin	PIN açık
+use_pin_desc	Alma güvenliğini artır
+quiet_start	Sessiz başlangıç
+device_desktop	PC
+receiving_title	Dosya alınıyor
+manage_acl	Beyaz/kara listeyi yönet
+web_enable_desc	Tarayıcıdan aktarım
+blacklist_title	Kara liste
+recv_completed	Alındı
+about	WatchSend hakkında
+swipe_back_desc	Açık: sistem geri tuşu engellenir, ekranda kaydırarak geri dönülür. Kapalı: sistem geri tuşu geri gelir
+view_blacklist	Kara listeyi gör
+not_set	Ayarlanmadı
+cn_upnp_api_err	Başarısız: yönlendirici UPnP API hatası.
+unzipping	Çıkarılıyor...
+direct_mode	Doğrudan P2P modu
+slow_mode_desc	Isı ve pil tüketimini azaltmak için aktarımı 1,5 MB/s ile sınırla
+save_album	Galeriye kaydet
+acl_dialog_title	Beyaz/kara liste
+app	Uygulama
+web_qr	Web adresi
+input_text	Metin gönder
+cross_net_desc	Aynı Wi-Fi gerekmez: doğrudan geek bağlantısı.
+edit	Düzenle
+auto_start_desc	Arka planda çalıştır
+voice_input	🎤 Ses
+received	Alındı
+completed	Tamamlandı
+remaining	Kalan
+accept	Kabul et
+add_btn	+ Ekle
+direct_failed	Direct başarısız: 
+remark_label	Takma ad
+preparing_direct	Direct hazırlanıyor...
+anim	Arayüz animasyonu
+device	Cihaz
+nearby_devices	Yakındaki cihazlar
+send_file	Dosya gönder
+ipv6_not_found	Genel IPv6 bulunamadı
+scan	Tara
+share_log_missing	Günlük dosyası bulunamadı
+cross_net	Ağlar arası
+filter_ext_hint	Engellenecek uzantılar (virgülle ayrılmış, boş = kapalı)
+devices_nearby	Yakındaki cihazlar
+save_fail	Kaydetme başarısız
+screen_shape	Ekran şekli
+manual_device	Elle cihaz
+no_device_scan	Cihaz yok, taramak için dokun
+recv_unzipping	Alındı, çıkarılıyor...
+file_count	Dosya: %d
+receive	Al
+stopped	Durduruldu
+cn_direct_send	Seçilenleri doğrudan gönder
+https_enable	HTTPS açık
+added_to_list	Listeye eklendi
+manage_list	Listeyi yönet
+confirm	Tamam
+stop_service	Durdur
+open_file	Dosyayı aç
+pin_title_dialog	PIN'i değiştir
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Yerel IPv6: [%s]:53317 (doğrudan bağlantı)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Dosya gönder
+selected_prefix	Seçilen 
+round_screen_opt	Yuvarlak ekran iyileştirmesi
+clear_all_files	Tümünü sil
+cn_upnp_notfound	Başarısız: UPnP yönlendirici bulunamadı.
+input_address	Adres girin
+select_folder_send	>> [Bu klasörü gönder] <<
+service_ready	LAN aktarımı hazır, dönmek için dokun
+about_credits	Yazar\nstyisme\n\nKatkıda bulunanlar\nYapay zekâ asistanı (LLM)
+clear_all_files_btn	Tüm dosyaları temizle
+install_apk	Yükle
+from_device	Cihazdan
+add_ip	IP ekle
+auto_whitelist_desc	Yalnızca beyaz listedeki cihazlar
+remove_blacklist	Kara listeden çıkar
+nat_public_untested	Genel NAT adresi: test edilmedi
+direct_sending	Doğrudan gönderiliyor...
+stun_probe	STUN dene
+read_failed	Okuma başarısız
+file_not_found	Dosya bulunamadı
+favorite_added	Favorilere eklendi
+send_failed	Gönderme başarısız
+speed	Hız
+cn_status_packaged	Hazır, kanal açılıyor...
+cn_gen_pin_send	PIN oluştur ve gönder
+theme_auto	Sistemi izle
+cn_status_direct_send	Genel direct ile gönderiliyor...
+device_security	Cihaz ve güvenlik
+theme_mode	Tema
+recv_by_date	Split by date
+add_files	Dosya ekle
+start	Başlat
+dynamic_color	Dinamik renk
+calculating	Hesaplanıyor...
+manage	Yönet
+cn_status_direct_done	Doğrudan gönderim tamamlandı!
+compress_image_desc	720 px üzeri görselleri küçült
+auto_whitelist	Favorileri otomatik kaydet
+stun_wait	STUN deneniyor...
+shape_round	Yuvarlağı zorla
+select_title_desc	İçerik seç
+save_history_desc	Aktarım günlüklerini kaydet
+packed_connecting	Paketlendi, bağlanılıyor...
+cn_selected_fmt	%d dosya seçildi, toplam %s
+current_file	Geçerli dosya
+list_empty	Liste boş
+pin_incorrect	PIN yanlış, tekrar deneyin
+ui_size	Arayüz boyutu
+cn_status_connecting	Bağlanılıyor...
+import_ok	İçe aktarıldı
+delete_confirm	Delete this file?
+view_whitelist	Beyaz listeyi gör
+add_favorite	Favorilere ekle
+received_files	Received files
+delete_record	Kaydı sil
+ip_format_error	Geçersiz IP biçimi
+slow_mode	Yavaş mod
+cn_upnp_off	Başarısız: yönlendiricide UPnP kapalı olabilir.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Bildirimle al
+resend_queue_fmt	Geçen sefer %d dosya gönderilemedi. Şimdi yeniden gönderilsin mi?
+port_settings	Port ayarları
+service_guard_desc	Sistem servisi kapatırsa yeniden başlatır (yaklaşık 15 dakikada bir denetler)
+log	Günlük
+unzip	Geçerli klasöre çıkar
+enter_pin	Alıcının PIN'ini girin
+receive_request	Dosya alma isteği
+select_title	Seç
+cn_status_direct_pct_fmt	Doğrudan gönderim... %d%% (%s/%s KB)
+receive_history	Alma geçmişi
+copied_hint	Panoya kopyalandı
+no_app	Uygulama yok
+export_ok	Dışa aktarıldı
+no_device	Cihaz yok, taramak için dokun
+receive_notif_desc	Sistem izni gerekir
+download_share_desc	LAN cihazlarının OldSend klasörlerinizden LocalSend ile dosya çekmesine izin verin
+upnp_punch	Otomatik UPnP
+empty_folder	Boş klasör
+cn_status_self	Kendine bağlanılamaz, başka bir cihaz kullanın.
+connecting	Bağlanılıyor...
+cn_status_direct_failed_fmt	Doğrudan gönderim başarısız: %s
+device_web	Web
+select_lang	Dil seç
+stun_ok	Genel NAT adresi: 
+files_count_prefix	Dosya: 
+cn_pin_invalid	6 haneli PIN girin
+return_to_devices	↩ Cihazlara dön
+device_details	Cihaz ayrıntıları
+unknown_size	Bilinmeyen boyut
+local_ipv6	Yerel IPv6
+quiet_hours	Sessiz saatler
+cross_net_title	Ağlar arası aktarım
+dark_mode_desc	Siyah/beyaz tema
+unknown_device	Bilinmeyen cihaz
+web_qr_desc	Bu adresi bilgisayarınızın tarayıcısına yazın
+favorites_empty	Favori yok, eklemek için bir cihaza uzun basın
+cannot_open	Açılamıyor
+whitelist_title	Beyaz liste
+device_name_title	Cihaz adı
+failed	Başarısız
+pause	Pause
+preparing	Hazırlanıyor...
+lang_switched	Dil değiştirildi
+auto_wifi_desc	Kayıtlı ağa bağlanınca dinlemeye başlar, ayrılınca durur
+cn_status_receiving_fmt	Alınıyor... %s KB
+send	Gönder
+download_share	İndirme için paylaş
+chin_padding	Çene boşluğu
+favorites	Favori cihazlar
+advanced_tip	İpucu: FRP/Ngrok veya ZeroTier ile birleştirin ve genel adresi Doğrudan bağlantıya girin.
+toast_input_ip	Karşı tarafın IP ve portunu girin
+cn_upnp_ok_fmt	Açıldı! Genel adresiniz: %s\nKarşı tarafa bunu girmesini söyleyin.
+update_success	Güncellendi
+cn_status_recv_unzip	Alındı, çıkarılıyor...
+saved_to_local	Yerel olarak kaydedildi
+stun_tip	NAT adresi: sağdaki denemeye dokun
+save_history	Geçmişe kaydet
+ui_size_medium	Orta
+network	Ağ ve otomasyon
+general	Genel
+select_mode	Aktarım modunu seç
+direct_self	Kendine bağlanılamaz.
+gen_pin_btn	Dosya seç ve PIN oluştur
+reject	Reddet
+total_progress	İlerleme
+send_folder	>> [Bu klasörü gönder] <<
+quiet_hours_desc	Belirlenen saatlerde almayı durdurur, süre bitince kendiliğinden açılır
+clear	Temizle
+add_blacklist	Kara listeye ekle
+follow_system	Sistemi izle
+not_probed	Test edilmedi
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Gönderiliyor... %s KB gönderildi

@@ -52,6 +52,19 @@ public class WebShareHandler implements Router.Handler {
             info.put("alias", OldSendService.getAlias(null));
             return HttpResponse.json(info.toString());
         }
+
+        // 网页端语言表（1.13.0）：直接复用手机端的 52 语种目录，避免 HTML 里再抄一份会过期的列表。
+        // 没翻译的语种由前端回退英文（t() 里 i18n.en 兜底），下拉不会出现空白项。
+        if (req.path.equals("/web/i18n/langs") && req.method.equalsIgnoreCase("GET")) {
+            org.json.JSONArray arr = new org.json.JSONArray();
+            for (int i = 1; i < org.watchsend.util.I18nManager.langCount(); i++) {
+                JSONObject o = new JSONObject();
+                o.put("code", org.watchsend.util.I18nManager.codeAt(i));
+                o.put("label", org.watchsend.util.I18nManager.labelAt(i));
+                arr.put(o);
+            }
+            return HttpResponse.json(arr.toString());
+        }
         
         // 剪贴板双向同步 GET
         if (req.path.equals("/web/clipboard") && req.method.equalsIgnoreCase("GET")) {

@@ -1,0 +1,389 @@
+cancel	Откажи
+ui_size_large	Големи
+service_guard	Стражар на услугата
+all_deleted	Сите испратени.
+year_suffix	/
+cn_status_prepare_failed	Пригответе неуспешен
+recv_request	Приемете барање
+set_name	Име на уредот
+shape_auto	Оптивирање (авто)
+shape_square	Силовен плоштад
+record	Признајте ја историјата
+quick_save_off	Прашај секогаш.
+silent_install_desc	Потребно е Корен/Шизуку
+save_album_desc	Зачувајте фотографии/видео на галерија
+recv_done	Прифатено!
+toast_input_pin	Ве молиме внесете 6-цифрен PIN
+unzip_fail	Не успеа
+direct_send	Изпратете го директно
+fingerprint_label	Отпечаток на прстот
+folder_prefix	[Фолдер]
+folder	Папка
+stop	Запри
+size	Размер
+selected_files_fmt	Избрани файлови %d (%s)
+connect_recv_btn	Склучи се и прими
+lang_title	Настройки на јазикот
+sending_title	Праќање на датотеката
+delete_all	Избришете ги сите
+filter_dialog_title	Блок екст
+fingerprint_phrase	Проверка на фразата
+export_log	Извозниот дневник
+pin_code	ПИН код
+send_done	Изпратено!
+service_running	Гледајте, пратетете
+filter_updated	Филтер е ажуриран
+auto_start	Автономно стартирање на замена
+removed_from_list	Уште не е во список
+input_direct_ip	IP: Порт
+size_label	Големината:
+select_file_gen_pin	Изберете Файл и ген ПИН
+https_enable_desc	Може да влијае на стари уреди
+close	Затвори
+low_perf_desc	Сокраќајте анимации на интерфейсот
+resume	Resume
+transfer_success	Успех
+swipe_back	Вклучи враќање во апликацијата
+copy_fingerprint	Копирана адреса
+about_title	За
+battery_stop_desc	Застанува под 15% без полнење
+share_failed	Не успеа
+about_desc_watchsend	Автор: styisme \\n AI asisted \\n MIT лиценца \\n \\n Совместим со LocalSend v2.2
+resend_queue	Чека повторно испраќање
+cn_status_upnp_req	За барање на UPnP порт мапирање...
+remove_favorite	Извадете од омилените
+input_pin_hint	Внесете 6-цифрен PIN
+language	Јазик
+quick_save_on	Авто прифаќаат сите
+cn_read_failed	Прочитање на датотеките не успеа
+quick_save_paired	Авто прифаќајте омилени
+settings_title	Настройки
+log_empty	Дневникот е празен
+unzip_ok	Успех на отфрлање
+quick_save	Брзо зачување
+recv_loc_album	Save to album
+theme_dark	Темен режим
+stun_fail	СТУН неуспешен (симетричен НАТ)
+favorite_removed	Избркан од омилените
+add	Додавање
+port_dialog_title	Порт
+auto_wifi	Автоматско стартување по Wi-Fi
+cn_upnp_rejected_fmt	Не успеа: рутерот одби да се направи мапирање (%d).
+modify_pin	Модификувајте PIN
+low_perf_mode	Ниска ефикасност
+recv_failed	Пријавата не успеа:
+stun_probe_btn	СТУН Сонд
+port	Порт
+recv_file_title	Приместување на датотеката
+day_yesterday	Вчера.
+receiving_prefix	Пријавувам...
+share_file	Споделување на датотеката
+cn_direct_invalid	Внесете јавен IP и порт
+total_size_fmt	Total %s
+cn_status_direct_read	Прочитање на датотеките за директна испраќање...
+device_server	Сервер
+cn_status_recv_done	Добидено!
+geek_mode	Мод на гек
+chin_padding_desc	За кругли часовници со брада (на пример, Moto 360)
+packing	Паковање на досиета...
+timeout	Временно време за откривање
+getting	Да се...
+transferring	Префрлање...
+ipv6_none	Локален IPv6: Не е пронајден.
+send_success	Изпратена
+received_empty	No received files yet
+sending_percent	Праќање
+clear_all	Изчистете ги сите.
+label	Етикет
+ip_address	IP адреса
+silent_install	Тихо инсталирање
+backup_import	Импорт од клипборд
+low_space_refused	Нема доволно простор, приемот е одбиен
+contributors	Донесувачи
+save_dir_label	Заштедете на:
+backup	Запишање / реставрација
+unknown_file	Непознат файл
+auto_save	Автоматско зачувување
+remove_device_fmt	Натискајте за отстранување (%d)
+clipboard	Клипборд
+day_suffix	
+select_app	Изберете апликација (APK)
+send_n_files	Изпратетете файл %1
+nat_addr	На НАТ Аддр
+back_prev	Врати се назад.
+action	Акција
+text	Текст
+files_suffix	Файлови \\n
+battery_opt	Battery optimization whitelist
+transfer_settings	Предавање
+recv_loc_received	Unified inbox
+clipboard_empty	Клипборд е празен.
+add_whitelist	Додадете белест
+edit_btn	Редактирање
+swipe_back_toast	Свипе да се врати
+quiet_end	Тивко до
+backup_export	Извоз на клипборд
+ip_prefix	IP
+sending_prefix	Праќање...
+about_desc	WatchSend е алатка за пренос на датотеки на ниво гек која ги крши конвенциите. \\n 1. целосно компатибилен со локалниот LAN протокол, поддржувајќи Android 2.3+. \\n 2. оригинален 6-цифрен лозински превод преку мрежа, кршење на границите на LAN. \\n 3. Поддржува јавна P2P директна врска, брзина и безбедност во вашите раце. \\n Нема потреба од сервер, крос-платформа. \\n \\n AI-асистирана генерација, отворен извор: MIT Лицензија.
+dynamic_color_desc	Следете систем бои на ѕидовите
+other	Други
+auto_save_desc	Автоприемете ги датотеките
+manage_acl_desc	Управувајте со доверливи уреди
+selected_files	Избрани филијали
+theme_light	Мод на светлина
+cn_status_packing	Паковање на досиета...
+no_record	Нема записи
+file	Датотека
+dark_mode	Темен режим
+start_service	Започнете
+wants_to_send_you	Сака да ти испрати досиеја.
+sending	Праќање...
+backup_title	Запишање и реставрација
+timeout_dialog_title	Временски издвојување
+removed	Избркан
+voice_unsupported	Гласни влез не се поддржува
+device_mobile	Мобилни
+filter_ext_title	Блокирајте опасни екст
+restart_tip	Јазикот се смени
+send_all_devices	Прати до сите уреди
+recv_location	Receive location
+pin_prefix	ПИН:
+save_dir_prefix	Заштедете на:
+ui_scale_dialog_title	УЗ на скалата
+battery_opt_off	Tap to open system settings
+device_headless	Служба
+failed_prefix	Не успеа:
+web_enable	Обезбедување на споделување на веб
+cn_status_send_done	Изпратени, чекаат на врсникот.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Не успеа да ја добие: %s
+direct_send_done	Прямо испраќање завршено!
+pair_qr	Pairing QR
+compress_image	Компресирај слики пред праќање
+cn_upnp_exception_fmt	Грешка: %s
+settings	Поставки
+ui_size_small	Малка
+round_screen_opt_desc	Предупредување на пресек на работ
+author	Автор
+interrupted	Прекъснат
+auto_wifi_list	Запаметени Wi-Fi мрежи
+input_ip	Ручно IP
+cn_status_send_failed_fmt	Изпраќање неуспешно: %s
+timeout_settings	Проведување на временски доцнат
+not_selected	Нема избрано датотека
+ipv6_local	Локален IPv6: [%s]:53317 (Премога врска)
+gen_pin_send	Генерација на PIN и испраќање
+files_count_fmt	%d Файлови
+remove_whitelist	Извадете Бели Список
+prepare_failed	Пригответе неуспешен
+saved_to_dir_toast	Зачувано на албум/докажување
+media	Медиумите
+send_completed	Изпратена
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Сака да ти испрати досиеја.
+battery_stop	Пауза при слаба батерија
+running	Работи
+pin_on	Актуелниот PIN:
+empty_scanning	Сканување...
+month_suffix	/
+protocol_label	Протокол
+probing	Проведување...
+pin_off	PIN: исклучен
+use_pin	Обезбедување на PIN
+use_pin_desc	Подобрување на безбедноста
+quiet_start	Тивко од
+device_desktop	PC
+receiving_title	Приемање на датотеката
+manage_acl	Управувајте со бела/черна листа
+web_enable_desc	Преместување на браузер
+blacklist_title	Црна листа
+recv_completed	Прифатено
+about	За апликацијата
+swipe_back_desc	Вклучено: системското враќање е блокирано, се враќа со лизгање на екранот. Исклучено: системското враќање се враќа
+view_blacklist	Преглед на црната листа
+not_set	Не се поставува
+cn_upnp_api_err	Не успеа: грешка на API на рутерот UPnP.
+unzipping	-Одворање...
+direct_mode	Директен режим P2P
+slow_mode_desc	Ограничи пренос на 1,5 MB/s за помалку греење и потрошувачка
+save_album	Зачувај во албум
+acl_dialog_title	Бела листа/црна листа
+app	Апликација
+web_qr	Веб URL
+input_text	Пораќајте пораки
+cross_net_desc	Нема потреба од иста Wi-Fi, лив канал директна врска.
+edit	Редактирање
+auto_start_desc	Изведете во позадина
+voice_input	Гласот
+received	Прифатено
+completed	Завршено
+remaining	ЕТА
+accept	Прифати
+add_btn	+ Додадете
+direct_failed	Неисправен:
+remark_label	Прозвище
+preparing_direct	Се подготвуваме директно...
+anim	Анимација на интерфейсот на користење
+device	Уреди
+nearby_devices	Примери во близина
+send_file	Изпратетете файл
+ipv6_not_found	Јавен IPv6 не е пронајден
+scan	Сканирање
+share_log_missing	Досие на дневник не е пронајден
+cross_net	Пресилна мрежа
+filter_ext_hint	Проширителни блокови (отделена кома, празни за оневозможување)
+devices_nearby	Примери во близина
+save_fail	Спасување не успеа
+screen_shape	Форма на екранот
+manual_device	Ручно уредување
+no_device_scan	Нема уреди, натисни за сканирање
+recv_unzipping	Прифатено, извлечено...
+file_count	Файлови: %d
+receive	Прими
+stopped	Запре
+cn_direct_send	Избрано директно испраќање
+https_enable	Обезбедување на HTTPS
+added_to_list	Додадено на листата
+manage_list	Управник на листата
+confirm	Потврди
+stop_service	Престани!
+open_file	Отворете ги файловите
+pin_title_dialog	Модификувајте PIN
+cn_pin_prefix_fmt	ПИН: %s
+ipv6_format_direct	Локален IPv6: [%s]:53317 (Премога врска)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Изпратетете файл
+selected_prefix	Избран
+round_screen_opt	Оптиција на кругниот екран
+clear_all_files	Избришете ги сите
+cn_upnp_notfound	Не успеа: не е пронајден УПНП рутер.
+input_address	Адрес за влез
+select_folder_send	>> [Пратени ова папча] <<
+service_ready	Трансфер на LAN даденост подготвена, натискајте за враќање
+about_credits	Автор \\n стизизам \\n \\n Дополнители \\n AI помошник (LLM)
+clear_all_files_btn	Избришете ги сите датотеки
+install_apk	Инсталирање
+from_device	Од уредот
+add_ip	Додадете IP
+auto_whitelist_desc	Само набележени уреди
+remove_blacklist	Извадете црна листа
+nat_public_untested	На НАТ јавен Администратор: Не тестиран
+direct_sending	Директна испраќања...
+stun_probe	СТУН Сонд
+read_failed	Прочитање не успеа
+file_not_found	Файлот не е пронајден
+favorite_added	Додадено во омилените
+send_failed	Изпратете не успеале
+speed	Брзина
+cn_status_packaged	Пактирано, создавајќи канал...
+cn_gen_pin_send	Генерајте PIN и испратете
+theme_auto	Следете го системот
+cn_status_direct_send	Праќање преку јавна директна...
+device_security	Уреди и безбедност
+theme_mode	Мод на темата
+recv_by_date	Split by date
+add_files	Додавање на датотеки
+start	Започни
+dynamic_color	Динамична боја
+calculating	Прорачувањето...
+manage	Управувајте
+cn_status_direct_done	Прямо испраќање завршено!
+compress_image_desc	Намали слики над 720 px
+auto_whitelist	Авто сочувајте омилени
+stun_wait	СТУН Сондинг...
+shape_round	Силата на кругот
+select_title_desc	Изберете содржина
+save_history_desc	Регистрирани регистри за пренос
+packed_connecting	Паковано, поврзување...
+cn_selected_fmt	Избрани файлови %d, вкупно %s
+current_file	Актуелниот Файл
+list_empty	Списокот е празен.
+pin_incorrect	Неправилен PIN, пробај повторно.
+ui_size	Размер на интерфейсот на користење
+cn_status_connecting	Врзување...
+import_ok	Импорт
+delete_confirm	Delete this file?
+view_whitelist	Погледнете Вителист
+add_favorite	Додадете ги омилените
+received_files	Received files
+delete_record	Избришете запис
+ip_format_error	Неважен формат на IP
+slow_mode	Бавен режим
+cn_upnp_off	Не успеа: рутерот може да има оневозможен UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Пријава преку известување
+resend_queue_fmt	%d датотеки не беа испратени минатиот пат. Испрати повторно?
+port_settings	Настройки на пристаништето
+service_guard_desc	Повторно ја стартува услугата ако системот ја затвори (проверка на ~15 мин)
+log	Дневник
+unzip	Отпричака на струјата
+enter_pin	Внесете PIN на примачот
+receive_request	Доаѓа барање за датотеки
+select_title	Изберете
+cn_status_direct_pct_fmt	Директно испраќање... %d%% (%s/%s KB)
+receive_history	Историја на примање
+copied_hint	Копирана на плоча за препискање
+no_app	Нема апликации
+export_ok	Извоз
+no_device	Нема уреди — допрете за скенирање
+receive_notif_desc	Потребно е системско дозвола
+download_share_desc	Дозволете на LAN-те уреди да ги извлекуваат датотеките од OldSend папките преку LocalSend
+upnp_punch	Авто UPnP
+empty_folder	Празна папка
+cn_status_self	Не може да се поврзе со себе, користете друг уред.
+connecting	Врзување...
+cn_status_direct_failed_fmt	Не успеа директно испраќање: %s
+device_web	Веб
+select_lang	Изберете јазик
+stun_ok	На НАТ јавен Адрес:
+files_count_prefix	Файлови:
+cn_pin_invalid	Внесете 6-цифрен PIN
+return_to_devices	Вратете се на уредите
+device_details	Детали за уредот
+unknown_size	Неизвестна големина
+local_ipv6	Локален IPv6
+quiet_hours	Тивки часови
+cross_net_title	Транс-речевен пренос
+dark_mode_desc	Тема во црно/бела
+unknown_device	Непознати уред
+web_qr_desc	Внесете го овој URL во вашиот прелистувач за компјутер
+favorites_empty	Нема омилени уште, долго притиснете на уредот да додадете
+cannot_open	Не може да се отвори.
+whitelist_title	Бели листа
+device_name_title	Име на уредот
+failed	Не успеа
+pause	Pause
+preparing	Се подготвувам...
+lang_switched	Јазикот се смени
+auto_wifi_desc	Почнува на запаметена мрежа, пауза при одење
+cn_status_receiving_fmt	Приемање... %s KB
+send	Испрати
+download_share	Споделете за преземање
+chin_padding	Паддинг на чевката
+favorites	Најомилените уреди
+advanced_tip	Про совет: Комбинирајте со FRP/Ngrok или ZeroTier, и пополнете јавен адрес во Direct Connect.
+toast_input_ip	Ве молиме внесете IP и порт
+cn_upnp_ok_fmt	Вашиот јавен адресат: %s \\n Нека врсникот го полни ова.
+update_success	Актуализирани
+cn_status_recv_unzip	Прифатено, извлечено...
+saved_to_local	Зачувани локално
+stun_tip	Нацртнете на сондата на десната страна
+save_history	Зачувано во историјата
+ui_size_medium	Средна
+network	Мрежа
+general	Генерални
+select_mode	Изберете режим на пренос
+direct_self	Не може да се поврзе со себе.
+gen_pin_btn	Изберете Файл и ген ПИН
+reject	Одбијање
+total_progress	Прогрес
+send_folder	>> [Пратени ова папча] <<
+quiet_hours_desc	Паузира прифаќање во тој период и потоа автоматски продолжува
+clear	Чисто
+add_blacklist	Додадете црна листа
+follow_system	Според системот
+not_probed	Не е испитано
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Праќање... %s KB испраќање

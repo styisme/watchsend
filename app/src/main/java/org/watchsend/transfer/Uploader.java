@@ -34,6 +34,11 @@ public class Uploader {
     private static volatile Device activeTarget;
     private static volatile String activeSessionId;
     private static volatile boolean cancelRequested;
+    /**
+     * 暂停标记（1.13.0）。暂停时写线程原地等待，已发字节不回退、连接不断开；
+     * 超过 4 分钟自动恢复，避免撞上 300s 读超时把整个文件判失败。
+     */
+    private static volatile boolean pauseRequested;
 
     /**
      * 用户点取消：立刻置位停止标记，并向对端 POST /v2/cancel。
@@ -41,8 +46,17 @@ public class Uploader {
      */
     public static boolean isCancelRequested() { return cancelRequested; }
 
+    public static boolean isPaused() { return pauseRequested; }
+
+    /** 暂停当前发送：写线程在下一个 64KB 块前停住，不关闭连接。 */
+    public static void pauseCurrent() { pauseRequested = true; }
+
+    /** 继续发送：与暂停成对，取消时也会清掉暂停位。 */
+    public static void resumeCurrent() { pauseRequested = false; }
+
     public static void cancelCurrent() {
         cancelRequested = true;
+        pauseRequested = false;
         final Device t = activeTarget;
         final String sid = activeSessionId;
         if (t == null || sid == null) return;
@@ -116,6 +130,7 @@ public class Uploader {
         if (files.isEmpty()) return;
 
         cancelRequested = false;
+        pauseRequested = false;
         lastFailedPaths.clear();
         activeTarget = target;
         activeSessionId = null;
@@ -179,6 +194,8 @@ public class Uploader {
         activeSessionId = sessionId;
         JSONObject respFiles = resp.optJSONObject("files");
         if (sessionId == null || respFiles == null) { cb.onDone(false, "响应无效"); return; }
+        // 1.13.0：对端已存的部分（仅 WatchSend 会返回，官方端没有这个字段 → 全部按 0）
+        final JSONObject respExisting = resp.optJSONObject("existing");
 
         final AtomicLong totalSent = new AtomicLong(0);
         final AtomicLong lastProgress = new AtomicLong(0);
@@ -195,15 +212,27 @@ public class Uploader {
             final String uploadUrl = target.url(Protocol.V2_PREFIX + "/upload")
                     + "?sessionId=" + enc(sessionId) + "&fileId=" + enc(fileId) + "&token=" + enc(token);
 
+            // 对端已经有完整同名文件：直接跳过，别为了一份早就收到的文件再占一轮带宽
+            long have = respExisting != null ? respExisting.optLong(fileId, 0) : 0;
+            if (have > 0 && have >= f.length()) {
+                OldSendService.log("对端已有完整文件，跳过: " + f.getName());
+                totalSent.addAndGet(f.length());
+                continue;
+            }
+            final long firstOffset = have > 0 ? have : 0;
+
             pool.execute(new Runnable() {
                 public void run() {
                     if (cancelRequested) return;  // 取消后不再发后续文件
                     boolean ok = false;
-                    // 手表 WiFi 抖动很常见：失败后同一文件再试两次（1s、2s 退避），
-                    // 对端是官方实现时拿不到断点续传，重发整文件是唯一可行路径。
+                    long offset = firstOffset;
+                    // 手表 WiFi 抖动很常见：失败后同一文件再试两次（1s、2s 退避）。
+                    // 1.13.0 起重试前先问对端收到多少，从断点接着发；对端是官方实现时探测失败，
+                    // 自动退回"整文件重发"，行为与旧版一致。
                     for (int attempt = 1; attempt <= 3 && !ok && !cancelRequested; attempt++) {
                         try {
-                            ok = HttpClient.uploadFile(uploadUrl, f, fpForUpload, new HttpClient.ProgressListener() {
+                            final long base = offset;
+                            ok = HttpClient.uploadFile(uploadUrl, f, offset, fpForUpload, new HttpClient.ProgressListener() {
                                 public void onProgress(long sent, long fileSize) {
                                     long done = totalSent.get();
                                     long shown = done + sent;
@@ -220,7 +249,12 @@ public class Uploader {
                         if (!ok) {
                             if (attempt < 3) {
                                 OldSendService.log("重试 " + f.getName() + " 第 " + attempt + " 次失败，稍后重发");
-                                try { Thread.sleep(1000L * attempt); } catch (InterruptedException ignored) {} 
+                                try { Thread.sleep(1000L * attempt); } catch (InterruptedException ignored) {}
+                                long resumed = HttpClient.probeReceived(uploadUrl, fpForUpload);
+                                if (resumed >= 0 && resumed < f.length()) {
+                                    offset = resumed;
+                                    OldSendService.log("断点续传 " + f.getName() + "：从 " + offset + " 字节继续");
+                                }
                             } else {
                                 hasError[0] = true;
                                 lastFailedPaths.add(f.getAbsolutePath());
@@ -289,6 +323,15 @@ public class Uploader {
             org.watchsend.util.TransferThrottle throttle =
                     org.watchsend.util.TransferThrottle.create(org.watchsend.OldSendService.getContext());
             while ((n = fis.read(buf)) > 0) {
+                // 暂停：原地等，最多等 4 分钟（服务端读超时 300s），超时自动续传后续块，
+                // 避免用户睡了一觉回来发现文件被判失败。
+                long pausedAt = 0;
+                while (pauseRequested && !cancelRequested) {
+                    if (pausedAt == 0) pausedAt = System.currentTimeMillis();
+                    if (System.currentTimeMillis() - pausedAt > 240000L) { pauseRequested = false; break; }
+                    try { Thread.sleep(200); } catch (InterruptedException ignored) {}
+                }
+                if (cancelRequested) break;
                 os.write(buf, 0, n); fileSent += n;
                 throttle.onBytes(n);
                 if (cb != null) cb.onProgress("发送中", baseSent + fileSent, finalTotalSize);

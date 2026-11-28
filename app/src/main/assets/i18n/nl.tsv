@@ -1,0 +1,389 @@
+cancel	Annuleren
+ui_size_large	Groot
+service_guard	Dienstwacht
+all_deleted	Alles verwijderd
+year_suffix	/
+cn_status_prepare_failed	Voorbereiden mislukt
+recv_request	Ontvangstverzoek
+set_name	Apparaatnaam
+shape_auto	Rond optimaliseren (auto)
+shape_square	Vierkant forceren
+record	Ontvangstgeschiedenis
+quick_save_off	Elke keer vragen
+silent_install_desc	Vereist Root/Shizuku
+save_album_desc	Foto's/video's in galerij opslaan
+recv_done	Ontvangen! Opgeslagen in Download
+toast_input_pin	Voer 6-cijferige PIN in
+unzip_fail	Uitpakken mislukt
+direct_send	Direct verzenden
+fingerprint_label	Vingerafdruk
+folder_prefix	[Map] 
+folder	Map
+stop	Stop
+size	Grootte
+selected_files_fmt	%d bestanden gekozen (%s)
+connect_recv_btn	Verbinden en ontvangen
+lang_title	Taalinstellingen
+sending_title	Bestanden verzenden
+delete_all	Alles verwijderen
+filter_dialog_title	Extensies blokkeren
+fingerprint_phrase	Verificatiezin
+export_log	Logboek exporteren
+pin_code	PIN-code
+send_done	Verzonden!
+service_running	WatchSend actief
+filter_updated	Filter bijgewerkt
+auto_start	Automatisch starten
+removed_from_list	Verwijderd uit lijst
+input_direct_ip	IP:poort van de ander
+size_label	Grootte: 
+select_file_gen_pin	Kies bestand en maak PIN
+https_enable_desc	Kan oude apparaten beïnvloeden
+close	Sluiten
+low_perf_desc	UI-animaties verminderen
+resume	Resume
+transfer_success	Geslaagd
+swipe_back	Terug binnen de app inschakelen
+copy_fingerprint	Adres kopiëren
+about_title	Over
+battery_stop_desc	Pauzeert onder 15% zonder opladen
+share_failed	Delen mislukt
+about_desc_watchsend	Auteur: styisme\nAI-ondersteund\nMIT-licentie\n\nCompatibel met LocalSend v2.2
+resend_queue	Wacht op opnieuw verzenden
+cn_status_upnp_req	UPnP-poorttoewijzing aanvragen...
+remove_favorite	Uit favorieten verwijderen
+input_pin_hint	Voer 6-cijferige PIN in
+language	Taal
+quick_save_on	Alles automatisch accepteren
+cn_read_failed	Lezen mislukt
+quick_save_paired	Favorieten accepteren
+settings_title	Instellingen
+log_empty	Nog geen logboek
+unzip_ok	Uitpakken geslaagd
+quick_save	Snel opslaan
+recv_loc_album	Save to album
+theme_dark	Donker thema
+stun_fail	STUN mislukt (symmetrische NAT)
+favorite_removed	Uit favorieten verwijderd
+add	Toevoegen
+port_dialog_title	Poort
+auto_wifi	Automatisch starten op Wi-Fi
+cn_upnp_rejected_fmt	Mislukt: router weigerde de toewijzing (%d).
+modify_pin	PIN wijzigen
+low_perf_mode	Lage prestaties
+recv_failed	Ontvangen mislukt: 
+stun_probe_btn	STUN testen
+port	Poort
+recv_file_title	Bestand ontvangen
+day_yesterday	Gisteren
+receiving_prefix	Ontvangen... 
+share_file	Bestand delen
+cn_direct_invalid	Voer openbaar IP en poort van de ander in
+total_size_fmt	Totaal %s
+cn_status_direct_read	Bestanden lezen voor direct verzenden...
+device_server	Server
+cn_status_recv_done	Ontvangen! Uitgepakt in Download
+geek_mode	Geek-modus
+chin_padding_desc	Voor ronde horloges met kin (bijv. Moto 360)
+packing	Bestanden inpakken...
+timeout	Zoektimeout
+getting	Ophalen...
+transferring	Overdragen...
+ipv6_none	Lokaal IPv6: niet gevonden. Alleen LAN of tunnel
+send_success	Verzonden
+received_empty	No received files yet
+sending_percent	Verzenden 
+clear_all	Alles wissen
+label	Label
+ip_address	IP-adres
+silent_install	Stille installatie
+backup_import	Van klembord importeren
+low_space_refused	Onvoldoende opslag, ontvangst geweigerd
+contributors	Bijdragers
+save_dir_label	Opslaan in: 
+backup	Back-up / Herstellen
+unknown_file	Onbekend bestand
+auto_save	Automatisch opslaan
+remove_device_fmt	Tik om te verwijderen (%d)
+clipboard	Klembord
+day_suffix	
+select_app	App kiezen (APK)
+send_n_files	%1 bestand(en) verzenden
+nat_addr	NAT-adres
+back_prev	Terug
+action	Actie
+text	Tekst
+files_suffix	 bestanden\n
+battery_opt	Battery optimization whitelist
+transfer_settings	Overdracht
+recv_loc_received	Unified inbox
+clipboard_empty	Klembord is leeg
+add_whitelist	Witte lijst toevoegen
+edit_btn	Bewerken
+swipe_back_toast	Veeg om terug te gaan
+quiet_end	Stil tot
+backup_export	Naar klembord exporteren
+ip_prefix	IP 
+sending_prefix	Verzenden... 
+about_desc	WatchSend is een geek-tool voor bestandsoverdracht die niet aan regels gebonden is.\n1. Volledig compatibel met het LocalSend-LAN-protocol, ondersteunt Android 2.3+.\n2. Overdracht via een uitgebreid netwerk met een origineel 6-cijferig wachtwoord, buiten de grenzen van het LAN.\n3. Ondersteunt openbare P2P-directe verbinding, snelheid en veiligheid in eigen hand.\nGeen server nodig, platformonafhankelijk.\n\nMet AI-hulp gegenereerd, open source: MIT-licentie.
+dynamic_color_desc	Volg de achtergrondkleuren van het systeem
+other	Overig
+auto_save_desc	Bestanden automatisch accepteren
+manage_acl_desc	Vertrouwde apparaten beheren
+selected_files	Gekozen bestanden
+theme_light	Licht thema
+cn_status_packing	Bestanden voorbereiden...
+no_record	Geen records
+file	Bestand
+dark_mode	Donker thema
+start_service	Start
+wants_to_send_you	Wil bestanden naar je verzenden
+sending	Verzenden...
+backup_title	Back-up en herstellen
+timeout_dialog_title	Timeout (ms)
+removed	Verwijderd
+voice_unsupported	Spraakinvoer niet ondersteund
+device_mobile	Mobiel
+filter_ext_title	Gevaarlijke extensies blokkeren
+restart_tip	Taal gewijzigd
+send_all_devices	Verzenden naar alle apparaten
+recv_location	Receive location
+pin_prefix	PIN: 
+save_dir_prefix	Opslaan in: 
+ui_scale_dialog_title	UI schalen
+battery_opt_off	Tap to open system settings
+device_headless	Dienst
+failed_prefix	Mislukt: 
+web_enable	Web delen aan
+cn_status_send_done	Verzonden! Wachten op de ander.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Ontvangen mislukt: %s
+direct_send_done	Direct verzenden voltooid!
+pair_qr	Pairing QR
+compress_image	Comprimeer afbeeldingen voor verzenden
+cn_upnp_exception_fmt	Fout: %s
+settings	Instellingen
+ui_size_small	Klein
+round_screen_opt_desc	Voorkom afsnijden van randen
+author	Auteur
+interrupted	Onderbroken
+auto_wifi_list	Opgeslagen Wi-Fi-netwerken
+input_ip	Handmatig IP
+cn_status_send_failed_fmt	Verzenden mislukt: %s
+timeout_settings	Zoektimeout
+not_selected	Geen bestand geselecteerd
+ipv6_local	Lokaal IPv6: [%s]:53317 (directe verbinding)
+gen_pin_send	PIN maken en verzenden
+files_count_fmt	%d bestanden
+remove_whitelist	Witte lijst verwijderen
+prepare_failed	Voorbereiden mislukt
+saved_to_dir_toast	Opgeslagen in Galerij/Download
+media	Media
+send_completed	Verzonden
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Wil bestanden naar je verzenden
+battery_stop	Pauzeren bij lage batterij
+running	Actief
+pin_on	Huidige PIN: 
+empty_scanning	Zoeken...
+month_suffix	/
+protocol_label	Protocol
+probing	Testen...
+pin_off	PIN: uit
+use_pin	PIN aan
+use_pin_desc	Ontvangstbeveiliging verhogen
+quiet_start	Stil vanaf
+device_desktop	PC
+receiving_title	Bestanden ontvangen
+manage_acl	Witte/zwarte lijst beheren
+web_enable_desc	Overdracht via browser
+blacklist_title	Zwarte lijst
+recv_completed	Ontvangen
+about	Over WatchSend
+swipe_back_desc	Aan: systeem-terug wordt geblokkeerd en teruggaan gaat met vegen in het scherm. Uit: systeem-terug werkt weer
+view_blacklist	Zwarte lijst bekijken
+not_set	Niet ingesteld
+cn_upnp_api_err	Mislukt: UPnP-API-fout van de router.
+unzipping	Uitpakken...
+direct_mode	Directe P2P-modus
+slow_mode_desc	Beperk de overdracht tot 1,5 MB/s tegen warmte en accuverbruik
+save_album	Opslaan in galerij
+acl_dialog_title	Witte/zwarte lijst
+app	App
+web_qr	Web-URL
+input_text	Tekst verzenden
+cross_net_desc	Zelfde wifi niet nodig: directe geek-verbinding.
+edit	Bewerken
+auto_start_desc	Op de achtergrond draaien
+voice_input	🎤 Spraak
+received	Ontvangen
+completed	Voltooid
+remaining	Resterend
+accept	Accepteren
+add_btn	+ Toevoegen
+direct_failed	Direct mislukt: 
+remark_label	Bijnaam
+preparing_direct	Direct voorbereiden...
+anim	UI-animatie
+device	Apparaat
+nearby_devices	Apparaten in de buurt
+send_file	Bestand verzenden
+ipv6_not_found	Openbaar IPv6 niet gevonden
+scan	Zoeken
+share_log_missing	Logbestand niet gevonden
+cross_net	Cross-net
+filter_ext_hint	Te blokkeren extensies (komma-gescheiden, leeg om uit te schakelen)
+devices_nearby	Apparaten in de buurt
+save_fail	Opslaan mislukt
+screen_shape	Schermvorm
+manual_device	Handmatig apparaat
+no_device_scan	Geen apparaten, tik om te zoeken
+recv_unzipping	Ontvangen, uitpakken...
+file_count	Bestanden: %d
+receive	Ontvangen
+stopped	Gestopt
+cn_direct_send	Gekozen bestanden direct verzenden
+https_enable	HTTPS aan
+added_to_list	Toegevoegd aan lijst
+manage_list	Lijst beheren
+confirm	OK
+stop_service	Stop
+open_file	Bestand openen
+pin_title_dialog	PIN wijzigen
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Lokaal IPv6: [%s]:53317 (directe verbinding)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Bestand verzenden
+selected_prefix	Gekozen 
+round_screen_opt	Rond scherm optimaliseren
+clear_all_files	Alles verwijderen
+cn_upnp_notfound	Mislukt: geen UPnP-router gevonden.
+input_address	Adres invoeren
+select_folder_send	>> [Deze map verzenden] <<
+service_ready	LAN-overdracht gereed, tik om terug te gaan
+about_credits	Auteur\nstyisme\n\nBijdragers\nAI-assistent (LLM)
+clear_all_files_btn	Alle bestanden wissen
+install_apk	Installeren
+from_device	Van apparaat
+add_ip	IP toevoegen
+auto_whitelist_desc	Alleen apparaten op de witte lijst
+remove_blacklist	Zwarte lijst verwijderen
+nat_public_untested	Openbaar NAT-adres: niet getest
+direct_sending	Direct verzenden...
+stun_probe	STUN testen
+read_failed	Lezen mislukt
+file_not_found	Bestand niet gevonden
+favorite_added	Aan favorieten toegevoegd
+send_failed	Verzenden mislukt
+speed	Snelheid
+cn_status_packaged	Voorbereid, kanaal openen...
+cn_gen_pin_send	PIN maken en verzenden
+theme_auto	Systeem volgen
+cn_status_direct_send	Verzenden via openbaar direct...
+device_security	Apparaat en beveiliging
+theme_mode	Thema
+recv_by_date	Split by date
+add_files	Bestanden toevoegen
+start	Start
+dynamic_color	Dynamische kleur
+calculating	Berekenen...
+manage	Beheren
+cn_status_direct_done	Direct verzenden voltooid!
+compress_image_desc	Verklein afbeeldingen boven 720 px
+auto_whitelist	Favorieten automatisch opslaan
+stun_wait	STUN testen...
+shape_round	Rond forceren
+select_title_desc	Inhoud kiezen
+save_history_desc	Overdrachtslogboek bijhouden
+packed_connecting	Ingepakt, verbinden...
+cn_selected_fmt	%d bestanden gekozen, totaal %s
+current_file	Huidig bestand
+list_empty	Lijst is leeg
+pin_incorrect	Onjuiste PIN, probeer opnieuw
+ui_size	UI-grootte
+cn_status_connecting	Verbinden...
+import_ok	Geïmporteerd
+delete_confirm	Delete this file?
+view_whitelist	Witte lijst bekijken
+add_favorite	Aan favorieten toevoegen
+received_files	Received files
+delete_record	Record verwijderen
+ip_format_error	Ongeldig IP-formaat
+slow_mode	Langzame modus
+cn_upnp_off	Mislukt: de router heeft UPnP mogelijk uitgeschakeld.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Ontvangen via melding
+resend_queue_fmt	%d bestand(en) zijn vorige keer mislukt. Nu opnieuw verzenden?
+port_settings	Poortinstellingen
+service_guard_desc	Start de dienst opnieuw als het systeem hem stopt (controle elke ~15 min)
+log	Logboek
+unzip	Uitpakken in huidige map
+enter_pin	Voer de PIN van de ontvanger in
+receive_request	Verzoek om bestanden te ontvangen
+select_title	Kiezen
+cn_status_direct_pct_fmt	Direct verzenden... %d%% (%s/%s KB)
+receive_history	Ontvangstgeschiedenis
+copied_hint	Naar klembord gekopieerd
+no_app	Geen apps
+export_ok	Geëxporteerd
+no_device	Geen apparaten, tik om te zoeken
+receive_notif_desc	Systeemtoestemming nodig
+download_share_desc	Laat LAN-apparaten bestanden uit je OldSend-mappen halen via LocalSend
+upnp_punch	UPnP automatisch
+empty_folder	Lege map
+cn_status_self	Kan niet met jezelf verbinden, gebruik een ander apparaat.
+connecting	Verbinden...
+cn_status_direct_failed_fmt	Direct verzenden mislukt: %s
+device_web	Web
+select_lang	Taal kiezen
+stun_ok	Openbaar NAT-adres: 
+files_count_prefix	Bestanden: 
+cn_pin_invalid	Voer 6-cijferige PIN in
+return_to_devices	↩ Terug naar apparaten
+device_details	Apparaatgegevens
+unknown_size	Onbekende grootte
+local_ipv6	Lokaal IPv6
+quiet_hours	Stille uren
+cross_net_title	Cross-net overdracht
+dark_mode_desc	Zwart/wit thema
+unknown_device	Onbekend apparaat
+web_qr_desc	Voer deze URL in de browser van je pc in
+favorites_empty	Nog geen favorieten, houd een apparaat ingedrukt om toe te voegen
+cannot_open	Kan niet openen
+whitelist_title	Witte lijst
+device_name_title	Apparaatnaam
+failed	Mislukt
+pause	Pause
+preparing	Voorbereiden...
+lang_switched	Taal gewijzigd
+auto_wifi_desc	Start op een opgeslagen netwerk, pauzeert bij weggaan
+cn_status_receiving_fmt	Ontvangen... %s KB
+send	Verzenden
+download_share	Delen om te downloaden
+chin_padding	Kin-marge
+favorites	Favoriete apparaten
+advanced_tip	Tip: combineer met FRP/Ngrok of ZeroTier en voer het openbare adres in bij Directe verbinding.
+toast_input_ip	Voer IP en poort van de ander in
+cn_upnp_ok_fmt	Geopend! Je openbare adres: %s\nVraag de ander dit in te voeren.
+update_success	Bijgewerkt
+cn_status_recv_unzip	Ontvangen, uitpakken...
+saved_to_local	Lokaal opgeslagen
+stun_tip	NAT-adres: tik rechts op testen
+save_history	Opslaan in geschiedenis
+ui_size_medium	Middel
+network	Netwerk en automatisering
+general	Algemeen
+select_mode	Overdrachtsmodus kiezen
+direct_self	Kan niet met jezelf verbinden.
+gen_pin_btn	Kies bestand en maak PIN
+reject	Weigeren
+total_progress	Voortgang
+send_folder	>> [Deze map verzenden] <<
+quiet_hours_desc	Pauzeert ontvangen in dat tijdsvak en hervat automatisch
+clear	Wissen
+add_blacklist	Zwarte lijst toevoegen
+follow_system	Systeem volgen
+not_probed	Niet getest
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Verzenden... %s KB verzonden

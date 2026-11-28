@@ -1,0 +1,389 @@
+cancel	Скасувати
+ui_size_large	Великий
+service_guard	Вартовий служби
+all_deleted	Все виведено
+year_suffix	/
+cn_status_prepare_failed	Приготуйте невдало
+recv_request	Прийміть запит
+set_name	Ім'я пристрою:
+shape_auto	Оптовий вибір (авто)
+shape_square	Площа сили
+record	Прийміть історію
+quick_save_off	Запитай кожного разу
+silent_install_desc	Запрошує корінь/шизуку
+save_album_desc	Зберігайте фотографії/відео в галерею
+recv_done	Прийшло! Зберіг на завантаження.
+toast_input_pin	Будь ласка, введіть 6-значний PIN-код
+unzip_fail	Невстановка розв'язання
+direct_send	Пряма відправка
+fingerprint_label	Відбитки пальців
+folder_prefix	Папка
+folder	Папка
+stop	Зупинити
+size	Розмір:
+selected_files_fmt	Вибрані файли %d (%s)
+connect_recv_btn	З'єднатися і отримати
+lang_title	Настройки мови
+sending_title	Відправляючи файл
+delete_all	Видалити все
+filter_dialog_title	Блок екст
+fingerprint_phrase	Перевірка фрази
+export_log	Журнал експорту
+pin_code	PIN-код
+send_done	Послано!
+service_running	Подивіться, що тикаєш
+filter_updated	Оновлений фільтр
+auto_start	Автозавантаження на загрузці
+removed_from_list	Злиток з списку
+input_direct_ip	IP-порідній:Порт
+size_label	Розмір:
+select_file_gen_pin	Виберіть файл і PIN генерації
+https_enable_desc	Можуть вплинути на старі пристрої
+close	Закрити
+low_perf_desc	Зниження анімацій інтерфейсу
+resume	Resume
+transfer_success	Успіх
+swipe_back	Увімкнути повернення в застосунку
+copy_fingerprint	Копійна адреса
+about_title	Про
+battery_stop_desc	Зупиняється нижче 15% без заряджання
+share_failed	Доля не вийде
+about_desc_watchsend	Автор: Styisme \\n AI Assisted \\n MIT License \\n \\n Сумісний з LocalSend v2.2
+resend_queue	Очікує повторного надсилання
+cn_status_upnp_req	Запрошую з'ясувати порт UPnP...
+remove_favorite	Вилучити з улюблених
+input_pin_hint	Введіть 6-значний PIN-код
+language	Мова
+quick_save_on	Автоприйміть все
+cn_read_failed	Прочитані файли не вийде
+quick_save_paired	Автоприйняти улюблені
+settings_title	Налаштування
+log_empty	Журнал порожній
+unzip_ok	Успіх з розв'язкою
+quick_save	Швидке збереження
+recv_loc_album	Save to album
+theme_dark	Темний режим
+stun_fail	STUN не вийде (симетричний NAT)
+favorite_removed	Зняли з улюблених
+add	Додати
+port_dialog_title	Порт:
+auto_wifi	Автозапуск за Wi-Fi
+cn_upnp_rejected_fmt	Не вдалося: маршрутизатор відкинув мапіювання (%d).
+modify_pin	Зміни PIN
+low_perf_mode	Низька продуктивність
+recv_failed	Не вдалося отримати:
+stun_probe_btn	Звідка STUN
+port	Порт:
+recv_file_title	Доступ файлу
+day_yesterday	Вчора
+receiving_prefix	Приймаю...
+share_file	Розповсюджуйте файл
+cn_direct_invalid	Введіть IP і порт
+total_size_fmt	Об'єм %s
+cn_status_direct_read	Читання файлів для прямих посила...
+device_server	Сервер
+cn_status_recv_done	Витягнуто для скачування
+geek_mode	Режим гейка
+chin_padding_desc	Для круглої годинник з підборою (наприклад, Moto 360)
+packing	Запакування файлів...
+timeout	Час пошуку вийшов
+getting	- Я...
+transferring	Переведення...
+ipv6_none	Місцевий IPv6: не знайдено.
+send_success	Послано
+received_empty	No received files yet
+sending_percent	Посилає
+clear_all	Зверніть все
+label	Етикетка
+ip_address	IP-адреса
+silent_install	Тиха установка
+backup_import	Імпорт з кліпборда
+low_space_refused	Недостатньо місця, приймання відхилено
+contributors	Учасники
+save_dir_label	Забережіть:
+backup	Запіс / відновлення
+unknown_file	Невідомі файли
+auto_save	Автозбереження
+remove_device_fmt	Натисніть , щоб видалити (%d)
+clipboard	Кліпатура
+day_suffix	
+select_app	Виберіть App (APK)
+send_n_files	Відправити файл %1 (s)
+nat_addr	NAT Addr
+back_prev	Поверніться назад
+action	Діяльність
+text	Текст
+files_suffix	Файли
+battery_opt	Battery optimization whitelist
+transfer_settings	Передача
+recv_loc_received	Unified inbox
+clipboard_empty	Кліптофон пусте
+add_whitelist	Додавати Білий список
+edit_btn	Редагувати
+swipe_back_toast	Зверніть назад
+quiet_end	Тихо до
+backup_export	Експорт до кліпборда
+ip_prefix	IP
+sending_prefix	Відправляю...
+about_desc	WatchSend - це інструмент передачі файлів на рівні geek, який порушує конвенції. \\n 1. Повністю сумісний з протоколом LocalSend LAN, підтримуючи Android 2.3+. \\n 2. Оригінальний 6-значний пароль для переходу через мережу, розриваючи межі LAN. \\n 3. Підтримує публічне пряме P2P підключення, швидкість і безпеку в ваших руках. \\n Не потрібен сервер, крос-платформа. \\n \\n AI-поможний покоління, відкритий вихід: MIT ліцензія.
+dynamic_color_desc	Спілкуйте кольори системного оборонного паперу
+other	Інше
+auto_save_desc	Автоматично приймають файли
+manage_acl_desc	Управляйте надійними пристроями
+selected_files	Вибрані файли
+theme_light	Мод світла
+cn_status_packing	Запакування файлів...
+no_record	Ніяких записів
+file	Файл
+dark_mode	Темний режим
+start_service	Запустити
+wants_to_send_you	Він хоче надіслати вам файли
+sending	Відправляю...
+backup_title	Запіс і відновлення
+timeout_dialog_title	Час виходу
+removed	Виведено
+voice_unsupported	Голосовий вхід не підтримується
+device_mobile	Мобільний
+filter_ext_title	Блокуйте небезпечні екст
+restart_tip	Зміни мови
+send_all_devices	Надіслати всім пристроям
+recv_location	Receive location
+pin_prefix	ПИН:
+save_dir_prefix	Забережіть:
+ui_scale_dialog_title	Шкала UI
+battery_opt_off	Tap to open system settings
+device_headless	Служба
+failed_prefix	Помилка
+web_enable	Отримати поділу в Інтернеті
+cn_status_send_done	Послано, чекає на однолітків.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Не вдалося отримати: %s
+direct_send_done	Посилаємо прямо!
+pair_qr	Pairing QR
+compress_image	Стискати зображення перед надсиланням
+cn_upnp_exception_fmt	Помилка: %s
+settings	Налаштування
+ui_size_small	Маленький
+round_screen_opt_desc	Протишкодити відрізанню краю
+author	Автор
+interrupted	Перервана
+auto_wifi_list	Запам'ятовані мережі Wi-Fi
+input_ip	Ручне IP
+cn_status_send_failed_fmt	Відправка не вдалося: %s
+timeout_settings	Пошук Timeout
+not_selected	Не вибрано файлу
+ipv6_local	Місцевий IPv6: [%s]:53317 (Пряма підключення)
+gen_pin_send	Подивіть PIN і відправить
+files_count_fmt	%d Файли
+remove_whitelist	Знімайте список білих
+prepare_failed	Приготуйте невдало
+saved_to_dir_toast	Зберігається на альбомі/вивантаження
+media	Медіа
+send_completed	Послано
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Він хоче надіслати вам файли
+battery_stop	Пауза при низькому заряді
+running	Працює
+pin_on	Поточний PIN:
+empty_scanning	Сканування...
+month_suffix	/
+protocol_label	Протокол
+probing	Простеження...
+pin_off	PIN: вимкнено
+use_pin	Включити PIN-код
+use_pin_desc	Посилення безпеки
+quiet_start	Тихо з
+device_desktop	PC
+receiving_title	Документ
+manage_acl	Управління білим/чорним списком
+web_enable_desc	Передача браузера
+blacklist_title	Чорний список
+recv_completed	Подано
+about	Про застосунок
+swipe_back_desc	Увімк.: системне повернення блокується, назад — свайпом в інтерфейсі. Вимк.: системне повернення працює
+view_blacklist	Погляньте чорний список
+not_set	Не встановлено
+cn_upnp_api_err	Не вийде: помилка API маршрутизатора UPnP.
+unzipping	Відкриття...
+direct_mode	Прямий режим P2P
+slow_mode_desc	Обмежити передачу 1,5 МБ/с, щоб менше грітися й витрачати батарею
+save_album	Зберегти в альбом
+acl_dialog_title	Білий список/Чорний список
+app	Програма
+web_qr	Веб-адрестування
+input_text	Посилайте текст
+cross_net_desc	Не потрібно те ж Wi-Fi, пряме підключення до каналу.
+edit	Редагувати
+auto_start_desc	Витікати на задньому плані
+voice_input	Голос
+received	Подано
+completed	Завершено
+remaining	Погода
+accept	Прийняти
+add_btn	+ Додавати
+direct_failed	Неподібна:
+remark_label	Прозвище
+preparing_direct	Підготуємо пряму...
+anim	Анімація інтерфейсу
+device	Пристрій
+nearby_devices	Пристрої поблизу
+send_file	Відправляйте файл
+ipv6_not_found	Публічний IPv6 не знайдено
+scan	Сканування
+share_log_missing	Файл журналу не знайдено
+cross_net	Пересечна мережа
+filter_ext_hint	Розширення блоків (розрозділена кома, порожні до відключення)
+devices_nearby	Пристрої поблизу
+save_fail	Збереження не вдалося
+screen_shape	Форма екрану
+manual_device	Ручне обладнання
+no_device_scan	Без пристроїв, натисніть для сканування
+recv_unzipping	Приймав, витягував...
+file_count	Файли: %d
+receive	Отримати
+stopped	Зупинено
+cn_direct_send	Вибрано пряме відправлення
+https_enable	Отримати HTTPS
+added_to_list	Додано до списку
+manage_list	Менеджер списку
+confirm	Підтвердити
+stop_service	Зупинити
+open_file	Відкрити файл
+pin_title_dialog	Зміни PIN
+cn_pin_prefix_fmt	ПИН: %s
+ipv6_format_direct	Місцевий IPv6: [%s]:53317 (Пряма підключення)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Відправляйте файл
+selected_prefix	Вибрано
+round_screen_opt	Оптивація круглої екрану
+clear_all_files	Видалити все
+cn_upnp_notfound	Не вистачило: ніякого маршрутизатора UPnP не знайдено.
+input_address	Адреса входу
+select_folder_send	>> [Поправляйте цю папку] <<
+service_ready	Передача файлів LAN готова, натисніть, щоб повернути
+about_credits	Автор \\n стисме \\n \\n Докладчики \\n AI помічник (LLM)
+clear_all_files_btn	Вичистить всі файли
+install_apk	Установка
+from_device	З пристрою
+add_ip	Додавати IP
+auto_whitelist_desc	Тільки пристрої з білого списку
+remove_blacklist	Вилучити чорний список
+nat_public_untested	Натовський співак: Нетестуваний
+direct_sending	Пряма відправка...
+stun_probe	Звідка STUN
+read_failed	Читання не вдалося
+file_not_found	Файл не знайдений
+favorite_added	Додано до улюблених
+send_failed	Посилати не вдалося
+speed	Швидкість
+cn_status_packaged	Запакований, встановлений канал...
+cn_gen_pin_send	Виробник PIN і відправка
+theme_auto	Система слідування
+cn_status_direct_send	Відправляючи через громадські прямі...
+device_security	Устрій і безпека
+theme_mode	Тематичний режим
+recv_by_date	Split by date
+add_files	Додавати файли
+start	Запустити
+dynamic_color	Динамічний колір
+calculating	Вираховуючи...
+manage	Управляйте
+cn_status_direct_done	Посилаємо прямо!
+compress_image_desc	Зменшувати зображення понад 720 px
+auto_whitelist	Автозахистити улюблені
+stun_wait	Зізнання...
+shape_round	Зброй сили
+select_title_desc	Виберіть вміст
+save_history_desc	Записи про переведення
+packed_connecting	Згорнуто, з'єднано...
+cn_selected_fmt	Обрані файли %d, загальний %s
+current_file	Текучий файл
+list_empty	Список порожній
+pin_incorrect	Неправильний PIN, спробуйте ще раз.
+ui_size	Розмір користування
+cn_status_connecting	З'єднавши...
+import_ok	Імпорт
+delete_confirm	Delete this file?
+view_whitelist	Поглянь Білий список
+add_favorite	Додати до улюблених
+received_files	Received files
+delete_record	Знімайте запис
+ip_format_error	Недійний формат IP
+slow_mode	Повільний режим
+cn_upnp_off	Невдало: маршрутизатор може бути виключений з UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Випитання через повідомлення
+resend_queue_fmt	%d файл(ів) не вдалося надіслати. Надіслати знову?
+port_settings	Настройки портів
+service_guard_desc	Перезапускає службу, якщо система її зупинила (перевірка приблизно що 15 хв)
+log	Журнал
+unzip	Відзагрузка на поточний дир
+enter_pin	Введіть PIN приймача
+receive_request	Дохідний запит на файл
+select_title	Вибрати
+cn_status_direct_pct_fmt	Пряма відправка... %d%% (%s/%s KB)
+receive_history	Історія отримання
+copied_hint	Скопійовано в буфер обміну
+no_app	Без додатків
+export_ok	Експорт
+no_device	Немає пристроїв — торкніться для сканування
+receive_notif_desc	Запрошує системне дозволу
+download_share_desc	Дозвольте пристроям LAN витягти файли з папок OldSend через LocalSend
+upnp_punch	Авто-УПНП
+empty_folder	Попусте папка
+cn_status_self	Не можу безпосередньо підключитися до себе, використовуйте інше пристрої.
+connecting	З'єднавши...
+cn_status_direct_failed_fmt	Неподібна пряма відправка: %s
+device_web	Веб-сайт
+select_lang	Виберіть мову
+stun_ok	Нац-спільнота
+files_count_prefix	Файли
+cn_pin_invalid	Введіть 6-значний PIN-код
+return_to_devices	Повернутися до пристроїв
+device_details	Відомості про пристрій
+unknown_size	Невідомі розміри
+local_ipv6	Місцевий IPv6
+quiet_hours	Тихі години
+cross_net_title	Передача через мережу
+dark_mode_desc	Чорно-білий тематика
+unknown_device	Невідоме пристрої
+web_qr_desc	Вписати цей URL в браузер ПК
+favorites_empty	Не є улюблених ще, тримайте націск пристрою, щоб додати
+cannot_open	Не можна відкрити
+whitelist_title	Білий список
+device_name_title	Ім'я пристрою:
+failed	Помилка
+pause	Pause
+preparing	Підготую...
+lang_switched	Зміни мови
+auto_wifi_desc	Починає в запам'ятованій мережі, пауза при виході
+cn_status_receiving_fmt	Приймає... %s KB
+send	Надіслати
+download_share	Розділіться для завантаження
+chin_padding	Підіння з кішкою
+favorites	Улюблені пристрої
+advanced_tip	Про-парад: Комбінуйте з FRP/Ngrok або ZeroTier, і заповніть генерований публічний адрес в Direct Connect.
+toast_input_ip	Будь ласка, введіть IP і порт
+cn_upnp_ok_fmt	Ваш публічний адресор: %s \\n Дайте співвідношення заповнити це.
+update_success	Обновлено
+cn_status_recv_unzip	Приймав, витягував...
+saved_to_local	Заховані місцево
+stun_tip	Націсніть зонд вправо
+save_history	Зберігати історію
+ui_size_medium	Середній
+network	Мережа
+general	Загальні
+select_mode	Виберіть режим передачі
+direct_self	Не можу зв'язатися з собою.
+gen_pin_btn	Виберіть файл і PIN генерації
+reject	Відмова
+total_progress	Прогрес
+send_folder	>> [Поправляйте цю папку] <<
+quiet_hours_desc	Приймання зупиняється в заданий час і відновлюється автоматично
+clear	Чисте
+add_blacklist	Додавати чорний список
+follow_system	За системою
+not_probed	Не зловмислено
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Відправляючи... %s KB відправлено

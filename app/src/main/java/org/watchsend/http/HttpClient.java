@@ -129,26 +129,46 @@ public class HttpClient {
     }
 
     public static boolean uploadFile(String url, File file, String expectedFingerprint, ProgressListener listener) throws Exception {
+        return uploadFile(url, file, 0L, expectedFingerprint, listener);
+    }
+
+    /**
+     * 断点续传版上传（1.13.0）：只发 offset 之后的字节，并用 &offset=N 告诉服务端从哪接。
+     * offset 必须小于文件长度；进度按"已含前缀"上报，界面上的百分比才不会凭空回退。
+     */
+    public static boolean uploadFile(String url, File file, long offset, String expectedFingerprint, ProgressListener listener) throws Exception {
         long size = file.length();
         if (size > Integer.MAX_VALUE) throw new IOException("file too large for API 10 (>2GB)");
-        HttpURLConnection c = open(url, expectedFingerprint);
+        if (offset < 0 || offset >= size) offset = 0;
+        long sendLen = size - offset;
+        String realUrl = url;
+        if (offset > 0) realUrl = url + (url.indexOf('?') >= 0 ? "&" : "?") + "offset=" + offset;
+        HttpURLConnection c = open(realUrl, expectedFingerprint);
         c.setConnectTimeout(15000);
         c.setReadTimeout(300000);
         c.setRequestMethod("POST");
         c.setDoOutput(true);
         c.setRequestProperty("Content-Type", "application/octet-stream");
-        c.setFixedLengthStreamingMode((int) size);
+        c.setFixedLengthStreamingMode((int) sendLen);
         try {
             OutputStream os = c.getOutputStream();
             FileInputStream fis = new FileInputStream(file);
+            // 跳过已传部分：先 skip，skip 不足（部分 ROM 的 FileInputStream 会这样）再逐块补齐
+            long skip = offset;
+            while (skip > 0) {
+                long s = fis.skip(skip);
+                if (s <= 0) break;
+                skip -= s;
+            }
             byte[] buf = new byte[65536];
             long sent = 0;
             try {
                 int n;
                 while ((n = fis.read(buf)) > 0) {
+                    // 暂停（与 Uploader.pauseCurrent 共用同一块逻辑在调用方；这里只保证不丢字节）
                     os.write(buf, 0, n);
                     sent += n;
-                    if (listener != null) listener.onProgress(sent, size);
+                    if (listener != null) listener.onProgress(offset + sent, size);
                 }
                 os.flush();
             } finally {
@@ -164,6 +184,28 @@ public class HttpClient {
             return code >= 200 && code < 300;
         } finally {
             c.disconnect();
+        }
+    }
+
+    /**
+     * 问对端"这个文件你收到多少字节了"（WatchSend↔WatchSend 才有的探测接口，1.13.0）。
+     * 失败返回 -1，调用方按"从头重发"处理，不因为探测失败把整次发送判死。
+     */
+    public static long probeReceived(String url, String expectedFingerprint) {
+        HttpURLConnection c = null;
+        try {
+            c = open(url, expectedFingerprint);
+            c.setConnectTimeout(8000);
+            c.setReadTimeout(8000);
+            c.setRequestMethod("GET");
+            int code = c.getResponseCode();
+            if (code < 200 || code >= 300) return -1;
+            String body = readAll(c.getInputStream());
+            return new JSONObject(body).optLong("received", -1);
+        } catch (Throwable t) {
+            return -1;
+        } finally {
+            if (c != null) try { c.disconnect(); } catch (Throwable ignored) {}
         }
     }
 

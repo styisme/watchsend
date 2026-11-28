@@ -114,12 +114,14 @@
 
         let curLang = 'zh';
         
+        // 1.13.0：下拉扩到 52 语种，但完整译文只维护了下面 10 种；
+        // 其余语种回退英文，保证任何选项都不会显示裸 key 或空白。
         function t(key) {
-            return i18n[curLang][key] || i18n.en[key] || key;
+            const d = i18n[curLang] || i18n.en;
+            return d[key] || i18n.en[key] || key;
         }
 
         function setLang(lang) {
-            if (!i18n[lang]) lang = 'en';
             curLang = lang;
             document.getElementById('lang-select').value = lang;
             document.title = t('title');
@@ -132,6 +134,20 @@
             });
         }
 
+        // 语言下拉：手表下发 52 语种目录，失败时保留 HTML 里的 10 种静态项
+        fetch('/web/i18n/langs').then(r => r.json()).then(list => {
+            if (!Array.isArray(list) || !list.length) return;
+            const sel = document.getElementById('lang-select');
+            sel.innerHTML = '';
+            list.forEach(o => {
+                const op = document.createElement('option');
+                op.value = o.code;
+                op.textContent = o.label;
+                sel.appendChild(op);
+            });
+            sel.value = curLang;
+        }).catch(() => {});
+
         // 初始化语言
         const navLang = (navigator.language || navigator.userLanguage).toLowerCase();
         if (navLang.includes('zh-tw') || navLang.includes('zh-hk')) setLang('zh_TW');
@@ -143,7 +159,12 @@
         else if (navLang.includes('es')) setLang('es');
         else if (navLang.includes('ru')) setLang('ru');
         else if (navLang.includes('pt')) setLang('pt');
-        else setLang('en');
+        else {
+            // 其余语种：浏览器语言若在 52 语种目录里就选它（界面回退英文，至少下拉是对的）
+            const base = navLang.split('-')[0];
+            const opt = document.querySelector('#lang-select option[value="' + base + '"]');
+            setLang(opt ? base : 'en');
+        }
 
         // ==================== 业务逻辑 ====================
         // 若手表设置了 PIN，所有 /web/* 接口都需要带上；页面本身不需要，所以在这里提示输入一次。

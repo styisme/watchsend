@@ -1,0 +1,389 @@
+cancel	ยกเลิก
+ui_size_large	ขนาดใหญ่
+service_guard	เฝ้าระบบบริการ
+all_deleted	ทุกอย่างเรียบร้อย
+year_suffix	/
+cn_status_prepare_failed	เตรียมผิดพลาด
+recv_request	รับคําขอ
+set_name	ชื่ออุปกรณ์:
+shape_auto	รอบเลือก (อัตโนมัติ)
+shape_square	สแควร์ของแรง
+record	รับประวัติศาสตร์
+quick_save_off	ถามทุกครั้ง
+silent_install_desc	จําเป็นต้อง Root/Shizuku
+save_album_desc	เก็บภาพ/วีดีโอไปยังห้องแสดงภาพ
+recv_done	ได้รับแล้ว!
+toast_input_pin	กรุณาใส่ PIN 6 หลัก
+unzip_fail	Unzip แล้ง
+direct_send	ส่งตรง
+fingerprint_label	ผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลงานผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลงานผลการผลการผลการผลการผลการผลการผลการผลการผลการผลการผลงานผลการผลการผลการผลการผลการผลการผล
+folder_prefix	โฟลเดอร์
+folder	โฟลเดอร์
+stop	หยุด
+size	ขนาด:
+selected_files_fmt	รายการ %d รายการ (%s)
+connect_recv_btn	เชื่อมต่อ & รับ
+lang_title	การตั้งค่าภาษา
+sending_title	ส่งไฟล์
+delete_all	ลบทั้งหมด
+filter_dialog_title	บล็อกเอ็กซ์ท
+fingerprint_phrase	ตรวจสอบประโยค
+export_log	รายการการส่งออก
+pin_code	รหัส PIN
+send_done	ส่งมา!
+service_running	ดูส่งวิ่ง
+filter_updated	ปรับปรุงกรอง
+auto_start	การเริ่มต้นอัตโนมัติใน Boot
+removed_from_list	ถอดจากรายการ
+input_direct_ip	IP เพียร์: ปอร์ต
+size_label	ขนาด:
+select_file_gen_pin	เลือกไฟล์ & gen PIN
+https_enable_desc	อาจส่งผลต่ออุปกรณ์เก่า
+close	ปิด
+low_perf_desc	ลดการออนิเมชั่น UI
+resume	Resume
+transfer_success	ความสําเร็จ
+swipe_back	เปิดใช้การย้อนกลับในแอป
+copy_fingerprint	ที่อยู่สําเนา
+about_title	เกี่ยวกับ
+battery_stop_desc	หยุดเมื่อต่ำกว่า 15% และไม่ชาร์จ
+share_failed	หุ้นล้มเหลว
+about_desc_watchsend	ผู้เขียน: styisme \\n AI Assisted \\n MIT License \\n \\n สอดคล้องกับ LocalSend v2.2
+resend_queue	รอส่งซ้ำ
+cn_status_upnp_req	ขอการแผนที่ทางเข้า UPnP...
+remove_favorite	ยกจากที่โปรด
+input_pin_hint	กรอก PIN 6 หลัก
+language	ภาษา
+quick_save_on	รับทั้งหมดโดยอัตโนมัติ
+cn_read_failed	อ่านไฟล์ล้มเหลว
+quick_save_paired	รับการเลือกโดยอัตโนมัติ
+settings_title	ตั้งค่า
+log_empty	ไม่มีบันทึก
+unzip_ok	การ Unzip ได้สําเร็จ
+quick_save	บันทึกด่วน
+recv_loc_album	Save to album
+theme_dark	โหมดดาร์ค
+stun_fail	STUN ประสบความล้มเหลว (NAT สัมมาตร)
+favorite_removed	ถอนจากที่โปรด
+add	เพิ่ม
+port_dialog_title	พอร์ต:
+auto_wifi	เริ่มอัตโนมัติตาม Wi-Fi
+cn_upnp_rejected_fmt	ล้มเหลว: รูเตอร์ปฏิเสธการแผนที่ (%d)
+modify_pin	ปรับ PIN
+low_perf_mode	ผลงานต่ํา
+recv_failed	รับผิดพลาด:
+stun_probe_btn	สบอร์สตอน
+port	พอร์ต:
+recv_file_title	รับไฟล์
+day_yesterday	เมื่อวานนี้
+receiving_prefix	รับ...
+share_file	แบ่งไฟล์
+cn_direct_invalid	กรอก IP และร่องแหล่งที่เปิดเผย
+total_size_fmt	%s ทั้งหมด
+cn_status_direct_read	อ่านไฟล์เพื่อส่งตรง
+device_server	เซิร์ฟเวอร์
+cn_status_recv_done	รับทราบ! ถอนดาวน์
+geek_mode	โหมดเก๊ก
+chin_padding_desc	สําหรับนาฬิกากลมที่มีบุก (เช่น โมโต 360)
+packing	การบรรจุไฟล์...
+timeout	สิ้นสุดเวลาสำหรับการค้นหาอุปกรณ์ในเครือข่าย
+getting	- ได้รับ ...
+transferring	ส่งเงิน...
+ipv6_none	IPv6 ท้องถิ่น: ไม่พบ ผ่าน LAN หรือท่อเท่านั้น
+send_success	ส่ง
+received_empty	No received files yet
+sending_percent	ส่ง
+clear_all	สะอาดทุกอย่าง
+label	หมายเลข
+ip_address	ที่อยู่ไอพี
+silent_install	การติดตั้งเงียบ
+backup_import	การนําเข้าจาก Clipboard
+low_space_refused	พื้นที่เก็บข้อมูลไม่พอ ปฏิเสธการรับ
+contributors	รายชื่อผู้มีส่วนร่วมพัฒนา
+save_dir_label	เก็บไว้
+backup	การสํารอง / การฟื้นคืน
+unknown_file	ไฟล์ไม่ทราบ
+auto_save	บันทึกอัตโนมัติ
+remove_device_fmt	กดเพื่อลบ (%d)
+clipboard	คลิปบอร์ด
+day_suffix	
+select_app	เลือกแอพ (APK)
+send_n_files	ส่งไฟล์ %1
+nat_addr	NAT Addr
+back_prev	กลับ
+action	การดําเนินการ
+text	ข้อความ
+files_suffix	ไฟล์
+battery_opt	Battery optimization whitelist
+transfer_settings	การโอน
+recv_loc_received	Unified inbox
+clipboard_empty	คลิปบอร์ดว่าง
+add_whitelist	เพิ่มรายการขาว
+edit_btn	แก้ไข
+swipe_back_toast	สวิปไปกลับ
+quiet_end	เงียบถึง
+backup_export	ส่งออกไปยัง Clipboard
+ip_prefix	ไอพี:
+sending_prefix	ส่ง...
+about_desc	WatchSend เป็นเครื่องมือโอนไฟล์ระดับ geek ที่ทําลายประกอบการ \\n 1. มีความสอดคล้องกับโปรตออคอลโหลด LAN ของ LocalSend, รองรับ Android 2.3 + \\n 2. การโอนผ่านเครือข่ายผ่านปัสริด 6 ตัวเดิม, ละเมิดขอบเขต LAN. \\n 3. รองรับการเชื่อมต่อตรง P2P ระหว่างสาธารณะ ความเร็วและความปลอดภัยในมือของคุณ. \\n ไม่จําเป็นต้องมีเซอร์เวอร์, ผ่านเว็บไซต์. \\n \\n การสร้าง AI-สนับสนุน, แหล่งเปิด: MIT License.
+dynamic_color_desc	ตามสีของระบบผนัง
+other	อื่นๆ
+auto_save_desc	รับไฟล์โดยอัตโนมัติ
+manage_acl_desc	บริหารอุปกรณ์ที่เชื่อถือ
+selected_files	ไฟล์ที่เลือก
+theme_light	รูปแบบแสง
+cn_status_packing	การบรรจุไฟล์...
+no_record	ไม่มีบันทึก
+file	ไฟล์
+dark_mode	โหมดดาร์ค
+start_service	เริ่ม
+wants_to_send_you	อยากส่งไฟล์ไปให้คุณ
+sending	ส่ง...
+backup_title	การสํารองและการฟื้นคืน
+timeout_dialog_title	เวลาออก
+removed	ยกออก
+voice_unsupported	การเข้าเสียงไม่ได้สนับสนุน
+device_mobile	โทรศัพท์มือถือ
+filter_ext_title	ปิดการออกนอกอันตราย
+restart_tip	ภาษาเปลี่ยน
+send_all_devices	ส่งไปทุกอุปกรณ์
+recv_location	Receive location
+pin_prefix	ปิ้น:
+save_dir_prefix	เก็บไว้
+ui_scale_dialog_title	UI ระดับ
+battery_opt_off	Tap to open system settings
+device_headless	บริการ
+failed_prefix	ล้มเหลว
+web_enable	เปิดให้บริการการแบ่งปันทางเว็บ
+cn_status_send_done	ส่งมารอเพื่อน
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	รับผิดพลาด: %s
+direct_send_done	ส่งตรงแล้วแล้ว
+pair_qr	Pairing QR
+compress_image	บีบอัดรูปก่อนส่ง
+cn_upnp_exception_fmt	ความผิดพลาด: %s
+settings	ตั้งค่า
+ui_size_small	ขนาดเล็ก
+round_screen_opt_desc	ป้องกันการตัดขอบ
+author	ผู้เขียนโปรแกรม
+interrupted	การหยุด
+auto_wifi_list	Wi-Fi ที่จำไว้
+input_ip	IPมือ
+cn_status_send_failed_fmt	ส่งผิดพลาด: %s
+timeout_settings	ค้นหาเวลา
+not_selected	ไม่มีไฟล์ที่เลือก
+ipv6_local	IPv6 ท้องถิ่น: [%s]:53317 (เชื่อมต่อตรง)
+gen_pin_send	Generate PIN & Send
+files_count_fmt	%d ไฟล์
+remove_whitelist	ยกเลิก Whitelist
+prepare_failed	เตรียมผิดพลาด
+saved_to_dir_toast	การบันทึกใน Albums / ดาวน์โหลด
+media	มีเดีย
+send_completed	ส่ง
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	อยากส่งไฟล์ไปให้คุณ
+battery_stop	หยุดชั่วคราวเมื่อแบตต่ำ
+running	กำลังทำงาน
+pin_on	ปีไอ น์ปัจจุบัน:
+empty_scanning	การสแกน...
+month_suffix	/
+protocol_label	โปร โต็อค
+probing	สอบถาม...
+pin_off	PIN: ปิดอยู่
+use_pin	ปิด PIN
+use_pin_desc	เพิ่มความปลอดภัยรับ
+quiet_start	เงียบตั้งแต่
+device_desktop	PC
+receiving_title	รับไฟล์
+manage_acl	การจัดการรายการขาว / ดํา
+web_enable_desc	การโอนตัวอัพพฤธ์
+blacklist_title	บัญชีดำ
+recv_completed	รับ
+about	เกี่ยวกับ
+swipe_back_desc	เปิด: ปิดการย้อนกลับของระบบและย้อนกลับด้วยการปัดในหน้าจอ ปิด: การย้อนกลับของระบบกลับมา
+view_blacklist	ดูรายการดํา
+not_set	ไม่ตั้ง
+cn_upnp_api_err	ความผิดพลาด: router UPnP API ความผิดพลาด
+unzipping	เปิดกระดูก
+direct_mode	โหมด P2P ตรง
+slow_mode_desc	จำกัดการส่งที่ 1.5 MB/s เพื่อลดความร้อนและการใช้ไฟ
+save_album	บันทึกในอัลบั้ม
+acl_dialog_title	รายการขาว/รายการดํา
+app	แอป
+web_qr	URL เว็บ
+input_text	ส่งข้อความ
+cross_net_desc	ไม่จําเป็นต้องใช้ Wi-Fi เดียวกัน สัมพันธ์ทางตรงกับช่องทางของคนบ้า
+edit	แก้ไข
+auto_start_desc	วิ่งในพื้นหลัง
+voice_input	เสียง
+received	รับ
+completed	เสร็จสิ้น
+remaining	ช่วงเวลา
+accept	ยอมรับ
+add_btn	+ เพิ่ม
+direct_failed	การทําผิดพลาดโดยตรง:
+remark_label	ชื่อเล่น
+preparing_direct	เตรียมการตรง ...
+anim	การออนิเมชั่น UI
+device	เครื่อง
+nearby_devices	อุปกรณ์ที่อยู่ใกล้เคียง
+send_file	ส่งไฟล์
+ipv6_not_found	IPv6 ภาครัฐไม่ได้พบ
+scan	สแกน
+share_log_missing	ไฟล์บันทึกไม่พบ
+cross_net	เครือข่ายข้าม
+filter_ext_hint	ขยายบล็อก (แยกคอมม่า, เปล้างเพื่อปิด)
+devices_nearby	อุปกรณ์ที่อยู่ใกล้เคียง
+save_fail	Save ประหลาด
+screen_shape	รูปแบบจอ
+manual_device	เครื่องมือมือ
+no_device_scan	ไม่มีอุปกรณ์ กดเพื่อสแกน
+recv_unzipping	ได้รับ, ถอน ...
+file_count	ไฟล์: %d
+receive	รับ
+stopped	หยุดแล้ว
+cn_direct_send	ส่งตรง เลือก
+https_enable	เปิด HTTPS
+added_to_list	เพิ่มขึ้นในรายการ
+manage_list	ผู้จัดการรายการ
+confirm	ยืนยัน
+stop_service	หยุด
+open_file	เปิดไฟล์
+pin_title_dialog	ปรับ PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	IPv6 ท้องถิ่น: [%s]:53317 (เชื่อมต่อตรง)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	ส่งไฟล์
+selected_prefix	เลือก
+round_screen_opt	การเลือกจอกลม
+clear_all_files	ลบทั้งหมด
+cn_upnp_notfound	ล้มเหลว ไม่มีทางเดิน UPnP พบ
+input_address	ที่อยู่การเข้า
+select_folder_send	>> [ส่งโฟลเดอร์นี้] <<
+service_ready	การโอนไฟล์ LAN พร้อม กดเพื่อคืน
+about_credits	ผู้เขียน \\n styisme \\n \\n ผู้ช่วย AI \\n (LLM)
+clear_all_files_btn	กวาดไฟล์ทั้งหมด
+install_apk	ติดตั้ง
+from_device	จากอุปกรณ์
+add_ip	เพิ่ม IP
+auto_whitelist_desc	หน่วยงานที่อยู่ในรายการขาวเท่านั้น
+remove_blacklist	ยกเลิก Blacklist
+nat_public_untested	NAT ประชาสัมพันธ์: ไม่ผ่านการทดสอบ
+direct_sending	ส่งตรง...
+stun_probe	สบอร์สตอน
+read_failed	อ่านล้มเหลว
+file_not_found	ไฟล์ไม่ได้พบ
+favorite_added	เพิ่มขึ้นในโปรด
+send_failed	ส่ง ผิดพลาด
+speed	ความเร็ว
+cn_status_packaged	เก็บแล้ว เติมช่องทาง
+cn_gen_pin_send	สร้าง PIN แล้วส่ง
+theme_auto	ระบบติดตาม
+cn_status_direct_send	ส่งผ่านทางสาธารณะตรง...
+device_security	อุปกรณ์ & ความปลอดภัย
+theme_mode	โหมด Theme
+recv_by_date	Split by date
+add_files	เพิ่มเติมไฟล์
+start	เริ่ม
+dynamic_color	สีไดเนมิก
+calculating	การคํานวณ...
+manage	การจัดการ
+cn_status_direct_done	ส่งตรงแล้วแล้ว
+compress_image_desc	ย่อรูปที่ใหญ่กว่า 720 px
+auto_whitelist	รองเก็บโปรดได้โดยอัตโนมัติ
+stun_wait	สอบสตุน...
+shape_round	การท่ามกลาง
+select_title_desc	เลือกเนื้อหา
+save_history_desc	รายการการโอนเงิน
+packed_connecting	เก็บไว้แล้ว ติดต่อ
+cn_selected_fmt	%d รายการที่เลือก, รวม %s
+current_file	ไฟล์ปัจจุบัน
+list_empty	รายการว่างเปล่า
+pin_incorrect	ปรสิต PIN ไม่ถูกต้อง ลองอีกที
+ui_size	ขนาด UI
+cn_status_connecting	การเชื่อมต่อ...
+import_ok	นําเข้า
+delete_confirm	Delete this file?
+view_whitelist	ดูรายการขาว
+add_favorite	เพิ่มในรายการโปรด
+received_files	Received files
+delete_record	กดบันทึก
+ip_format_error	รูปแบบ IP ไม่ถูกต้อง
+slow_mode	โหมดช้า
+cn_upnp_off	ล้มเหลว: รูเตอร์อาจมี UPnP ปิด
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	รับผ่านการแจ้ง
+resend_queue_fmt	คราวก่อนมี %d ไฟล์ส่งไม่สำเร็จ ส่งซ้ำตอนนี้ไหม
+port_settings	การตั้งค่าท่าเรือ
+service_guard_desc	รีสตาร์ตบริการหากระบบปิดไป (ตรวจทุก ~15 นาที)
+log	บันทึก
+unzip	Unzip ไปยัง dir ปัจจุบัน
+enter_pin	กรอก PIN ของผู้รับ
+receive_request	การขอไฟล์ที่เข้ามา
+select_title	เลือก
+cn_status_direct_pct_fmt	ส่งตรง... %d%% (%s/%s KB)
+receive_history	ประวัติการรับ
+copied_hint	คัดลอกไปยังคลิปบอร์ดแล้ว
+no_app	ไม่มีแอป
+export_ok	ส่งออก
+no_device	ไม่มีอุปกรณ์ — แตะเพื่อสแกน
+receive_notif_desc	จําเป็นต้องอนุญาตระบบ
+download_share_desc	ให้เครื่อง LAN ถอนไฟล์จากโฟลเดอร์ OldSend ผ่าน LocalSend
+upnp_punch	อัตโนมัติ UPnP
+empty_folder	แฟลเดอร์ว่าง
+cn_status_self	ไม่สามารถเชื่อมต่อตัวเองได้เลย ใช้อุปกรณ์อื่น
+connecting	การเชื่อมต่อ...
+cn_status_direct_failed_fmt	การส่งตรงล้มเหลว: %s
+device_web	เว็บไซต์
+select_lang	เลือกภาษา
+stun_ok	NAT ประชาชน Addr:
+files_count_prefix	ไฟล์
+cn_pin_invalid	กรอก PIN 6 หลัก
+return_to_devices	กลับไปที่อุปกรณ์
+device_details	รายละเอียดอุปกรณ์
+unknown_size	ขนาด ไม่ทราบ
+local_ipv6	IPv6 ท้องถิ่น
+quiet_hours	ช่วงเวลาเงียบ
+cross_net_title	การโอนผ่านเครือข่าย
+dark_mode_desc	หัวข้อสีดํา/ขาว
+unknown_device	อุปกรณ์ที่ไม่ทราบ
+web_qr_desc	กรอก URL นี้ในเครื่องใช้งาน PC
+favorites_empty	ยังไม่มีคนโปรด ยกเครื่องยาวนานเพื่อเพิ่ม
+cannot_open	เปิดไม่ได้
+whitelist_title	ไวท์ลิสต์
+device_name_title	ชื่ออุปกรณ์:
+failed	ล้มเหลว
+pause	Pause
+preparing	เตรียม...
+lang_switched	ภาษาเปลี่ยน
+auto_wifi_desc	เริ่มฟังเมื่อเชื่อมต่อเครือข่ายที่จำไว้ หยุดเมื่อออก
+cn_status_receiving_fmt	รับ... %s KB
+send	ส่ง
+download_share	แบ่งเพื่อดาวน์โหลด
+chin_padding	ปัดขัดขัด
+favorites	เครื่องมือโปรด
+advanced_tip	ข้อแนะนําโปร: รวมกับ FRP/Ngrok หรือ ZeroTier แล้วเติมที่อยู่สาธารณะที่สร้างขึ้นใน Direct Connect
+toast_input_ip	กรุณาใส่ IP และร่องตัว
+cn_upnp_ok_fmt	โดนตี! Addr: %s \\n ให้เพื่อนร่วมเพศเติมมัน
+update_success	ปรับปรุง
+cn_status_recv_unzip	ได้รับ, ถอน ...
+saved_to_local	เก็บไว้ในพื้นที่
+stun_tip	NAT Addr: คลิกสอนด์ทางขวา
+save_history	บันทึกลงในประวัติย้อนหลัง
+ui_size_medium	สูง
+network	เครือข่าย
+general	ทั่วไป
+select_mode	เลือกโหมดโอน
+direct_self	ไม่สามารถเชื่อมต่อตัวเองได้
+gen_pin_btn	เลือกไฟล์ & gen PIN
+reject	ยกเลิก
+total_progress	การ พัฒนา
+send_folder	>> [ส่งโฟลเดอร์นี้] <<
+quiet_hours_desc	หยุดรับในเวลาที่ตั้งไว้ แล้วกลับมาทำงานเองเมื่อหมดช่วง
+clear	สะดวก
+add_blacklist	เพิ่มรายการดํา
+follow_system	ตามระบบ
+not_probed	ไม่ถูกตรวจสอบ
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	ส่ง... %s KB ส่ง

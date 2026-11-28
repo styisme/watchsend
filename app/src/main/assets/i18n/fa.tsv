@@ -1,0 +1,389 @@
+cancel	لغو
+ui_size_large	بزرگ
+service_guard	نگهبان سرویس
+all_deleted	همه شون پاک شده
+year_suffix	/
+cn_status_prepare_failed	آماده شدن شکست خورده
+recv_request	درخواست را دریافت کنید
+set_name	نام دستگاه:
+shape_auto	دور انتخاب (خود)
+shape_square	مربع نیروی
+record	تاریخ را دریافت کنید
+quick_save_off	هر بار بپرس
+silent_install_desc	نیاز به ریشه/شیزوکو
+save_album_desc	عکس ها/ ویدئو ها را به گالری ذخیره کنید
+recv_done	دریافت شد، به دانلود ها ذخیره شد
+toast_input_pin	لطفا شماره PIN شش رقمی را وارد کنید
+unzip_fail	Unzip شکست خورده
+direct_send	ارسال مستقیم
+fingerprint_label	اثر انگشت
+folder_prefix	پوشه
+folder	پوشه
+stop	توقف
+size	حجم:
+selected_files_fmt	فایل های %d انتخاب شده (%s)
+connect_recv_btn	ارتباط و دریافت
+lang_title	تنظیمات زبان
+sending_title	ارسال فایل
+delete_all	حذف همه
+filter_dialog_title	بلاک اکسست
+fingerprint_phrase	عبارت را بررسی کنید
+export_log	دفترچه صادرات
+pin_code	کد PIN
+send_done	فرستاده شد!
+service_running	تماشاکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنارکنار
+filter_updated	فیلتر به روز شده
+auto_start	شروع خودکار در بوت
+removed_from_list	از لیست حذف شد
+input_direct_ip	IP همتایی: بندر
+size_label	حجم:
+select_file_gen_pin	فایل و کد PIN ژن را انتخاب کنید
+https_enable_desc	ممکنه به دستگاه هاي قدیمی تاثير پيدا کنه
+close	بستن
+low_perf_desc	انیمیشن های UI را کاهش دهید
+resume	Resume
+transfer_success	موفقیت
+swipe_back	فعال‌سازی بازگشت درون برنامه
+copy_fingerprint	آدرس کپی
+about_title	در مورد
+battery_stop_desc	زیر ۱۵٪ و بدون شارژ متوقف می‌شود
+share_failed	سهم شکست خورده
+about_desc_watchsend	نویسنده: styisme \\n AI Assisted \\n مجوز MIT \\n \\n سازگار با LocalSend v2.2
+resend_queue	در انتظار ارسال دوباره
+cn_status_upnp_req	درخواست نقشه برداری پورت UPnP...
+remove_favorite	از favorites حذف کنید
+input_pin_hint	شماره شماره PIN شش رقمی را وارد کنید
+language	زبان
+quick_save_on	اتوماتیک همه چیز رو قبول میکنه
+cn_read_failed	فایل های خواندن شکست خورده
+quick_save_paired	اتوماتیک قبول favorites
+settings_title	تنظیمات
+log_empty	گزارش خالی است
+unzip_ok	موفقیت Unzip
+quick_save	ذخیره سریع
+recv_loc_album	Save to album
+theme_dark	حالت تاریک
+stun_fail	STUN شکست خورده (NAT متقابل)
+favorite_removed	از محبوب ها حذف شد
+add	افزودن
+port_dialog_title	پورت:
+auto_wifi	شروع خودکار با Wi-Fi
+cn_upnp_rejected_fmt	شکست خورده: روتر نقشه برداری را رد کرد (%d).
+modify_pin	تغییر PIN
+low_perf_mode	عملکرد پایین
+recv_failed	دریافت شکست خورده:
+stun_probe_btn	سوب STUN
+port	پورت:
+recv_file_title	دریافت فایل
+day_yesterday	دیروز
+receiving_prefix	دریافت...
+share_file	اشتراک گذاری فایل
+cn_direct_invalid	وارد IP عمومی و پورت
+total_size_fmt	%s کل
+cn_status_direct_read	...کاغذ هاي خواندن براي ارسال مستقیم
+device_server	سرور
+cn_status_recv_done	دریافت شد! دانلود شده
+geek_mode	حالت گئک
+chin_padding_desc	برای ساعت های گرد با چنگ (به عنوان مثال موتو 360)
+packing	... بسته بندی پرونده ها
+timeout	مدت‌زمان جستجو
+getting	...حالا
+transferring	انتقال...
+ipv6_none	IPv6 محلی: پیدا نشده فقط LAN یا تونل
+send_success	فرستاده شد
+received_empty	No received files yet
+sending_percent	ارسال کردن
+clear_all	همه رو پاک کن
+label	برچسب
+ip_address	آدرس آی‌پی
+silent_install	نصب خاموش
+backup_import	واردات از کلپبورد
+low_space_refused	فضای کافی نیست، دریافت رد شد
+contributors	مشارکت کنندگان
+save_dir_label	به:
+backup	پشتیبان گیری / بازیابی
+unknown_file	فایل ناشناخته
+auto_save	ذخیره خودکار
+remove_device_fmt	برای حذف (%d) ضربه بزنید
+clipboard	کلیپ بورد
+day_suffix	
+select_app	اپلیکیشن را انتخاب کنید
+send_n_files	ارسال فایل %1 (s)
+nat_addr	NAT Addr
+back_prev	برگرد
+action	اقدام
+text	متن
+files_suffix	فایل‌ها
+battery_opt	Battery optimization whitelist
+transfer_settings	انتقال
+recv_loc_received	Unified inbox
+clipboard_empty	کليبورد خالي شده
+add_whitelist	فهرست سفید اضافه کنید
+edit_btn	ویرایش
+swipe_back_toast	برای بازگشت به عقب
+quiet_end	سکوت تا
+backup_export	صادرات به کلپبورد
+ip_prefix	آی‌پی:
+sending_prefix	فرستادن...
+about_desc	WatchSend یک ابزار انتقال فایل سطح گک است که کنوانسیون ها را شکسته است. \\n 1. کاملا سازگار با پروتکل LocalSend LAN، پشتیبانی از آندروید 2.3 + \\n 2. انتقال رمز عبور 6 رقمی اصلی در شبکه، شکستن محدودیت های LAN. \\n 3. پشتیبانی از اتصال مستقیم P2P عمومی، سرعت و امنیت در دست شما. \\n هیچ سرور مورد نیاز نیست، چند پلتفرم. \\n \\n نسل AI-مساعده، منبع باز: MIT مجوز.
+dynamic_color_desc	رنگ های ورق دیواری سیستم را دنبال کنید
+other	سایر
+auto_save_desc	فایل ها را به طور خودکار قبول کنید
+manage_acl_desc	مدیریت دستگاه های قابل اعتماد
+selected_files	فایل های انتخاب شده
+theme_light	حالت نور
+cn_status_packing	... بسته بندی پرونده ها
+no_record	هیچ سوابق
+file	فایل
+dark_mode	حالت تاریک
+start_service	شروع
+wants_to_send_you	ميخواد پرونده ها رو بهتون بفرستد
+sending	فرستادن...
+backup_title	پشتیبان گیری و بازیابی
+timeout_dialog_title	زمان بندی
+removed	حذف شده
+voice_unsupported	ورودی صدا پشتیبانی نمی شود
+device_mobile	موبایل
+filter_ext_title	مخارج خطرناک را مسدود کنید
+restart_tip	زبان تغییر کرد
+send_all_devices	ارسال به همه دستگاه‌ها
+recv_location	Receive location
+pin_prefix	پين:
+save_dir_prefix	به:
+ui_scale_dialog_title	UI مقیاس
+battery_opt_off	Tap to open system settings
+device_headless	خدمات
+failed_prefix	ناموفق
+web_enable	امکان اشتراک گذاری وب
+cn_status_send_done	فرستاده شده منتظر همسال
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	دریافت شکست خورده: %s
+direct_send_done	ارسال مستقیم کامل!
+pair_qr	Pairing QR
+compress_image	فشرده‌سازی تصویر پیش از ارسال
+cn_upnp_exception_fmt	خطا: %s
+settings	تنظیمات
+ui_size_small	کوچک
+round_screen_opt_desc	جلوگیری از قطع کناره
+author	توسعه‌دهنده
+interrupted	قطع شده
+auto_wifi_list	شبکه‌های Wi-Fi ذخیره‌شده
+input_ip	IP دستی
+cn_status_send_failed_fmt	ارسال شکست خورده: %s
+timeout_settings	زمان زمان جستجو
+not_selected	هیچ فایل انتخاب نشده
+ipv6_local	IPv6 محلی: [%s]:53317 (رابط مستقیم)
+gen_pin_send	PIN را تولید کنید و ارسال کنید
+files_count_fmt	%d فایل ها
+remove_whitelist	لیست سفید را حذف کنید
+prepare_failed	آماده شدن شکست خورده
+saved_to_dir_toast	به آلبوم/ دانلود ها ذخیره شده
+media	رسانه
+send_completed	فرستاده شد
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	ميخواد پرونده ها رو بهتون بفرستد
+battery_stop	توقف در باتری کم
+running	در حال اجرا
+pin_on	شماره PIN فعلی:
+empty_scanning	اسکن کردن...
+month_suffix	/
+protocol_label	پروتکل
+probing	...مطلع کردن
+pin_off	PIN: غیرفعال
+use_pin	فعال کردن PIN
+use_pin_desc	افزایش امنیت دریافت
+quiet_start	سکوت از
+device_desktop	PC
+receiving_title	دریافت فایل
+manage_acl	مدیریت لیست سفید/ سیاه
+web_enable_desc	انتقال مرورگر
+blacklist_title	لیست سیاه
+recv_completed	دریافت
+about	درباره
+swipe_back_desc	روشن: بازگشت سیستم مسدود و بازگشت با کشیدن در صفحه انجام می‌شود. خاموش: بازگشت سیستم برمی‌گردد
+view_blacklist	لیست سیاه را مشاهده کنید
+not_set	تنظیم نشده
+cn_upnp_api_err	شکست خورده: خطا API UPnP روتر
+unzipping	...از زپ باز کردن
+direct_mode	حالت مستقیم P2P
+slow_mode_desc	محدود کردن انتقال به ۱٫۵ مگابایت/ث برای کاهش گرما و مصرف
+save_album	ذخیره در آلبوم
+acl_dialog_title	لیست سفید/ لیست سیاه
+app	برنامه
+web_qr	URL وب
+input_text	پیام ارسال کنید
+cross_net_desc	نیازی به همان اتصال وای فای نیست، کانال مستقیم گیج.
+edit	ویرایش
+auto_start_desc	در پس زمینه اجرا کنید
+voice_input	صدا
+received	دریافت
+completed	تکمیل شد
+remaining	زمان رسانی
+accept	پذیرفتن
+add_btn	+ اضافه کردن
+direct_failed	مستقیم شکست خورد:
+remark_label	نام مستعار
+preparing_direct	آماده شدن مستقیم...
+anim	انیمیشن UI
+device	دستگاه
+nearby_devices	دستگاه‌های اطراف
+send_file	ارسال فایل
+ipv6_not_found	IPv6 عمومی یافت نشد
+scan	اسکن
+share_log_missing	فایل ثبت نام یافت نشد
+cross_net	شبکه های مختلف
+filter_ext_hint	افزونه های بلاک (قطر جدا شده، خالی تا غیرفعال)
+devices_nearby	دستگاه‌های اطراف
+save_fail	نجات شکست خورده
+screen_shape	شکل صفحه نمایش
+manual_device	دستگاه دستی
+no_device_scan	دستگاهي نداره، براي اسکن کردن ضربه بزن
+recv_unzipping	دریافت، استخراج...
+file_count	فایل: %d
+receive	دریافت
+stopped	متوقف
+cn_direct_send	ارسال مستقیم انتخاب شده
+https_enable	فعال کردن HTTPS
+added_to_list	به لیست اضافه شد
+manage_list	مدیر لیست
+confirm	تأیید
+stop_service	توقف
+open_file	باز کردن فایل
+pin_title_dialog	تغییر PIN
+cn_pin_prefix_fmt	شماره PIN: %s
+ipv6_format_direct	IPv6 محلی: [%s]:53317 (رابط مستقیم)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	ارسال فایل
+selected_prefix	انتخاب شده
+round_screen_opt	انتخاب صفحه دایره
+clear_all_files	حذف همه
+cn_upnp_notfound	شکست خورد: هیچ روتر UPnP پیدا نشده
+input_address	آدرس ورودی
+select_folder_send	>> [این پوشه را بفرستید] <<
+service_ready	انتقال فایل LAN آماده، برای بازگشت ضربه بزنید
+about_credits	نویسنده \\n styisme \\n \\n کمک کنندگان \\n AI دستیار (LLM)
+clear_all_files_btn	تمام فایل ها را پاک کنید
+install_apk	نصب
+from_device	از دستگاه
+add_ip	اضافه کردن IP
+auto_whitelist_desc	فقط دستگاه های فهرست سفید
+remove_blacklist	لیست سیاه را حذف کنید
+nat_public_untested	NAT Public Addr: آزمایش نشده
+direct_sending	ارسال مستقیم...
+stun_probe	سوب STUN
+read_failed	خواندن شکست خورده
+file_not_found	فایل یافت نشد
+favorite_added	به محبوب ها اضافه شد
+send_failed	ارسال شکست خورده
+speed	سرعت
+cn_status_packaged	بسته بندی شده، راه اندازی کانال...
+cn_gen_pin_send	PIN را تولید کنید و ارسال کنید
+theme_auto	سیستم دنبال کردن
+cn_status_direct_send	از طریق شبکه ی عمومی مستقیم...
+device_security	دستگاه و امنیت
+theme_mode	حالت موضوع
+recv_by_date	Split by date
+add_files	فایل ها را اضافه کنید
+start	شروع
+dynamic_color	رنگ متحرک
+calculating	حساب کردن...
+manage	مدیریت
+cn_status_direct_done	ارسال مستقیم کامل!
+compress_image_desc	کوچک‌کردن تصاویر بزرگ‌تر از ۷۲۰ پیکسل
+auto_whitelist	خودروی ذخیره کردن مورد علاقه
+stun_wait	...استون سرو...
+shape_round	گرد و غروب
+select_title_desc	محتوای را انتخاب کنید
+save_history_desc	ثبت ثبت انتقال
+packed_connecting	بسته شده، وصل شده...
+cn_selected_fmt	فایل های %d انتخاب شده، کل %s
+current_file	فایل فعلی
+list_empty	لیست خالی است
+pin_incorrect	شماره شماره اشتباه، دوباره امتحان کن
+ui_size	اندازه UI
+cn_status_connecting	ارتباط...
+import_ok	واردات
+delete_confirm	Delete this file?
+view_whitelist	مشاهده فهرست سفید
+add_favorite	افزودن به علاقه‌مندی‌ها
+received_files	Received files
+delete_record	حذف رکورد
+ip_format_error	فرمت IP غیرفعال
+slow_mode	حالت کند
+cn_upnp_off	شکست خورده: روتر ممکن است UPnP غیرفعال شده باشد.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	دریافت از طریق اطلاعیه
+resend_queue_fmt	%d فایل بار قبل ارسال نشد. الان دوباره ارسال شود؟
+port_settings	تنظیمات بندر
+service_guard_desc	اگر سیستم سرویس را ببندد دوباره راه‌اندازی می‌کند (بررسی هر ۱۵ دقیقه)
+log	گزارش
+unzip	از زاپ به dir فعلی جدا کن
+enter_pin	PIN گیرنده را وارد کنید
+receive_request	درخواست فایل وارد
+select_title	انتخاب
+cn_status_direct_pct_fmt	ارسال مستقیم... %d%% (%s/%s KB)
+receive_history	تاریخچه دریافت
+copied_hint	کپی شد
+no_app	هیچ اپلیکیشن ای وجود ندارد
+export_ok	صادرات
+no_device	دستگاهی نیست — برای جستجو بزنید
+receive_notif_desc	نیاز به مجوز سیستم
+download_share_desc	اجازه دهید دستگاه های LAN فایل ها را از پوشه های OldSend شما از طریق LocalSend خارج کنند
+upnp_punch	خودکار UPnP
+empty_folder	پوشه خالی
+cn_status_self	نمیتونم به خودم ارتباط مستقیم برقرار کنم، از دستگاه دیگری استفاده کنم.
+connecting	ارتباط...
+cn_status_direct_failed_fmt	ارسال مستقیم شکست خورده: %s
+device_web	وب
+select_lang	زبان را انتخاب کنید
+stun_ok	NAT مخاطب عمومی:
+files_count_prefix	فایل‌ها
+cn_pin_invalid	شماره شماره PIN شش رقمی را وارد کنید
+return_to_devices	بازگشت به دستگاه ها
+device_details	جزئیات دستگاه
+unknown_size	اندازه ناشناخته
+local_ipv6	IPv6 محلی
+quiet_hours	ساعت‌های سکوت
+cross_net_title	انتقال شبکه
+dark_mode_desc	موضوع سیاه و سفید
+unknown_device	دستگاه ناشناخته
+web_qr_desc	این URL را در مرورگر کامپیوتر خود تایپ کنید
+favorites_empty	هنوز فارویت نداریم، دستگاهی را برای اضافه کردن فشار دهید
+cannot_open	نمیتونم باز کنم
+whitelist_title	لیست سفید
+device_name_title	نام دستگاه:
+failed	ناموفق
+pause	Pause
+preparing	آماده شدن
+lang_switched	زبان تغییر کرد
+auto_wifi_desc	با اتصال به شبکه ذخیره‌شده شروع و با خروج متوقف می‌شود
+cn_status_receiving_fmt	دریافت... %s KB
+send	ارسال
+download_share	اشتراک گذاری برای دانلود
+chin_padding	چنگ پادینگ
+favorites	دستگاه های مورد علاقه
+advanced_tip	نکته حرفه ای: با FRP/Ngrok یا ZeroTier ترکیب کنید و آدرس عمومی تولید شده را در Direct Connect پر کنید.
+toast_input_ip	لطفا IP و پورت همتایی را وارد کنید
+cn_upnp_ok_fmt	.درسته شده ! آدرسه عمومی شما: %s \\n اجازه دهید همتایان این را پر کنند
+update_success	به روز رسانی شده
+cn_status_recv_unzip	دریافت، استخراج...
+saved_to_local	ذخیره شده در محله
+stun_tip	NAT Addr: روی صوفی سمت راست کلیک کنید
+save_history	ذخیره در تاریخچه
+ui_size_medium	متوسط
+network	شبکه
+general	عمومی
+select_mode	حالت انتقال را انتخاب کنید
+direct_self	نمیتونم با خودم ارتباط برقرار کنم
+gen_pin_btn	فایل و کد PIN ژن را انتخاب کنید
+reject	رد
+total_progress	پیشرفت
+send_folder	>> [این پوشه را بفرستید] <<
+quiet_hours_desc	در این بازه دریافت متوقف و سپس خودکار از سر گرفته می‌شود
+clear	روشن
+add_blacklist	اضافه کردن لیست سیاه
+follow_system	پیروی از سیستم
+not_probed	بررسی نشده
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	ارسال... %s KB ارسال شد

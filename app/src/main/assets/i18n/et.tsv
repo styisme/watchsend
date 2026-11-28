@@ -1,0 +1,389 @@
+cancel	Katkesta
+ui_size_large	Suur
+service_guard	Teenuse valvur
+all_deleted	Kõik puhtaks.
+year_suffix	/
+cn_status_prepare_failed	Valmistamine ebaõnnestunud
+recv_request	Võta vastu taotlus
+set_name	Seadme nimi:
+shape_auto	Rundi valik (autot)
+shape_square	Võimu ruudus
+record	Võta vastu ajalugu
+quick_save_off	Küsi iga kord
+silent_install_desc	Vajad Root/Shizuku
+save_album_desc	Salvestada pildid/videod galeriisse
+recv_done	Saada, salvestada.
+toast_input_pin	Palun kirjuta 6-numberine PIN.
+unzip_fail	Unzip ebaõnnestunud
+direct_send	Otsene saatmine
+fingerprint_label	Sõrmejäljed
+folder_prefix	Kaust
+folder	Kaust
+stop	Peata
+size	Suurus:
+selected_files_fmt	Valitud %d failid (%s)
+connect_recv_btn	Sõltumine ja vastuvõtmine
+lang_title	Keelte seaded
+sending_title	Saada faili
+delete_all	Kustuta kõik
+filter_dialog_title	Block Exts
+fingerprint_phrase	Tõendame sõnad
+export_log	Ekspordi log
+pin_code	PIN-kood
+send_done	Saatsin!
+service_running	VaataLõppimine
+filter_updated	Filter ajakohastatud
+auto_start	Automaatne algus käivitamisel
+removed_from_list	Loetelt eemaldatud
+input_direct_ip	Õigusriigi IP:Port
+size_label	Suurus:
+select_file_gen_pin	Valige faili ja generaator PIN
+https_enable_desc	Võib mõjutada vanu seadmeid
+close	Sulge
+low_perf_desc	Vähendada kasutajaliidese animatsioonid
+resume	Resume
+transfer_success	Edu
+swipe_back	Luba rakendusesisene tagasiliikumine
+copy_fingerprint	Kopioon- aadress
+about_title	Üle
+battery_stop_desc	Peatub alla 15% laadimata
+share_failed	Osa ei õnnestunud
+about_desc_watchsend	Autor: styisme \\n AI Assisted \\n MIT litsents \\n \\n LocalSend v2.2 kompatibilne
+resend_queue	Ootab uuesti saatmist
+cn_status_upnp_req	Palusin UPnP-portide kaardistamist...
+remove_favorite	Võtke ära lemmikidest
+input_pin_hint	Sisesta 6-numberine PIN
+language	Keel
+quick_save_on	Autotakse kõik.
+cn_read_failed	Lugefileid ei õnnestunud
+quick_save_paired	Automaatselt aktsepteerida lemmikkeesi
+settings_title	Seadistused
+log_empty	Logi on tühi
+unzip_ok	Ühendav võistlus
+quick_save	Kiirsalvestus
+recv_loc_album	Save to album
+theme_dark	Pimed moodud
+stun_fail	STUN ebaõnnestunud (sümmetriline NAT)
+favorite_removed	Lühikest eemaldatud
+add	Lisa
+port_dialog_title	Värava
+auto_wifi	Automaatne käivitus Wi-Fi järgi
+cn_upnp_rejected_fmt	Ebaõnnestunud: router lükkas tagasi kaardimist (%d).
+modify_pin	Muudake PIN-i
+low_perf_mode	Väikesed tooted
+recv_failed	Võtmine ebaõnnestunud:
+stun_probe_btn	STUN Probe
+port	Värava
+recv_file_title	Saada faili
+day_yesterday	Eile.
+receiving_prefix	Saadme...
+share_file	Andmefaili jagamine
+cn_direct_invalid	Sisestage avaliku IP- ja sadama
+total_size_fmt	Kokkuvõtt %s
+cn_status_direct_read	Kas sa saadad otse...
+device_server	Server
+cn_status_recv_done	Võite alla laadida
+geek_mode	Geek moodi
+chin_padding_desc	Rünnakujulised kellal (nt Moto 360)
+packing	Pakkimisfailid...
+timeout	Leitavuse aegumine
+getting	Saad...
+transferring	- Üleviimine...
+ipv6_none	Kohalik IPv6: ei leitud.
+send_success	Saada
+received_empty	No received files yet
+sending_percent	Lähetamine
+clear_all	Kõik puhtaks.
+label	Märkide
+ip_address	IP-aadress
+silent_install	Vaikselt paigaldamine
+backup_import	Impordi kliimapordist
+low_space_refused	Salvestusruum ei ole piisav, vastuvõtt keelatud
+contributors	Kaasautorid
+save_dir_label	Säästa:
+backup	Varundus / taastamine
+unknown_file	Tundmatu faili
+auto_save	Automaatne salvestus
+remove_device_fmt	Tap eemaldada (%d)
+clipboard	Piltkaardi
+day_suffix	
+select_app	Vali rakendus (APK)
+send_n_files	Saada faili %1 (s)
+nat_addr	NAT Addr
+back_prev	Mine tagasi.
+action	Tegevus
+text	Tekst
+files_suffix	Failid
+battery_opt	Battery optimization whitelist
+transfer_settings	Üleandmine
+recv_loc_received	Unified inbox
+clipboard_empty	Kliimapord on tühi.
+add_whitelist	Lisage valge nimekiri
+edit_btn	Muuda
+swipe_back_toast	Pöörake tagasi.
+quiet_end	Vaikne kuni
+backup_export	Eksport kliimapordisse
+ip_prefix	IP-aadress:
+sending_prefix	Saadan...
+about_desc	WatchSend on geek-tasemel failide üleandmise tööriist, mis rikub konventsioone. \\n 1. Täiesti ühilduv LocalSend LAN protokolliga, toetab Android 2.3+. \\n 2. Originaalne 6-numberine salasõna võrguüleandmine, rikub LAN piirid. \\n 3. Toetab avalikku P2P otsest ühendust, kiirust ja turvalisust teie käes. \\n Ei vaja serverit, cross-platvormi. \\n \\n AI-aidanud põlvkond, avatud allika: MIT litsents.
+dynamic_color_desc	Järgne süsteemi tapetikle värvi
+other	Muu teave
+auto_save_desc	Automaatselt aktsepteerida failid
+manage_acl_desc	Kasuta usaldusväärseid seadmeid
+selected_files	Valitud failid
+theme_light	Valgusviis
+cn_status_packing	Pakkimisfailid...
+no_record	Ei ole dokumente
+file	Fail
+dark_mode	Pimed moodud
+start_service	Alusta
+wants_to_send_you	Ta tahab sulle failiid saata.
+sending	Saadan...
+backup_title	Tagasiside & taastamine
+timeout_dialog_title	Aegne lõpp (ms)
+removed	Võtmine
+voice_unsupported	Kõne sisselaske ei toeta
+device_mobile	Rünnak
+filter_ext_title	Räägi ohtlike ekstidest
+restart_tip	Keel muutus
+send_all_devices	Saada kõigile seadmetele
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Säästa:
+ui_scale_dialog_title	Skali kasutajaliikmesriik
+battery_opt_off	Tap to open system settings
+device_headless	Teenus
+failed_prefix	Ebaõnnestus
+web_enable	Võimalda veebi- jaotus
+cn_status_send_done	Saatsin, ootab oma kaaslasi.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Võtmine ebaõnnestunud: %s
+direct_send_done	Otsene saatmine on valmis!
+pair_qr	Pairing QR
+compress_image	Tihenda pildid enne saatmist
+cn_upnp_exception_fmt	Vast: %s
+settings	Seadistused
+ui_size_small	Väike
+round_screen_opt_desc	Vältida randide lõikumine
+author	Autor
+interrupted	Lõpetatud
+auto_wifi_list	Meelespeetud Wi-Fi võrgud
+input_ip	Käsikäelised IP
+cn_status_send_failed_fmt	Lähetamine ebaõnnestunud: %s
+timeout_settings	Otsinguaeg
+not_selected	Ei ole valitud faili
+ipv6_local	Kohalik IPv6: [%s]:53317 (Sisaldusühendus)
+gen_pin_send	Jätkake PIN ja saatke
+files_count_fmt	%d failid
+remove_whitelist	Võtke välja valge nimekiri
+prepare_failed	Valmistamine ebaõnnestunud
+saved_to_dir_toast	Salvestatud albumi/lõppimine
+media	Meedia
+send_completed	Saada
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Ta tahab sulle failiid saata.
+battery_stop	Peata madala aku korral
+running	Töötab
+pin_on	Praegune PIN:
+empty_scanning	Skanneerimine...
+month_suffix	/
+protocol_label	Protokolli
+probing	- Uurimine...
+pin_off	PIN: väljas
+use_pin	Võimalda PIN-i
+use_pin_desc	Kindlustuse suurendamine
+quiet_start	Vaikne alates
+device_desktop	PC
+receiving_title	Saadafaili
+manage_acl	Valge/must loetelu juhtimine
+web_enable_desc	Brauseri üleandmine
+blacklist_title	Keelatud loend
+recv_completed	Saadi
+about	Teave
+swipe_back_desc	Sees: süsteemi tagasi on blokeeritud, tagasi liigutakse ekraanil tõmmates. Väljas: süsteemi tagasi taastub
+view_blacklist	Vaata mustaruanne
+not_set	Ei ole seadistatud
+cn_upnp_api_err	Ruterin UPnP API viga.
+unzipping	- Võta käe lahti.
+direct_mode	P2P otsene režiim
+slow_mode_desc	Piira ülekannet 1,5 MB/s-ni, et vähendada kuumenemist ja kulu
+save_album	Salvesta albumisse
+acl_dialog_title	Valge nimekiri/must nimekiri
+app	Rakendus
+web_qr	Web-URL
+input_text	Küsi teksti
+cross_net_desc	Ei vaja sama Wi-Fi- ja geek-kanali otsest ühendust.
+edit	Muuda
+auto_start_desc	Käivitamine taustal
+voice_input	Kõne
+received	Saadi
+completed	Valmis
+remaining	Aeg
+accept	Nõustu
+add_btn	+ Lisada
+direct_failed	Otsene ebaõnnestumine:
+remark_label	Üldnimi
+preparing_direct	Valmistame otsese...
+anim	Kasutaja kasutajasõna animatsioon
+device	Seadme
+nearby_devices	Läheduses asuvad seadmed
+send_file	Küsi faili
+ipv6_not_found	Avalik IPv6 ei leitud
+scan	Skanneerimine
+share_log_missing	Logufail ei leitud
+cross_net	Ülikoor
+filter_ext_hint	Bloki laiendused (komma eraldatud, tühi disable)
+devices_nearby	Läheduses asuvad seadmed
+save_fail	Salvestamine ebaõnnestunud
+screen_shape	Piltkava kuju
+manual_device	Käsikäik
+no_device_scan	Pole seadmeid, pane pane kähku.
+recv_unzipping	Saadsin, võtsin...
+file_count	Failid: %d
+receive	Võta vastu
+stopped	Peatatud
+cn_direct_send	Otsene saatmine valitud
+https_enable	HTTPS aktiveerimine
+added_to_list	Lisatud nimekirja
+manage_list	Loetelujuhataja
+confirm	Kinnita
+stop_service	Peata
+open_file	Ava fail
+pin_title_dialog	Muudake PIN-i
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Kohalik IPv6: [%s]:53317 (Sisaldusühendus)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Küsi faili
+selected_prefix	Valitud
+round_screen_opt	Rundava ekraani valik
+clear_all_files	Kustuta kõik
+cn_upnp_notfound	Ebaõnnestunud: ei leitud UPnP-ruuteri.
+input_address	Sisendadress
+select_folder_send	>> [Lisake see kaard] <<
+service_ready	LAN-faili edastamine valmis, lööge tagasi
+about_credits	Autor \\n styisme \\n \\n Ainstaants \\n AI assistent (LLM)
+clear_all_files_btn	Puhasta kõik failid
+install_apk	Install
+from_device	Sõidukiga
+add_ip	Lisage IP
+auto_whitelist_desc	Ainult valges nimekirjas olevad seadmed
+remove_blacklist	Võtke välja mustlist
+nat_public_untested	NATi avalik-õiguslik kohtunik: uurimata
+direct_sending	Otsene saatmine...
+stun_probe	STUN Probe
+read_failed	Lugemine ebaõnnestunud
+file_not_found	Fail ei leitud
+favorite_added	Lisatud lemmikkehele
+send_failed	Lähetamine ebaõnnestunud
+speed	Kiirus
+cn_status_packaged	Pakitud, moodustatakse kanaal...
+cn_gen_pin_send	Jätkake PIN ja saatke
+theme_auto	Järgne süsteemi
+cn_status_direct_send	Saada otse avalikkuse kaudu...
+device_security	Seadmed ja turva
+theme_mode	Temaviis
+recv_by_date	Split by date
+add_files	Lase failid lisada
+start	Alusta
+dynamic_color	Dinamiiline värv
+calculating	Arvutades...
+manage	Juhtida
+cn_status_direct_done	Otsene saatmine on valmis!
+compress_image_desc	Vähenda pilte üle 720 px
+auto_whitelist	Auto salvage lemmikloomad
+stun_wait	- STABI uurimine...
+shape_round	Võimsus ringi
+select_title_desc	Võtke sisu
+save_history_desc	Rekordide ülekande logid
+packed_connecting	Pakitud, ühendatud...
+cn_selected_fmt	Valitud %d failid, kogu %s
+current_file	Praegune faili
+list_empty	Nimekiri on tühi.
+pin_incorrect	Valesti PIN, proovige uuesti.
+ui_size	Kasutaja kasutajasõna suurus
+cn_status_connecting	Sisse ühendamine...
+import_ok	Impordi
+delete_confirm	Delete this file?
+view_whitelist	Vaadake valge nimekirja
+add_favorite	Lisa lemmikuks
+received_files	Received files
+delete_record	Pöörake rekord välja
+ip_format_error	Vaevalt IP-formaat
+slow_mode	Aeglane režiim
+cn_upnp_off	Ruter võib olla UPnP-d deaktiivne.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Teatise kaudu vastuvõtt
+resend_queue_fmt	%d faili ei õnnestunud eelmisel korral saata. Saata uuesti?
+port_settings	Portide seadistused
+service_guard_desc	Taaskäivitab teenuse, kui süsteem selle sulgeb (kontroll umbes iga 15 min)
+log	Logi
+unzip	Lõigata praegune dir
+enter_pin	Sisestage vastuvõtja PIN
+receive_request	Saadav faili taotlus
+select_title	Vali
+cn_status_direct_pct_fmt	Otsene saatmine... %d%% (%s/%s KB)
+receive_history	Vastuvõtu ajalugu
+copied_hint	Kopeeritud lõikelauale
+no_app	Ei rakendusi
+export_ok	Ekspordi
+no_device	Seadmeid pole — puuduta skannimiseks
+receive_notif_desc	Nõuakse süsteemi luba
+download_share_desc	Lase LAN-i seadmed LocalSend-i kaudu OldSend-i kaardist failid välja tõmmata
+upnp_punch	Autotööstus
+empty_folder	Tülm kaarti
+cn_status_self	Ma ei saa endast otse ühendada, kasutage teist seadet.
+connecting	Sisse ühendamine...
+cn_status_direct_failed_fmt	Otsene saatmine ebaõnnestunud: %s
+device_web	Veebi
+select_lang	Valike keel
+stun_ok	NAT avalik-õiguslik kohtunik:
+files_count_prefix	Failid
+cn_pin_invalid	Sisesta 6-numberine PIN
+return_to_devices	Tagasi seadmetele
+device_details	Seadme üksikasjad
+unknown_size	Tundmatu suurus
+local_ipv6	Kohalik IPv6
+quiet_hours	Vaiksed tunnid
+cross_net_title	Ülikoorilise ülekande
+dark_mode_desc	Must-valge teema
+unknown_device	Tundmatu seadme
+web_qr_desc	Kirjuta see URL oma arvutis
+favorites_empty	Pole veel lemmikseid, lülitage seadme juurde
+cannot_open	Ei saa avada.
+whitelist_title	Lubatud loend
+device_name_title	Seadme nimi:
+failed	Ebaõnnestus
+pause	Pause
+preparing	Valmistatakse...
+lang_switched	Keel muutus
+auto_wifi_desc	Alustab meelespeetud võrgus, lahkudes peatub
+cn_status_receiving_fmt	Võtmine... %s KB
+send	Saada
+download_share	Andke alla
+chin_padding	Kinnide palgamine
+favorites	Eelistatud seadmed
+advanced_tip	Pro tip: kombineeri FRP/Ngrok või ZeroTier'iga ja täida genereeritud avalik aadress otsese ühendusse.
+toast_input_ip	Palun kirjuta IP ja port
+cn_upnp_ok_fmt	Teie avalik aadress: %s \\n Las kolleegid täida seda.
+update_success	Päevased
+cn_status_recv_unzip	Saadsin, võtsin...
+saved_to_local	Kohalik salvageerimine
+stun_tip	NAT Addr: Klikke sondil paremale
+save_history	Salvesta ajalukku
+ui_size_medium	Keskmine
+network	Võrk
+general	Üldised seadistused
+select_mode	Valige üleandmise viis
+direct_self	Ma ei saa ennast ühendada.
+gen_pin_btn	Valige faili ja generaator PIN
+reject	Vastata
+total_progress	Edusammud
+send_folder	>> [Lisake see kaard] <<
+quiet_hours_desc	Sellel ajavahemikul peatub vastuvõtt ja taastub automaatselt
+clear	- Jah.
+add_blacklist	Lisada mustaruanne
+follow_system	Järgi süsteemi
+not_probed	Ei uuritud
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Lähetamine... %s KB saadetud

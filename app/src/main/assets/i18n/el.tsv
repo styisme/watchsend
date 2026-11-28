@@ -1,0 +1,389 @@
+cancel	Άκυρο
+ui_size_large	Μεγάλη
+service_guard	Φύλακας υπηρεσίας
+all_deleted	Όλα καθαρά .
+year_suffix	/
+cn_status_prepare_failed	Προετοιμασία αποτυχημένη
+recv_request	Αποδέχεται αίτηση
+set_name	Όνομα συσκευής:
+shape_auto	Επικοινωνία (Αυτοσφαιρική)
+shape_square	Πλατεία Δύναμης
+record	Αποκλείστε την Ιστορία
+quick_save_off	Ρωτήστε κάθε φορά
+silent_install_desc	Απαιτεί Root/Shizuku
+save_album_desc	Αποθηκεύστε φωτογραφίες/vids στην γκαλερί
+recv_done	Αποθηκεύτηκε για λήψη.
+toast_input_pin	Παρακαλούμε εισάγετε το 6 ψηφιακό PIN
+unzip_fail	Αποσυνδεθεί
+direct_send	Επικοινωνία
+fingerprint_label	Φυλικές αποτυπώσεις
+folder_prefix	Φάκελος
+folder	Φάκελος
+stop	Διακοπή
+size	Μέγεθος:
+selected_files_fmt	Επιλεγμένα αρχεία %d (%s)
+connect_recv_btn	Συνδεθείτε και λαμβάνετε
+lang_title	Διάταξη γλώσσας
+sending_title	Αποστέλλοντας αρχείο
+delete_all	Διαγραφή όλων
+filter_dialog_title	Επικεφαλής
+fingerprint_phrase	Ελέγξτε τη φράση
+export_log	Εξαγωγικό ημερολόγιο
+pin_code	Κώδικας PIN
+send_done	Έστειλα!
+service_running	Παρακολούθησέ με.
+filter_updated	Φιλτράρι επικαιροποιημένο
+auto_start	Αυτοκίνητη εκκίνηση στην εκκίνηση
+removed_from_list	Απομακρύνθηκε από την λίστα
+input_direct_ip	Ειδικό IP:Μαύλος
+size_label	Μέγεθος:
+select_file_gen_pin	Επιλέξτε Φάιλ & Γενική PIN
+https_enable_desc	Μπορεί να επηρεάσει παλιά συσκευές
+close	Κλείσιμο
+low_perf_desc	Μείωση των κινουμένων σχεδίων UI
+resume	Resume
+transfer_success	Επιτυχία
+swipe_back	Ενεργοποίηση επιστροφής εντός εφαρμογής
+copy_fingerprint	Δικτυακή διεύθυνση
+about_title	Σχετικά με
+battery_stop_desc	Παύει κάτω από 15% χωρίς φόρτιση
+share_failed	Αποτυχημένη συμμετοχή
+about_desc_watchsend	Έκδοση από: styisme \\n AI Assisted \\n MIT License \\n \\n Συγκριτική με LocalSend v2.2
+resend_queue	Αναμονή επαναποστολής
+cn_status_upnp_req	Ζητάω να χαρτογραφήσει την πύλη UPnP...
+remove_favorite	Απομακρύνετε από τα αγαπημένα
+input_pin_hint	Εισάγετε 6 ψηφιακό PIN
+language	Γλώσσα
+quick_save_on	Αυτοαποδοχή όλων
+cn_read_failed	Διάβασμα αρχείων απέτυχε
+quick_save_paired	Αυτοαποδοχή των αγαπημένων
+settings_title	Ρυθμίσεις
+log_empty	Κενή καταγραφή
+unzip_ok	Αποσυνδεδεμένη επιτυχία
+quick_save	Γρήγορη Αποθήκευση
+recv_loc_album	Save to album
+theme_dark	Διάδρομος σκοτάδι
+stun_fail	ΑΠΕΛΑΣΗΣ ΣΤΟΝ (Συμμετρική NAT)
+favorite_removed	Απομακρύνθηκε από τα αγαπημένα
+add	Προσθήκη
+port_dialog_title	Θύρα:
+auto_wifi	Αυτόματη εκκίνηση με Wi-Fi
+cn_upnp_rejected_fmt	Αποτύχθηκε: ο δρομολογητής απέρριψε την χαρτογράφηση (%d).
+modify_pin	Τροποποίηση PIN
+low_perf_mode	Μικρές επιδόσεις
+recv_failed	Αποτυχημένη λήψη:
+stun_probe_btn	Εξετάζοντας STUN
+port	Θύρα:
+recv_file_title	Αποκλήρωση αρχείου
+day_yesterday	Χθες .
+receiving_prefix	Παραλαμβάνω...
+share_file	Μοιράστε αρχείο
+cn_direct_invalid	Εισάγετε το IP και την πύλη του κοινού
+total_size_fmt	Συνολικά %s
+cn_status_direct_read	Διαβάζοντας αρχεία για απευθείας αποστολή...
+device_server	Διακομιστής
+cn_status_recv_done	Αποκτρίβεται για λήψη
+geek_mode	Τροποποίηση
+chin_padding_desc	Για στρογγυλά ρολόγια με πηγούνι (π.χ. Moto 360)
+packing	- Τα αρχεία συσκευασίας...
+timeout	Λήξη χρόνου ανακάλυψης
+getting	- Παίρνει...
+transferring	Μεταφορά...
+ipv6_none	Τοπικό IPv6: Δεν βρέθηκε.
+send_success	Αποστέλλεται
+received_empty	No received files yet
+sending_percent	Στέλωση
+clear_all	Καθαρίστε τα πάντα.
+label	Ετικέτα
+ip_address	Διεύθυνση IP
+silent_install	Σιωπηλή εγκατάσταση
+backup_import	Εισαγωγή από κλιπ
+low_space_refused	Ανεπαρκής χώρος, η λήψη απορρίφθηκε
+contributors	Συντελεστές
+save_dir_label	Αποθηκεύστε:
+backup	Υποστήριξη / αποκατάσταση
+unknown_file	Άγνωστο αρχείο
+auto_save	Αυτόματη αποθήκευση
+remove_device_fmt	Τεμπήστε για να αφαιρέσετε (%d)
+clipboard	Πίνακας κλιπ
+day_suffix	
+select_app	Επιλέξτε App (APK)
+send_n_files	Στείλτε το αρχείο %1
+nat_addr	Ειδικότερα
+back_prev	Γύρνα πίσω
+action	Δράση
+text	Κείμενο
+files_suffix	Αρχεία
+battery_opt	Battery optimization whitelist
+transfer_settings	Μεταφορά
+recv_loc_received	Unified inbox
+clipboard_empty	Το βιντεοκλειδί είναι άδειο.
+add_whitelist	Προσθήκη Λευκούς Λίστας
+edit_btn	Επεξεργασία
+swipe_back_toast	Γυρίστε για να γυρίσετε πίσω
+quiet_end	Ησυχία έως
+backup_export	Εξαγωγή στην κάμερα
+ip_prefix	IP
+sending_prefix	Στέλνω...
+about_desc	WatchSend is a geek-level file transfer tool that breaks conventions.\\n1. Fully compatible with LocalSend LAN protocol, supporting Android 2.3+.\\n2. Original 6-digit password cross-network transfer, breaking LAN limits.\\n3. Supports public P2P direct connection, speed and security in your hands.\\nNo server needed, cross-platform.\\n\\nAI-assisted generation, open source: MIT License.
+dynamic_color_desc	Ακολουθήστε τα χρώματα του συστήματος τοπίου
+other	Άλλα
+auto_save_desc	Αυτοαποδοχή αρχείων
+manage_acl_desc	Διαχειρίστε αξιόπιστες συσκευές
+selected_files	Επιλεγμένα αρχεία
+theme_light	Τρόπος φωτός
+cn_status_packing	- Τα αρχεία συσκευασίας...
+no_record	Κανένα αρχείο
+file	Αρχείο
+dark_mode	Διάδρομος σκοτάδι
+start_service	Έναρξη
+wants_to_send_you	Θέλει να σου στείλει αρχεία.
+sending	Στέλνω...
+backup_title	Υποστήριξη και αποκατάσταση
+timeout_dialog_title	Επαναχώρηση
+removed	Απομακρύνθηκε
+voice_unsupported	Η φωνητική εισφορά δεν υποστηρίζεται
+device_mobile	Κινή
+filter_ext_title	Αποκλείστε επικίνδυνες εκπομπές
+restart_tip	Αλλαγή γλώσσας
+send_all_devices	Αποστολή σε όλες τις συσκευές
+recv_location	Receive location
+pin_prefix	Πιν:
+save_dir_prefix	Αποθηκεύστε:
+ui_scale_dialog_title	Χρησιμοποιείται σε κλίμακα
+battery_opt_off	Tap to open system settings
+device_headless	Υπηρεσία
+failed_prefix	Απέτυχε
+web_enable	Επιτρέψτε τη διανομή στο διαδίκτυο
+cn_status_send_done	Έστειλε, περιμένει τον συγκάτοικο.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Αποτυχημένη λήψη: %s
+direct_send_done	Επικοινωνία ολοκληρωμένη!
+pair_qr	Pairing QR
+compress_image	Συμπίεση εικόνων πριν την αποστολή
+cn_upnp_exception_fmt	Λάθος: %s
+settings	Ρυθμίσεις
+ui_size_small	Μικρό
+round_screen_opt_desc	Προληπτική αποκοπή της άκρης
+author	Δημιουργός
+interrupted	Διακοπή
+auto_wifi_list	Αποθηκευμένα Wi-Fi
+input_ip	Εγχειρίδιο IP
+cn_status_send_failed_fmt	Αποτυχημένη αποστολή: %s
+timeout_settings	Αναζήτηση Timeout
+not_selected	Κανένα αρχείο δεν έχει επιλεγεί
+ipv6_local	Τοπικό IPv6: [%s]:53317 (Σευθείας σύνδεση)
+gen_pin_send	Γεννήσετε PIN & Στείλτε
+files_count_fmt	%d Φάκελα
+remove_whitelist	Απομακρύνετε την Λευκή λίστα
+prepare_failed	Προετοιμασία αποτυχημένη
+saved_to_dir_toast	Αποθηκεύεται στο άλμπουμ/Downloads
+media	Μέσα
+send_completed	Αποστέλλεται
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Θέλει να σου στείλει αρχεία.
+battery_stop	Παύση σε χαμηλή μπαταρία
+running	Σε λειτουργία
+pin_on	Πίνακας πρόσβασης:
+empty_scanning	Σκάνζ...
+month_suffix	/
+protocol_label	Πρωτοκόλλιο
+probing	Εξετάζοντας...
+pin_off	PIN: ανενεργό
+use_pin	Ενεργοποιήστε PIN
+use_pin_desc	Ενίσχυση της ασφάλειας
+quiet_start	Ησυχία από
+device_desktop	PC
+receiving_title	Αποκλήρωση αρχείου
+manage_acl	Διαχειρίστε λευκή/μαύρη λίστα
+web_enable_desc	Μεταφορά προγράμματος περιήγησης
+blacklist_title	Μαύρη λίστα
+recv_completed	Πληροφορίες
+about	Σχετικά
+swipe_back_desc	Ενεργό: μπλοκάρεται η επιστροφή συστήματος και η επιστροφή γίνεται με σύρσιμο στην οθόνη. Ανενεργό: επιστρέφει η επιστροφή συστήματος
+view_blacklist	Δείτε Μαύρη Λίστα
+not_set	Δεν έχει ρυθμιστεί
+cn_upnp_api_err	Αποτυχή: σφάλμα API του router UPnP.
+unzipping	- Ανοίγω...
+direct_mode	Επικοινωνιακή λειτουργία
+slow_mode_desc	Όριο μεταφοράς 1,5 MB/s για λιγότερη θερμότητα και κατανάλωση
+save_album	Αποθήκευση στο άλμπουμ
+acl_dialog_title	Λευκή/μαύρη λίστα
+app	Εφαρμογή
+web_qr	URL του ιστότοπου
+input_text	Στείλτε κείμενο
+cross_net_desc	Δεν χρειάζεται το ίδιο Wi-Fi, η απευθείας σύνδεση με το κανάλι των αλήτων.
+edit	Επεξεργασία
+auto_start_desc	Τρέξε στο φόντο
+voice_input	Φωνή
+received	Πληροφορίες
+completed	Ολοκληρώθηκε
+remaining	Εποχή
+accept	Αποδοχή
+add_btn	+ Προσθήκη
+direct_failed	Αμετάβλητη:
+remark_label	Παρατσούκλι
+preparing_direct	Προετοιμάζοντας άμεση...
+anim	Εναρμηνεία UI
+device	Εργαλείο
+nearby_devices	Κοντινές συσκευές
+send_file	Στείλτε αρχείο
+ipv6_not_found	Δημόσια IPv6 δεν βρέθηκε
+scan	Σκάν
+share_log_missing	Λογικό αρχείο δεν βρέθηκε
+cross_net	Διασταυρούμενο δίκτυο
+filter_ext_hint	Επέκταση μπλοκ (διαχωρισμένη από σμήνη, κενή μέχρι απενεργοποίηση)
+devices_nearby	Κοντινές συσκευές
+save_fail	Αποτυχημένη αποθήκευση
+screen_shape	Σχήμα οθόνης
+manual_device	Επαγγελματική συσκευή
+no_device_scan	Χωρίς συσκευές, χτύπησε για να το σαρώσεις.
+recv_unzipping	Έλαβες, έβγαλες...
+file_count	Φάκελα: %d
+receive	Λήψη
+stopped	Σταματημένο
+cn_direct_send	Επικοινωνία
+https_enable	Ενεργοποιήστε το HTTPS
+added_to_list	Προσθήκη στη λίστα
+manage_list	Διαχειριστής λίστας
+confirm	Επιβεβαίωση
+stop_service	Διακοπή
+open_file	Άνοιγμα αρχείου
+pin_title_dialog	Τροποποίηση PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Τοπικό IPv6: [%s]:53317 (Σευθείας σύνδεση)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Στείλτε αρχείο
+selected_prefix	Επιλέχθηκε
+round_screen_opt	Επικοινωνία σε στρογγυλή οθόνη
+clear_all_files	Διαγραφή όλων
+cn_upnp_notfound	Αποτυχημένο: δεν βρέθηκε ρουτίρ UPnP.
+input_address	Δικαστική διεύθυνση εισόδου
+select_folder_send	>> [Πάρε αυτό το φάκελο] <<
+service_ready	Η μεταφορά αρχείων LAN είναι έτοιμη, πατήστε για να επιστρέψετε
+about_credits	Συγγραφέας \\n styisme \\n \\n Συνεισφέροντες \\n AI βοηθός (LLM)
+clear_all_files_btn	Διαγράψτε όλα τα αρχεία
+install_apk	Εγκατάσταση
+from_device	Από την συσκευή
+add_ip	Προσθήκη IP
+auto_whitelist_desc	Μόνο συσκευές λευκής λίστας
+remove_blacklist	Απομακρύνετε τη Μαύρη Λίστα
+nat_public_untested	Δημόσια Δήμαρχος: Ανεξέλεγκτος
+direct_sending	Επικοινωνία...
+stun_probe	Εξετάζοντας STUN
+read_failed	Διάβασμα απέτυχε
+file_not_found	Φίλαιο δεν βρέθηκε
+favorite_added	Προσθήκη σε αγαπημένα
+send_failed	Αποτυχημένη αποστολή
+speed	Γρήγορη
+cn_status_packaged	Τσόρκευα, καθιέρωση κανάλου...
+cn_gen_pin_send	Γεννήσετε PIN και στείλτε
+theme_auto	Συστήματα παρακολούθησης
+cn_status_direct_send	Μεταδίδει μέσω δημόσιας απευθείας...
+device_security	Εργαλείο & Ασφάλεια
+theme_mode	Τόπος Θέματος
+recv_by_date	Split by date
+add_files	Προσθήκη αρχείων
+start	Έναρξη
+dynamic_color	Δυναμικό χρώμα
+calculating	Υπολογίζοντας...
+manage	Διαχειρίστε
+cn_status_direct_done	Επικοινωνία ολοκληρωμένη!
+compress_image_desc	Σμίκρυνση εικόνων άνω των 720 px
+auto_whitelist	Αυτοσυσταθμιστικά αποθηκεύστε τα αγαπημένα
+stun_wait	Η έρευνα STUN...
+shape_round	Πύλη Συναγερμού
+select_title_desc	Επιλέξτε Περιεχόμενο
+save_history_desc	Λογισμικά μεταφοράς καταγραφών
+packed_connecting	Τα μαζεύω, συνδέω...
+cn_selected_fmt	Επιλέγησαν αρχεία %d, συνολικά %s
+current_file	Τεχνητό αρχείο
+list_empty	Η λίστα είναι άδεια .
+pin_incorrect	Λάθος PIN, ξαναπροσπαθήστε.
+ui_size	Μέγεθος UI
+cn_status_connecting	Συνδέοντας...
+import_ok	Εισαγωγή
+delete_confirm	Delete this file?
+view_whitelist	Δείτε Λευκό κατάλογο
+add_favorite	Προσθήκη στα αγαπημένα
+received_files	Received files
+delete_record	Διαγράψτε το αρχείο
+ip_format_error	Απαράβλητη μορφή IP
+slow_mode	Αργή λειτουργία
+cn_upnp_off	Αποτυχημένη: ο δρομολογητής μπορεί να έχει απενεργοποιηθεί το UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Αποκλήρωση μέσω κοινοποίησης
+resend_queue_fmt	%d αρχεία απέτυχαν την προηγούμενη φορά. Επαναποστολή τώρα;
+port_settings	Διάταξη λιμένων
+service_guard_desc	Επανεκκινεί την υπηρεσία αν το σύστημα τη σταματήσει (έλεγχος κάθε ~15 λεπτά)
+log	Καταγραφή
+unzip	Ανοίξτε το zip σε τρέχουσα βλήψη
+enter_pin	Εισάγετε το PIN του αποδέκτη
+receive_request	Ερχόμενη αίτηση αρχείου
+select_title	Επιλογή
+cn_status_direct_pct_fmt	Η απευθείας αποστολή... %d%% (%s/%s KB)
+receive_history	Ιστορικό λήψης
+copied_hint	Αντιγράφηκε στο Πρόχειρο
+no_app	Χωρίς εφαρμογές
+export_ok	Εξαγωγές
+no_device	Καμία συσκευή — πατήστε για σάρωση
+receive_notif_desc	Απαιτείται άδεια συστήματος
+download_share_desc	Αφήστε τα LAN συσκευές να τραβήξουν αρχεία από τα OldSend φακέλους σας μέσω LocalSend
+upnp_punch	Αυτο- UPnP
+empty_folder	Χωρό φάκελο
+cn_status_self	Δεν μπορώ να συνδεθώ με τον εαυτό μου, χρησιμοποιώ μια άλλη συσκευή.
+connecting	Συνδέοντας...
+cn_status_direct_failed_fmt	Αμελή αποστολή αποτύχει: %s
+device_web	Ιστοσελίδα
+select_lang	Επιλέξτε Γλώσσα
+stun_ok	NAT Δημόσια Διοικητής:
+files_count_prefix	Αρχεία
+cn_pin_invalid	Εισάγετε 6 ψηφιακό PIN
+return_to_devices	Επιστροφή στις συσκευές
+device_details	Λεπτομέρειες συσκευής
+unknown_size	Αγνωστή μέγεθος
+local_ipv6	Τοπική IPv6
+quiet_hours	Ώρες ησυχίας
+cross_net_title	Διαδικτυακή μεταφορά
+dark_mode_desc	Μαύρο/λευκό θέμα
+unknown_device	Αγνωστή συσκευή
+web_qr_desc	Τυπώστε αυτό το URL στο πρόγραμμα περιήγησης υπολογιστή σας
+favorites_empty	Δεν υπάρχουν ακόμα αγαπημένα, πατήστε μακρά μια συσκευή για να προσθέσετε
+cannot_open	Δεν μπορώ να ανοίξω.
+whitelist_title	Λευκή λίστα
+device_name_title	Όνομα συσκευής:
+failed	Απέτυχε
+pause	Pause
+preparing	Ετοιμάζομαι...
+lang_switched	Αλλαγή γλώσσας
+auto_wifi_desc	Ξεκινά σε αποθηκευμένο δίκτυο, παύει όταν φεύγεις
+cn_status_receiving_fmt	Αποκάλυψη... %s KB
+send	Αποστολή
+download_share	Συμμετοχή για λήψη
+chin_padding	Παντοπλέξιμο
+favorites	Προτιμώ τις συσκευές
+advanced_tip	Προ Συμβουλή: Συνδυάστε με FRP/Ngrok ή ZeroTier, και συμπληρώστε τη γενεθείσα δημόσια διεύθυνση στο Direct Connect.
+toast_input_ip	Παρακαλούμε εισάγετε IP και port
+cn_upnp_ok_fmt	Το κοινό σας διεύθυνση: %s \\n Αφήστε τον συνάδελφο να συμπληρώσει αυτό.
+update_success	Επόμενο άρθρο
+cn_status_recv_unzip	Έλαβες, έβγαλες...
+saved_to_local	Αποθηκεύεται τοπικά
+stun_tip	Κάντε κλικ στη σόντ δεξιά
+save_history	Αποθήκευση στο ιστορικό
+ui_size_medium	Μέση
+network	Δίκτυο
+general	Γενικά
+select_mode	Επιλέξτε τη μέθοδο μεταφοράς
+direct_self	Δεν μπορώ να συνδεθώ με τον εαυτό μου.
+gen_pin_btn	Επιλέξτε Φάιλ & Γενική PIN
+reject	Αρνούνται
+total_progress	Προοπτική
+send_folder	>> [Πάρε αυτό το φάκελο] <<
+quiet_hours_desc	Παύει η λήψη στο διάστημα αυτό και συνεχίζει αυτόματα
+clear	Ακαθαρά
+add_blacklist	Προσθήκη Μαύρης Λίστας
+follow_system	Ακολούθηση συστήματος
+not_probed	Δεν έχει εξεταστεί
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Αποστέλλει... %s KB αποστέλλεται

@@ -38,6 +38,8 @@ public class WatchSettingsActivity extends Activity {
     private String pendingAclKey;
     /** 6032 里当前 WiFi 列表的条目文本，选择后按这个串反推要加/要删哪个 SSID。 */
     private String[] pendingWifiEntries;
+    /** 接收位置选择器的值（6040 回传下标 → 存值）。 */
+    private String[] pendingRecvLoc;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -175,6 +177,17 @@ public class WatchSettingsActivity extends Activity {
             public void onClick(View v) { manageFavorites(); }
         });
         addSwitch(I18nManager.get("save_album"), I18nManager.get("save_album_desc"), OldSendService.getPrefBooleanGlobal("save_album", true), saveTo("save_album"));
+        // 接收位置三选（1.13.0）：auto / 统一进 Received / 尽量进相册
+        addItem(I18nManager.get("recv_location"), recvLocationLabel(), new View.OnClickListener() {
+            public void onClick(View v) { pickRecvLocation(); }
+        });
+        // 按日期分子目录：找当天收到的文件不用在几百个文件里翻
+        addSwitch(I18nManager.get("recv_by_date"), I18nManager.get("recv_by_date_desc"),
+                prefs().getBoolean("recv_by_date", false), saveTo("recv_by_date"));
+        // 已接收文件管理器：手表上没有好用的文件浏览器，列表 + 删除放在版本内
+        addItem(I18nManager.get("received_files"), new View.OnClickListener() {
+            public void onClick(View v) { org.watchsend.watch.ReceivedFilesActivity.show(WatchSettingsActivity.this); }
+        });
         addSwitch(I18nManager.get("save_history"), I18nManager.get("save_history_desc"), OldSendService.getPrefBooleanGlobal("save_history", true), saveTo("save_history"));
         // 发送前压缩图片：手表屏幕就 320px，原图传上去纯属浪费带宽
         addSwitch(I18nManager.get("compress_image"), I18nManager.get("compress_image_desc"),
@@ -237,6 +250,11 @@ public class WatchSettingsActivity extends Activity {
         addItem(I18nManager.get("manage_acl"), new View.OnClickListener() {
             public void onClick(View v) { manageAcl(); }
         });
+        // 配对二维码（1.13.0）：手表没有摄像头，只能"生成给别人扫"，
+        // 一屏里同时给出地址、端口、指纹和 PIN，比口头念参数靠谱。
+        addItem("▦ " + I18nManager.get("pair_qr"), new View.OnClickListener() {
+            public void onClick(View v) { showPairQr(); }
+        });
 
         // 极客模式 (Root/Shizuku)
         if (org.watchsend.util.ShellUtils.isRootAvailable() || org.watchsend.util.ShellUtils.isShizukuAvailable()) {
@@ -246,6 +264,22 @@ public class WatchSettingsActivity extends Activity {
 
         // ── 其他：不可逆操作与信息页 ──
         addSection(I18nManager.get("other"));
+        // 电池优化白名单（1.13.0）：只做跳转引导，不申请 REQUEST_IGNORE_BATTERY_OPTIMIZATIONS 权限，
+        // 由用户在系统设置里亲手加入，避免上架审核和"后台常驻"争议。
+        addItem(I18nManager.get("battery_opt"), isIgnoringBattery() ? I18nManager.get("battery_opt_on") : I18nManager.get("battery_opt_off"),
+                new View.OnClickListener() {
+                    public void onClick(View v) {
+                        try {
+                            startActivity(new Intent(android.provider.Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+                        } catch (Throwable t) {
+                            // 部分手表 ROM 没有这个页面，退到应用详情页的电池设置
+                            try {
+                                startActivity(new Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS,
+                                        android.net.Uri.parse("package:" + getPackageName())));
+                            } catch (Throwable ignored) {}
+                        }
+                    }
+                });
         addItem(I18nManager.get("backup"), new View.OnClickListener() {
             public void onClick(View v) { backupDialog(); }
         });
@@ -255,6 +289,44 @@ public class WatchSettingsActivity extends Activity {
     }
 
     private String hourLabel(int h) { return (h < 10 ? "0" + h : String.valueOf(h)) + ":00"; }
+
+    /** 配对二维码：内容是可被 WatchSend 手机版/网页端解析的一行 URI，不编码多余隐私。 */
+    private void showPairQr() {
+        String ip = OldSendService.getLocalIp();
+        int port = prefs().getInt("port", 53317);
+        String pin = OldSendService.getPrefBooleanGlobal("use_pin", false) ? prefs().getString("pin_code", "") : "";
+        StringBuilder sb = new StringBuilder("watchsend://pair?v=1");
+        sb.append("&ip=").append(ip);
+        sb.append("&port=").append(port);
+        sb.append("&alias=").append(android.net.Uri.encode(OldSendService.getAlias(this)));
+        if (pin != null && pin.length() > 0) sb.append("&pin=").append(pin);
+        org.watchsend.watch.WebShareQrActivity.show(this, sb.toString());
+    }
+
+    /** 是否已被系统豁免电池优化：判断不了就当没加入，让用户自己去点，不会误报"已完成"。 */
+    private boolean isIgnoringBattery() {
+        try {
+            android.os.PowerManager pm = (android.os.PowerManager) getSystemService(android.content.Context.POWER_SERVICE);
+            return pm != null && pm.isIgnoringBatteryOptimizations(getPackageName());
+        } catch (Throwable t) {
+            return false;
+        }
+    }
+
+    /** 接收位置：值 → 显示文案。 */
+    private String recvLocationLabel() {
+        String mode = prefs().getString("recv_location", "auto");
+        if ("received".equals(mode)) return I18nManager.get("recv_loc_received");
+        if ("album".equals(mode)) return I18nManager.get("recv_loc_album");
+        return I18nManager.get("recv_loc_auto");
+    }
+
+    private void pickRecvLocation() {
+        final String[] values = {"auto", "received", "album"};
+        String[] labels = {I18nManager.get("recv_loc_auto"), I18nManager.get("recv_loc_received"), I18nManager.get("recv_loc_album")};
+        pendingRecvLoc = values;
+        UikitFullListActivity.show(this, I18nManager.get("recv_location"), labels, 6040);
+    }
 
     /** 静默起止时间：24 个整点，手表上逐项选比系统 TimePicker 快得多。 */
     private void pickQuietHour(final boolean start) {
@@ -558,6 +630,15 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
                         Toast.LENGTH_SHORT).show();
             }
             recreate();
+            return;
+        }
+        // 6040 接收位置三选
+        if (requestCode == 6040) {
+            int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
+            if (pos >= 0 && pendingRecvLoc != null && pos < pendingRecvLoc.length) {
+                prefs().edit().putString("recv_location", pendingRecvLoc[pos]).commit();
+                recreate();
+            }
             return;
         }
         // 6031 收藏设备（选中即移除，便于在手表上管理）

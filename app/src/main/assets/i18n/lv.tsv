@@ -1,0 +1,389 @@
+cancel	Atcelt
+ui_size_large	Lieliska
+service_guard	Servisa sargs
+all_deleted	Visi atbrīvojumi
+year_suffix	/
+cn_status_prepare_failed	Priekšlikums
+recv_request	Pieprasījumu saņem
+set_name	Aparāta nosaukums
+shape_auto	Runda izvēle (automa)
+shape_square	Vārds
+record	Atzināt vēsturi
+quick_save_off	Vairākkārt.
+silent_install_desc	Vajadzēs Root/Shizuku
+save_album_desc	Salādīt fotogrāfijas/vidēles galērijā
+recv_done	Atpūtu!
+toast_input_pin	Lūdzu, iesakjiet 6 ciparu PIN kodu
+unzip_fail	Unzip neveiksmīgs
+direct_send	Direktne nosūtīšana
+fingerprint_label	Pītera atslēgas
+folder_prefix	[Pārvērsuma]
+folder	Sīkdatnes
+stop	Pārtraukt
+size	Smalts
+selected_files_fmt	Izvēlēti %d faili (%s)
+connect_recv_btn	Savienojiet un saņemjiet
+lang_title	Vārda iestatījumi
+sending_title	Sūtot datumu
+delete_all	Izmazgājiet visus
+filter_dialog_title	Bloka eksts
+fingerprint_phrase	Pārbaudiet frazi
+export_log	Eksporta žurnāls
+pin_code	PIN kods
+send_done	Sūta!
+service_running	StraujSend Running
+filter_updated	Filters atjaunināts
+auto_start	Automatisks startēšanas startam
+removed_from_list	Izņemts no saraksta
+input_direct_ip	IP:Port
+size_label	Smalts:
+select_file_gen_pin	Izvēlijiet arīku un generu PIN
+https_enable_desc	Var ietekmēt vecās ierīces
+close	Aizvērt
+low_perf_desc	Apmēram 2
+resume	Resume
+transfer_success	Atbalsts
+swipe_back	Iespējot atgriešanos lietotnē
+copy_fingerprint	Kopja adrese
+about_title	Par
+battery_stop_desc	Aptur zem 15% bez uzlādes
+share_failed	Pielikums neizpildīts
+about_desc_watchsend	Autors: styisme \\n AI Assisted \\n MIT Licence \\n \\n Compatible with LocalSend v2.2
+resend_queue	Gaida atkārtotu sūtīšanu
+cn_status_upnp_req	Palūkojam UPnP portu kartēšanu...
+remove_favorite	Izņem no mīļotajiem
+input_pin_hint	Iekļaut 6 ciparu PIN
+language	Valoda
+quick_save_on	Automazināšana
+cn_read_failed	Skaityti failus nesaprotas
+quick_save_paired	Automazinātājs pieņem favorītu
+settings_title	Jautājumi
+log_empty	Žurnāls ir tukšs
+unzip_ok	Atbalsta uzlabojums
+quick_save	Ātrā saglabāšana
+recv_loc_album	Save to album
+theme_dark	Mūrīgā režīmā
+stun_fail	STUN neizpildīts (Simmetrisko NAT)
+favorite_removed	Izņemts no mīļotajiem
+add	Pievieno
+port_dialog_title	Portā
+auto_wifi	Automātiska palaišana pēc Wi-Fi
+cn_upnp_rejected_fmt	Neatbalsts: maršrutors atzina karti (%d).
+modify_pin	Jautājums:
+low_perf_mode	Mājš veiktspējas
+recv_failed	Atjaunījums:
+stun_probe_btn	STUN Probe
+port	Portā
+recv_file_title	Pieņem datoru
+day_yesterday	Vakar
+receiving_prefix	Atbildēt...
+share_file	Pievieno datoru
+cn_direct_invalid	Iegādājiet IP un portus
+total_size_fmt	Kopējais %s
+cn_status_direct_read	Lai tiešā nosūtītājai būtu lasāmi faili...
+device_server	Serveri
+cn_status_recv_done	Izņemts no interneta
+geek_mode	Geek mode
+chin_padding_desc	ar siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai siltumu vai silt
+packing	Pakāt datumus...
+timeout	Izkaties laiks
+getting	- Es...
+transferring	Pārvadot...
+ipv6_none	Lokālais IPv6: Neatrodas.
+send_success	Sūta
+received_empty	No received files yet
+sending_percent	Sūtīšana
+clear_all	Visus atdalīt.
+label	Labrants
+ip_address	IP adrese
+silent_install	Silencio instalācija
+backup_import	Import no klipa
+low_space_refused	Nepietiek vietas, uztveršana noraidīta
+contributors	Pievienoji
+save_dir_label	Saimniekojiet:
+backup	Koppi / Atgriež
+unknown_file	Neatzīstama faila
+auto_save	Automātiskā saglabāšana
+remove_device_fmt	Uzgriež, lai izņemtu (%d)
+clipboard	Saldēšanas ploča
+day_suffix	
+select_app	Izvēlieties aplikāciju (APK)
+send_n_files	Attieciet %1 failus (s)
+nat_addr	NAT Addr
+back_prev	Atgriezieties
+action	Iestāde
+text	Teksts
+files_suffix	\\n faili
+battery_opt	Battery optimization whitelist
+transfer_settings	Transporta
+recv_loc_received	Unified inbox
+clipboard_empty	Video plakne ir tuvs
+add_whitelist	Pievienoja valku sarakstu
+edit_btn	Editēt
+swipe_back_toast	Uzgriež atpakaļ
+quiet_end	Klusums līdz
+backup_export	Eksports uz klipbola
+ip_prefix	IP
+sending_prefix	Sūtot...
+about_desc	WatchSend ir geek līmeņa datoru pārskaitīšanas rīks, kas pārlauž konvencijas. \\n 1. Vispārīgi saderīgs ar LocalSend LAN protokolu, kas atbalsta Android 2.3+. \\n 2. Orijinālis 6 ciparu salas salas pārskaitījums starp tīkla, pārlaužot LAN robežas. \\n 3. Pielabojās publisko P2P tiešu savienojumu, ātrumu un drošību jūsu rokās. \\n Nav nepieciešams serveris, pārplatforms. \\n \\n AI palīdzēta paaudze, atvērta avots: MIT licence.
+dynamic_color_desc	Sēdināt sistēmas tapetes krāsas
+other	Pārējie
+auto_save_desc	Automazinātā pieņem datumus
+manage_acl_desc	Apdrošināt uzticamu ierīci
+selected_files	Izvēlēti faili
+theme_light	Lielā režīmā
+cn_status_packing	Pakāt datumus...
+no_record	Neatkarīgi no reģistrācijas
+file	Fails
+dark_mode	Mūrīgā režīmā
+start_service	Sākums
+wants_to_send_you	Grib sūtīt jums datumus
+sending	Sūtot...
+backup_title	Koppiekopija un atjaunošana
+timeout_dialog_title	Atbalsts (ms)
+removed	Izņemts
+voice_unsupported	Staru ievadīšana nav atbalstīta
+device_mobile	Mobilā
+filter_ext_title	Bloka bīstami eksti
+restart_tip	Jaundzimušo valoda
+send_all_devices	Sūtīt visām ierīcēm
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Saimniekojiet:
+ui_scale_dialog_title	Skala UI
+battery_opt_off	Tap to open system settings
+device_headless	Palīdzība
+failed_prefix	Neatbalsts:
+web_enable	Lai nodrošinātu interneta dalību
+cn_status_send_done	Sūtīts, gaidot līdzīgu.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Atbalsts nav izpildīts: %s
+direct_send_done	Direktā nosūtīšana pabeigta!
+pair_qr	Pairing QR
+compress_image	Saspiest attēlus pirms sūtīšanas
+cn_upnp_exception_fmt	Eksplore: %s
+settings	Iestatījumi
+ui_size_small	Mazgli
+round_screen_opt_desc	Preventēt lieka aizskābes
+author	Autors
+interrupted	Izslēdzas
+auto_wifi_list	Atcerētie Wi-Fi tīkli
+input_ip	manuālais IP
+cn_status_send_failed_fmt	Sūta nesasniedzama: %s
+timeout_settings	Izmeklēšanas laiks
+not_selected	Neatvēlēts fails
+ipv6_local	Lokālais IPv6: [%s]:53317 (Tiesma savienojums)
+gen_pin_send	Jautājums:
+files_count_fmt	%d faili
+remove_whitelist	Izņemjiet Baltus sarakstus
+prepare_failed	Priekšlikums
+saved_to_dir_toast	Sakaras uz albumu/izņemšanas
+media	Mediji
+send_completed	Sūta
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Grib sūtīt jums datumus
+battery_stop	Pauze pie zemas baterijas
+running	Darbojas
+pin_on	Jaundzimušo PIN:
+empty_scanning	Skandinācija...
+month_suffix	/
+protocol_label	Protokols
+probing	Izmeklēšana...
+pin_off	PIN: izslēgts
+use_pin	Atbalst PIN
+use_pin_desc	Jautājums par to, vai ir iespējams,
+quiet_start	Klusums no
+device_desktop	PC
+receiving_title	Pieņemšanas fails
+manage_acl	Valdīt balto/smeļo sarakstu
+web_enable_desc	Brauklavas pārveides
+blacklist_title	Zāles
+recv_completed	Pieņemts
+about	Par
+swipe_back_desc	Ieslēgts: sistēmas atpakaļ ir bloķēts, atgriešanās ar velkošu ekrānā. Izslēgts: sistēmas atpakaļ atjaunojas
+view_blacklist	Izskatīt Zvaigžņu sarakstu
+not_set	Neatkārtojies
+cn_upnp_api_err	Neatbalsts: maršrutieru UPnP API kļūda.
+unzipping	Atvērs...
+direct_mode	Direktā P2P režīmā
+slow_mode_desc	Ierobežo pārsūtīšanu uz 1,5 MB/s, lai mazāk uzkarst un patērē
+save_album	Saglabāt albumā
+acl_dialog_title	Biļslista/Celtslista
+app	Lietotne
+web_qr	Web URL
+input_text	Sūta sms
+cross_net_desc	Nav vajadzīga tāda pati Wi-Fi, geek kanāla tieša savienošana.
+edit	Editēt
+auto_start_desc	Run ar aizmugurām
+voice_input	Strauce
+received	Pieņemts
+completed	Pabeigts
+remaining	ETA
+accept	Pieņemt
+add_btn	+ Pievieno
+direct_failed	Direktne ir izmainījusies:
+remark_label	Nomi
+preparing_direct	Priekšlikums...
+anim	UI animacija
+device	Apstrāde
+nearby_devices	Ražotāji
+send_file	Sūta datoru
+ipv6_not_found	Publiska IPv6 nav atrasta
+scan	Skandēšana
+share_log_missing	Nelaukts žurnāla dators
+cross_net	Transneta
+filter_ext_hint	Bloka paplašināšanās (kommas atdalītas, tuvu līdz atcelšanai)
+devices_nearby	Ražotāji
+save_fail	Saving fail
+screen_shape	Ekrāna forma
+manual_device	Rīcējs ierīce
+no_device_scan	Neapstrādājiet ierīces, skābāt skābāt
+recv_unzipping	Atpūtu, ekstrakciju...
+file_count	Datos: %d
+receive	Saņemt
+stopped	Apturēts
+cn_direct_send	Direktne nosūtīšana Izvēlēta
+https_enable	Atbalstīt HTTPS
+added_to_list	Pievienota sarakstā
+manage_list	Lietošanas pārvaldītājs
+confirm	Apstiprināt
+stop_service	Atstājiet.
+open_file	Atvērtā faila
+pin_title_dialog	Jautājums:
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Lokālais IPv6: [%s]:53317 (Tiesma savienojums)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Sūta datoru
+selected_prefix	Izvēlēts
+round_screen_opt	Apvalktais ekrāns
+clear_all_files	Izmazgājiet visus
+cn_upnp_notfound	Neatrodas: nav rastas UPnP maršrutes.
+input_address	Iegšanas adrese
+select_folder_send	>> [Prieš šo mapju] <<
+service_ready	LAN datu pārveides gatavs, palika uz atgriešanu
+about_credits	Autors \\n stilisme \\n \\n Contributors \\n AI asistents (LLM)
+clear_all_files_btn	Izvairīt visas failus
+install_apk	Installacija
+from_device	No ierīces
+add_ip	Pievieno IP
+auto_whitelist_desc	Tikai tīri uzskaitītie ierīces
+remove_blacklist	Izņemot melnu sarakstu
+nat_public_untested	NAT Public Addr: Neapdzēsts
+direct_sending	Tieša nosūtīšana...
+stun_probe	STUN Probe
+read_failed	Skaidrs nav
+file_not_found	Failu nav atraduši
+favorite_added	Pievienota mīļotajiem
+send_failed	Sūtīšana neizpildīta
+speed	ātrums
+cn_status_packaged	Izpakājiet, izveidojiet kanālu...
+cn_gen_pin_send	Jautājums:
+theme_auto	Sākt sistēmu
+cn_status_direct_send	Lai nosūtītu caur publisku direktīvu...
+device_security	Aparāts un drošība
+theme_mode	Temas režīmā
+recv_by_date	Split by date
+add_files	Pievienojiet failus
+start	Sākt
+dynamic_color	Dinamiskā krāsa
+calculating	Raķēdami...
+manage	Valdīt
+cn_status_direct_done	Direktā nosūtīšana pabeigta!
+compress_image_desc	Samazināt attēlus virs 720 px
+auto_whitelist	Automazinē ar mīļotajiem
+stun_wait	STUN izmeklējums...
+shape_round	Vārds
+select_title_desc	Izvēli saturu
+save_history_desc	Rekordas pārvešanas žurnāli
+packed_connecting	Apbalvojies, savienoj...
+cn_selected_fmt	%d failu izvēle, kopējais %s
+current_file	Aktuālā datora
+list_empty	Liets ir tuvs.
+pin_incorrect	Nepareiza PIN, mēģiniet vēlreiz.
+ui_size	UI lielums
+cn_status_connecting	Savienojoties...
+import_ok	Importēts
+delete_confirm	Delete this file?
+view_whitelist	Skatīt Baltumu
+add_favorite	Pievienojiet mīļoto
+received_files	Received files
+delete_record	Izmazgājiet ierakstu
+ip_format_error	Neatbilstošs IP formāts
+slow_mode	Lēnais režīms
+cn_upnp_off	Neatbalsts: maršruts var būt izslēgts UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Informācija
+resend_queue_fmt	%d faili pagājušoreiz netika nosūtīti. Sūtīt vēlreiz?
+port_settings	Portas iestatījumi
+service_guard_desc	Restartē servisu, ja sistēma to aizver (pārbaude apmēram ik pēc 15 min)
+log	Žurnāls
+unzip	Atlēkts no sadaļas
+enter_pin	Ievieto saņēmēja PIN kodu
+receive_request	Pieejamā failu pieprasījums
+select_title	Izvēli
+cn_status_direct_pct_fmt	Direktā nosūtīšana... %d%% (%s/%s KB)
+receive_history	Saņemšanas vēsture
+copied_hint	Kopējiet uz klāppbrīvām
+no_app	Neatkarīgi no aplikācijām
+export_ok	Eksportēts
+no_device	Nav ierīču — pieskarieties skenēšanai
+receive_notif_desc	Vajadzē sistēmas atļauju
+download_share_desc	Lai LAN ierīcēm būtu iespēja izņemt datumus no jūsu OldSend mapām ar LocalSend
+upnp_punch	Autotransporta un transporta pakalpojumi
+empty_folder	Vairā galda
+cn_status_self	Neatkarīgi no sava veida, izmanto citu ierīci.
+connecting	Savienojoties...
+cn_status_direct_failed_fmt	Direktā nosūtīšana neizpildīta: %s
+device_web	Webs
+select_lang	Izvēli valodu
+stun_ok	NAT Public Addr:
+files_count_prefix	Datums:
+cn_pin_invalid	Iekļaut 6 ciparu PIN
+return_to_devices	Atpakaļ uz ierīcēm
+device_details	Aparāta detaļas
+unknown_size	Neatzīstama lieluma
+local_ipv6	Lokālais IPv6
+quiet_hours	Klusās stundas
+cross_net_title	Transporta pārnesums
+dark_mode_desc	Svarts/Baltis tema
+unknown_device	Neatzīstama ierīce
+web_qr_desc	Sīkdatnes URL ievadīt PC braucienu
+favorites_empty	Vēl nav favoritus, pieļaut ierīci
+cannot_open	Neatveras
+whitelist_title	Biļetes
+device_name_title	Aparāta nosaukums
+failed	Neapdzīvo
+pause	Pause
+preparing	Priekšlikums...
+lang_switched	Jaundzimušo valoda
+auto_wifi_desc	Sāk atcerētajā tīklā, aizejot aptur
+cn_status_receiving_fmt	Atbildēt... %s KB
+send	Sūtīt
+download_share	Pievienojiet uz iekšienē
+chin_padding	Kļavas paliešana
+favorites	Liebākie aparāti
+advanced_tip	Pro tips: kombinācija ar FRP/Ngrok vai ZeroTier, un aizpildīt generēto publisko adresi Direct Connect.
+toast_input_ip	Lūdzu, iesakjiet IP un portus
+cn_upnp_ok_fmt	%s \\n Lai līdzsvara aizpildītu šo.
+update_success	Jautājums
+cn_status_recv_unzip	Atpūtu, ekstrakciju...
+saved_to_local	Lai saglabātu
+stun_tip	NAT Addr: Klikšķiniet uz zonu pa kreisi
+save_history	Lai saglabātu vēsturi
+ui_size_medium	Vidējais
+network	Tīkls
+general	Ģenerāls
+select_mode	Izvēli pārvešanas režīmu
+direct_self	Neatkarīgi no sevis.
+gen_pin_btn	Izvēlijiet arīku un generu PIN
+reject	Atmest
+total_progress	Progress
+send_folder	>> [Prieš šo mapju] <<
+quiet_hours_desc	Šajā laikā uztveršana tiek pārtraukta un pēc tam atsākas automātiski
+clear	Skaista
+add_blacklist	Pievienojiet melnu sarakstu
+follow_system	Sekot sistēmai
+not_probed	Neapstrādāts
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Sūta... %s KB nosūtīts

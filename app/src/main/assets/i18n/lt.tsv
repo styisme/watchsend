@@ -1,0 +1,389 @@
+cancel	Atšaukti
+ui_size_large	Didelis
+service_guard	Tarnybos sargas
+all_deleted	Visi išvalyti
+year_suffix	/
+cn_status_prepare_failed	Pasirengti nepavyko
+recv_request	Priimkite prašymą
+set_name	Įrankio pavadinimas
+shape_auto	Rundai pasirinkimas (Auto)
+shape_square	jėgos aikštė
+record	Įsiminkite istoriją
+quick_save_off	Paklausk kiekvieną kartą
+silent_install_desc	Reikia šaknis/Shizuku
+save_album_desc	Skaitykite nuotraukas/videos galerijoje
+recv_done	Gautas!
+toast_input_pin	Įveskite 6 skaitmenį PIN numerį
+unzip_fail	Neįgalvotas atsiskaitymas
+direct_send	Tiesioginis siuntymas
+fingerprint_label	Pringlų paštas
+folder_prefix	[Papildis]
+folder	Lėštelis
+stop	Stabdyti
+size	Išmatuotas
+selected_files_fmt	Pasirinkti %d failai (%s)
+connect_recv_btn	Pasisijungti ir gauti
+lang_title	Kalbos nustatymas
+sending_title	Siųsti failą
+delete_all	Ištrinkite visas
+filter_dialog_title	Blokų išplaukos
+fingerprint_phrase	Įvertinkite frazę
+export_log	Eksporto žurnalistikos
+pin_code	PIN kodas
+send_done	Siuntė!
+service_running	ŽiūrėkSend Running
+filter_updated	Įstatytas filtras
+auto_start	Automatinis pradėjimas įjungus
+removed_from_list	Ištrauktas iš sąrašo
+input_direct_ip	IP:Port
+size_label	Didžioji:
+select_file_gen_pin	Pasirinkti failą ir gen PIN
+https_enable_desc	Gali paveikti senus įrenginius
+close	Uždaryti
+low_perf_desc	Mažinti UI animacijas
+resume	Resume
+transfer_success	Išvyksta
+swipe_back	Įjungti grįžimą programoje
+copy_fingerprint	Kopio adresas
+about_title	Apie
+battery_stop_desc	Sustabdo žemiau 15% be įkrovimo
+share_failed	Paskirtis nesėkmingai
+about_desc_watchsend	Autorius: styisme \\n AI padedamas \\n MIT licencija \\n \\n suderinamas su LocalSend v2.2
+resend_queue	Laukia pakartotinio siuntimo
+cn_status_upnp_req	Prašome UPnP uostų žemėlapį...
+remove_favorite	Išbraukite iš mėgstamiausių
+input_pin_hint	Įveskite 6 skaitmenų PIN
+language	Kalba
+quick_save_on	Automatiniai priima visus
+cn_read_failed	Paskaityti failus nesėkmingai
+quick_save_paired	Automatiniai priimant mėgstamus
+settings_title	Paskirstys
+log_empty	Žurnalas tuščias
+unzip_ok	Atsiskyrimas sėkmingai
+quick_save	Greitas įrašymas
+recv_loc_album	Save to album
+theme_dark	Tamsi režimas
+stun_fail	STUN nesėkmingas (simetrinis NAT)
+favorite_removed	Išstatyta iš mėgstamiausių
+add	Įtraukti
+port_dialog_title	Uostas
+auto_wifi	Automatinis paleidimas pagal Wi-Fi
+cn_upnp_rejected_fmt	Nesugebėjo: maršrutizatorius atmetė žemėlapį (%d).
+modify_pin	Pasikeisti PIN
+low_perf_mode	Mažos veiklos
+recv_failed	Gavimas nesilaikė:
+stun_probe_btn	STUN proba
+port	Uostas
+recv_file_title	Gauti failą
+day_yesterday	Vakar
+receiving_prefix	Gavau...
+share_file	Pasidalinti failą
+cn_direct_invalid	Įvesti viešą IP ir uostą
+total_size_fmt	Bendras %s
+cn_status_direct_read	Skaityti failus tiesioginiam siuntimui...
+device_server	Paslaugytojas
+cn_status_recv_done	Išrašytas atsisiųsti
+geek_mode	Ginklinimo režimas
+chin_padding_desc	Šarvas, kurių plotas yra mažesnis kaip 50 mm
+packing	- Pakelkite dokumentus...
+timeout	Atkūrimo laikas
+getting	- Aš...
+transferring	Perkeliame...
+ipv6_none	Vietinis IPv6: Nepatiktas. Tik LAN arba tunelis
+send_success	Siųsti
+received_empty	No received files yet
+sending_percent	Siųsti
+clear_all	Išvalykite viską.
+label	Ženklas
+ip_address	IP adresas
+silent_install	Nešlapti įrengimas
+backup_import	Importuoti iš įrašymo plokštelės
+low_space_refused	Nepakanka vietos, priėmimas atmestas
+contributors	Įdomuosius
+save_dir_label	Išsaugoti:
+backup	Paslauginė / atkūrimas
+unknown_file	Nepažįstamas failas
+auto_save	Automatinis įrašymas
+remove_device_fmt	Paspauskite, kad pašalintumėte (%d)
+clipboard	Ženklinė plokštė
+day_suffix	
+select_app	Pasirinkite programą (APK)
+send_n_files	Siųskite "%1" failą
+nat_addr	NAT Addr
+back_prev	Grįžk atgal.
+action	Veiksmas
+text	Tekstas
+files_suffix	\\n failų
+battery_opt	Battery optimization whitelist
+transfer_settings	Perdavimo
+recv_loc_received	Unified inbox
+clipboard_empty	Ženkla plokštė tuščia.
+add_whitelist	Įtraukite baltą sąrašą
+edit_btn	Paskaityti
+swipe_back_toast	Išvalykite atgal
+quiet_end	Tyla iki
+backup_export	Eksporto į įrašų lentelę
+ip_prefix	IP
+sending_prefix	Siunčiu...
+about_desc	"WatchSend" yra geek lygio failų perdavimo įrankis, kuris nutraukia konvencijas. "\\n" 1. Visiškai suderinamas su "LocalSend LAN" protokolą, palaikančiu "Android 2.3+". "\\n". 2. "Originalinis 6 skaitmenų slaptažodį perkeliantis per tinklą, perkraunantis LAN ribas. "\\n". 3. "\\n" palaiko viešą "P2P" tiesioginį ryšį, greitį ir saugumą. "\\n" Nereikia serverių, tarpplatforminis. "\\n" AI-pagalėtas karta, atvira šaltinis: MIT licencija.
+dynamic_color_desc	Sekite sistemos tapelį spalvos
+other	Kiti
+auto_save_desc	Automatiniai priimant failus
+manage_acl_desc	Valdyti patikimus įrenginius
+selected_files	Pasirinkti failai
+theme_light	Švieso režimas
+cn_status_packing	- Pakelkite dokumentus...
+no_record	Nėra įrašų
+file	Failas
+dark_mode	Tamsi režimas
+start_service	Pradėkite
+wants_to_send_you	Norėjo atsiųsti jums dokumentus.
+sending	Siunčiu...
+backup_title	Paslauginė & atkūrimas
+timeout_dialog_title	Laiko atšaukimas
+removed	Išbrauktas
+voice_unsupported	Balso įvedimas nepalaikomas
+device_mobile	Mobilus
+filter_ext_title	Užblokuoti pavojingus egzistus
+restart_tip	Kelias pasikeitė
+send_all_devices	Siųsti visiems įrenginiams
+recv_location	Receive location
+pin_prefix	PIN:
+save_dir_prefix	Išsaugoti:
+ui_scale_dialog_title	Švelninio naudojimo sąveika
+battery_opt_off	Tap to open system settings
+device_headless	Paslauga
+failed_prefix	Nesėkmingas:
+web_enable	Įjungti internetinį dalintis
+cn_status_send_done	Siūlau draugų.
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	Gavimas nesilaikė: %s
+direct_send_done	Tiesioginis išsiuntimas baigtas!
+pair_qr	Pairing QR
+compress_image	Suspausti nuotraukas prieš siunčiant
+cn_upnp_exception_fmt	Klaidė: %s
+settings	Nustatymai
+ui_size_small	Mažos
+round_screen_opt_desc	Užkirsti kelią krašto nutarimui
+author	Autorius
+interrupted	Prarasta
+auto_wifi_list	Prisiminti Wi-Fi tinklai
+input_ip	Rinkos
+cn_status_send_failed_fmt	Suteikimas nesėkmingas: %s
+timeout_settings	Ieškoti laiko
+not_selected	Nėra pasirinkto failo
+ipv6_local	Vietinis IPv6: [%s]:53317 (tiesioginis prijungimas)
+gen_pin_send	Sukurti PIN ir išsiųsti
+files_count_fmt	%d Failai
+remove_whitelist	Ištrinkite "Baltų sąrašą"
+prepare_failed	Pasirengti nepavyko
+saved_to_dir_toast	Išsaugotas į albumą/iškraunimą
+media	Žinias
+send_completed	Siųsti
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	Norėjo atsiųsti jums dokumentus.
+battery_stop	Pristabdyti esant mažai baterijai
+running	Veikia
+pin_on	Dabartinis PIN:
+empty_scanning	Skaniruoti...
+month_suffix	/
+protocol_label	Protokolas
+probing	- Išnagrinė...
+pin_off	PIN: išjungtas
+use_pin	Įjungti PIN
+use_pin_desc	Įsitvirtinkite saugumą
+quiet_start	Tyla nuo
+device_desktop	PC
+receiving_title	Gautas failas
+manage_acl	Valdyti baltą / juodą sąrašą
+web_enable_desc	Lygiklinio perkelimas
+blacklist_title	Juodasis sąrašas
+recv_completed	Gautas
+about	Apie
+swipe_back_desc	Įjungta: sistemos grįžimas blokuojamas, grįžtama braukiant ekrane. Išjungta: sistemos grįžimas grąžinamas
+view_blacklist	Žiūrėti juodąją sąrašą
+not_set	Neįdėluotas
+cn_upnp_api_err	Nesėkmingas: maršrutizatoriaus UPnP API klaida.
+unzipping	Atsiskleidęs...
+direct_mode	Tiesioginis P2P režimas
+slow_mode_desc	Riboti perdavimą iki 1,5 MB/s, kad mažiau kaistų ir eikvotų
+save_album	Išsaugoti į albumą
+acl_dialog_title	Baltieji/Juodieji sąrašai
+app	Programėlė
+web_qr	Interneto adresas
+input_text	Siųskite tekstą
+cross_net_desc	Nereikia tos pačios "Wi-Fi" ir "geek" kanalio tiesioginio ryšio.
+edit	Paskaityti
+auto_start_desc	Važiuokite užrašyje
+voice_input	Balsas
+received	Gautas
+completed	Baigta
+remaining	Atvykimo laikas
+accept	Priimti
+add_btn	+ Priimti
+direct_failed	Neįgalima:
+remark_label	Nume
+preparing_direct	Parengti tiesioginį...
+anim	Naudotojo sąsajos animacija
+device	Įrankis
+nearby_devices	Artimiausios įrenginiai
+send_file	Siųsti failą
+ipv6_not_found	Viešoji IPv6 nemaišta
+scan	Skanuoti
+share_log_missing	Nepatiktas žurnalo failas
+cross_net	Įrengimas
+filter_ext_hint	Blokų išplėstiniai (komos atskirtos, tuščios iki neįgalios)
+devices_nearby	Artimiausios įrenginiai
+save_fail	Išsaugoti nesėkmingai
+screen_shape	Ekrano formos
+manual_device	rankinis prietaisas
+no_device_scan	Nėra įrenginių, skenavimo įtaisas.
+recv_unzipping	Gauta, ištraukta...
+file_count	Failai: %d
+receive	Gauti
+stopped	Sustabdyta
+cn_direct_send	Išrinktas tiesioginis siuntimas
+https_enable	Įjungti HTTPS
+added_to_list	Į sąrašą pridėtas
+manage_list	Dailės valdytojas
+confirm	Patvirtinti
+stop_service	Sustojk.
+open_file	Atvira faila
+pin_title_dialog	Pasikeisti PIN
+cn_pin_prefix_fmt	PIN: %s
+ipv6_format_direct	Vietinis IPv6: [%s]:53317 (tiesioginis prijungimas)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	Siųsti failą
+selected_prefix	Pasirinktas
+round_screen_opt	Apvalomas apvalintas ekranas
+clear_all_files	Ištrinkite visas
+cn_upnp_notfound	Nesėkmingas: nėra rasti UPnP maršrutizatoriaus.
+input_address	Įėjimo adresas
+select_folder_send	>> [Sųskite šį lapelį] <<
+service_ready	LAN failų perdavimo paruoštas, paspauskite grąžinti
+about_credits	\\n styisme \\n \\n prisideda \\n AI asistentas (LLM)
+clear_all_files_btn	Ištrinkite visus failus
+install_apk	Įdėkite
+from_device	Iš prietaiso
+add_ip	Įrašyti IP
+auto_whitelist_desc	Tik baltųjų sąrašų įrenginiai
+remove_blacklist	Ištrinkite juodąjį sąrašą
+nat_public_untested	NAT viešasis pranešėjas: Netiesioginis
+direct_sending	Tiesioginis siuntimas...
+stun_probe	STUN proba
+read_failed	Skaitymas nesėkmingai
+file_not_found	Failas nerasėtas
+favorite_added	Į mėgstamiausius
+send_failed	Suteikite nesėkmingą
+speed	Greitis
+cn_status_packaged	Užpildytas, įkurtas kanalą...
+cn_gen_pin_send	Suteikite PIN ir siųskite
+theme_auto	Sekite sistemą
+cn_status_direct_send	Siųsti per viešą tiesioginę...
+device_security	Įrankis ir saugumas
+theme_mode	Temos režimas
+recv_by_date	Split by date
+add_files	Pasidalinti failus
+start	Pradėti
+dynamic_color	Dinaminė spalva
+calculating	Apskaičiuojant...
+manage	Valdyti
+cn_status_direct_done	Tiesioginis išsiuntimas baigtas!
+compress_image_desc	Sumažinti didesnes nei 720 px nuotraukas
+auto_whitelist	Automatinis išsaugojimas
+stun_wait	- Švytųjų tyrimų...
+shape_round	Įkraujimas
+select_title_desc	Pasirinkti turinį
+save_history_desc	Įrašų perdavimo žurnalis
+packed_connecting	Užpildytas, sujungtas...
+cn_selected_fmt	Pasirinkti "%d" failus, bendras "%s"
+current_file	Dabartinis failas
+list_empty	Dažinys tuščias.
+pin_incorrect	Nelaidingas PIN, bandyk dar kartą.
+ui_size	Naudotojo interfejso dydis
+cn_status_connecting	Susisiekimas...
+import_ok	Importuoti
+delete_confirm	Delete this file?
+view_whitelist	Žiūrėti balta sąrašas
+add_favorite	Į favoritus
+received_files	Received files
+delete_record	Ištrinti įrašą
+ip_format_error	Negalima IP forma
+slow_mode	Lėtas režimas
+cn_upnp_off	Nesėkmingas: maršrutizatorius gali turėti išjungtą UPnP.
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	Priėmimas per pranešimą
+resend_queue_fmt	%d failų praėjusį kartą nepavyko išsiųsti. Siųsti dar kartą?
+port_settings	Uostų nustatymas
+service_guard_desc	Perleidžia tarnybą, jei sistema ją uždaro (patikra maždaug kas 15 min)
+log	Žurnalas
+unzip	Išjungkite į dabartinę dir
+enter_pin	Įvesti priimančiojo PIN
+receive_request	Atvykęs failų prašymas
+select_title	Pasirink
+cn_status_direct_pct_fmt	Tiesioginis siuntimas... %d%% (%s/%s KB)
+receive_history	Gavimo istorija
+copied_hint	Išskyrus į spindulių plokštę
+no_app	Nėra programų
+export_ok	Eksportuoti
+no_device	Įrenginių nėra — bakstelėkite nuskaityti
+receive_notif_desc	Reikia sistemos leidimo
+download_share_desc	Laiškite LAN įrenginiams ištraukti failus iš "OldSend" laptų per "LocalSend"
+upnp_punch	Automatinis UPnP
+empty_folder	Tėlosis laidas
+cn_status_self	Negalima tiesiogiai prisijungti prie savęs, naudokite kitą prietaisą.
+connecting	Susisiekimas...
+cn_status_direct_failed_fmt	Neįvykęs tiesioginis išsiuntimas: %s
+device_web	Internetinė svetainė
+select_lang	Pasirinkti kalbą
+stun_ok	NAT viešasis pranešėjas:
+files_count_prefix	Failai:
+cn_pin_invalid	Įveskite 6 skaitmenų PIN
+return_to_devices	Grįžkime prie prietaisų
+device_details	Įrankių duomenys
+unknown_size	Nepažįstamas dydis
+local_ipv6	Vietinis IPv6
+quiet_hours	Tylos valandos
+cross_net_title	Transporto per tinklą
+dark_mode_desc	Juoda ir balta tema
+unknown_device	Nepažįstamas prietaisas
+web_qr_desc	Įrašykite šį URL adresą savo kompiuteryje naršyklėje
+favorites_empty	Dar nėra mėgstamų, ilgai spausdykite prietaisą, kad pridėtumėte
+cannot_open	Negali būti atidarytas
+whitelist_title	Baltieji sąrašai
+device_name_title	Įrankio pavadinimas
+failed	Nesėkmė
+pause	Pause
+preparing	Pasiruošia...
+lang_switched	Kelias pasikeitė
+auto_wifi_desc	Pradeda prisimintame tinkle, išėjus pristabdo
+cn_status_receiving_fmt	Gauti... %s KB
+send	Siųsti
+download_share	Pasidalinti atsisiųsti
+chin_padding	Šarvas
+favorites	Populiariosios prietaisai
+advanced_tip	Patvirtinis patarimas: Kombinuokite su FRP/Ngrok arba ZeroTier ir užpildykite sukurtą viešąjį adresą į "Direct Connect".
+toast_input_ip	Įveskite IP ir priešo adresą
+cn_upnp_ok_fmt	Jūsų viešoji adresė: %s \\n Leiskite kolegoms užpildyti šį.
+update_success	Paskutinė informacija
+cn_status_recv_unzip	Gauta, ištraukta...
+saved_to_local	Išsaugoti vietiniu būdu
+stun_tip	NAT Addr: Paspauskite sondą dešinėje pusėje
+save_history	Išsigelbėti istorijai
+ui_size_medium	Vidutinis
+network	Tinklas
+general	Bendras
+select_mode	Pasirinkti perdavimo režimą
+direct_self	Negaliu prisijungti prie savęs.
+gen_pin_btn	Pasirinkti failą ir gen PIN
+reject	Atmetimas
+total_progress	Išvystymas
+send_folder	>> [Sųskite šį lapelį] <<
+quiet_hours_desc	Šiuo laikotarpiu priėmimas sustabdomas ir vėliau atsistato automatiškai
+clear	Išskirtas
+add_blacklist	Įrašyti juodąją sąrašą
+follow_system	Pagal sistemą
+not_probed	Nepaskaityti
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	Siųsti... %s KB siuntas

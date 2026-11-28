@@ -1,0 +1,389 @@
+cancel	रद्द गर्नुहोस्
+ui_size_large	ठूलो
+service_guard	सेवा रक्षक
+all_deleted	सबै खाली
+year_suffix	/
+cn_status_prepare_failed	तयार असफल
+recv_request	अनुरोध स्वीकार गर्नुहोस्
+set_name	उपकरणको नाम:
+shape_auto	राउन्ड अप्ट (अटो)
+shape_square	बल स्क्वायर
+record	इतिहासलाई ग्रहण गर
+quick_save_off	हरेक पटक सोध्नु
+silent_install_desc	Root/Shizuku को आवश्यकता छ
+save_album_desc	फोटो/भिडियो ग्यालरीमा बचत गर्नुहोस्
+recv_done	प्राप्त गरियो! डाउनलोड गर्न सुरक्षित गरियो।
+toast_input_pin	कृपया ६ अंकको पिन प्रविष्ट गर्नुहोस्
+unzip_fail	अनजिप असफल
+direct_send	प्रत्यक्ष पठाउनुहोस्
+fingerprint_label	औंलाको छाप
+folder_prefix	फोल्डर
+folder	फोल्डर
+stop	रोक
+size	आकार:
+selected_files_fmt	चयनित %d फाइलहरू (%s)
+connect_recv_btn	जडान र प्राप्ति
+lang_title	भाषा सेटिंग्स
+sending_title	फाइल पठाउने
+delete_all	सबै मेटाउनुहोस्
+filter_dialog_title	ब्लक एक्सट
+fingerprint_phrase	वाक्यांश जाँच गर्नुहोस्
+export_log	निर्यातको सूची
+pin_code	पिन कोड
+send_done	पठाइयो!
+service_running	हेर्नुहोस्सुननुहोस्
+filter_updated	फिल्टर अपडेट
+auto_start	बूटमा स्वतः सुरु
+removed_from_list	सूचीबाट हटाइयो
+input_direct_ip	समकक्ष आईपीःपोर्ट
+size_label	आकार:
+select_file_gen_pin	फाइल र जेनर पिन चयन गर्नुहोस्
+https_enable_desc	पुरानो उपकरणमा असर गर्न सक्छ
+close	बन्द गर्नुहोस्
+low_perf_desc	UI एनिमेसनहरू कम गर्नुहोस्
+resume	Resume
+transfer_success	सफलता
+swipe_back	एपभित्रको फर्किने सक्षम गर्नुहोस्
+copy_fingerprint	प्रतिलिपि ठेगाना
+about_title	बारेमा
+battery_stop_desc	चार्ज नभए १५% मुनि रोकिन्छ
+share_failed	शेयर असफल
+about_desc_watchsend	लेखक: styisme \\n AI सहायता \\n MIT लाइसेन्स \\n \\n LocalSend v2.2 सँग उपयुक्त
+resend_queue	पुनः पठाउने प्रतीक्षामा
+cn_status_upnp_req	UPnP पोर्ट म्यापिङको लागि अनुरोध गर्दै...
+remove_favorite	मनपर्नेहरूबाट हटाउनुहोस्
+input_pin_hint	६ अंकको पिन प्रविष्ट गर्नुहोस्
+language	भाषा
+quick_save_on	स्वचालित रूपमा सबै स्वीकार
+cn_read_failed	फाइलहरू पढ्न असफल
+quick_save_paired	स्वचालित रूपमा मनपर्नेहरू स्वीकार गर्नुहोस्
+settings_title	सेटिङहरू
+log_empty	लग खाली
+unzip_ok	अनजिप सफलता
+quick_save	छिटो सेव गर्नुहोस्
+recv_loc_album	Save to album
+theme_dark	अँध्यारो मोड
+stun_fail	STUN असफल (सिमेट्रिक NAT)
+favorite_removed	मनपर्नेहरूबाट हटाइयो
+add	थप्नुहोस्
+port_dialog_title	पोर्ट:
+auto_wifi	Wi-Fi अनुसार स्वतः सुरु
+cn_upnp_rejected_fmt	असफल: राउटरले नक्साकरण अस्वीकार गर्यो (%d) ।
+modify_pin	पिन परिमार्जन गर्नुहोस्
+low_perf_mode	कम प्रदर्शन
+recv_failed	प्राप्ति असफल भयो:
+stun_probe_btn	स्टन प्रोब
+port	पोर्ट:
+recv_file_title	फाइल प्राप्त गर्नुहोस्
+day_yesterday	हिजो
+receiving_prefix	प्राप्त गर्दैछ...
+share_file	फाइल साझा गर्नु
+cn_direct_invalid	सार्वजनिक IP र पोर्ट प्रविष्ट गर्नुहोस्
+total_size_fmt	कुल %s
+cn_status_direct_read	प्रत्यक्ष पठाउनका लागि फाइल पढ्ने...
+device_server	सर्भर
+cn_status_recv_done	प्राप्त गरियो! डाउनलोड गर्नका लागि निकालेको
+geek_mode	गीक मोड
+chin_padding_desc	घुमाउरो घडीहरूको लागि चिन (उदाहरणका लागि मोटो 360)
+packing	फाइलहरू प्याक गर्दै...
+timeout	डिस्कभरी टाइमआउट
+getting	प्राप्त ...
+transferring	स्थानान्तरण गर्दै...
+ipv6_none	स्थानीय IPv6: फेला परेन. LAN वा टनेल मात्र
+send_success	पठाइयो
+received_empty	No received files yet
+sending_percent	पठाउँदै
+clear_all	सबै कुरा खाली गर्नुहोस्
+label	लेबल
+ip_address	IP ठेगाना
+silent_install	मौन स्थापना
+backup_import	क्लिपबोर्डबाट आयात
+low_space_refused	ठाउँ पर्याप्त छैन, प्राप्ति अस्वीकृत
+contributors	योगदानकर्ताहरू
+save_dir_label	निम्नका लागि बचत गर्नुहोस्:
+backup	प्रतिस्थापन / पुनःस्थापना
+unknown_file	अज्ञात फाइल
+auto_save	स्वतः सुरक्षित
+remove_device_fmt	हटाउन ट्याप गर्नुहोस् (%d)
+clipboard	क्लिपबोर्ड
+day_suffix	
+select_app	अनुप्रयोग चयन गर्नुहोस् (APK)
+send_n_files	%1 फाइल पठाउनुहोस्
+nat_addr	एनएटी एड्र
+back_prev	फर्केर आऊ
+action	कार्य
+text	पाठ
+files_suffix	फाइलहरू
+battery_opt	Battery optimization whitelist
+transfer_settings	स्थानान्तरण
+recv_loc_received	Unified inbox
+clipboard_empty	क्लिपबोर्ड खाली छ
+add_whitelist	ह्वाइटलिस्ट थप्नुहोस्
+edit_btn	सम्पादन गर्नुहोस्
+swipe_back_toast	पछाडि फर्कनको लागि स्वाइप गर्नुहोस्
+quiet_end	शान्त अन्त्य
+backup_export	क्लिपबोर्डमा निर्यात
+ip_prefix	आईपी :
+sending_prefix	पठाउँदैछु...
+about_desc	WatchSend एक geek-स्तर फाइल स्थानान्तरण उपकरण हो जुन कन्भेन्सनहरू तोड्छ। \\n १। स्थानीय स्थान LAN प्रोटोकलसँग पूर्ण रूपमा उपयुक्त, एन्ड्रोइड २.३. + \\n २. मूल ६-अङ्क पासवर्ड क्रस-नेटवर्क स्थानान्तरण, LAN सीमाहरू तोड्ने। \\n ३। सार्वजनिक P2P प्रत्यक्ष जडान, गति र सुरक्षालाई तपाईंको हातमा समर्थन गर्दछ। \\n कुनै सर्भर आवश्यक छैन, क्रस-प्लेटफर्म। \\n \\n एआई-समर्थित जेनरेशन, खुला स्रोतः MIT लाइसेन्स।
+dynamic_color_desc	प्रणाली भित्ता कागज रंगहरू पालना
+other	अन्य
+auto_save_desc	स्वचालित रूपमा फाइलहरू स्वीकार
+manage_acl_desc	विश्वसनीय उपकरणहरू व्यवस्थापन गर्नुहोस्
+selected_files	चयनित फाइलहरू
+theme_light	प्रकाश मोड
+cn_status_packing	फाइलहरू प्याक गर्दै...
+no_record	कुनै अभिलेख छैन
+file	फाइल
+dark_mode	अँध्यारो मोड
+start_service	सुरु
+wants_to_send_you	उसले तपाईंलाई फाइलहरू पठाउन चाहन्छ
+sending	पठाउँदै...
+backup_title	ब्याकअप र रिस्टोर
+timeout_dialog_title	समय सीमा (ms)
+removed	हटाइयो
+voice_unsupported	आवाज इनपुट समर्थित छैन
+device_mobile	मोबाइल
+filter_ext_title	खतरनाक exts रोक्न
+restart_tip	भाषा परिवर्तन
+send_all_devices	सबै यन्त्रमा पठाउनु
+recv_location	Receive location
+pin_prefix	पिनः
+save_dir_prefix	निम्नका लागि बचत गर्नुहोस्:
+ui_scale_dialog_title	स्केल UI
+battery_opt_off	Tap to open system settings
+device_headless	सेवा
+failed_prefix	असफल
+web_enable	वेब साझेदारी सक्षम गर्नुहोस्
+cn_status_send_done	पठाइयो, साथीको प्रतीक्षामा।
+battery_opt_on	Already whitelisted
+cn_status_recv_failed_fmt	प्राप्ति असफल भयो: %s
+direct_send_done	प्रत्यक्ष पठाइ पूर्ण!
+pair_qr	Pairing QR
+compress_image	पठाउनु अघि तस्बिर संकुचित
+cn_upnp_exception_fmt	त्रुटिः %s
+settings	सेटिङहरू
+ui_size_small	सानो
+round_screen_opt_desc	किनारा काट्ने रोकथाम
+author	लेखक
+interrupted	विच्छेद
+auto_wifi_list	सुरक्षित Wi-Fi
+input_ip	म्यानुअल आईपी
+cn_status_send_failed_fmt	पठाउन असफल भयो: %s
+timeout_settings	खोज समय
+not_selected	कुनै फाइल चयन गरिएको छैन
+ipv6_local	स्थानीय आइपिभ ६ः [%s]:53317 (प्रत्यक्ष जडान)
+gen_pin_send	पिन उत्पन्न र पठाउनुहोस्
+files_count_fmt	%d फाइलहरू
+remove_whitelist	ह्वाइटलिस्ट हटाउनुहोस्
+prepare_failed	तयार असफल
+saved_to_dir_toast	एल्बम/डाउनलोडमा बचत गरियो
+media	मिडिया
+send_completed	पठाइयो
+recv_loc_auto	Automatic
+delete	Delete
+wants_to_send	उसले तपाईंलाई फाइलहरू पठाउन चाहन्छ
+battery_stop	कम ब्याट्रीमा रोक्नुहोस्
+running	चलिरहेको
+pin_on	हालको पिनः
+empty_scanning	स्क्यान गर्दै...
+month_suffix	/
+protocol_label	प्रोटोकल
+probing	अन्वेषण गर्दै...
+pin_off	पिनः अक्षम
+use_pin	पिन सक्षम गर्नुहोस्
+use_pin_desc	सुरक्षा प्राप्ति बढाउने
+quiet_start	शान्त सुरु
+device_desktop	PC
+receiving_title	प्राप्ति फाइल
+manage_acl	श्वेत/कालो सूची व्यवस्थापन
+web_enable_desc	ब्राउजर स्थानान्तरण
+blacklist_title	कालोसूची
+recv_completed	प्राप्त
+about	बारेमा
+swipe_back_desc	खुला: प्रणालीको फर्किने बन्द हुन्छ र स्क्रिनमा स्वाइपले फर्किन्छ। बन्द: प्रणालीको फर्किने फर्कन्छ
+view_blacklist	कालोसूची हेर्नुहोस्
+not_set	सेट छैन
+cn_upnp_api_err	असफलः राउटर UPnP API त्रुटि।
+unzipping	- पछाडिबाट...
+direct_mode	प्रत्यक्ष पी२पी मोड
+slow_mode_desc	तातो र ब्याट्री बचाउन स्थानान्तरण १.५ MB/s मा सीमित
+save_album	एल्बममा सुरक्षित गर्नुहोस्
+acl_dialog_title	श्वेतसूची/कालोसूची
+app	अनुप्रयोग
+web_qr	वेब युआरएल
+input_text	सन्देश पठाउनुहोस्
+cross_net_desc	एउटै वाइफाइ, ग्याक च्यानलको प्रत्यक्ष जडानको आवश्यकता छैन।
+edit	सम्पादन गर्नुहोस्
+auto_start_desc	पृष्ठभूमिमा दौड
+voice_input	आवाज
+received	प्राप्त
+completed	सम्पन्न
+remaining	समय
+accept	स्वीकार गर्नुहोस्
+add_btn	+ थप्नुहोस्
+direct_failed	प्रत्यक्ष असफल:
+remark_label	उपनाम
+preparing_direct	प्रत्यक्ष तयारी...
+anim	UI एनिमेसन
+device	उपकरण
+nearby_devices	नजिकैका उपकरणहरू
+send_file	फाइल पठाउनुहोस्
+ipv6_not_found	सार्वजनिक IPv6 फेला परेन
+scan	स्क्यान
+share_log_missing	लग फाइल फेला परेन
+cross_net	क्रस-नेट
+filter_ext_hint	ब्लक विस्तारहरू (कोमा अलग, खाली गर्न अक्षम)
+devices_nearby	नजिकैका उपकरणहरू
+save_fail	बचत असफल
+screen_shape	स्क्रीन आकार
+manual_device	म्यानुअल उपकरण
+no_device_scan	कुनै उपकरण छैन, स्क्यान गर्न ट्याप गर्नुहोस्
+recv_unzipping	प्राप्त, निकाल्ने...
+file_count	फाइलहरूः %d
+receive	प्राप्त गर्नुहोस्
+stopped	रोकिएको
+cn_direct_send	प्रत्यक्ष पठाउने चयन
+https_enable	HTTPS सक्षम गर्नुहोस्
+added_to_list	सूचीमा थपियो
+manage_list	सूची प्रबन्धक
+confirm	पुष्टि गर्नुहोस्
+stop_service	रोक
+open_file	फाइल खोल्नुहोस्
+pin_title_dialog	पिन परिमार्जन गर्नुहोस्
+cn_pin_prefix_fmt	पिनः %s
+ipv6_format_direct	स्थानीय आइपिभ ६ः [%s]:53317 (प्रत्यक्ष जडान)
+pair_qr_desc	Scan to pair: address, port and PIN in one code
+send_file_title	फाइल पठाउनुहोस्
+selected_prefix	चयनित
+round_screen_opt	राउन्ड स्क्रीन अप्ट
+clear_all_files	सबै मेटाउनुहोस्
+cn_upnp_notfound	असफल: कुनै UPnP राउटर फेला परेन।
+input_address	इनपुट ठेगाना
+select_folder_send	>> [यो फोल्डर पठाउनुहोस्] <<
+service_ready	LAN फाइल स्थानान्तरण तयार, फिर्ता गर्न ट्याप
+about_credits	लेखक \\n styisme \\n \\n योगदानकर्ताहरू \\n AI सहायक (LLM)
+clear_all_files_btn	सबै फाइलहरू खाली गर्नुहोस्
+install_apk	स्थापना
+from_device	उपकरणबाट
+add_ip	आईपी थप्नुहोस्
+auto_whitelist_desc	केवल सेतो सूचीबद्ध उपकरणहरू
+remove_blacklist	कालोसूची हटाउने
+nat_public_untested	NAT सार्वजनिक Addr: परीक्षण गरिएको छैन
+direct_sending	प्रत्यक्ष पठाइ...
+stun_probe	स्टन प्रोब
+read_failed	पढ्न असफल
+file_not_found	फाइल फेला परेन
+favorite_added	मनपर्नेमा थपियो
+send_failed	असफल पठाउनुहोस्
+speed	गति
+cn_status_packaged	प्याक, स्थापना च्यानल ...
+cn_gen_pin_send	पिन उत्पन्न गर्नुहोस् र पठाउनुहोस्
+theme_auto	अनुगमन प्रणाली
+cn_status_direct_send	सार्वजनिक प्रत्यक्ष माध्यमबाट पठाउँदै...
+device_security	उपकरण र सुरक्षा
+theme_mode	विषयवस्तु मोड
+recv_by_date	Split by date
+add_files	फाइलहरू थप्न
+start	सुरु
+dynamic_color	गतिशील रंग
+calculating	गणना गर्दै...
+manage	व्यवस्थापन
+cn_status_direct_done	प्रत्यक्ष पठाइ पूर्ण!
+compress_image_desc	७२० px भन्दा ठूला तस्बिर साना बनाउनु
+auto_whitelist	स्वचालित बचत मनपर्ने
+stun_wait	स्टन अन्वेषण...
+shape_round	बल राउन्ड
+select_title_desc	सामग्री चयन गर्नुहोस्
+save_history_desc	रेकर्ड स्थानान्तरणको अभिलेख
+packed_connecting	प्याक गरिएको, जडान गर्दै...
+cn_selected_fmt	%d फाइलहरू चयन गरियो, कुल %s
+current_file	हालको फाइल
+list_empty	सूची खाली छ
+pin_incorrect	गलत पिन, फेरि प्रयास गर्नुहोस्
+ui_size	UI आकार
+cn_status_connecting	जोड्ने...
+import_ok	आयातित
+delete_confirm	Delete this file?
+view_whitelist	हेर्नुहोस् श्वेतसूची
+add_favorite	मनपर्नेमा थप्नुहोस्
+received_files	Received files
+delete_record	रेकर्ड मेटाउनुहोस्
+ip_format_error	अवैध आईपी ढाँचा
+slow_mode	ढिलो मोड
+cn_upnp_off	असफलः राउटरले UPnP असक्षम गर्न सक्छ।
+recv_by_date_desc	Put received files into date subfolders
+receive_notif	सूचना मार्फत प्राप्ति
+resend_queue_fmt	%d फाइल अघिल्लो पटक गएनन्। अहिले फेरि पठाउने?
+port_settings	पोर्ट सेटिंग्स
+service_guard_desc	सिस्टमले सेवा बन्द गरे फेरि सुरु गर्छ (लगभग हरेक 15 मिनेटमा जाँच)
+log	लग
+unzip	हालको डिआरमा अनजिप
+enter_pin	प्राप्तकर्ता पिन प्रविष्ट गर्नुहोस्
+receive_request	फाइल अनुरोध आउँदैछ
+select_title	छान्नुहोस्
+cn_status_direct_pct_fmt	प्रत्यक्ष पठाउने... %d%% (%s/%s KB)
+receive_history	प्राप्ति इतिहास
+copied_hint	क्लिपबोर्डमा प्रतिलिपि गरियो
+no_app	कुनै अनुप्रयोगहरू छैनन्
+export_ok	निर्यात
+no_device	कुनै यन्त्र छैन — स्क्यान गर्न ट्याप गर्नुहोस्
+receive_notif_desc	प्रणाली अनुमति चाहिन्छ
+download_share_desc	LAN उपकरणहरूले तपाईंको OldSend फोल्डरहरूबाट LocalSend मार्फत फाइलहरू निकाल्न दिनुहोस्
+upnp_punch	स्वचालित UPnP
+empty_folder	खाली फोल्डर
+cn_status_self	मसँग सीधा सम्पर्क गर्न सकिनँ, अर्को उपकरण प्रयोग गर।
+connecting	जोड्ने...
+cn_status_direct_failed_fmt	प्रत्यक्ष पठाउन असफल भयो: %s
+device_web	वेब
+select_lang	भाषा चयन गर्नुहोस्
+stun_ok	NAT सार्वजनिक सम्बोधन:
+files_count_prefix	फाइलहरू
+cn_pin_invalid	६ अंकको पिन प्रविष्ट गर्नुहोस्
+return_to_devices	उपकरणहरूमा फर्कनुहोस्
+device_details	डिभाइस विवरण
+unknown_size	अज्ञात आकार
+local_ipv6	स्थानीय IPv6
+quiet_hours	शान्त समय
+cross_net_title	क्रस-नेट स्थानान्तरण
+dark_mode_desc	कालो/सेतो विषयवस्तु
+unknown_device	अज्ञात उपकरण
+web_qr_desc	तपाईँको कम्प्युटर ब्राउजरमा यो URL टाइप गर्नुहोस्
+favorites_empty	कुनै मनपर्ने अझै, थप्न उपकरण लामो प्रेस
+cannot_open	खोल्न सकिन
+whitelist_title	श्वेतसूची
+device_name_title	उपकरणको नाम:
+failed	असफल
+pause	Pause
+preparing	तयारी गर्दैछ...
+lang_switched	भाषा परिवर्तन
+auto_wifi_desc	सुरक्षित नेटवर्कमा सुन्न सुरु, निस्कँदा रोकिन्छ
+cn_status_receiving_fmt	प्राप्त गर्दै... %s KB
+send	पठाउनुहोस्
+download_share	डाउनलोड गर्नका लागि साझेदारी
+chin_padding	चिन प्याडिंग
+favorites	मनपर्ने उपकरणहरू
+advanced_tip	प्रो टिपः FRP/Ngrok वा ZeroTier सँग संयोजन गर्नुहोस्, र उत्पन्न सार्वजनिक ठेगानालाई प्रत्यक्ष जडानमा भर्नुहोस्।
+toast_input_ip	कृपया समकक्ष आईपी र पोर्ट प्रविष्ट गर्नुहोस्
+cn_upnp_ok_fmt	तपाईंको सार्वजनिक ठेगानाः %s \\n यो भर्नुहोस्।
+update_success	अद्यतन
+cn_status_recv_unzip	प्राप्त, निकाल्ने...
+saved_to_local	स्थानीय रूपमा बचत
+stun_tip	NAT Addr: दायाँमा सोन्ड क्लिक गर्नुहोस्
+save_history	इतिहासमा संचय गर्नुहोस्
+ui_size_medium	मध्यम
+network	नेटवर्क
+general	सामान्य
+select_mode	स्थानान्तरण मोड चयन गर्नुहोस्
+direct_self	म आफैसँग जोडिन सक्दिनँ।
+gen_pin_btn	फाइल र जेनर पिन चयन गर्नुहोस्
+reject	अस्वीकार
+total_progress	प्रगति
+send_folder	>> [यो फोल्डर पठाउनुहोस्] <<
+quiet_hours_desc	यो अवधिमा प्राप्ति रोकिन्छ र पछि आफै सुरु हुन्छ
+clear	स्पष्ट
+add_blacklist	कालोसूची थप्नुहोस्
+follow_system	सिस्टम अनुसरण
+not_probed	नसुने
+clear_all_confirm	Clear all received files? This cannot be undone
+cn_status_sending_fmt	पठाउँदै... %s KB पठाउँदै
