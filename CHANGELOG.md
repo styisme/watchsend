@@ -4,6 +4,17 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.13.2] - 2026-11-29
+
+### Changed
+- **去掉 9 个硬编码语言包（dex 重复存储）**：`zh / zh_TW / ja / ko / de / fr / es / ru / pt` 的 3,537 条 `put` 与 `assets/i18n/pack.bin` 里的同一份词条完全重复，删掉 dex 里那一份，语言一律走包内语言段。`I18nManager` 2,493 行 → 约 520 行，只保留英文一份做最终兜底（assets 读不到时界面是英文而不是裸 key）。本地 release 631,814 B → 577,870 B，dex 446 KB → 308 KB。
+- **新增 `App`（Application）在进程启动即 `I18nManager.init`**：dex 不再常驻中文后，开机自启的 `OldSendService` 与通知栏文案必须早于任何 Activity 拿到 Context 和语言，否则服务先起时会回退英文。Manifest 的 `<application>` 指向 `.App`。
+
+### Notes
+- 语言切换改为首次读取 `pack.bin`（约 620 KB 一次性读入、解析后释放），首次切换多几十毫秒，之后走内存缓存。
+- 52 种语言、20,275 条词条数量不变；本轮只是消除 dex 与 assets 之间的同一份数据重复。
+- CI 正式签名包预计 660,447 B → 约 606 KB。
+
 ## [1.13.1] - 2026-11-29
 
 ### Changed
