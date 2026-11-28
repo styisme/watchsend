@@ -8,6 +8,8 @@ import org.watchsend.ReceiveManager;
 import org.watchsend.http.HttpRequest;
 import org.watchsend.http.HttpResponse;
 import org.watchsend.http.Router;
+import org.watchsend.transfer.FileSaver;
+import org.watchsend.util.DiskGuard;
 
 public class PrepareUploadHandler implements Router.Handler {
     private final SessionStore store;
@@ -86,6 +88,26 @@ public class PrepareUploadHandler implements Router.Handler {
         if (!accepted) {
             OldSendService.log("已拒绝 " + senderAlias + " 的发送请求");
             return HttpResponse.status(403);
+        }
+
+        // 空间闸门（1.12.0）：先按对方声明的总量算，不够就不建立会话。
+        // 放在建会话之前是有意的——建了会话对方就会开始传，传一半才 ENOSPC 对双方都更难收拾。
+        long declared = 0;
+        Iterator<?> sit = files.keys();
+        while (sit.hasNext()) {
+            JSONObject sf = files.optJSONObject((String) sit.next());
+            if (sf == null) continue;
+            long s = sf.optLong("size", -1);
+            if (s > 0) declared += s;
+        }
+        java.io.File probe = FileSaver.createTarget("space_probe.tmp",
+                OldSendService.getPrefBooleanGlobal("save_album", true)).getParentFile();
+        if (!DiskGuard.canAccept(probe, declared)) {
+            OldSendService.log("拒绝接收：空间不足，剩余 " + DiskGuard.describe(probe)
+                    + "，需要 " + declared + " 字节");
+            org.watchsend.util.ReceiveNotifier.notifyLowSpace(OldSendService.getContext(),
+                    DiskGuard.describe(probe));
+            return HttpResponse.status(507);
         }
 
         UploadSession session = store.create(req.remoteAddress.getHostAddress());

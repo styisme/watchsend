@@ -665,6 +665,24 @@ public class TransferActivity extends Activity {
         if (isDone) return;
         isDone = true;
 
+        // 发送方向（mode==0）结束后维护待重发队列：成功的清掉该设备的旧账，失败的把清单存下来
+        if (mode == 0) {
+            Device dev = (broadcastDevices != null && !broadcastDevices.isEmpty())
+                    ? broadcastDevices.get(0) : targetDevice;
+            try {
+                if (ok) {
+                    org.watchsend.transfer.ResendQueue.clearFor(this, dev);
+                } else {
+                    java.util.List<String> failed = Uploader.getLastFailedPaths();
+                    java.util.List<String> fallback = new java.util.ArrayList<String>();
+                    if (failed.isEmpty() && filePaths != null) fallback.addAll(filePaths);
+                    org.watchsend.transfer.ResendQueue.add(this, dev, failed.isEmpty() ? fallback : failed);
+                }
+            } catch (Throwable t) {
+                OldSendService.log("待重发入队失败: " + t);
+            }
+        }
+
         WatchHardwareUtils.vibrate(this, ok ? WatchHardwareUtils.HAPTIC_SUCCESS : WatchHardwareUtils.HAPTIC_ERROR);
 
         btnCancel.setVisibility(View.GONE);

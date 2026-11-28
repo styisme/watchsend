@@ -65,6 +65,7 @@ public class HttpResponse {
         if (status == 500) return "Internal Server Error";
         if (status == 501) return "Not Implemented";
         if (status == 503) return "Service Unavailable";
+        if (status == 507) return "Insufficient Storage";
         return "Unknown";
     }
 }

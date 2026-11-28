@@ -64,6 +64,10 @@ public class OldSendService extends Service {
     private Object netCallback;
     // ===== 低电量停服（设置项 battery_stop）=====
     private BroadcastReceiver batteryReceiver;
+    /** 夜间静默用：每分钟对表，见 setupQuietWatcher。 */
+    private BroadcastReceiver timeReceiver;
+    /** 当前这次"停监听"是静默造成的，而不是低电量/熄屏空闲造成的。 */
+    private volatile boolean stoppedByQuiet = false;
     private static final int LOW_BATTERY_LIMIT = 15;
     private static final int LOW_BATTERY_NOTIFY_ID = 101;
 
@@ -100,6 +104,11 @@ public class OldSendService extends Service {
         setupIdleStopWatcher();
         setupNetworkWatcher();
         setupBatteryWatcher();
+        setupQuietWatcher();
+        // 清一次缓存：压缩图与原图同名、拷进 cache 的待发文件都只增不减（1.12.0）
+        try { org.watchsend.util.CacheCleaner.clean(this); } catch (Throwable ignored) {}
+        // 自愈闹钟是"服务死了才用得上"的东西，必须在服务活着时排上
+        org.watchsend.util.ServiceGuard.schedule(this);
     }
 
     /** 当前连着的 WiFi 名称；未连 WiFi 或系统隐藏 SSID（无定位权限）时返回 null。 */
@@ -170,6 +179,8 @@ public class OldSendService extends Service {
     private void applyAutoWifi() {
         if (destroyed) return;
         if (!getPrefBooleanGlobal("auto_wifi", false)) return;
+        // 静默时段内不要因为"连上了记住的网络"就把监听重新拉起来
+        if (org.watchsend.util.QuietHours.isNow(this)) return;
         String ssid = currentWifiSsid();
         if (ssid == null || ssid.length() == 0) return;
         java.util.Set<String> list = autoWifiSsids(this);
@@ -210,6 +221,40 @@ public class OldSendService extends Service {
         } catch (Throwable t) { log("电量监听注册失败: " + t); }
     }
 
+    /**
+     * 夜间静默（设置项 quiet_hours）：用 ACTION_TIME_TICK 每分钟对一次表。
+     *
+     * 为什么不用 AlarmManager：静默只是"到点停/到点起"两件事，精度到分钟足够，
+     * 而 TIME_TICK 只在屏幕亮着时发——熄屏时本来也没人传文件，漏几拍无所谓；
+     * 真正需要的是熄屏省电，用一个每分钟的唤醒闹钟去省电反而更耗电。
+     */
+    private void setupQuietWatcher() {
+        timeReceiver = new BroadcastReceiver() {
+            @Override public void onReceive(Context context, Intent intent) { applyQuiet(); }
+        };
+        IntentFilter f = new IntentFilter(Intent.ACTION_TIME_TICK);
+        f.addAction(Intent.ACTION_TIME_CHANGED);
+        f.addAction(Intent.ACTION_TIMEZONE_CHANGED);
+        try { registerReceiver(timeReceiver, f); } catch (Throwable t) { log("静默时段监听注册失败: " + t); }
+    }
+
+    private void applyQuiet() {
+        if (destroyed) return;
+        boolean quiet = org.watchsend.util.QuietHours.isNow(this);
+        if (quiet) {
+            if (httpServer != null && !hasActiveTransfer()) {
+                log("进入静默时段（" + org.watchsend.util.QuietHours.describe(this) + "），暂停监听");
+                stopListeningForIdle();
+                stoppedByQuiet = true;
+            }
+        } else if (stoppedByQuiet && listeningStopped && !hasActiveTransfer()) {
+            stoppedByQuiet = false;
+            listeningStopped = false;
+            log("静默时段结束，恢复监听");
+            restartServer(this);
+        }
+    }
+
     private void notifyLowBattery(int pct) {
         try {
             NotificationManager nm = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
@@ -237,8 +282,9 @@ public class OldSendService extends Service {
                     scheduleIdleStop();
                 } else if (Intent.ACTION_SCREEN_ON.equals(action) || Intent.ACTION_USER_PRESENT.equals(action)) {
                     cancelIdleStop();
-                    // 熄屏时停过的监听，亮屏立刻恢复，避免用户回来发现"搜不到设备"
-                    if (listeningStopped) {
+                    // 熄屏时停过的监听，亮屏立刻恢复，避免用户回来发现"搜不到设备"；
+                    // 但静默时段里亮屏看一眼时间不该把接收重新开起来
+                    if (listeningStopped && !org.watchsend.util.QuietHours.isNow(OldSendService.this)) {
                         listeningStopped = false;
                         log("亮屏，恢复监听");
                         restartServer(OldSendService.this);
@@ -447,6 +493,8 @@ public class OldSendService extends Service {
     /** 彻底停掉前台服务（通知栏、磁贴、设置页共用）。 */
     public static void stopServer(Context ctx) {
         if (ctx == null) return;
+        // 记住"是用户主动停的"：自愈闹钟据此不再把服务拉起来
+        org.watchsend.util.ServiceGuard.setUserStarted(ctx, false);
         try { ctx.stopService(new Intent(ctx, OldSendService.class)); } catch (Throwable ignored) {}
     }
 
@@ -465,6 +513,8 @@ public class OldSendService extends Service {
             return START_NOT_STICKY;
         }
         isServiceRunning = true;
+        // 走到这里说明是"启动/重建"而不是停止，自愈闹钟据此判断用户是否希望它在跑
+        org.watchsend.util.ServiceGuard.setUserStarted(this, true);
         // 先拆掉旧监听（同一个 Service 实例里重建，避免 stop/start 竞态导致"服务已在运行中"直接返回）
         if (intent != null && ACTION_RESTART.equals(intent.getAction())) {
             try { if (httpServer != null) httpServer.stop(); } catch (Exception ignored) {}
@@ -535,6 +585,9 @@ public class OldSendService extends Service {
             log("组播服务已启动: " + Protocol.MULTICAST_GROUP + ":" + Protocol.DEFAULT_PORT);
             log("本机IP: " + getLocalIp());
         } catch (Exception e) { log("启动失败: " + e); }
+        // 启动完成后立刻对一次静默时段：凌晨被自愈/自启拉起来时不该开监听
+        applyQuiet();
+        org.watchsend.util.ServiceGuard.schedule(this);
         return START_STICKY;
     }
 
@@ -544,6 +597,7 @@ public class OldSendService extends Service {
         cancelIdleStop();
         if (screenReceiver != null) { try { unregisterReceiver(screenReceiver); } catch (Throwable ignored) {} screenReceiver = null; }
         if (batteryReceiver != null) { try { unregisterReceiver(batteryReceiver); } catch (Throwable ignored) {} batteryReceiver = null; }
+        if (timeReceiver != null) { try { unregisterReceiver(timeReceiver); } catch (Throwable ignored) {} timeReceiver = null; }
         unregisterNetworkWatcher();
         sInstance = null;
         isServiceRunning = false;

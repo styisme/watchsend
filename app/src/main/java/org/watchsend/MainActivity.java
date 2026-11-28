@@ -199,6 +199,16 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         btnSend.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) { org.watchsend.watch.WatchHardwareUtils.vibrate(MainActivity.this, org.watchsend.watch.WatchHardwareUtils.HAPTIC_LIGHT); showSendTypeDialog(false); }
         });
+        // 长按发送 = 把剪贴板直接发给上次那台设备（1.12.0）：
+        // 手表上复制完一个链接/验证码，最常做的就是扔给手机，不该再走“选类型→选设备→确认”三步
+        if (btnSend != null) {
+            btnSend.setOnLongClickListener(new View.OnLongClickListener() {
+                public boolean onLongClick(View v) {
+                    sendClipboardToLast();
+                    return true;
+                }
+            });
+        }
         btnHistory.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) { toggleHistory(); }
         });
@@ -257,6 +267,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         handleIntent(getIntent());
         recordConfigState();
         maybeAutoStartByWifi();
+        maybePromptResend();
         if (getIntent() != null && getIntent().getBooleanExtra("auto_scan", false)) doScan();
     }
 
@@ -700,9 +711,15 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
             return;
         }
 
+        // 5041 待重发确认：确认后直接把队列里那台设备的文件重发一遍
+        if (requestCode == 5041) {
+            if (resultCode == RESULT_OK) startResend();
+            else org.watchsend.transfer.ResendQueue.clear(this);
+            return;
+        }
+
         // 5016 确认删除历史记录
-        if (requestCode == 5016 && resultCode == RESULT_OK) {
-            HistoryStore.get().remove(MainActivity.this, historyPaths.get(pendingHistoryPos));
+        if (requestCode == 5016 && resultCode == RESULT_OK) {            HistoryStore.get().remove(MainActivity.this, historyPaths.get(pendingHistoryPos));
             refreshHistory();
             return;
         }
@@ -722,10 +739,72 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
 
     private Device pendingSendDevice = null;
 
+    /** 长按“发送”：把当前剪贴板文本直接推给上次发送过的设备。 */
+    private void sendClipboardToLast() {
+        org.watchsend.watch.WatchHardwareUtils.vibrate(this, org.watchsend.watch.WatchHardwareUtils.HAPTIC_LIGHT);
+        Device last = org.watchsend.transfer.ResendQueue.lastDevice(this);
+        if (last == null) { toast(I18nManager.get("no_device")); return; }
+        String text = null;
+        try {
+            android.content.ClipboardManager cm =
+                    (android.content.ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+            if (cm != null && cm.hasPrimaryClip() && cm.getPrimaryClip() != null
+                    && cm.getPrimaryClip().getItemCount() > 0) {
+                CharSequence cs = cm.getPrimaryClip().getItemAt(0).coerceToText(this);
+                if (cs != null) text = cs.toString();
+            }
+        } catch (Throwable ignored) {}
+        if (text == null || text.trim().length() == 0) { toast(I18nManager.get("clipboard_empty")); return; }
+        try {
+            File f = new File(getCacheDir(), "clipboard_" + System.currentTimeMillis() + ".txt");
+            FileOutputStream fos = new FileOutputStream(f);
+            fos.write(text.getBytes("UTF-8"));
+            fos.close();
+            Intent i = new Intent(this, TransferActivity.class);
+            i.putExtra("mode", 0);
+            i.putExtra("device", last);
+            ArrayList<String> paths = new ArrayList<String>();
+            paths.add(f.getAbsolutePath());
+            i.putStringArrayListExtra("files", paths);
+            startActivity(i);
+        } catch (Throwable t) {
+            toast("Error: " + t);
+        }
+    }
+
+    /** 上次发送有失败文件时，进来问一句要不要重发（1.12.0 待重发队列的入口）。 */
+    private void maybePromptResend() {
+        try {
+            int n = org.watchsend.transfer.ResendQueue.count(this);
+            if (n <= 0) return;
+            String msg = String.format(java.util.Locale.US, I18nManager.get("resend_queue_fmt"), n);
+            org.watchsend.uikit.UikitFullConfirmActivity.show(this,
+                    I18nManager.get("resend_queue"), msg, 5041);
+        } catch (Throwable ignored) {}
+    }
+
+    private void startResend() {
+        try {
+            java.util.List<org.watchsend.transfer.ResendQueue.Entry> entries =
+                    org.watchsend.transfer.ResendQueue.list(this);
+            if (entries.isEmpty()) return;
+            org.watchsend.transfer.ResendQueue.Entry e = entries.get(0);
+            Intent i = new Intent(this, TransferActivity.class);
+            i.putExtra("mode", 0);
+            i.putExtra("device", e.device);
+            i.putStringArrayListExtra("files", new ArrayList<String>(e.paths));
+            startActivity(i);
+        } catch (Throwable t) {
+            toast("Error: " + t);
+        }
+    }
+
     /** 官方 selected_files_page 语义：先把要发的清单摆出来，可逐个移除，再确认。 */
     private void sendToDevice(final Device device) {
         java.util.ArrayList<Device> one = new java.util.ArrayList<Device>();
         one.add(device);
+        // 记住这台：长按“发送”发剪贴板时不用再选一次设备
+        try { org.watchsend.transfer.ResendQueue.setLastDevice(this, device); } catch (Throwable ignored) {}
         confirmThenSend(one);
     }
 
@@ -735,6 +814,8 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         pendingSendDevices.clear();
         pendingSendDevices.addAll(targets);
         pendingSendDevice = targets.get(0);
+        // 一对多也把第一台记为"上次设备"，长按发送才有着落
+        try { org.watchsend.transfer.ResendQueue.setLastDevice(this, targets.get(0)); } catch (Throwable ignored) {}
         try {
             ArrayList<String> names = new ArrayList<String>();
             long[] sizes = new long[pendingUris.size()];

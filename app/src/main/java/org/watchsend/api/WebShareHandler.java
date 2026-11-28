@@ -101,6 +101,12 @@ public class WebShareHandler implements Router.Handler {
             }
 
             File target = FileSaver.createTarget(fileName, OldSendService.getPrefBooleanGlobal("save_album", true));
+            // 网页端上传同样要过空间闸门：浏览器里传 1GB 视频到手表，写穿存储的后果一样
+            if (!org.watchsend.util.DiskGuard.canAccept(target.getParentFile(), req.contentLength)) {
+                OldSendService.log("Web上传拒绝：空间不足，剩余 "
+                        + org.watchsend.util.DiskGuard.describe(target.getParentFile()));
+                return HttpResponse.status(507);
+            }
             FileOutputStream fos = new FileOutputStream(target);
             try {
                 InputStream in = req.body;

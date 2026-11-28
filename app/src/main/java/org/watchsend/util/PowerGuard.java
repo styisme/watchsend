@@ -21,6 +21,12 @@ public final class PowerGuard {
     public static final int LOW_BATTERY_PCT = 15;
     /** 低电量下的上限：512 KB/s。 */
     public static final int LOW_BATTERY_BPS = 512 * 1024;
+    /**
+     * 手动“低速模式”（设置项 slow_mode，默认关闭）的上限：1.5 MB/s。
+     * 与低性能模式的区别是：低性能模式关的是 UI 动画、顺带限速；
+     * 这里只限速、不动界面，适合“想边充电边传大文件、但不想让表烫手”的场景。
+     */
+    public static final int SLOW_MODE_BPS = 1536 * 1024;
 
     private PowerGuard() {}
 
@@ -33,6 +39,11 @@ public final class PowerGuard {
         if (ctx == null) return 0;
         int bps = 0;
         if (UikitConfig.isLowPerf(ctx)) bps = LOW_PERF_BPS;
+
+        // 低速模式：只限速、不动 UI，独立于低性能模式
+        if (ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE).getBoolean("slow_mode", false)) {
+            bps = (bps == 0 || SLOW_MODE_BPS < bps) ? SLOW_MODE_BPS : bps;
+        }
 
         int pct = batteryPercent(ctx);
         if (pct >= 0 && pct < LOW_BATTERY_PCT && !isCharging(ctx)) {

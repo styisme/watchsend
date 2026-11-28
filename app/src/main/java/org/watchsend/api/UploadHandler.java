@@ -53,6 +53,19 @@ public class UploadHandler implements Router.Handler {
         long existingSize = 0;
         if (target.exists()) existingSize = target.length();
 
+        // 写入前的最后一道空间闸门（prepare 阶段已经拦过总量，这里防的是：
+        // 期间别的东西又写满了盘、或对端声明的 size 不实）。缺口按“还差多少字节”算，
+        // 续传时已落盘的部分不重复计。
+        long need = entry.size > 0 ? Math.max(0, entry.size - existingSize) : req.contentLength;
+        if (!org.watchsend.util.DiskGuard.canAccept(target.getParentFile(), need)) {
+            OldSendService.log("接收中止：空间不足，剩余 "
+                    + org.watchsend.util.DiskGuard.describe(target.getParentFile())
+                    + "，还差 " + need + " 字节");
+            org.watchsend.util.ReceiveNotifier.notifyLowSpace(OldSendService.getContext(),
+                    org.watchsend.util.DiskGuard.describe(target.getParentFile()));
+            return HttpResponse.status(507);
+        }
+
         MessageDigest digest = null;
         try { digest = MessageDigest.getInstance("SHA-256"); } catch (Exception ignored) {}
 
@@ -123,6 +136,9 @@ public class UploadHandler implements Router.Handler {
         OldSendService.log("接收完成: " + entry.fileName + " (" + written + " 字节)");
         // Android 10+ 落在应用私有目录时，通知媒体库索引，相册/文件管理器才看得见
         FileSaver.publish(target);
+        // 完成通知带“打开/分享”，手表上不必再翻相册找文件（1.12.0）
+        org.watchsend.util.ReceiveNotifier.notifyDone(OldSendService.getContext(),
+                entry.fileName, target.getAbsolutePath());
         OldSendService.getContext().sendBroadcast(new android.content.Intent("org.watchsend.TRANSFER_DONE").putExtra("ok", true).putExtra("savedFile", target.getAbsolutePath()));
 
         // 记录到历史

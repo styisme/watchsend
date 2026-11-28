@@ -51,6 +51,14 @@
         <intent-filter>
             <action android:name="org.watchsend.ACCEPT" />
             <action android:name="org.watchsend.REJECT" />
+            <action android:name="org.watchsend.OPEN_RECEIVED" />
+            <action android:name="org.watchsend.SHARE_RECEIVED" />
+        </intent-filter>
+    </receiver>
+        <!-- 服务自愈：AlarmManager 每 15 分钟检查一次，见 util/ServiceGuard -->
+        <receiver android:name=".GuardReceiver" android:exported="false">
+        <intent-filter>
+            <action android:name="org.watchsend.GUARD" />
         </intent-filter>
     </receiver>
         <activity android:name=".TransferActivity" android:exported="true"

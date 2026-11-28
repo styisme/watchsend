@@ -146,6 +146,25 @@ public class WatchSettingsActivity extends Activity {
         addSwitch(I18nManager.get("battery_stop"), I18nManager.get("battery_stop_desc"),
                 prefs().getBoolean("battery_stop", false), saveTo("battery_stop"));
 
+        // 低速模式：只给传输限速（1.5 MB/s），不动界面，避免手表传大文件时烫手（1.12.0）
+        addSwitch(I18nManager.get("slow_mode"), I18nManager.get("slow_mode_desc"),
+                prefs().getBoolean("slow_mode", false), saveTo("slow_mode"));
+
+        // 夜间静默：到点停监听、到点自动恢复；起止时间只在开启时显示，避免设置页过长
+        addSwitch(I18nManager.get("quiet_hours"), I18nManager.get("quiet_hours_desc"),
+                org.watchsend.util.QuietHours.isEnabled(this), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("quiet_hours", v).commit();
+                        recreate();
+                    }
+                });
+        if (org.watchsend.util.QuietHours.isEnabled(this)) {
+            addItem(I18nManager.get("quiet_start"), hourLabel(org.watchsend.util.QuietHours.startHour(this)),
+                    new View.OnClickListener() { public void onClick(View v) { pickQuietHour(true); } });
+            addItem(I18nManager.get("quiet_end"), hourLabel(org.watchsend.util.QuietHours.endHour(this)),
+                    new View.OnClickListener() { public void onClick(View v) { pickQuietHour(false); } });
+        }
+
         // ── 传输：先定接收策略，再定落到哪里 ──
         addSection(I18nManager.get("transfer_settings"));
         // 三态取代原来的两个开关（旧 auto_save / auto_accept_whitelist 仍被 QuickSave 读取，升级不突变）
@@ -186,6 +205,16 @@ public class WatchSettingsActivity extends Activity {
         });
         addSwitch(I18nManager.get("auto_start"), I18nManager.get("auto_start_desc"), OldSendService.getPrefBooleanGlobal("auto_start", false), saveTo("auto_start"));
 
+        // 服务自愈：被系统回收后由闹钟每 15 分钟检查并拉起（1.12.0，默认开）
+        addSwitch(I18nManager.get("service_guard"), I18nManager.get("service_guard_desc"),
+                org.watchsend.util.ServiceGuard.isEnabled(this), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("service_guard", v).commit();
+                        if (v) org.watchsend.util.ServiceGuard.schedule(WatchSettingsActivity.this);
+                        else org.watchsend.util.ServiceGuard.cancel(WatchSettingsActivity.this);
+                    }
+                });
+
         // 按 WiFi 自动启停：连上记住的网络就开监听，离开就停，手表最省电的一档
         addSwitch(I18nManager.get("auto_wifi"), I18nManager.get("auto_wifi_desc"),
                 prefs().getBoolean("auto_wifi", false), saveTo("auto_wifi"));
@@ -223,6 +252,16 @@ public class WatchSettingsActivity extends Activity {
         addItem(I18nManager.get("about"), new View.OnClickListener() {
             public void onClick(View v) { aboutDialog(); }
         });
+    }
+
+    private String hourLabel(int h) { return (h < 10 ? "0" + h : String.valueOf(h)) + ":00"; }
+
+    /** 静默起止时间：24 个整点，手表上逐项选比系统 TimePicker 快得多。 */
+    private void pickQuietHour(final boolean start) {
+        String[] items = new String[24];
+        for (int h = 0; h < 24; h++) items[h] = hourLabel(h);
+        UikitFullListActivity.show(this,
+                I18nManager.get(start ? "quiet_start" : "quiet_end"), items, start ? 6033 : 6034);
     }
 
     private String autoWifiSummary() {
@@ -544,6 +583,16 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
                 if (next.contains(ssid)) next.remove(ssid); else next.add(ssid);
                 OldSendService.setAutoWifiSsids(this, next);
                 Toast.makeText(this, next.contains(ssid) ? I18nManager.get("added_to_list") : I18nManager.get("removed"), Toast.LENGTH_SHORT).show();
+            }
+            recreate();
+            return;
+        }
+        // 6033 / 6034 静默起止时间
+        if (requestCode == 6033 || requestCode == 6034) {
+            int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
+            if (pos >= 0) {
+                if (requestCode == 6033) org.watchsend.util.QuietHours.setStartHour(this, pos);
+                else org.watchsend.util.QuietHours.setEndHour(this, pos);
             }
             recreate();
             return;

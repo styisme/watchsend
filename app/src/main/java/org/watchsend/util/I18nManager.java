@@ -205,6 +205,17 @@ zh.put("save_dir_label", "保存目录: ");
         zh.put("compress_image", "发送前压缩图片"); zh.put("compress_image_desc", "仅对图片生效：长边超过 720 时缩小并转 JPEG，传得更快，对方收到的仍是清晰小图");
         zh.put("send_all_devices", "发送给所有在线设备");
         zh.put("swipe_back", "启用软件内返回"); zh.put("swipe_back_desc", "开启后禁用系统返回，改用界面内滑动返回；关闭则系统返回照常，滑动返回不接管");
+        zh.put("slow_mode", "低速模式");
+        zh.put("slow_mode_desc", "限速 1.5 MB/s，减少发热与耗电");
+        zh.put("quiet_hours", "夜间静默");
+        zh.put("quiet_hours_desc", "时段内暂停接收，到点自动恢复");
+        zh.put("quiet_start", "静默开始");
+        zh.put("quiet_end", "静默结束");
+        zh.put("service_guard", "服务自愈");
+        zh.put("service_guard_desc", "被系统回收后自动拉起（约 15 分钟检查一次）");
+        zh.put("low_space_refused", "存储空间不足，已拒绝接收");
+        zh.put("resend_queue", "待重发");
+        zh.put("resend_queue_fmt", "有 %d 个文件上次没发成功，现在重发？");
         dict.put("zh", zh);
 
                 // ============ 繁体中文 (zh_TW) ============
@@ -311,6 +322,17 @@ zh.put("save_dir_label", "保存目录: ");
         zhTW.put("compress_image", "傳送前壓縮圖片"); zhTW.put("compress_image_desc", "僅對圖片生效：長邊超過 720 時縮小並轉 JPEG，傳得更快，對方收到的仍是清晰小圖");
         zhTW.put("send_all_devices", "傳送給所有線上裝置");
         zhTW.put("swipe_back", "啟用軟體內返回"); zhTW.put("swipe_back_desc", "開啟後停用系統返回，改用介面內滑動返回；關閉則系統返回照常，滑動返回不接管");
+        zhTW.put("slow_mode", "低速模式");
+        zhTW.put("slow_mode_desc", "限速 1.5 MB/s，減少發熱與耗電");
+        zhTW.put("quiet_hours", "夜間靜默");
+        zhTW.put("quiet_hours_desc", "時段內暫停接收，到點自動恢復");
+        zhTW.put("quiet_start", "靜默開始");
+        zhTW.put("quiet_end", "靜默結束");
+        zhTW.put("service_guard", "服務自癒");
+        zhTW.put("service_guard_desc", "被系統回收後自動拉起（約 15 分鐘檢查一次）");
+        zhTW.put("low_space_refused", "儲存空間不足，已拒絕接收");
+        zhTW.put("resend_queue", "待重發");
+        zhTW.put("resend_queue_fmt", "有 %d 個檔案上次沒發成功，現在重發？");
         dict.put("zh_TW", zhTW);
 // ============ 英语 (en) ============
         Map<String, String> en = new HashMap<>();
@@ -506,6 +528,17 @@ en.put("save_dir_label", "Save to: ");
         en.put("compress_image", "Compress images before sending"); en.put("compress_image_desc", "Images only: downscale to 720px long edge and re-encode as JPEG for faster transfer, still clear on a watch");
         en.put("send_all_devices", "Send to all online devices");
         en.put("swipe_back", "Enable In-App Back"); en.put("swipe_back_desc", "Turn on to block the system back and use the in-app swipe gesture; turn off to restore system back and stop capturing swipes");
+        en.put("slow_mode", "Slow Mode");
+        en.put("slow_mode_desc", "Cap transfer at 1.5 MB/s to reduce heat and power draw");
+        en.put("quiet_hours", "Quiet Hours");
+        en.put("quiet_hours_desc", "Pause receiving during the set hours, resume automatically");
+        en.put("quiet_start", "Quiet from");
+        en.put("quiet_end", "Quiet until");
+        en.put("service_guard", "Service Guard");
+        en.put("service_guard_desc", "Restarts the service if the system kills it (checks every ~15 min)");
+        en.put("low_space_refused", "Not enough storage, transfer refused");
+        en.put("resend_queue", "Pending resend");
+        en.put("resend_queue_fmt", "%d file(s) failed last time. Resend now?");
         dict.put("en", en);
 
         // ============ 日语 (ja) ============
@@ -717,6 +750,17 @@ ja.put("chin_padding", "底部の余白"); ja.put("chin_padding_desc", "Moto 360
         ja.put("compress_image", "送信前に画像を圧縮");
         ja.put("compress_image_desc", "長辺 720px を超える画像を縮小します");
         ja.put("send_all_devices", "すべてのデバイスに送信");
+        ja.put("slow_mode", "低速モード");
+        ja.put("slow_mode_desc", "1.5 MB/s に制限し、発熱と消費電力を抑えます");
+        ja.put("quiet_hours", "夜間サイレント");
+        ja.put("quiet_hours_desc", "設定時間は受信を停止し、時間が来たら自動で再開します");
+        ja.put("quiet_start", "開始時刻");
+        ja.put("quiet_end", "終了時刻");
+        ja.put("service_guard", "サービス自動復旧");
+        ja.put("service_guard_desc", "システムに終了されても自動で再起動します（約15分ごとに確認）");
+        ja.put("low_space_refused", "空き容量が足りないため受信を拒否しました");
+        ja.put("resend_queue", "再送待ち");
+        ja.put("resend_queue_fmt", "前回送れなかったファイルが %d 件あります。今すぐ再送しますか？");
         dict.put("ja", ja);
 
         // ============ 韩语 (ko) ============
@@ -928,6 +972,17 @@ ko.put("chin_padding", "하단 여백"); ko.put("chin_padding_desc", "Moto 360�
         ko.put("compress_image", "보내기 전 이미지 압축");
         ko.put("compress_image_desc", "긴 변이 720px를 넘는 이미지를 축소합니다");
         ko.put("send_all_devices", "모든 기기에 보내기");
+        ko.put("slow_mode", "저속 모드");
+        ko.put("slow_mode_desc", "1.5 MB/s로 제한해 발열과 소모를 줄입니다");
+        ko.put("quiet_hours", "야간 무음");
+        ko.put("quiet_hours_desc", "설정한 시간에는 수신을 멈추고, 시간이 되면 자동으로 다시 시작합니다");
+        ko.put("quiet_start", "시작 시각");
+        ko.put("quiet_end", "종료 시각");
+        ko.put("service_guard", "서비스 자동 복구");
+        ko.put("service_guard_desc", "시스템이 종료해도 자동으로 다시 실행합니다(약 15분마다 확인)");
+        ko.put("low_space_refused", "저장 공간이 부족해 수신을 거부했습니다");
+        ko.put("resend_queue", "재전송 대기");
+        ko.put("resend_queue_fmt", "지난번에 실패한 파일이 %d개 있습니다. 지금 재전송할까요?");
         dict.put("ko", ko);
 
         // ============ 德语 (de) ============
@@ -1139,6 +1194,17 @@ de.put("chin_padding", "Kinn-Polsterung"); de.put("chin_padding_desc", "Für run
         de.put("compress_image", "Bilder vor dem Senden komprimieren");
         de.put("compress_image_desc", "Bilder über 720 px verkleinern");
         de.put("send_all_devices", "An alle Geräte senden");
+        de.put("slow_mode", "Niedrige Geschwindigkeit");
+        de.put("slow_mode_desc", "Übertragung auf 1,5 MB/s begrenzen, weniger Hitze und Akkuverbrauch");
+        de.put("quiet_hours", "Ruhezeit");
+        de.put("quiet_hours_desc", "Empfang in diesem Zeitraum pausieren, danach automatisch fortsetzen");
+        de.put("quiet_start", "Ruhe ab");
+        de.put("quiet_end", "Ruhe bis");
+        de.put("service_guard", "Dienst-Wache");
+        de.put("service_guard_desc", "Startet den Dienst neu, wenn das System ihn beendet (Prüfung ca. alle 15 Min.)");
+        de.put("low_space_refused", "Zu wenig Speicher, Übertragung abgelehnt");
+        de.put("resend_queue", "Warten auf erneutes Senden");
+        de.put("resend_queue_fmt", "%d Datei(en) sind letztes Mal fehlgeschlagen. Jetzt erneut senden?");
         dict.put("de", de);
 
         // ============ 法语 (fr) ============
@@ -1350,6 +1416,17 @@ fr.put("chin_padding", "Remplissage du menton"); fr.put("chin_padding_desc", "Po
         fr.put("compress_image", "Compresser les images avant l'envoi");
         fr.put("compress_image_desc", "Réduire les images au-delà de 720 px");
         fr.put("send_all_devices", "Envoyer à tous les appareils");
+        fr.put("slow_mode", "Mode lent");
+        fr.put("slow_mode_desc", "Limiter le transfert à 1,5 MB/s pour réduire chauffe et consommation");
+        fr.put("quiet_hours", "Heures calmes");
+        fr.put("quiet_hours_desc", "Suspend la réception pendant la plage définie, reprise automatique");
+        fr.put("quiet_start", "Calme dès");
+        fr.put("quiet_end", "Calme jusqu'à");
+        fr.put("service_guard", "Surveillance du service");
+        fr.put("service_guard_desc", "Relance le service si le système l'arrête (contrôle toutes les 15 min environ)");
+        fr.put("low_space_refused", "Stockage insuffisant, réception refusée");
+        fr.put("resend_queue", "En attente de renvoi");
+        fr.put("resend_queue_fmt", "%d fichier(s) ont échoué la dernière fois. Renvoyer maintenant ?");
         dict.put("fr", fr);
 
         // ============ 西班牙语 (es) ============
@@ -1561,6 +1638,17 @@ es.put("chin_padding", "Relleno inferior"); es.put("chin_padding_desc", "Para re
         es.put("compress_image", "Comprimir imágenes antes de enviar");
         es.put("compress_image_desc", "Reducir imágenes de más de 720 px");
         es.put("send_all_devices", "Enviar a todos los dispositivos");
+        es.put("slow_mode", "Modo lento");
+        es.put("slow_mode_desc", "Limitar la transferencia a 1,5 MB/s para reducir calor y consumo");
+        es.put("quiet_hours", "Horas silenciosas");
+        es.put("quiet_hours_desc", "Pausa la recepción en ese horario y se reanuda sola");
+        es.put("quiet_start", "Silencio desde");
+        es.put("quiet_end", "Silencio hasta");
+        es.put("service_guard", "Vigilancia del servicio");
+        es.put("service_guard_desc", "Reinicia el servicio si el sistema lo cierra (comprueba cada ~15 min)");
+        es.put("low_space_refused", "Espacio insuficiente, recepción rechazada");
+        es.put("resend_queue", "Pendiente de reenvío");
+        es.put("resend_queue_fmt", "%d archivo(s) fallaron la última vez. ¿Reenviar ahora?");
         dict.put("es", es);
 
         // ============ 俄语 (ru) ============
@@ -1772,6 +1860,17 @@ ru.put("chin_padding", "Отступ снизу"); ru.put("chin_padding_desc", "
         ru.put("compress_image", "Сжимать изображения перед отправкой");
         ru.put("compress_image_desc", "Уменьшать изображения больше 720 px");
         ru.put("send_all_devices", "Отправить всем устройствам");
+        ru.put("slow_mode", "Медленный режим");
+        ru.put("slow_mode_desc", "Ограничить передачу 1,5 МБ/с, чтобы снизить нагрев и расход");
+        ru.put("quiet_hours", "Тихие часы");
+        ru.put("quiet_hours_desc", "Приём приостанавливается в заданное время и включается автоматически");
+        ru.put("quiet_start", "Тихо с");
+        ru.put("quiet_end", "Тихо до");
+        ru.put("service_guard", "Сторож службы");
+        ru.put("service_guard_desc", "Перезапускает службу, если система её завершила (проверка примерно раз в 15 мин)");
+        ru.put("low_space_refused", "Недостаточно места, приём отклонён");
+        ru.put("resend_queue", "Ожидают повторной отправки");
+        ru.put("resend_queue_fmt", "%d файл(ов) не удалось отправить. Отправить снова?");
         dict.put("ru", ru);
 
         // ============ 葡萄牙语 (pt) ============
@@ -1983,6 +2082,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         pt.put("compress_image", "Comprimir imagens antes de enviar");
         pt.put("compress_image_desc", "Reduzir imagens acima de 720 px");
         pt.put("send_all_devices", "Enviar para todos os dispositivos");
+        pt.put("slow_mode", "Modo lento");
+        pt.put("slow_mode_desc", "Limitar a transferência a 1,5 MB/s para reduzir aquecimento e consumo");
+        pt.put("quiet_hours", "Horário silencioso");
+        pt.put("quiet_hours_desc", "Pausa a receção nesse período e retoma automaticamente");
+        pt.put("quiet_start", "Silêncio desde");
+        pt.put("quiet_end", "Silêncio até");
+        pt.put("service_guard", "Vigia do serviço");
+        pt.put("service_guard_desc", "Reinicia o serviço se o sistema o encerrar (verifica a cada ~15 min)");
+        pt.put("low_space_refused", "Armazenamento insuficiente, receção recusada");
+        pt.put("resend_queue", "A aguardar reenvio");
+        pt.put("resend_queue_fmt", "%d ficheiro(s) falharam da última vez. Reenviar agora?");
         dict.put("pt", pt);
 
         installExtra1();
@@ -2212,6 +2322,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "ضغط الصور قبل الإرسال");
         b.put("compress_image_desc", "تصغير الصور التي يزيد طولها عن 720 بكسل");
         b.put("send_all_devices", "إرسال إلى جميع الأجهزة");
+        b.put("slow_mode", "الوضع البطيء");
+        b.put("slow_mode_desc", "تقييد النقل عند 1,5 ميغابايت/ث لتقليل الحرارة والاستهلاك");
+        b.put("quiet_hours", "ساعات الهدوء");
+        b.put("quiet_hours_desc", "إيقاف الاستقبال في هذه الفترة ثم استئنافه تلقائيًا");
+        b.put("quiet_start", "الهدوء من");
+        b.put("quiet_end", "الهدوء حتى");
+        b.put("service_guard", "حارس الخدمة");
+        b.put("service_guard_desc", "يعيد تشغيل الخدمة إذا أوقفها النظام (فحص كل 15 دقيقة تقريبًا)");
+        b.put("low_space_refused", "المساحة غير كافية، رُفض الاستقبال");
+        b.put("resend_queue", "بانتظار إعادة الإرسال");
+        b.put("resend_queue_fmt", "%d ملفات فشل إرسالها آخر مرة. إعادة الإرسال الآن؟");
         dict.put("ar", b);
     }
     /** az 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2314,6 +2435,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Şəkilləri göndərməzdən əvvəl sıxışdır");
         b.put("compress_image_desc", "720 pikseldən böyük şəkilləri kiçildir");
         b.put("send_all_devices", "Bütün cihazlara göndər");
+        b.put("slow_mode", "Yavaş rejim");
+        b.put("slow_mode_desc", "İstilik və batareya üçün ötürməni 1,5 MB/s ilə məhdudlaşdır");
+        b.put("quiet_hours", "Sakit saatlar");
+        b.put("quiet_hours_desc", "Bu aralıqda qəbul dayanır, sonra avtomatik davam edir");
+        b.put("quiet_start", "Sakit başlanğıc");
+        b.put("quiet_end", "Sakit son");
+        b.put("service_guard", "Xidmət gözətçisi");
+        b.put("service_guard_desc", "Sistem xidməti bağlasa yenidən işə salır (təxminən hər 15 dəqiqə yoxlayır)");
+        b.put("low_space_refused", "Yer kifayət deyil, qəbul rədd edildi");
+        b.put("resend_queue", "Yenidən göndərilməsi gözlənilir");
+        b.put("resend_queue_fmt", "Keçən dəfə %d fayl göndərilmədi. İndi yenidən göndərilsin?");
         dict.put("az", b);
     }
     /** bg 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2416,6 +2548,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Компресиране на снимки");
         b.put("compress_image_desc", "Смалява снимки над 720 px");
         b.put("send_all_devices", "Изпращане до всички устройства");
+        b.put("slow_mode", "Бавен режим");
+        b.put("slow_mode_desc", "Ограничи преноса на 1,5 MB/s за по-малко загряване и консумация");
+        b.put("quiet_hours", "Тихи часове");
+        b.put("quiet_hours_desc", "Спира приемането в този интервал и след това се възобновява автоматично");
+        b.put("quiet_start", "Тихо от");
+        b.put("quiet_end", "Тихо до");
+        b.put("service_guard", "Пазач на услугата");
+        b.put("service_guard_desc", "Рестартира услугата, ако системата я затвори (проверка на около 15 мин)");
+        b.put("low_space_refused", "Няма достатъчно място, приемането е отказано");
+        b.put("resend_queue", "Чака повторно изпращане");
+        b.put("resend_queue_fmt", "%d файла не бяха изпратени последния път. Да се изпратят отново?");
         dict.put("bg", b);
     }
     /** bn 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2518,6 +2661,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "পাঠানোর আগে ছবি সংকুচিত");
         b.put("compress_image_desc", "৭২০ পিক্সেলের বড় ছবি ছোট করে");
         b.put("send_all_devices", "সব ডিভাইসে পাঠান");
+        b.put("slow_mode", "ধীর মোড");
+        b.put("slow_mode_desc", "তাপ ও ব্যাটারি কমাতে স্থানান্তর ১.৫ MB/s-এ সীমিত");
+        b.put("quiet_hours", "নীরব সময়");
+        b.put("quiet_hours_desc", "এই সময়ে গ্রহণ বন্ধ হয়, পরে নিজে থেকেই আবার শুরু হয়");
+        b.put("quiet_start", "নীরব শুরু");
+        b.put("quiet_end", "নীরব শেষ");
+        b.put("service_guard", "সেবা প্রহরী");
+        b.put("service_guard_desc", "সিস্টেম সেবা বন্ধ করলে আবার চালু করে (প্রায় প্রতি ১৫ মিনিটে পরীক্ষা)");
+        b.put("low_space_refused", "জায়গা যথেষ্ট নয়, গ্রহণ প্রত্যাখ্যাত");
+        b.put("resend_queue", "পুনরায় পাঠানোর অপেক্ষায়");
+        b.put("resend_queue_fmt", "%d ফাইল গতবার যায়নি। এখনই আবার পাঠাবেন?");
         dict.put("bn", b);
     }
     /** bs 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2620,6 +2774,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Sažmi slike prije slanja");
         b.put("compress_image_desc", "Smanji slike veće od 720 px");
         b.put("send_all_devices", "Pošalji svim uređajima");
+        b.put("slow_mode", "Spori način");
+        b.put("slow_mode_desc", "Ograniči prijenos na 1,5 MB/s radi manjeg zagrijavanja i potrošnje");
+        b.put("quiet_hours", "Tihi sati");
+        b.put("quiet_hours_desc", "Pauzira prijem u tom periodu i zatim se automatski nastavlja");
+        b.put("quiet_start", "Tiho od");
+        b.put("quiet_end", "Tiho do");
+        b.put("service_guard", "Čuvar usluge");
+        b.put("service_guard_desc", "Ponovo pokreće uslugu ako je sistem zatvori (provjera otprilike svakih 15 min)");
+        b.put("low_space_refused", "Nema dovoljno prostora, prijem odbijen");
+        b.put("resend_queue", "Čeka ponovno slanje");
+        b.put("resend_queue_fmt", "%d datoteka nije poslano prošli put. Poslati ponovo?");
         dict.put("bs", b);
     }
     /** ca 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2722,6 +2887,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Comprimeix imatges abans d'enviar");
         b.put("compress_image_desc", "Redueix imatges de més de 720 px");
         b.put("send_all_devices", "Envia a tots els dispositius");
+        b.put("slow_mode", "Mode lent");
+        b.put("slow_mode_desc", "Limita la transferència a 1,5 MB/s per reduir calor i consum");
+        b.put("quiet_hours", "Hores silencioses");
+        b.put("quiet_hours_desc", "Pausa la recepció en aquest interval i es reprèn sola");
+        b.put("quiet_start", "Silenci des de");
+        b.put("quiet_end", "Silenci fins a");
+        b.put("service_guard", "Guarda del servei");
+        b.put("service_guard_desc", "Reinicia el servei si el sistema el tanca (comprovació cada ~15 min)");
+        b.put("low_space_refused", "Espai insuficient, recepció rebutjada");
+        b.put("resend_queue", "Pendent de reenviament");
+        b.put("resend_queue_fmt", "%d fitxers van fallar l'última vegada. Reenviar ara?");
         dict.put("ca", b);
     }
     /** cs 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2824,6 +3000,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Komprimovat obrázky před odesláním");
         b.put("compress_image_desc", "Zmenší obrázky nad 720 px");
         b.put("send_all_devices", "Odeslat všem zařízením");
+        b.put("slow_mode", "Pomalý režim");
+        b.put("slow_mode_desc", "Omezit přenos na 1,5 MB/s kvůli menšímu zahřívání a spotřebě");
+        b.put("quiet_hours", "Tiché hodiny");
+        b.put("quiet_hours_desc", "V daném rozmezí pozastaví příjem a poté se automaticky obnoví");
+        b.put("quiet_start", "Ticho od");
+        b.put("quiet_end", "Ticho do");
+        b.put("service_guard", "Hlídání služby");
+        b.put("service_guard_desc", "Restartuje službu, pokud ji systém ukončí (kontrola zhruba každých 15 min)");
+        b.put("low_space_refused", "Málo místa, příjem odmítnut");
+        b.put("resend_queue", "Čeká na opětovné odeslání");
+        b.put("resend_queue_fmt", "%d souborů se minule nepodařilo odeslat. Odeslat znovu?");
         dict.put("cs", b);
     }
     /** da 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -2926,6 +3113,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Komprimer billeder før sending");
         b.put("compress_image_desc", "Skaler billeder over 720 px ned");
         b.put("send_all_devices", "Send til alle enheder");
+        b.put("slow_mode", "Langsom tilstand");
+        b.put("slow_mode_desc", "Begræns overførslen til 1,5 MB/s for mindre varme og strøm");
+        b.put("quiet_hours", "Stille timer");
+        b.put("quiet_hours_desc", "Sætter modtagelse på pause i tidsrummet og genoptager automatisk");
+        b.put("quiet_start", "Stille fra");
+        b.put("quiet_end", "Stille til");
+        b.put("service_guard", "Tjenestevagt");
+        b.put("service_guard_desc", "Genstarter tjenesten, hvis systemet lukker den (tjek ca. hvert 15. min)");
+        b.put("low_space_refused", "Ikke nok plads, modtagelse afvist");
+        b.put("resend_queue", "Venter på gensendelse");
+        b.put("resend_queue_fmt", "%d fil(er) fejlede sidst. Send igen nu?");
         dict.put("da", b);
     }
     /** el 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3028,6 +3226,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Συμπίεση εικόνων πριν την αποστολή");
         b.put("compress_image_desc", "Σμίκρυνση εικόνων άνω των 720 px");
         b.put("send_all_devices", "Αποστολή σε όλες τις συσκευές");
+        b.put("slow_mode", "Αργή λειτουργία");
+        b.put("slow_mode_desc", "Όριο μεταφοράς 1,5 MB/s για λιγότερη θερμότητα και κατανάλωση");
+        b.put("quiet_hours", "Ώρες ησυχίας");
+        b.put("quiet_hours_desc", "Παύει η λήψη στο διάστημα αυτό και συνεχίζει αυτόματα");
+        b.put("quiet_start", "Ησυχία από");
+        b.put("quiet_end", "Ησυχία έως");
+        b.put("service_guard", "Φύλακας υπηρεσίας");
+        b.put("service_guard_desc", "Επανεκκινεί την υπηρεσία αν το σύστημα τη σταματήσει (έλεγχος κάθε ~15 λεπτά)");
+        b.put("low_space_refused", "Ανεπαρκής χώρος, η λήψη απορρίφθηκε");
+        b.put("resend_queue", "Αναμονή επαναποστολής");
+        b.put("resend_queue_fmt", "%d αρχεία απέτυχαν την προηγούμενη φορά. Επαναποστολή τώρα;");
         dict.put("el", b);
     }
     /** et 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3130,6 +3339,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Tihenda pildid enne saatmist");
         b.put("compress_image_desc", "Vähenda pilte üle 720 px");
         b.put("send_all_devices", "Saada kõigile seadmetele");
+        b.put("slow_mode", "Aeglane režiim");
+        b.put("slow_mode_desc", "Piira ülekannet 1,5 MB/s-ni, et vähendada kuumenemist ja kulu");
+        b.put("quiet_hours", "Vaiksed tunnid");
+        b.put("quiet_hours_desc", "Sellel ajavahemikul peatub vastuvõtt ja taastub automaatselt");
+        b.put("quiet_start", "Vaikne alates");
+        b.put("quiet_end", "Vaikne kuni");
+        b.put("service_guard", "Teenuse valvur");
+        b.put("service_guard_desc", "Taaskäivitab teenuse, kui süsteem selle sulgeb (kontroll umbes iga 15 min)");
+        b.put("low_space_refused", "Salvestusruum ei ole piisav, vastuvõtt keelatud");
+        b.put("resend_queue", "Ootab uuesti saatmist");
+        b.put("resend_queue_fmt", "%d faili ei õnnestunud eelmisel korral saata. Saata uuesti?");
         dict.put("et", b);
     }
     /** eu 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3232,6 +3452,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Konprimitu irudiak bidali aurretik");
         b.put("compress_image_desc", "720 px baino handiagoak txikitu");
         b.put("send_all_devices", "Bidali gailu guztiei");
+        b.put("slow_mode", "Modu geldoa");
+        b.put("slow_mode_desc", "Mugatu transferentzia 1,5 MB/s-ra, gutxiago berotzeko eta gastatzeko");
+        b.put("quiet_hours", "Ordu isilak");
+        b.put("quiet_hours_desc", "Tarte horretan harrera eteten da eta gero automatikoki jarraitzen du");
+        b.put("quiet_start", "Isil hemendik");
+        b.put("quiet_end", "Isil honaino");
+        b.put("service_guard", "Zerbitzuaren zaintza");
+        b.put("service_guard_desc", "Zerbitzua berrabiarazten du sistemak ixten badu (egiaztapena ~15 minuturo)");
+        b.put("low_space_refused", "Leku gutxi, harrera ukatu da");
+        b.put("resend_queue", "Berriz bidaltzeko zain");
+        b.put("resend_queue_fmt", "%d fitxategik huts egin zuten azken aldian. Berriz bidali orain?");
         dict.put("eu", b);
     }
     /** fa 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3334,6 +3565,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "فشرده‌سازی تصویر پیش از ارسال");
         b.put("compress_image_desc", "کوچک‌کردن تصاویر بزرگ‌تر از ۷۲۰ پیکسل");
         b.put("send_all_devices", "ارسال به همه دستگاه‌ها");
+        b.put("slow_mode", "حالت کند");
+        b.put("slow_mode_desc", "محدود کردن انتقال به ۱٫۵ مگابایت/ث برای کاهش گرما و مصرف");
+        b.put("quiet_hours", "ساعت‌های سکوت");
+        b.put("quiet_hours_desc", "در این بازه دریافت متوقف و سپس خودکار از سر گرفته می‌شود");
+        b.put("quiet_start", "سکوت از");
+        b.put("quiet_end", "سکوت تا");
+        b.put("service_guard", "نگهبان سرویس");
+        b.put("service_guard_desc", "اگر سیستم سرویس را ببندد دوباره راه‌اندازی می‌کند (بررسی هر ۱۵ دقیقه)");
+        b.put("low_space_refused", "فضای کافی نیست، دریافت رد شد");
+        b.put("resend_queue", "در انتظار ارسال دوباره");
+        b.put("resend_queue_fmt", "%d فایل بار قبل ارسال نشد. الان دوباره ارسال شود؟");
         dict.put("fa", b);
     }
     /** fi 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3436,6 +3678,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Pakkaa kuvat ennen lähetystä");
         b.put("compress_image_desc", "Pienennä yli 720 px kuvat");
         b.put("send_all_devices", "Lähetä kaikille laitteille");
+        b.put("slow_mode", "Hidas tila");
+        b.put("slow_mode_desc", "Rajoita siirto 1,5 MB/s, vähemmän lämpöä ja akunkulutusta");
+        b.put("quiet_hours", "Hiljaiset tunnit");
+        b.put("quiet_hours_desc", "Keskeyttää vastaanoton aikavälillä ja jatkaa automaattisesti");
+        b.put("quiet_start", "Hiljaista alkaen");
+        b.put("quiet_end", "Hiljaista asti");
+        b.put("service_guard", "Palvelun vahti");
+        b.put("service_guard_desc", "Käynnistää palvelun uudelleen, jos järjestelmä sulkee sen (tarkistus noin 15 min välein)");
+        b.put("low_space_refused", "Tallennustila ei riitä, vastaanotto hylättiin");
+        b.put("resend_queue", "Odottaa uudelleenlähetystä");
+        b.put("resend_queue_fmt", "%d tiedostoa epäonnistui viime kerralla. Lähetetäänkö uudelleen?");
         dict.put("fi", b);
     }
     /** fil 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3538,6 +3791,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "I-compress ang larawan bago ipadala");
         b.put("compress_image_desc", "Paliitin ang larawang higit sa 720 px");
         b.put("send_all_devices", "Ipadala sa lahat ng device");
+        b.put("slow_mode", "Mabagal na mode");
+        b.put("slow_mode_desc", "Limitahan ang transfer sa 1.5 MB/s para less init at battery");
+        b.put("quiet_hours", "Mga tahimik na oras");
+        b.put("quiet_hours_desc", "Naka-pause ang pagtanggap sa oras na ito at awtomatikong magpapatuloy");
+        b.put("quiet_start", "Tahimik mula");
+        b.put("quiet_end", "Tahimik hanggang");
+        b.put("service_guard", "Bantay ng serbisyo");
+        b.put("service_guard_desc", "Inuumpisahan muli ang serbisyo kung isara ito ng system (tsek kada ~15 min)");
+        b.put("low_space_refused", "Kulang ang storage, tinanggihan ang pagtanggap");
+        b.put("resend_queue", "Naghihintay ng muling pagpapadala");
+        b.put("resend_queue_fmt", "%d file ang nabigo noong nakaraan. Ipadala muli ngayon?");
         dict.put("fil", b);
     }
     /** he 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3640,6 +3904,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "כווץ תמונות לפני שליחה");
         b.put("compress_image_desc", "הקטן תמונות מעל 720 פיקסלים");
         b.put("send_all_devices", "שלח לכל ההתקנים");
+        b.put("slow_mode", "מצב איטי");
+        b.put("slow_mode_desc", "הגבלת ההעברה ל-1.5 MB/s כדי לצמצם חום וצריכת סוללה");
+        b.put("quiet_hours", "שעות שקט");
+        b.put("quiet_hours_desc", "הקבלה מושהית בטווח הזה ומתחדשת אוטומטית");
+        b.put("quiet_start", "שקט מ");
+        b.put("quiet_end", "שקט עד");
+        b.put("service_guard", "שומר השירות");
+        b.put("service_guard_desc", "מפעיל מחדש את השירות אם המערכת סוגרת אותו (בדיקה כל כ-15 דקות)");
+        b.put("low_space_refused", "אין מספיק מקום, הקבלה נדחתה");
+        b.put("resend_queue", "ממתין לשליחה חוזרת");
+        b.put("resend_queue_fmt", "%d קבצים נכשלו בפעם הקודמת. לשלוח שוב עכשיו?");
         dict.put("he", b);
     }
     /** hi 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3742,6 +4017,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "भेजने से पहले तस्वीरें संपीड़ित करें");
         b.put("compress_image_desc", "720 px से बड़ी तस्वीरें छोटी करें");
         b.put("send_all_devices", "सभी डिवाइस को भेजें");
+        b.put("slow_mode", "धीमा मोड");
+        b.put("slow_mode_desc", "गर्मी और बैटरी बचाने के लिए ट्रांसफर 1.5 MB/s तक सीमित करें");
+        b.put("quiet_hours", "शांत घंटे");
+        b.put("quiet_hours_desc", "इस अवधि में प्राप्ति रुकती है और बाद में अपने आप फिर शुरू होती है");
+        b.put("quiet_start", "शांत से");
+        b.put("quiet_end", "शांत तक");
+        b.put("service_guard", "सेवा रक्षक");
+        b.put("service_guard_desc", "सिस्टम सेवा बंद करे तो फिर शुरू करता है (लगभग हर 15 मिनट जाँच)");
+        b.put("low_space_refused", "जगह कम है, प्राप्ति अस्वीकृत");
+        b.put("resend_queue", "दोबारा भेजने की प्रतीक्षा");
+        b.put("resend_queue_fmt", "%d फ़ाइलें पिछली बार नहीं गईं। अभी दोबारा भेजें?");
         dict.put("hi", b);
     }
     /** hr 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3844,6 +4130,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Sažmi slike prije slanja");
         b.put("compress_image_desc", "Smanji slike veće od 720 px");
         b.put("send_all_devices", "Pošalji svim uređajima");
+        b.put("slow_mode", "Spori način");
+        b.put("slow_mode_desc", "Ograniči prijenos na 1,5 MB/s radi manjeg zagrijavanja i potrošnje");
+        b.put("quiet_hours", "Tihi sati");
+        b.put("quiet_hours_desc", "Pauzira prijem u tom razdoblju i zatim se automatski nastavlja");
+        b.put("quiet_start", "Tiho od");
+        b.put("quiet_end", "Tiho do");
+        b.put("service_guard", "Čuvar usluge");
+        b.put("service_guard_desc", "Ponovno pokreće uslugu ako je sustav zatvori (provjera otprilike svakih 15 min)");
+        b.put("low_space_refused", "Nema dovoljno prostora, prijem odbijen");
+        b.put("resend_queue", "Čeka ponovno slanje");
+        b.put("resend_queue_fmt", "%d datoteka nije poslano prošli put. Poslati ponovno?");
         dict.put("hr", b);
     }
     /** hu 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -3946,6 +4243,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Képek tömörítése küldés előtt");
         b.put("compress_image_desc", "720 px-nél nagyobb képek kicsinyítése");
         b.put("send_all_devices", "Küldés minden eszközre");
+        b.put("slow_mode", "Lassú mód");
+        b.put("slow_mode_desc", "Aktarás korlátozása 1,5 MB/s-ra a melegedés és fogyasztás csökkentésére");
+        b.put("quiet_hours", "Csendes órák");
+        b.put("quiet_hours_desc", "A megadott időben szünetel a fogadás, majd magától újraindul");
+        b.put("quiet_start", "Csend ettől");
+        b.put("quiet_end", "Csend eddig");
+        b.put("service_guard", "Szolgálatőr");
+        b.put("service_guard_desc", "Újraindítja a szolgáltatást, ha a rendszer leállítja (ellenőrzés ~15 percenként)");
+        b.put("low_space_refused", "Nincs elég hely, fogadás elutasítva");
+        b.put("resend_queue", "Újraküldésre vár");
+        b.put("resend_queue_fmt", "%d fájl nem ment át legutóbb. Újraküldi most?");
         dict.put("hu", b);
     }
     /** is 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4048,6 +4356,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Þjappa myndum fyrir sendingu");
         b.put("compress_image_desc", "Minnka myndir yfir 720 px");
         b.put("send_all_devices", "Sendu á öll tæki");
+        b.put("slow_mode", "Hægur hamur");
+        b.put("slow_mode_desc", "Takmarka flutning við 1,5 MB/s til að minnka hita og orku");
+        b.put("quiet_hours", "Þöglar klukkustundir");
+        b.put("quiet_hours_desc", "Stoppar móttöku á þessu tímabili og heldur sjálfkrafa áfram");
+        b.put("quiet_start", "Þögn frá");
+        b.put("quiet_end", "Þögn til");
+        b.put("service_guard", "Þjónustuvörður");
+        b.put("service_guard_desc", "Endurræsir þjónustuna ef kerfið stöðvar hana (athugun u.þ.b. á 15 mín. fresti)");
+        b.put("low_space_refused", "Ekki nóg pláss, móttöku hafnað");
+        b.put("resend_queue", "Bíður endursendingar");
+        b.put("resend_queue_fmt", "%d skrár mistókust síðast. Senda aftur núna?");
         dict.put("is", b);
     }
     /** lt 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4150,6 +4469,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Suspausti nuotraukas prieš siunčiant");
         b.put("compress_image_desc", "Sumažinti didesnes nei 720 px nuotraukas");
         b.put("send_all_devices", "Siųsti visiems įrenginiams");
+        b.put("slow_mode", "Lėtas režimas");
+        b.put("slow_mode_desc", "Riboti perdavimą iki 1,5 MB/s, kad mažiau kaistų ir eikvotų");
+        b.put("quiet_hours", "Tylos valandos");
+        b.put("quiet_hours_desc", "Šiuo laikotarpiu priėmimas sustabdomas ir vėliau atsistato automatiškai");
+        b.put("quiet_start", "Tyla nuo");
+        b.put("quiet_end", "Tyla iki");
+        b.put("service_guard", "Tarnybos sargas");
+        b.put("service_guard_desc", "Perleidžia tarnybą, jei sistema ją uždaro (patikra maždaug kas 15 min)");
+        b.put("low_space_refused", "Nepakanka vietos, priėmimas atmestas");
+        b.put("resend_queue", "Laukia pakartotinio siuntimo");
+        b.put("resend_queue_fmt", "%d failų praėjusį kartą nepavyko išsiųsti. Siųsti dar kartą?");
         dict.put("lt", b);
     }
     /** lv 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4252,6 +4582,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Saspiest attēlus pirms sūtīšanas");
         b.put("compress_image_desc", "Samazināt attēlus virs 720 px");
         b.put("send_all_devices", "Sūtīt visām ierīcēm");
+        b.put("slow_mode", "Lēnais režīms");
+        b.put("slow_mode_desc", "Ierobežo pārsūtīšanu uz 1,5 MB/s, lai mazāk uzkarst un patērē");
+        b.put("quiet_hours", "Klusās stundas");
+        b.put("quiet_hours_desc", "Šajā laikā uztveršana tiek pārtraukta un pēc tam atsākas automātiski");
+        b.put("quiet_start", "Klusums no");
+        b.put("quiet_end", "Klusums līdz");
+        b.put("service_guard", "Servisa sargs");
+        b.put("service_guard_desc", "Restartē servisu, ja sistēma to aizver (pārbaude apmēram ik pēc 15 min)");
+        b.put("low_space_refused", "Nepietiek vietas, uztveršana noraidīta");
+        b.put("resend_queue", "Gaida atkārtotu sūtīšanu");
+        b.put("resend_queue_fmt", "%d faili pagājušoreiz netika nosūtīti. Sūtīt vēlreiz?");
         dict.put("lv", b);
     }
     /** mk 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4354,6 +4695,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Компресирај слики пред праќање");
         b.put("compress_image_desc", "Намали слики над 720 px");
         b.put("send_all_devices", "Прати до сите уреди");
+        b.put("slow_mode", "Бавен режим");
+        b.put("slow_mode_desc", "Ограничи пренос на 1,5 MB/s за помалку греење и потрошувачка");
+        b.put("quiet_hours", "Тивки часови");
+        b.put("quiet_hours_desc", "Паузира прифаќање во тој период и потоа автоматски продолжува");
+        b.put("quiet_start", "Тивко од");
+        b.put("quiet_end", "Тивко до");
+        b.put("service_guard", "Стражар на услугата");
+        b.put("service_guard_desc", "Повторно ја стартува услугата ако системот ја затвори (проверка на ~15 мин)");
+        b.put("low_space_refused", "Нема доволно простор, приемот е одбиен");
+        b.put("resend_queue", "Чека повторно испраќање");
+        b.put("resend_queue_fmt", "%d датотеки не беа испратени минатиот пат. Испрати повторно?");
         dict.put("mk", b);
     }
     /** ms 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4456,6 +4808,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Mampat imej sebelum hantar");
         b.put("compress_image_desc", "Kecilkan imej melebihi 720 px");
         b.put("send_all_devices", "Hantar ke semua peranti");
+        b.put("slow_mode", "Mod perlahan");
+        b.put("slow_mode_desc", "Hadkan pemindahan pada 1.5 MB/s untuk kurangkan haba dan bateri");
+        b.put("quiet_hours", "Waktu senyap");
+        b.put("quiet_hours_desc", "Jeda penerimaan dalam tempoh ini dan sambung semula sendiri");
+        b.put("quiet_start", "Senyap dari");
+        b.put("quiet_end", "Senyap hingga");
+        b.put("service_guard", "Pengawal perkhidmatan");
+        b.put("service_guard_desc", "Memulakan semula perkhidmatan jika sistem menutupnya (semak setiap ~15 min)");
+        b.put("low_space_refused", "Ruang tidak cukup, penerimaan ditolak");
+        b.put("resend_queue", "Menunggu hantar semula");
+        b.put("resend_queue_fmt", "%d fail gagal dihantar kali lalu. Hantar semula sekarang?");
         dict.put("ms", b);
     }
     /** nb 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4558,6 +4921,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Komprimer bilder før sending");
         b.put("compress_image_desc", "Skaler ned bilder over 720 px");
         b.put("send_all_devices", "Send til alle enheter");
+        b.put("slow_mode", "Sakte modus");
+        b.put("slow_mode_desc", "Begrens overføringen til 1,5 MB/s for mindre varme og strøm");
+        b.put("quiet_hours", "Stille timer");
+        b.put("quiet_hours_desc", "Pauser mottak i tidsrommet og gjenopptar automatisk");
+        b.put("quiet_start", "Stille fra");
+        b.put("quiet_end", "Stille til");
+        b.put("service_guard", "Tjenestevakt");
+        b.put("service_guard_desc", "Starter tjenesten på nytt hvis systemet lukker den (sjekk ca. hvert 15. min)");
+        b.put("low_space_refused", "Ikke nok plass, mottak avvist");
+        b.put("resend_queue", "Venter på ny sending");
+        b.put("resend_queue_fmt", "%d fil(er) feilet sist. Sende på nytt nå?");
         dict.put("nb", b);
     }
     /** ne 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4660,6 +5034,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "पठाउनु अघि तस्बिर संकुचित");
         b.put("compress_image_desc", "७२० px भन्दा ठूला तस्बिर साना बनाउनु");
         b.put("send_all_devices", "सबै यन्त्रमा पठाउनु");
+        b.put("slow_mode", "ढिलो मोड");
+        b.put("slow_mode_desc", "तातो र ब्याट्री बचाउन स्थानान्तरण १.५ MB/s मा सीमित");
+        b.put("quiet_hours", "शान्त समय");
+        b.put("quiet_hours_desc", "यो अवधिमा प्राप्ति रोकिन्छ र पछि आफै सुरु हुन्छ");
+        b.put("quiet_start", "शान्त सुरु");
+        b.put("quiet_end", "शान्त अन्त्य");
+        b.put("service_guard", "सेवा रक्षक");
+        b.put("service_guard_desc", "सिस्टमले सेवा बन्द गरे फेरि सुरु गर्छ (लगभग हरेक 15 मिनेटमा जाँच)");
+        b.put("low_space_refused", "ठाउँ पर्याप्त छैन, प्राप्ति अस्वीकृत");
+        b.put("resend_queue", "पुनः पठाउने प्रतीक्षामा");
+        b.put("resend_queue_fmt", "%d फाइल अघिल्लो पटक गएनन्। अहिले फेरि पठाउने?");
         dict.put("ne", b);
     }
     /** ro 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4762,6 +5147,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Comprimă imagini înainte de trimitere");
         b.put("compress_image_desc", "Micșorează imaginile peste 720 px");
         b.put("send_all_devices", "Trimite tuturor dispozitivelor");
+        b.put("slow_mode", "Mod lent");
+        b.put("slow_mode_desc", "Limitează transferul la 1,5 MB/s pentru mai puțină căldură și consum");
+        b.put("quiet_hours", "Ore liniştite");
+        b.put("quiet_hours_desc", "Suspendă recepția în acel interval și reia automat");
+        b.put("quiet_start", "Liniște de la");
+        b.put("quiet_end", "Liniște până la");
+        b.put("service_guard", "Gardianul serviciului");
+        b.put("service_guard_desc", "Repornește serviciul dacă sistemul îl închide (verificare la ~15 min)");
+        b.put("low_space_refused", "Spațiu insuficient, recepție refuzată");
+        b.put("resend_queue", "În așteptare pentru retrimitere");
+        b.put("resend_queue_fmt", "%d fișiere au eșuat data trecută. Retrimite acum?");
         dict.put("ro", b);
     }
     /** sk 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4864,6 +5260,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Komprimovať obrázky pred odoslaním");
         b.put("compress_image_desc", "Zmenšiť obrázky nad 720 px");
         b.put("send_all_devices", "Odoslať všetkým zariadeniam");
+        b.put("slow_mode", "Pomalý režim");
+        b.put("slow_mode_desc", "Obmedziť prenos na 1,5 MB/s kvôli menšiemu zahrievaniu a spotrebe");
+        b.put("quiet_hours", "Tiché hodiny");
+        b.put("quiet_hours_desc", "V danom intervale pozastaví príjem a potom sa automaticky obnoví");
+        b.put("quiet_start", "Ticho od");
+        b.put("quiet_end", "Ticho do");
+        b.put("service_guard", "Strážca služby");
+        b.put("service_guard_desc", "Reštartuje službu, ak ju systém ukončí (kontrola približne každých 15 min)");
+        b.put("low_space_refused", "Málo miesta, príjem odmietnutý");
+        b.put("resend_queue", "Čaká na opätovné odoslanie");
+        b.put("resend_queue_fmt", "%d súborov sa minule nepodarilo odoslať. Odoslať znova?");
         dict.put("sk", b);
     }
     /** sl 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -4966,6 +5373,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Stisni slike pred pošiljanjem");
         b.put("compress_image_desc", "Pomanjšaj slike nad 720 px");
         b.put("send_all_devices", "Pošlji vsem napravam");
+        b.put("slow_mode", "Počasni način");
+        b.put("slow_mode_desc", "Omeji prenos na 1,5 MB/s za manj segrevanja in porabe");
+        b.put("quiet_hours", "Tihe ure");
+        b.put("quiet_hours_desc", "V tem obdobju ustavi sprejem in se nato samodejno nadaljuje");
+        b.put("quiet_start", "Tiho od");
+        b.put("quiet_end", "Tiho do");
+        b.put("service_guard", "Varuh storitve");
+        b.put("service_guard_desc", "Znova zažene storitev, če jo sistem ustavi (preverjanje približno vsakih 15 min)");
+        b.put("low_space_refused", "Premalo prostora, sprejem zavrnjen");
+        b.put("resend_queue", "Čaka na ponovno pošiljanje");
+        b.put("resend_queue_fmt", "%d datotek ni bilo mogoče poslati. Poslati znova?");
         dict.put("sl", b);
     }
     /** sq 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5068,6 +5486,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Kompreso fotot para dërgimit");
         b.put("compress_image_desc", "Zvogëlo fotot mbi 720 px");
         b.put("send_all_devices", "Dërgo te të gjitha pajisjet");
+        b.put("slow_mode", "Modaliteti i ngadaltë");
+        b.put("slow_mode_desc", "Kufizo transferimin në 1,5 MB/s për më pak nxehtësi e konsum");
+        b.put("quiet_hours", "Orë të qeta");
+        b.put("quiet_hours_desc", "Ndal pritjen në atë interval dhe pastaj rifillon vetë");
+        b.put("quiet_start", "Qetësi nga");
+        b.put("quiet_end", "Qetësi deri");
+        b.put("service_guard", "Rojtar i shërbimit");
+        b.put("service_guard_desc", "Rinis shërbimin nëse sistemi e mbyll (kontroll çdo ~15 min)");
+        b.put("low_space_refused", "Hapësirë e pamjaftueshme, pritja u refuzua");
+        b.put("resend_queue", "Në pritje për ridërgim");
+        b.put("resend_queue_fmt", "%d skedarë dështuan herën e kaluar. Të ridërgohen tani?");
         dict.put("sq", b);
     }
     /** sr 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5170,6 +5599,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Компресуј слике пре слања");
         b.put("compress_image_desc", "Смањи слике преко 720 px");
         b.put("send_all_devices", "Пошаљи свим уређајима");
+        b.put("slow_mode", "Спори режим");
+        b.put("slow_mode_desc", "Ограничи пренос на 1,5 MB/s ради мањег загревања и потрошње");
+        b.put("quiet_hours", "Тихи сати");
+        b.put("quiet_hours_desc", "Паузира пријем у том периоду и затим се аутоматски наставља");
+        b.put("quiet_start", "Тихо од");
+        b.put("quiet_end", "Тихо до");
+        b.put("service_guard", "Чувар услуге");
+        b.put("service_guard_desc", "Поново покреће услугу ако је систем затвори (провера на ~15 мин)");
+        b.put("low_space_refused", "Нема довољно простора, пријем је одбијен");
+        b.put("resend_queue", "Чека поновно слање");
+        b.put("resend_queue_fmt", "%d датотека није послато прошли пут. Послати поново?");
         dict.put("sr", b);
     }
     /** sv 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5272,6 +5712,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Komprimera bilder före sändning");
         b.put("compress_image_desc", "Skala ner bilder över 720 px");
         b.put("send_all_devices", "Skicka till alla enheter");
+        b.put("slow_mode", "Långsamt läge");
+        b.put("slow_mode_desc", "Begränsa överföringen till 1,5 MB/s för mindre värme och batteri");
+        b.put("quiet_hours", "Tysta timmar");
+        b.put("quiet_hours_desc", "Pausar mottagning under tidsfönstret och återupptar automatiskt");
+        b.put("quiet_start", "Tyst från");
+        b.put("quiet_end", "Tyst till");
+        b.put("service_guard", "Tjänstevakt");
+        b.put("service_guard_desc", "Startar tjänsten igen om systemet stänger den (kontroll var ~15 min)");
+        b.put("low_space_refused", "Otillräckligt lagringsutrymme, mottagning nekades");
+        b.put("resend_queue", "Väntar på att skickas igen");
+        b.put("resend_queue_fmt", "%d fil(er) misslyckades förra gången. Skicka igen nu?");
         dict.put("sv", b);
     }
     /** sw 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5374,6 +5825,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Bana picha kabla ya kutuma");
         b.put("compress_image_desc", "Punguza picha zaidi ya 720 px");
         b.put("send_all_devices", "Tuma kwa vifaa vyote");
+        b.put("slow_mode", "Hali ya polepole");
+        b.put("slow_mode_desc", "Punguza uhamishaji hadi 1.5 MB/s ili upunguze joto na betri");
+        b.put("quiet_hours", "Saa za utulivu");
+        b.put("quiet_hours_desc", "Husimamisha kupokea katika kipindi hiki na kuendelea yenyewe baadaye");
+        b.put("quiet_start", "Utulivu kuanzia");
+        b.put("quiet_end", "Utulivu hadi");
+        b.put("service_guard", "Mlinzi wa huduma");
+        b.put("service_guard_desc", "Huanzisha huduma tena ikiwa mfumo umeifunga (hukagua kila dakika ~15)");
+        b.put("low_space_refused", "Nafasi haitoshi, upokeaji umekataliwa");
+        b.put("resend_queue", "Inasubiri kutuma tena");
+        b.put("resend_queue_fmt", "Faili %d hazikufanikiwa mara ya mwisho. Tuma tena sasa?");
         dict.put("sw", b);
     }
     /** th 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5476,6 +5938,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "บีบอัดรูปก่อนส่ง");
         b.put("compress_image_desc", "ย่อรูปที่ใหญ่กว่า 720 px");
         b.put("send_all_devices", "ส่งไปทุกอุปกรณ์");
+        b.put("slow_mode", "โหมดช้า");
+        b.put("slow_mode_desc", "จำกัดการส่งที่ 1.5 MB/s เพื่อลดความร้อนและการใช้ไฟ");
+        b.put("quiet_hours", "ช่วงเวลาเงียบ");
+        b.put("quiet_hours_desc", "หยุดรับในเวลาที่ตั้งไว้ แล้วกลับมาทำงานเองเมื่อหมดช่วง");
+        b.put("quiet_start", "เงียบตั้งแต่");
+        b.put("quiet_end", "เงียบถึง");
+        b.put("service_guard", "เฝ้าระบบบริการ");
+        b.put("service_guard_desc", "รีสตาร์ตบริการหากระบบปิดไป (ตรวจทุก ~15 นาที)");
+        b.put("low_space_refused", "พื้นที่เก็บข้อมูลไม่พอ ปฏิเสธการรับ");
+        b.put("resend_queue", "รอส่งซ้ำ");
+        b.put("resend_queue_fmt", "คราวก่อนมี %d ไฟล์ส่งไม่สำเร็จ ส่งซ้ำตอนนี้ไหม");
         dict.put("th", b);
     }
     /** uk 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5578,6 +6051,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Стискати зображення перед надсиланням");
         b.put("compress_image_desc", "Зменшувати зображення понад 720 px");
         b.put("send_all_devices", "Надіслати всім пристроям");
+        b.put("slow_mode", "Повільний режим");
+        b.put("slow_mode_desc", "Обмежити передачу 1,5 МБ/с, щоб менше грітися й витрачати батарею");
+        b.put("quiet_hours", "Тихі години");
+        b.put("quiet_hours_desc", "Приймання зупиняється в заданий час і відновлюється автоматично");
+        b.put("quiet_start", "Тихо з");
+        b.put("quiet_end", "Тихо до");
+        b.put("service_guard", "Вартовий служби");
+        b.put("service_guard_desc", "Перезапускає службу, якщо система її зупинила (перевірка приблизно що 15 хв)");
+        b.put("low_space_refused", "Недостатньо місця, приймання відхилено");
+        b.put("resend_queue", "Очікує повторного надсилання");
+        b.put("resend_queue_fmt", "%d файл(ів) не вдалося надіслати. Надіслати знову?");
         dict.put("uk", b);
     }
     /** ur 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5680,6 +6164,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "بھیجنے سے پہلے تصاویر کمپریس کریں");
         b.put("compress_image_desc", "720 px سے بڑی تصاویر چھوٹی کریں");
         b.put("send_all_devices", "تمام آلات کو بھیجیں");
+        b.put("slow_mode", "سست موڈ");
+        b.put("slow_mode_desc", "منتقلی کو 1.5 MB/s تک محدود کریں تا گرمی اور بیٹری کم ہو");
+        b.put("quiet_hours", "خاموش اوقات");
+        b.put("quiet_hours_desc", "اس وقفے میں وصولی روک دی جاتی ہے، بعد میں خود بخود بحال");
+        b.put("quiet_start", "خاموشی سے");
+        b.put("quiet_end", "خاموشی تک");
+        b.put("service_guard", "سروس محافظ");
+        b.put("service_guard_desc", "سسٹم سروس بند کرے تو دوبارہ شروع کرتا ہے (تقریباً ہر 15 منٹ چیک)");
+        b.put("low_space_refused", "جگہ کم ہے، وصولی مسترد");
+        b.put("resend_queue", "دوبارہ بھیجنے کا انتظار");
+        b.put("resend_queue_fmt", "%d فائلیں پچھلی بار نہیں گئیں۔ ابھی دوبارہ بھیجیں؟");
         dict.put("ur", b);
     }
     /** uz 全量 353 条（合并官方人工译文 / 既有核心文案 / 离线机翻）。 */
@@ -5782,6 +6277,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Yuborishdan oldin rasmlarni siqish");
         b.put("compress_image_desc", "720 px dan katta rasmlarni kichraytirish");
         b.put("send_all_devices", "Barcha qurilmalarga yuborish");
+        b.put("slow_mode", "Sekin rejim");
+        b.put("slow_mode_desc", "Isitish va quvvatni kamaytirish uchun uzatishni 1,5 MB/s bilan cheklash");
+        b.put("quiet_hours", "Sokin soatlar");
+        b.put("quiet_hours_desc", "Bu vaqt oralig'ida qabul to'xtaydi, keyin o'zi davom etadi");
+        b.put("quiet_start", "Sokin boshlanish");
+        b.put("quiet_end", "Sokin tugash");
+        b.put("service_guard", "Xizmat qo'riqchisi");
+        b.put("service_guard_desc", "Tizim xizmatni yopsa qayta ishga tushiradi (har ~15 daqiqada tekshiradi)");
+        b.put("low_space_refused", "Joy yetarli emas, qabul rad etildi");
+        b.put("resend_queue", "Qayta yuborishni kutmoqda");
+        b.put("resend_queue_fmt", "O'tgan safar %d fayl yuborilmadi. Hozir qayta yuborilsinmi?");
         dict.put("uz", b);
     }
     /** it 全量词条（353 条，不再继承英文，避免中英混排）。 */
@@ -5884,6 +6390,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Comprimi le immagini prima dell'invio");
         b.put("compress_image_desc", "Riduci le immagini oltre 720 px");
         b.put("send_all_devices", "Invia a tutti i dispositivi");
+        b.put("slow_mode", "Modalità lenta");
+        b.put("slow_mode_desc", "Limita il trasferimento a 1,5 MB/s per ridurre calore e consumi");
+        b.put("quiet_hours", "Ore silenziose");
+        b.put("quiet_hours_desc", "Sospende la ricezione nell'intervallo scelto e riprende da sola");
+        b.put("quiet_start", "Silenzio dalle");
+        b.put("quiet_end", "Silenzio fino alle");
+        b.put("service_guard", "Guardia del servizio");
+        b.put("service_guard_desc", "Riavvia il servizio se il sistema lo chiude (controllo ogni ~15 min)");
+        b.put("low_space_refused", "Spazio insufficiente, ricezione rifiutata");
+        b.put("resend_queue", "In attesa di rinvio");
+        b.put("resend_queue_fmt", "%d file non sono stati inviati l'ultima volta. Rinviare ora?");
         dict.put("it", b);
     }
     /** nl 全量词条（353 条，不再继承英文，避免中英混排）。 */
@@ -5986,6 +6503,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Comprimeer afbeeldingen voor verzenden");
         b.put("compress_image_desc", "Verklein afbeeldingen boven 720 px");
         b.put("send_all_devices", "Verzenden naar alle apparaten");
+        b.put("slow_mode", "Langzame modus");
+        b.put("slow_mode_desc", "Beperk de overdracht tot 1,5 MB/s tegen warmte en accuverbruik");
+        b.put("quiet_hours", "Stille uren");
+        b.put("quiet_hours_desc", "Pauzeert ontvangen in dat tijdsvak en hervat automatisch");
+        b.put("quiet_start", "Stil vanaf");
+        b.put("quiet_end", "Stil tot");
+        b.put("service_guard", "Dienstwacht");
+        b.put("service_guard_desc", "Start de dienst opnieuw als het systeem hem stopt (controle elke ~15 min)");
+        b.put("low_space_refused", "Onvoldoende opslag, ontvangst geweigerd");
+        b.put("resend_queue", "Wacht op opnieuw verzenden");
+        b.put("resend_queue_fmt", "%d bestand(en) zijn vorige keer mislukt. Nu opnieuw verzenden?");
         dict.put("nl", b);
     }
     /** pl 全量词条（353 条，不再继承英文，避免中英混排）。 */
@@ -6088,6 +6616,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Kompresuj obrazy przed wysłaniem");
         b.put("compress_image_desc", "Pomniejsz obrazy powyżej 720 px");
         b.put("send_all_devices", "Wyślij do wszystkich urządzeń");
+        b.put("slow_mode", "Tryb wolny");
+        b.put("slow_mode_desc", "Limit transferu do 1,5 MB/s, mniej ciepła i zużycia baterii");
+        b.put("quiet_hours", "Ciche godziny");
+        b.put("quiet_hours_desc", "Wstrzymuje odbiór w podanym przedziale i wznawia automatycznie");
+        b.put("quiet_start", "Cisza od");
+        b.put("quiet_end", "Cisza do");
+        b.put("service_guard", "Pilnowanie usługi");
+        b.put("service_guard_desc", "Wznawia usługę, gdy system ją zamknie (kontrola co ~15 min)");
+        b.put("low_space_refused", "Za mało miejsca, odmówiono odbioru");
+        b.put("resend_queue", "Czeka na ponowne wysłanie");
+        b.put("resend_queue_fmt", "%d plik(ów) nie udało się wysłać. Wysłać ponownie?");
         dict.put("pl", b);
     }
     /** tr 全量词条（353 条，不再继承英文，避免中英混排）。 */
@@ -6190,6 +6729,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Göndermeden önce görselleri sıkıştır");
         b.put("compress_image_desc", "720 px üzeri görselleri küçült");
         b.put("send_all_devices", "Tüm cihazlara gönder");
+        b.put("slow_mode", "Yavaş mod");
+        b.put("slow_mode_desc", "Isı ve pil tüketimini azaltmak için aktarımı 1,5 MB/s ile sınırla");
+        b.put("quiet_hours", "Sessiz saatler");
+        b.put("quiet_hours_desc", "Belirlenen saatlerde almayı durdurur, süre bitince kendiliğinden açılır");
+        b.put("quiet_start", "Sessiz başlangıç");
+        b.put("quiet_end", "Sessiz bitiş");
+        b.put("service_guard", "Servis nöbetçisi");
+        b.put("service_guard_desc", "Sistem servisi kapatırsa yeniden başlatır (yaklaşık 15 dakikada bir denetler)");
+        b.put("low_space_refused", "Depolama yetersiz, alma reddedildi");
+        b.put("resend_queue", "Yeniden gönderim bekliyor");
+        b.put("resend_queue_fmt", "Geçen sefer %d dosya gönderilemedi. Şimdi yeniden gönderilsin mi?");
         dict.put("tr", b);
     }
     /** id 全量词条（353 条，不再继承英文，避免中英混排）。 */
@@ -6292,6 +6842,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Kompres gambar sebelum kirim");
         b.put("compress_image_desc", "Perkecil gambar di atas 720 px");
         b.put("send_all_devices", "Kirim ke semua perangkat");
+        b.put("slow_mode", "Mode lambat");
+        b.put("slow_mode_desc", "Batasi transfer 1,5 MB/s agar tidak panas dan boros");
+        b.put("quiet_hours", "Jam sunyi");
+        b.put("quiet_hours_desc", "Jeda penerimaan pada rentang itu, lanjut otomatis setelahnya");
+        b.put("quiet_start", "Sunyi mulai");
+        b.put("quiet_end", "Sunyi sampai");
+        b.put("service_guard", "Penjaga layanan");
+        b.put("service_guard_desc", "Menjalankan ulang layanan jika sistem menghentikannya (cek tiap ~15 menit)");
+        b.put("low_space_refused", "Ruang penyimpanan kurang, penerimaan ditolak");
+        b.put("resend_queue", "Menunggu kirim ulang");
+        b.put("resend_queue_fmt", "%d berkas gagal terkirim tadi. Kirim ulang sekarang?");
         dict.put("id", b);
     }
     /** vi 全量词条（353 条，不再继承英文，避免中英混排）。 */
@@ -6394,6 +6955,17 @@ pt.put("chin_padding", "Preenchimento inferior"); pt.put("chin_padding_desc", "P
         b.put("compress_image", "Nén ảnh trước khi gửi");
         b.put("compress_image_desc", "Thu nhỏ ảnh trên 720 px");
         b.put("send_all_devices", "Gửi tới mọi thiết bị");
+        b.put("slow_mode", "Chế độ chậm");
+        b.put("slow_mode_desc", "Giới hạn truyền 1,5 MB/s để giảm nóng và hao pin");
+        b.put("quiet_hours", "Giờ yên tĩnh");
+        b.put("quiet_hours_desc", "Tạm dừng nhận trong khung giờ đã đặt, hết giờ tự động chạy lại");
+        b.put("quiet_start", "Yên tĩnh từ");
+        b.put("quiet_end", "Yên tĩnh đến");
+        b.put("service_guard", "Canh dịch vụ");
+        b.put("service_guard_desc", "Khởi động lại dịch vụ nếu hệ thống dừng nó (kiểm tra mỗi ~15 phút)");
+        b.put("low_space_refused", "Không đủ dung lượng, đã từ chối nhận");
+        b.put("resend_queue", "Chờ gửi lại");
+        b.put("resend_queue_fmt", "%d tệp lần trước gửi thất bại. Gửi lại ngay?");
         dict.put("vi", b);
     }
     public static String get(String key) {

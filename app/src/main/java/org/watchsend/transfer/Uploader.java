@@ -65,6 +65,17 @@ public class Uploader {
     /** 文本消息内联上限，与官方 message_preview 保持一致。 */
     private static final long TEXT_PREVIEW_MAX = 16L * 1024;
 
+    /**
+     * 本次传输里重试耗尽仍失败的文件（1.12.0 待重发队列的数据源）。
+     * 界面只拿到一句“部分文件上传失败”，不记清单就没法重发。
+     */
+    private static final java.util.List<String> lastFailedPaths =
+            java.util.Collections.synchronizedList(new java.util.ArrayList<String>());
+
+    public static java.util.List<String> getLastFailedPaths() {
+        return new java.util.ArrayList<String>(lastFailedPaths);
+    }
+
     public static void uploadFiles(final Device target, final List<File> files, final ProgressCallback cb) {
         uploadFiles(target, files, null, cb);
     }
@@ -105,6 +116,7 @@ public class Uploader {
         if (files.isEmpty()) return;
 
         cancelRequested = false;
+        lastFailedPaths.clear();
         activeTarget = target;
         activeSessionId = null;
         JSONObject info = buildInfo(target);
@@ -211,6 +223,7 @@ public class Uploader {
                                 try { Thread.sleep(1000L * attempt); } catch (InterruptedException ignored) {} 
                             } else {
                                 hasError[0] = true;
+                                lastFailedPaths.add(f.getAbsolutePath());
                             }
                         }
                     }
