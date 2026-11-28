@@ -1,389 +1,389 @@
-cancel	Utzi
-ui_size_large	Handia
-service_guard	Zerbitzuaren zaintza
-all_deleted	Dena garbi dago.
-year_suffix	/
-cn_status_prepare_failed	Prestatu huts egin du.
-recv_request	Eskari bat jaso
-set_name	Aliasa:
-shape_auto	Aukera-buelta (automobila)
-shape_square	Indar-pilota
-record	Historia jaso
-quick_save_off	Galdetu beti.
-silent_install_desc	Sustraiak/Shizuku behar ditu
-save_album_desc	Gorde argazkiak eta bideoak galerian.
-recv_done	-Etorri da!
-toast_input_pin	Idatzi 6 zenbakiko PINa.
-unzip_fail	Unzip huts egin du
-direct_send	Bidali zuzenean
-fingerprint_label	Hatz-markak
-folder_prefix	Direktorioa
-folder	Direktorioa
-stop	Gelditu
-size	Tamaina:
-selected_files_fmt	Aukeratutako %d artxiboak (%s)
-connect_recv_btn	Konektatu eta jaso
-lang_title	Hizkuntza-jarduerak
-sending_title	Bidali fitxategia
-delete_all	Ezabatu dena
-filter_dialog_title	Block Extsak
-fingerprint_phrase	Begiratu esaldiak
-export_log	Exportazio-liburua
-pin_code	PIN kodea
-send_done	Bidali egin dute!
-service_running	"Ikusten" "Ihes egiten"
-filter_updated	Iragazkia eguneratu
-auto_start	Automatikoa abian jartzea
-removed_from_list	Zerrendatik kendu
-input_direct_ip	IP-a: Portu
-size_label	Tamaina:
-select_file_gen_pin	Aukeratu Fitxategia eta Gen PINa
-https_enable_desc	Beharbada gailu zaharrak kaltetuko ditu.
-close	Itxi
-low_perf_desc	UI-ko animazioak murriztu
-resume	Resume
-transfer_success	Arrakasta
-swipe_back	Gaitu aplikazioko itzulera
-copy_fingerprint	Kopia bateko helbidea
-about_title	- Zer?
-battery_stop_desc	Eteten da %15etik behera kargatu gabe
-share_failed	Akzioak porrot egin du
-about_desc_watchsend	Idazlea: styisme \\n AI Laguntzailea \\n MIT Lizentzia \\n \\n LocalSend v2.2rekin bateragarria
-resend_queue	Berriz bidaltzeko zain
-cn_status_upnp_req	UPnPko portuaren mapazioa eskatzen dut...
-remove_favorite	Kendu gogokoenetatik
-input_pin_hint	Sartzeko 6 zenbakiko PIN-a
-language	Hizkuntza
-quick_save_on	Autok onartzen dute dena.
-cn_read_failed	Fitxategiak irakurri gabe
-quick_save_paired	Autokoak dira gogokoenak.
-settings_title	Aukerak
-log_empty	Erregistroa hutsik
-unzip_ok	Erraz deszipatu
-quick_save	Gordetze azkarra
-recv_loc_album	Save to album
-theme_dark	Modu iluna
-stun_fail	STUN porrot egin du (NAT simetrikoa)
-favorite_removed	Atseginetakoetatik kendu
-add	Gehitu
-port_dialog_title	Portua:
-auto_wifi	Wi-Fi bidez auto-abiaraztea
-cn_upnp_rejected_fmt	Ez dabil: bideratzaileak ez du mapa egin (%d).
-modify_pin	PIN-a aldatzea
-low_perf_mode	Eraginkortasun baxua
-recv_failed	Ez da iritsi:
-stun_probe_btn	STUN probak
-port	Portua:
-recv_file_title	Fitxategia jaso
-day_yesterday	Atzo.
-receiving_prefix	-Eta zer?
-share_file	Partekatu fitxategiak
-cn_direct_invalid	Sartu IP eta portu publikoa
-total_size_fmt	%s orokorra
-cn_status_direct_read	Artxiboak irakurtzen ditu zuzenean bidaltzeko...
-device_server	Zerbitzaria
-cn_status_recv_done	Entzuna!
-geek_mode	Modu ergela
-chin_padding_desc	Orduak, masailezurrarekin (adibidez, Moto 360)
-packing	Artxiboak biltzea...
-timeout	Aurkikuntza denbora muga
-getting	-Horrela...
-transferring	-Beste bat.
-ipv6_none	IPv6 tokikoa: ez da aurkitu. LAN edo tunela bakarrik
-send_success	Bidaliak
-received_empty	No received files yet
-sending_percent	Bidaliko dut.
-clear_all	Dena garbitu.
-label	Etiketa
-ip_address	IP Helbidea
-silent_install	Instalazio isila
-backup_import	Klipboardetik inportatzen
-low_space_refused	Leku gutxi, harrera ukatu da
-contributors	Laguntzaileak
-save_dir_label	Gorde:
-backup	Laguntza / berrezarpena
-unknown_file	Fitxategi ezezaguna
-auto_save	Auto-Gorde
-remove_device_fmt	Sakatu ezabatzeko (%d)
-clipboard	Disko-taula
-day_suffix	
-select_app	Aukeratu aplikazioa (APK)
-send_n_files	Bidali %1 fitxategia
-nat_addr	NAT Addr
-back_prev	Itzuli.
-action	Ekintza
-text	Testua
-files_suffix	Fitxategiak
-battery_opt	Battery optimization whitelist
-transfer_settings	Transferentzia
-recv_loc_received	Unified inbox
-clipboard_empty	Disko-taula hutsik dago.
-add_whitelist	Gehitu zerrenda zuria
-edit_btn	Editatu
-swipe_back_toast	Atzera egiteko mugitu.
-quiet_end	Isil honaino
-backup_export	Kanporatzea.
-ip_prefix	IP
-sending_prefix	Bidaliko dizut...
-about_desc	WatchSend is a geek-level file transfer tool that breaks conventions.\\n1. Fully compatible with LocalSend LAN protocol, supporting Android 2.3+.\\n2. Original 6-digit password cross-network transfer, breaking LAN limits.\\n3. Supports public P2P direct connection, speed and security in your hands.\\nNo server needed, cross-platform.\\n\\nAI-assisted generation, open source: MIT License.
-dynamic_color_desc	Jarraitu sistema horma-paper koloreak
-other	Besteak
-auto_save_desc	Auto-artxiboak onartzen
-manage_acl_desc	Konfiantzazko gailuak kudeatu
-selected_files	Aukeratutako fitxategiak
-theme_light	Argi modua
-cn_status_packing	Artxiboak biltzea...
-no_record	Ez dago artxiborik.
-file	Fitxategia
-dark_mode	Modu iluna
-start_service	Hasieratu
-wants_to_send_you	Artxiboak bidali nahi dizkizu.
-sending	Bidaliko dizut...
-backup_title	Laguntza eta berreskuratzea
-timeout_dialog_title	Denbora-aldaketa
-removed	Kendu egin dute.
-voice_unsupported	Ahots-input ez da babesten
-device_mobile	Mugikorra
-filter_ext_title	Arrisku handiko ex-artxiboak blokeatu.
-restart_tip	Hizkuntza aldatu da
-send_all_devices	Bidali gailu guztiei
-recv_location	Receive location
-pin_prefix	-PIN bat:
-save_dir_prefix	Gorde:
-ui_scale_dialog_title	Eskalako UI
-battery_opt_off	Tap to open system settings
-device_headless	Zerbitzua
-failed_prefix	Huts egin du
-web_enable	Webgunean partekatzea ahalbidetu
-cn_status_send_done	Lagun baten zain.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Erantzunak huts egin du: %s
-direct_send_done	Bidali zuzenean!
-pair_qr	Pairing QR
-compress_image	Konprimitu irudiak bidali aurretik
-cn_upnp_exception_fmt	Akatsak: %s
-settings	Aukerak
-ui_size_small	Txikiak
-round_screen_opt_desc	Ez da beharrezkoa.
-author	Egilea
-interrupted	Moztu egin da.
-auto_wifi_list	Gogoratutako Wi-Fi sareak
-input_ip	IP eskuzkoa
-cn_status_send_failed_fmt	Bidali ezak: %s
-timeout_settings	Bilaketa denbora-pasa
-not_selected	Fitxategi aukerarik ez
-ipv6_local	IPv6 tokikoa: [%s]:53317 (Lagunera zuzena)
-gen_pin_send	PIN bat sortzen eta bidaltzen
-files_count_fmt	%d artxiboak
-remove_whitelist	Kendu zerrenda zuria
-prepare_failed	Prestatu huts egin du.
-saved_to_dir_toast	Diskoak/Downloadak gordeta
-media	Hedabideak
-send_completed	Bidaliak
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Artxiboak bidali nahi dizkizu.
-battery_stop	Eten bateria baxuarekin
-running	Martxan
-pin_on	PIN-a:
-empty_scanning	Eskaneatzea...
-month_suffix	/
-protocol_label	Protokoloa
-probing	-Ikerketa...
-pin_off	PIN: desaktibatuta
-use_pin	PINa aktibatu
-use_pin_desc	Segurtasuna hobetu
-quiet_start	Isil hemendik
-device_desktop	PC
-receiving_title	Artxiboa jasotzen
-manage_acl	Zuzendu zerrenda zuria/beltza
-web_enable_desc	Bilaketagailua transferitzea
-blacklist_title	Zerrenda beltza
-recv_completed	Hartu dut
-about	Honi buruz
-swipe_back_desc	Piztuta: sistemaren itzulera blokeatzen da eta pantailan arrastatuta itzultzen da. Itzalita: sistemaren itzulera berreskuratzen da
-view_blacklist	Zerrenda beltza ikusi
-not_set	Ez dago ezarritakoan.
-cn_upnp_api_err	Arazoa: bideratzailearen UPnP API akatsa.
-unzipping	-Zipak irekitzen...
-direct_mode	P2P modu zuzena
-slow_mode_desc	Mugatu transferentzia 1,5 MB/s-ra, gutxiago berotzeko eta gastatzeko
-save_album	Gorde albumera
-acl_dialog_title	Zerrenda zuria/beltza
-app	Aplikazioa
-web_qr	Web orriaren URLa
-input_text	Bidali mezu bat
-cross_net_desc	Ez da behar Wi-Fi eta irrati zuzena.
-edit	Editatu
-auto_start_desc	Atzean ibiltzea
-voice_input	Ahotsak
-received	Hartu dut
-completed	Osatuta
-remaining	Etorkizuna
-accept	Onartu
-add_btn	+ gehitu
-direct_failed	Ez da zuzena:
-remark_label	Izenordea
-preparing_direct	Prestatzen ari naiz zuzenean...
-anim	UI animazioa
-device	Tresna
-nearby_devices	Inguruko Gailuak
-send_file	Bidali fitxategia
-ipv6_not_found	IPv6 publikoa ez da aurkitu
-scan	Eskaneatu
-share_log_missing	Ez dago argitaratze fitxategi bat
-cross_net	Sare gurutzatuak
-filter_ext_hint	Blokeen luzapenak (komak bereizita, hutsik eta desaktibatuta)
-devices_nearby	Inguruko Gailuak
-save_fail	Salbatu ez dabil
-screen_shape	Pantaila-forma
-manual_device	Eskuzko gailua
-no_device_scan	Ez dago gailuik. Sakatu eskaneatzeko.
-recv_unzipping	Hartu, atera...
-file_count	Fitxategiak: %d
-receive	Eskuratu
-stopped	Geldituta
-cn_direct_send	Bidali zuzenean
-https_enable	HTTPS aktibatu
-added_to_list	Zerrendara gehitu
-manage_list	Zerrenda kudeatzailea
-confirm	Berretsi
-stop_service	Gelditu
-open_file	Ireki fitxategia
-pin_title_dialog	PIN-a aldatzea
-cn_pin_prefix_fmt	PIN-a: %s
-ipv6_format_direct	IPv6 tokikoa: [%s]:53317 (Lagunera zuzena)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Bidali fitxategia
-selected_prefix	Aukeratu
-round_screen_opt	Goi mailako pantaila
-clear_all_files	Ezabatu dena
-cn_upnp_notfound	Ez dabil: ez dago UPnP bideratzailerik.
-input_address	Sarrera helbidea
-select_folder_send	"Beste liburuxka bat bidali".
-service_ready	LAN fitxategi transferentzia prest, sakatu itzultzeko
-about_credits	Idazlea \\n estiloa \\n \\n Eraginlariak \\n AI laguntzailea (LLM)
-clear_all_files_btn	Fitxategi guztiak ezabatu
-install_apk	Instalatu
-from_device	Gailutik
-add_ip	IP gehitu
-auto_whitelist_desc	Zerrendan agertzen diren gailuak bakarrik
-remove_blacklist	Ezabatu zerrenda beltza
-nat_public_untested	NATko Administrazio Publikoak: Ez da probatu.
-direct_sending	Bidalketa zuzena...
-stun_probe	STUN probak
-read_failed	Irakurketa huts egin da
-file_not_found	Fitxategia ez da aurkitu
-favorite_added	Atsegin dutenak
-send_failed	Bidali porrot egin du
-speed	Abiadura
-cn_status_packaged	-Aurkituta, kateak prestatzen...
-cn_gen_pin_send	PIN bat sortzen eta bidaltzen
-theme_auto	Jarraitu sistema
-cn_status_direct_send	Publikoaren bidez zuzenean bidaltzen...
-device_security	Gailuak eta segurtasuna
-theme_mode	Gaia Modua
-recv_by_date	Split by date
-add_files	Fitxategiak gehitu
-start	Hasieratu
-dynamic_color	Kolore dinamikoa
-calculating	Kalkuluak egiten...
-manage	-Konpondu
-cn_status_direct_done	Bidali zuzenean!
-compress_image_desc	720 px baino handiagoak txikitu
-auto_whitelist	Auto-zaintzea gogokoenak
-stun_wait	-SUN ikerketa...
-shape_round	Indarrezko errotazioa
-select_title_desc	Aukeratu edukiak
-save_history_desc	Erregistro transferentziaren egunerokoak
-packed_connecting	- Maletak egin, lotura...
-cn_selected_fmt	%d fitxategiak aukeratu, %s guztira
-current_file	Fitxategi egokia
-list_empty	Zerrenda hutsik dago.
-pin_incorrect	Ez dago ondo. Saiatu berriro.
-ui_size	UI tamaina
-cn_status_connecting	Lotura...
-import_ok	Inportatzen
-delete_confirm	Delete this file?
-view_whitelist	Ikus dezagun zerrenda zuria
-add_favorite	Gehitu gogokoetara
-received_files	Received files
-delete_record	Ezabatu erregistroa
-ip_format_error	IP formatua ez da baliozkoa
-slow_mode	Modu geldoa
-cn_upnp_off	Ez dabil: bideratzaileak UPnP desaktibatu dezake.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Oharra jaso
-resend_queue_fmt	%d fitxategik huts egin zuten azken aldian. Berriz bidali orain?
-port_settings	Portuaren ezarpenak
-service_guard_desc	Zerbitzua berrabiarazten du sistemak ixten badu (egiaztapena ~15 minuturo)
-log	Erregistroa
-unzip	Desziptu oraingo dir
-enter_pin	Sartu hartzailearen PINa
-receive_request	Artxiboen eskaera iristen ari da
-select_title	Aukeratu
-cn_status_direct_pct_fmt	Bidalketa zuzena... %d%% (%s/%s KB)
-receive_history	Jasotzeko historia
-copied_hint	Arbelean kopiatua
-no_app	Ez dago aplikaziorik.
-export_ok	Exportazioa
-no_device	Gailurik ez — sakatu eskaneatzeko
-receive_notif_desc	Sistemaren baimena behar da.
-download_share_desc	Utzi LAN gailuek artxiboak ateratzea OldSend karpetatik LocalSend bidez
-upnp_punch	Autoaren UPnP
-empty_folder	Karpeta hutsik
-cn_status_self	Ezin naiz zuzenean konektatu, beste gailu bat erabili.
-connecting	Lotura...
-cn_status_direct_failed_fmt	Bidali zuzena porrot egin du: %s
-device_web	Web orria
-select_lang	Hizkuntza aukeratu
-stun_ok	NATeko publikoaren zuzendaria:
-files_count_prefix	Fitxategiak
-cn_pin_invalid	Sartzeko 6 zenbakiko PIN-a
-return_to_devices	Gailuetara bueltatu
-device_details	Gailuaren xehetasunak
-unknown_size	Tamaina ezezaguna
-local_ipv6	IPv6 tokikoak
-quiet_hours	Ordu isilak
-cross_net_title	Sarez besteko transferentzia
-dark_mode_desc	Tematikak zuri-beltzak
-unknown_device	Gailu ezezagun bat
-web_qr_desc	Idatzi URL hau zure ordenagailuaren nabigatzailean
-favorites_empty	Oraindik ez dago gogokoenetariko bat.
-cannot_open	Ezin da ireki.
-whitelist_title	Zerrenda zuria
-device_name_title	Aliasa:
-failed	Huts egin du
-pause	Pause
-preparing	Prestatzen ari naiz...
-lang_switched	Hizkuntza aldatu da
-auto_wifi_desc	Gogoratutako sarean entzuten hasi, irtetean eten
-cn_status_receiving_fmt	%s KB jasotzen
-send	Bidali
-download_share	Partekatu deskargatu ahal izateko
-chin_padding	Txintxarria
-favorites	Gailu gogokoenak
-advanced_tip	Proposamenak: FRP/Ngrok edo ZeroTierekin konbinatu eta zuzenean konektatu generatutako helbide publikoa beteta.
-toast_input_ip	Sartu IP eta portuak.
-cn_upnp_ok_fmt	Zure helbide publikoa: %s \\n Utzi peer-ari hau betetzen.
-update_success	Eguneratuta
-cn_status_recv_unzip	Hartu, atera...
-saved_to_local	Tokiko salbatuak
-stun_tip	NAT Addr: Sakatu eskuineko zunda
-save_history	Gorde historialean
-ui_size_medium	Ertainekoak
-network	Sarea
-general	Orokorra
-select_mode	Aukeratu transferentzia modua
-direct_self	Ezin naiz nire buruarekin konektatu.
-gen_pin_btn	Aukeratu Fitxategia eta Gen PINa
-reject	Uko egin
-total_progress	Aurrerapenak
-send_folder	"Beste liburuxka bat bidali".
-quiet_hours_desc	Tarte horretan harrera eteten da eta gero automatikoki jarraitzen du
-clear	Garbi dago.
-add_blacklist	Sarri gehitu zerrenda beltza
-follow_system	Jarraitu sistema
-not_probed	Ez da aztertu.
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Bidali... %s KB bidalia
+0	Utzi
+1	Handia
+2	Zerbitzuaren zaintza
+3	Dena garbi dago.
+4	/
+5	Prestatu huts egin du.
+6	Eskari bat jaso
+7	Aliasa:
+8	Aukera-buelta (automobila)
+9	Indar-pilota
+10	Historia jaso
+11	Galdetu beti.
+12	Sustraiak/Shizuku behar ditu
+13	Gorde argazkiak eta bideoak galerian.
+14	-Etorri da!
+15	Idatzi 6 zenbakiko PINa.
+16	Unzip huts egin du
+17	Bidali zuzenean
+18	Hatz-markak
+19	Direktorioa
+20	Direktorioa
+21	Gelditu
+22	Tamaina:
+23	Aukeratutako %d artxiboak (%s)
+24	Konektatu eta jaso
+25	Hizkuntza-jarduerak
+26	Bidali fitxategia
+27	Ezabatu dena
+28	Block Extsak
+29	Begiratu esaldiak
+30	Exportazio-liburua
+31	PIN kodea
+32	Bidali egin dute!
+33	"Ikusten" "Ihes egiten"
+34	Iragazkia eguneratu
+35	Automatikoa abian jartzea
+36	Zerrendatik kendu
+37	IP-a: Portu
+38	Tamaina:
+39	Aukeratu Fitxategia eta Gen PINa
+40	Beharbada gailu zaharrak kaltetuko ditu.
+41	Itxi
+42	UI-ko animazioak murriztu
+43	Resume
+44	Arrakasta
+45	Gaitu aplikazioko itzulera
+46	Kopia bateko helbidea
+48	- Zer?
+49	Eteten da %15etik behera kargatu gabe
+50	Akzioak porrot egin du
+52	Idazlea: styisme \\n AI Laguntzailea \\n MIT Lizentzia \\n \\n LocalSend v2.2rekin bateragarria
+53	Berriz bidaltzeko zain
+54	UPnPko portuaren mapazioa eskatzen dut...
+55	Kendu gogokoenetatik
+56	Sartzeko 6 zenbakiko PIN-a
+57	Hizkuntza
+58	Autok onartzen dute dena.
+59	Fitxategiak irakurri gabe
+60	Autokoak dira gogokoenak.
+61	Aukerak
+62	Erregistroa hutsik
+63	Erraz deszipatu
+64	Gordetze azkarra
+65	Save to album
+66	Modu iluna
+67	STUN porrot egin du (NAT simetrikoa)
+68	Atseginetakoetatik kendu
+69	Gehitu
+70	Portua:
+71	Wi-Fi bidez auto-abiaraztea
+72	Ez dabil: bideratzaileak ez du mapa egin (%d).
+73	PIN-a aldatzea
+74	Eraginkortasun baxua
+75	Ez da iritsi:
+76	STUN probak
+77	Portua:
+78	Fitxategia jaso
+79	Atzo.
+80	-Eta zer?
+81	Partekatu fitxategiak
+82	Sartu IP eta portu publikoa
+83	%s orokorra
+84	Artxiboak irakurtzen ditu zuzenean bidaltzeko...
+85	Zerbitzaria
+86	Entzuna!
+87	Modu ergela
+88	Orduak, masailezurrarekin (adibidez, Moto 360)
+89	Artxiboak biltzea...
+90	Aurkikuntza denbora muga
+91	-Horrela...
+92	-Beste bat.
+93	IPv6 tokikoa: ez da aurkitu. LAN edo tunela bakarrik
+94	Bidaliak
+95	No received files yet
+96	Bidaliko dut.
+97	Dena garbitu.
+98	Etiketa
+99	IP Helbidea
+100	Instalazio isila
+101	Klipboardetik inportatzen
+102	Leku gutxi, harrera ukatu da
+103	Laguntzaileak
+104	Gorde:
+105	Laguntza / berrezarpena
+106	Fitxategi ezezaguna
+107	Auto-Gorde
+108	Sakatu ezabatzeko (%d)
+109	Disko-taula
+110	
+111	Aukeratu aplikazioa (APK)
+112	Bidali %1 fitxategia
+113	NAT Addr
+114	Itzuli.
+115	Ekintza
+116	Testua
+117	Fitxategiak
+118	Battery optimization whitelist
+119	Transferentzia
+120	Unified inbox
+121	Disko-taula hutsik dago.
+122	Gehitu zerrenda zuria
+123	Editatu
+124	Atzera egiteko mugitu.
+125	Isil honaino
+126	Kanporatzea.
+127	IP
+128	Bidaliko dizut...
+129	WatchSend is a geek-level file transfer tool that breaks conventions.\\n1. Fully compatible with LocalSend LAN protocol, supporting Android 2.3+.\\n2. Original 6-digit password cross-network transfer, breaking LAN limits.\\n3. Supports public P2P direct connection, speed and security in your hands.\\nNo server needed, cross-platform.\\n\\nAI-assisted generation, open source: MIT License.
+130	Jarraitu sistema horma-paper koloreak
+131	Besteak
+132	Auto-artxiboak onartzen
+133	Konfiantzazko gailuak kudeatu
+134	Aukeratutako fitxategiak
+135	Argi modua
+136	Artxiboak biltzea...
+137	Ez dago artxiborik.
+138	Fitxategia
+139	Modu iluna
+140	Hasieratu
+141	Artxiboak bidali nahi dizkizu.
+142	Bidaliko dizut...
+143	Laguntza eta berreskuratzea
+144	Denbora-aldaketa
+145	Kendu egin dute.
+146	Ahots-input ez da babesten
+147	Mugikorra
+148	Arrisku handiko ex-artxiboak blokeatu.
+149	Hizkuntza aldatu da
+150	Bidali gailu guztiei
+151	Receive location
+152	-PIN bat:
+153	Gorde:
+154	Eskalako UI
+155	Tap to open system settings
+156	Zerbitzua
+157	Huts egin du
+158	Webgunean partekatzea ahalbidetu
+159	Lagun baten zain.
+160	Already whitelisted
+161	Erantzunak huts egin du: %s
+162	Bidali zuzenean!
+163	Pairing QR
+164	Konprimitu irudiak bidali aurretik
+165	Akatsak: %s
+166	Aukerak
+167	Txikiak
+168	Ez da beharrezkoa.
+169	Egilea
+170	Moztu egin da.
+171	Gogoratutako Wi-Fi sareak
+172	IP eskuzkoa
+173	Bidali ezak: %s
+174	Bilaketa denbora-pasa
+175	Fitxategi aukerarik ez
+176	IPv6 tokikoa: [%s]:53317 (Lagunera zuzena)
+177	PIN bat sortzen eta bidaltzen
+178	%d artxiboak
+179	Kendu zerrenda zuria
+180	Prestatu huts egin du.
+181	Diskoak/Downloadak gordeta
+182	Hedabideak
+183	Bidaliak
+184	Automatic
+185	Delete
+186	Artxiboak bidali nahi dizkizu.
+187	Eten bateria baxuarekin
+188	Martxan
+189	PIN-a:
+190	Eskaneatzea...
+191	/
+192	Protokoloa
+193	-Ikerketa...
+194	PIN: desaktibatuta
+195	PINa aktibatu
+196	Segurtasuna hobetu
+197	Isil hemendik
+198	PC
+199	Artxiboa jasotzen
+200	Zuzendu zerrenda zuria/beltza
+201	Bilaketagailua transferitzea
+202	Zerrenda beltza
+203	Hartu dut
+204	Honi buruz
+205	Piztuta: sistemaren itzulera blokeatzen da eta pantailan arrastatuta itzultzen da. Itzalita: sistemaren itzulera berreskuratzen da
+206	Zerrenda beltza ikusi
+207	Ez dago ezarritakoan.
+208	Arazoa: bideratzailearen UPnP API akatsa.
+209	-Zipak irekitzen...
+210	P2P modu zuzena
+211	Mugatu transferentzia 1,5 MB/s-ra, gutxiago berotzeko eta gastatzeko
+212	Gorde albumera
+213	Zerrenda zuria/beltza
+214	Aplikazioa
+215	Web orriaren URLa
+216	Bidali mezu bat
+217	Ez da behar Wi-Fi eta irrati zuzena.
+218	Editatu
+219	Atzean ibiltzea
+220	Ahotsak
+221	Hartu dut
+222	Osatuta
+223	Etorkizuna
+224	Onartu
+225	+ gehitu
+226	Ez da zuzena:
+227	Izenordea
+228	Prestatzen ari naiz zuzenean...
+229	UI animazioa
+230	Tresna
+231	Inguruko Gailuak
+232	Bidali fitxategia
+233	IPv6 publikoa ez da aurkitu
+234	Eskaneatu
+235	Ez dago argitaratze fitxategi bat
+236	Sare gurutzatuak
+237	Blokeen luzapenak (komak bereizita, hutsik eta desaktibatuta)
+238	Inguruko Gailuak
+239	Salbatu ez dabil
+240	Pantaila-forma
+241	Eskuzko gailua
+242	Ez dago gailuik. Sakatu eskaneatzeko.
+243	Hartu, atera...
+244	Fitxategiak: %d
+245	Eskuratu
+246	Geldituta
+247	Bidali zuzenean
+248	HTTPS aktibatu
+250	Zerrendara gehitu
+251	Zerrenda kudeatzailea
+252	Berretsi
+253	Gelditu
+254	Ireki fitxategia
+255	PIN-a aldatzea
+256	PIN-a: %s
+257	IPv6 tokikoa: [%s]:53317 (Lagunera zuzena)
+258	Scan to pair: address, port and PIN in one code
+259	Bidali fitxategia
+260	Aukeratu
+261	Goi mailako pantaila
+262	Ezabatu dena
+263	Ez dabil: ez dago UPnP bideratzailerik.
+264	Sarrera helbidea
+265	"Beste liburuxka bat bidali".
+266	LAN fitxategi transferentzia prest, sakatu itzultzeko
+267	Idazlea \\n estiloa \\n \\n Eraginlariak \\n AI laguntzailea (LLM)
+268	Fitxategi guztiak ezabatu
+269	Instalatu
+270	Gailutik
+271	IP gehitu
+272	Zerrendan agertzen diren gailuak bakarrik
+273	Ezabatu zerrenda beltza
+274	NATko Administrazio Publikoak: Ez da probatu.
+275	Bidalketa zuzena...
+276	STUN probak
+277	Irakurketa huts egin da
+278	Fitxategia ez da aurkitu
+279	Atsegin dutenak
+280	Bidali porrot egin du
+281	Abiadura
+282	-Aurkituta, kateak prestatzen...
+283	PIN bat sortzen eta bidaltzen
+285	Jarraitu sistema
+286	Publikoaren bidez zuzenean bidaltzen...
+287	Gailuak eta segurtasuna
+288	Gaia Modua
+289	Split by date
+290	Fitxategiak gehitu
+291	Hasieratu
+292	Kolore dinamikoa
+293	Kalkuluak egiten...
+294	-Konpondu
+295	Bidali zuzenean!
+296	720 px baino handiagoak txikitu
+297	Auto-zaintzea gogokoenak
+298	-SUN ikerketa...
+299	Indarrezko errotazioa
+300	Aukeratu edukiak
+301	Erregistro transferentziaren egunerokoak
+302	- Maletak egin, lotura...
+303	%d fitxategiak aukeratu, %s guztira
+304	Fitxategi egokia
+305	Zerrenda hutsik dago.
+306	Ez dago ondo. Saiatu berriro.
+307	UI tamaina
+308	Lotura...
+309	Inportatzen
+310	Delete this file?
+311	Ikus dezagun zerrenda zuria
+312	Gehitu gogokoetara
+313	Received files
+314	Ezabatu erregistroa
+315	IP formatua ez da baliozkoa
+316	Modu geldoa
+317	Ez dabil: bideratzaileak UPnP desaktibatu dezake.
+318	Put received files into date subfolders
+319	Oharra jaso
+320	%d fitxategik huts egin zuten azken aldian. Berriz bidali orain?
+321	Portuaren ezarpenak
+322	Zerbitzua berrabiarazten du sistemak ixten badu (egiaztapena ~15 minuturo)
+323	Erregistroa
+324	Desziptu oraingo dir
+325	Sartu hartzailearen PINa
+326	Artxiboen eskaera iristen ari da
+327	Aukeratu
+328	Bidalketa zuzena... %d%% (%s/%s KB)
+329	Jasotzeko historia
+330	Arbelean kopiatua
+331	Ez dago aplikaziorik.
+332	Exportazioa
+333	Gailurik ez — sakatu eskaneatzeko
+334	Sistemaren baimena behar da.
+335	Utzi LAN gailuek artxiboak ateratzea OldSend karpetatik LocalSend bidez
+336	Autoaren UPnP
+337	Karpeta hutsik
+338	Ezin naiz zuzenean konektatu, beste gailu bat erabili.
+339	Lotura...
+340	Bidali zuzena porrot egin du: %s
+341	Web orria
+342	Hizkuntza aukeratu
+343	NATeko publikoaren zuzendaria:
+344	Fitxategiak
+345	Sartzeko 6 zenbakiko PIN-a
+346	Gailuetara bueltatu
+347	Gailuaren xehetasunak
+348	Tamaina ezezaguna
+349	IPv6 tokikoak
+350	Ordu isilak
+351	Sarez besteko transferentzia
+352	Tematikak zuri-beltzak
+353	Gailu ezezagun bat
+354	Idatzi URL hau zure ordenagailuaren nabigatzailean
+355	Oraindik ez dago gogokoenetariko bat.
+356	Ezin da ireki.
+357	Zerrenda zuria
+358	Aliasa:
+359	Huts egin du
+360	Pause
+361	Prestatzen ari naiz...
+362	Hizkuntza aldatu da
+363	Gogoratutako sarean entzuten hasi, irtetean eten
+364	%s KB jasotzen
+365	Bidali
+366	Partekatu deskargatu ahal izateko
+367	Txintxarria
+368	Gailu gogokoenak
+369	Proposamenak: FRP/Ngrok edo ZeroTierekin konbinatu eta zuzenean konektatu generatutako helbide publikoa beteta.
+370	Sartu IP eta portuak.
+371	Zure helbide publikoa: %s \\n Utzi peer-ari hau betetzen.
+372	Eguneratuta
+373	Hartu, atera...
+374	Tokiko salbatuak
+375	NAT Addr: Sakatu eskuineko zunda
+376	Gorde historialean
+377	Ertainekoak
+378	Sarea
+379	Orokorra
+380	Aukeratu transferentzia modua
+381	Ezin naiz nire buruarekin konektatu.
+382	Aukeratu Fitxategia eta Gen PINa
+383	Uko egin
+384	Aurrerapenak
+385	"Beste liburuxka bat bidali".
+386	Tarte horretan harrera eteten da eta gero automatikoki jarraitzen du
+387	Garbi dago.
+388	Sarri gehitu zerrenda beltza
+389	Jarraitu sistema
+390	Ez da aztertu.
+391	Clear all received files? This cannot be undone
+392	Bidali... %s KB bidalia

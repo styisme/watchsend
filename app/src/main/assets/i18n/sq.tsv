@@ -1,389 +1,389 @@
-cancel	Anulo
-ui_size_large	Madhësi
-service_guard	Rojtar i shërbimit
-all_deleted	Të gjitha të zbatuara
-year_suffix	/
-cn_status_prepare_failed	Përgatitja dështoi
-recv_request	Merrni kërkesën
-set_name	Emri i pajisjes
-shape_auto	Rundi Opt (Auto)
-shape_square	Shkader i Forcës
-record	Merrni historinë
-quick_save_off	Pyeti sa herë
-silent_install_desc	Kërkon rrënjë/Shizuku
-save_album_desc	Shpejtje foto/video në galeri
-recv_done	E pranuar!
-toast_input_pin	Ju lutemi shkruani PIN-in me 6 shifra
-unzip_fail	Unzip dështoi
-direct_send	Të dërgohen drejtpërdrejt
-fingerprint_label	Prints
-folder_prefix	[Foldër]
-folder	Folder
-stop	Ndalo
-size	Madhësia
-selected_files_fmt	Dosjet e zgjedhur %d (%s)
-connect_recv_btn	Përfshirë dhe marrje
-lang_title	Sistemi i gjuhës
-sending_title	Drejtimi i skedarëve
-delete_all	Fshije të gjitha
-filter_dialog_title	Block Exts
-fingerprint_phrase	Verifikoni frazën
-export_log	Regjistrimi i eksportit
-pin_code	Kod PIN
-send_done	I dërguara!
-service_running	WatchSend Running
-filter_updated	Filtru i përditësuar
-auto_start	Automatike Start në Boot
-removed_from_list	Shkarkohet nga lista
-input_direct_ip	IP-i të krahasuar:Port
-size_label	Madhësia:
-select_file_gen_pin	Zgjidhni File & Gen PIN
-https_enable_desc	Mund të ndikojë në pajisjet e vjetra
-close	Mbyll
-low_perf_desc	Rritje të animacioneve të UI
-resume	Resume
-transfer_success	Suksesi
-swipe_back	Aktivizo kthimin brenda aplikacionit
-copy_fingerprint	Drejta e kopjes
-about_title	Për
-battery_stop_desc	Ndalon nën 15% pa karikim
-share_failed	Partitë dështuan
-about_desc_watchsend	Autor: styisme \\n AI Assisted \\n MIT License \\n \\n Kompatibil me LocalSend v2.2
-resend_queue	Në pritje për ridërgim
-cn_status_upnp_req	Kërkoj të hartoj portin UPnP...
-remove_favorite	Hiqja nga favoritetet
-input_pin_hint	Shkruani PIN-in me 6 shifra
-language	Gjuha
-quick_save_on	Automatikisht pranon të gjitha
-cn_read_failed	Fajlet e leximit dështuan
-quick_save_paired	Automatikisht pranoni favoritetet
-settings_title	Sistemi
-log_empty	Regjistri bosh
-unzip_ok	Sukses i Unzip
-quick_save	Ruajtje e shpejtë
-recv_loc_album	Save to album
-theme_dark	Mode i errët
-stun_fail	STUN dështoi (NAT simetrik)
-favorite_removed	Të hequr nga favoritetet
-add	Përshkrimi
-port_dialog_title	Port
-auto_wifi	Nisje automatike sipas Wi-Fi
-cn_upnp_rejected_fmt	Dështuar: router refuzoi hartimin (%d).
-modify_pin	Modifikoni PIN-in
-low_perf_mode	Performanca e ulët
-recv_failed	Të marrë dështuar:
-stun_probe_btn	Probë STUN
-port	Port
-recv_file_title	Të marrë skedar
-day_yesterday	Dje
-receiving_prefix	Të marrësh...
-share_file	Ndarja e skedarëve
-cn_direct_invalid	Shkruani IP publik dhe port
-total_size_fmt	%s total
-cn_status_direct_read	Leximi i dosjeve për dërgimin e drejtpërdrejtë...
-device_server	Server
-cn_status_recv_done	Të marrë!
-geek_mode	Mode Geek
-chin_padding_desc	Për orë të rrumbullakta me barkë (p.sh. Moto 360)
-packing	Paketimi i dosjeve...
-timeout	Koha e diskutimit
-getting	Të marrësh...
-transferring	Transferimi...
-ipv6_none	IPv6 lokal: Nuk gjendet.
-send_success	Të dërguara
-received_empty	No received files yet
-sending_percent	Të dërgojmë
-clear_all	Të gjithë të pastër
-label	Etiketa
-ip_address	Adresa IP
-silent_install	Installacioni i heshtur
-backup_import	Import nga Clipboard
-low_space_refused	Hapësirë e pamjaftueshme, pritja u refuzua
-contributors	Kontributorët
-save_dir_label	Shpëtohet në:
-backup	Kopje rezervë / rikthim
-unknown_file	Dosje e panjohur
-auto_save	Ruajtje automatike
-remove_device_fmt	Klikoni për të hequr (%d)
-clipboard	Plani i klipit
-day_suffix	
-select_app	Zgjidhni aplikacionin (APK)
-send_n_files	Të dërgojë %1 file (s)
-nat_addr	NAT Addr
-back_prev	Kthehu prapa
-action	Veprimi
-text	Tekst
-files_suffix	dosjet \\n
-battery_opt	Battery optimization whitelist
-transfer_settings	Transferimi
-recv_loc_received	Unified inbox
-clipboard_empty	Plani i klipit është bosh.
-add_whitelist	Shtojni listën e bardhë
-edit_btn	Edit
-swipe_back_toast	Shkupa për të shkuar prapa
-quiet_end	Qetësi deri
-backup_export	Eksport në klipboard
-ip_prefix	IP
-sending_prefix	Po dërgoj...
-about_desc	WatchSend is a geek-level file transfer tool that breaks conventions.\\n1. Fully compatible with LocalSend LAN protocol, supporting Android 2.3+.\\n2. Original 6-digit password cross-network transfer, breaking LAN limits.\\n3. Supports public P2P direct connection, speed and security in your hands.\\nNo server needed, cross-platform.\\n\\nAI-assisted generation, open source: MIT License.
-dynamic_color_desc	Ndiqni ngjyrat e tapetit të sistemit
-other	Të tjera
-auto_save_desc	Automatike të pranojnë skedarët
-manage_acl_desc	Menaxhimi i pajisjeve të besueshme
-selected_files	Dosjet e zgjedhur
-theme_light	Modeli i dritës
-cn_status_packing	Paketimi i dosjeve...
-no_record	Pa regjistrime
-file	Skedar
-dark_mode	Mode i errët
-start_service	Filloni
-wants_to_send_you	Do të të dërgojë dosje.
-sending	Po dërgoj...
-backup_title	Kopje rezervë dhe rikthim
-timeout_dialog_title	Timeout
-removed	Të hequr
-voice_unsupported	Lidhje me zë nuk mbështetet
-device_mobile	Mobil
-filter_ext_title	Mbrojtja e të jashtëmve të rrezikshëm
-restart_tip	Fjalë e ndryshuar
-send_all_devices	Dërgo te të gjitha pajisjet
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Shpëtohet në:
-ui_scale_dialog_title	UI shkallë
-battery_opt_off	Tap to open system settings
-device_headless	Shërbimi
-failed_prefix	Dështoi:
-web_enable	Activizo ndarjen në internet
-cn_status_send_done	Të dërguara, duke pritur një shok.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Të marrë dështuar: %s
-direct_send_done	Shërbimi i plotë!
-pair_qr	Pairing QR
-compress_image	Kompreso fotot para dërgimit
-cn_upnp_exception_fmt	gabim: %s
-settings	Cilësimet
-ui_size_small	Të vogla
-round_screen_opt_desc	Përndryshe të ndërprerë krahun
-author	Autor
-interrupted	Prurje
-auto_wifi_list	Rrjetet Wi-Fi të ruajtura
-input_ip	IP manual
-cn_status_send_failed_fmt	Të dërgohet dështuar: %s
-timeout_settings	Kërkimi Timeout
-not_selected	Asnjë skedar i zgjedhur
-ipv6_local	IPv6 lokal: [%s]:53317 (lidhje direkte)
-gen_pin_send	Të gjeneroni PIN & dërgo
-files_count_fmt	%d File
-remove_whitelist	Shkarko listën e bardhë
-prepare_failed	Përgatitja dështoi
-saved_to_dir_toast	Shpejtësi në Album/Shkarkime
-media	Mediat
-send_completed	Të dërguara
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Do të të dërgojë dosje.
-battery_stop	Pauzë kur bateria është e ulët
-running	Po punon
-pin_on	PIN aktual:
-empty_scanning	Shkenimi...
-month_suffix	/
-protocol_label	Protokolli
-probing	- Shpallja...
-pin_off	PIN: I ndaluar
-use_pin	Të aktivizoni PIN-in
-use_pin_desc	Përmirësimi i sigurimit të marrjes
-quiet_start	Qetësi nga
-device_desktop	PC
-receiving_title	Të marrë skedar
-manage_acl	Menaxhoje të listës së bardhë/të zezë
-web_enable_desc	Transferimi i shfletuesit
-blacklist_title	Lista e zezë
-recv_completed	Të marrë
-about	Rreth
-swipe_back_desc	Aktiv: kthimi i sistemit bllokohet, kthehet me rrëshqitje në ekran. Joaktiv: kthimi i sistemit rikthehet
-view_blacklist	Shikoni Lista të zeza
-not_set	Nuk është vendosur
-cn_upnp_api_err	Dështuar: gabim API router UPnP.
-unzipping	Të hapësh...
-direct_mode	Modeli i drejtpërdrejtë P2P
-slow_mode_desc	Kufizo transferimin në 1,5 MB/s për më pak nxehtësi e konsum
-save_album	Ruaj në album
-acl_dialog_title	Lista e bardhë/Lista e zezë
-app	Aplikacioni
-web_qr	URL e internetit
-input_text	Të dërgojmë mesazhe
-cross_net_desc	Nuk ka nevojë për të njëjtën lidhje Wi-Fi, kanale të drejtpërdrejtë të xhiruesit.
-edit	Edit
-auto_start_desc	Të drejtohesh në sfond
-voice_input	Zëri
-received	Të marrë
-completed	Përfunduar
-remaining	ETA
-accept	Prano
-add_btn	+ Shtoj
-direct_failed	Fakti i drejtpërdrejtë dështoi:
-remark_label	Fëmijë
-preparing_direct	Përgatitja e drejtpërdrejt...
-anim	Animacioni i UI
-device	Pajisje
-nearby_devices	Pajisjet e afërta
-send_file	Të dërgojë skedar
-ipv6_not_found	IPv6 publik nuk gjendet
-scan	Shkencimi
-share_log_missing	Dosja e regjistrimit nuk gjendet
-cross_net	Rrjeti i ndërprerë
-filter_ext_hint	Shtenimet e bllokut (komat e ndara, bosh për të inaktivuar)
-devices_nearby	Pajisjet e afërta
-save_fail	Save dështoi
-screen_shape	Forma e ekranit
-manual_device	Përpunim manual
-no_device_scan	Pa pajisje, prekni për të skanuar
-recv_unzipping	Të marrë, të nxjerrë...
-file_count	Dosjet: %d
-receive	Merr
-stopped	Ndaluar
-cn_direct_send	Të dërgohen direkt
-https_enable	Activizo HTTPS
-added_to_list	Shtohet në listë
-manage_list	Menaxheri i listave
-confirm	Konfirmo
-stop_service	Ndalo.
-open_file	Mbulo File
-pin_title_dialog	Modifikoni PIN-in
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	IPv6 lokal: [%s]:53317 (lidhje direkte)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Të dërgojë skedar
-selected_prefix	Të zgjedhur
-round_screen_opt	Optoni ekranin e rrumbullakët
-clear_all_files	Fshije të gjitha
-cn_upnp_notfound	Dështoi: nuk gjeti asnjë router UPnP.
-input_address	Adresa e hyrjes
-select_folder_send	>> [Shko këtë dosje] <<
-service_ready	Transferimi i skedarëve LAN gati, prekni për të kthyer
-about_credits	Autor \\n styisme \\n \\n Kontributors \\n AI Assistant (LLM)
-clear_all_files_btn	Shkarko të gjitha skedarët
-install_apk	Installasion
-from_device	Nga pajisja
-add_ip	Shtoj IP
-auto_whitelist_desc	Vetëm pajisjet e renditura në listë të bardhë
-remove_blacklist	Shkarko Lista e zezë
-nat_public_untested	NAT Addr Publik: Pa provuar
-direct_sending	Të dërgojmë drejtpërdrejt...
-stun_probe	Probë STUN
-read_failed	Leximi dështoi
-file_not_found	Dosja nuk gjendet
-favorite_added	Shtohet në favoritetet
-send_failed	Të dërgojë dështuar
-speed	Shpejtësi
-cn_status_packaged	I mbushur, duke krijuar kanalet...
-cn_gen_pin_send	Të gjenerojë PIN dhe të dërgojë
-theme_auto	Sistemi i ndjekjes
-cn_status_direct_send	Të dërgojmë përmes publikut të drejtpërdrejtë...
-device_security	Pajisje & Siguri
-theme_mode	Mode theme
-recv_by_date	Split by date
-add_files	Shtojni skedarët
-start	Fillo
-dynamic_color	Ngjyra dinamike
-calculating	Kalkuloni...
-manage	Menaxhimi
-cn_status_direct_done	Shërbimi i plotë!
-compress_image_desc	Zvogëlo fotot mbi 720 px
-auto_whitelist	Auto Save favorites
-stun_wait	Shkencimi i STUN...
-shape_round	Forca e rrotull
-select_title_desc	Zgjidhni përmbajtjen
-save_history_desc	Regjistrimi i transferimit të regjistrave
-packed_connecting	I mbuluar, i lidhur...
-cn_selected_fmt	%d skedarët e zgjedhur, total %s
-current_file	Dosja aktuale
-list_empty	Lista është e zbrazët.
-pin_incorrect	PIN-i i gabuar, provoni përsëri
-ui_size	Madhësia e UI
-cn_status_connecting	Për lidhjen...
-import_ok	Import
-delete_confirm	Delete this file?
-view_whitelist	Shikoni Lista të bardhë
-add_favorite	Shtoj në favoritetet
-received_files	Received files
-delete_record	Fshije regjistrimin
-ip_format_error	Format i pavlefshëm i IP-së
-slow_mode	Modaliteti i ngadaltë
-cn_upnp_off	Dështuar: Ruter mund të ketë UPnP të pafunksionuar.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Të marrë përmes njoftimit
-resend_queue_fmt	%d skedarë dështuan herën e kaluar. Të ridërgohen tani?
-port_settings	Setting port
-service_guard_desc	Rinis shërbimin nëse sistemi e mbyll (kontroll çdo ~15 min)
-log	Regjistri
-unzip	Shkruar në dir aktual
-enter_pin	Shkruani PIN-in e marrjes
-receive_request	Kërkesat e filluara
-select_title	Vlen
-cn_status_direct_pct_fmt	dërgimi i drejtpërdrejtë... %d%% (%s/%s KB)
-receive_history	Historiku i pranimit
-copied_hint	Kopjuar në klipboard
-no_app	Asnjë aplikacion
-export_ok	Eksportuar
-no_device	Nuk ka pajisje — trokit për skanim
-receive_notif_desc	Kërkon leje të sistemit
-download_share_desc	Le pajisjet LAN tërheqin skedarët nga OldSend folderët tuaj përmes LocalSend
-upnp_punch	Automatike UPnP
-empty_folder	Folder bosh
-cn_status_self	Nuk mund të lidhesh drejtpërdrejt me veten, përdor një pajisje tjetër.
-connecting	Për lidhjen...
-cn_status_direct_failed_fmt	Shërbimi i drejtpërdrejtë dështoi: %s
-device_web	Web
-select_lang	Zgjidhni gjuhën
-stun_ok	NAT Addr:
-files_count_prefix	Dosjet:
-cn_pin_invalid	Shkruani PIN-in me 6 shifra
-return_to_devices	Kthehu tek pajisjet
-device_details	Detaje të pajisjes
-unknown_size	Madhësia e panjohur
-local_ipv6	IPv6 lokal
-quiet_hours	Orë të qeta
-cross_net_title	Transferimi në rrjet
-dark_mode_desc	Tema e zezë/e bardhë
-unknown_device	Pajashtuar
-web_qr_desc	Shkruani këtë URL në shfletuesin tuaj të PC-së
-favorites_empty	Nuk ka ende favorite, shtyp një pajisje për të shtuar
-cannot_open	Nuk mund të hapet
-whitelist_title	Lista e bardhë
-device_name_title	Emri i pajisjes
-failed	Dështoi
-pause	Pause
-preparing	Përgatitja...
-lang_switched	Fjalë e ndryshuar
-auto_wifi_desc	Fillon në rrjetin e ruajtur, ndalon kur largohesh
-cn_status_receiving_fmt	Të marrë... %s KB
-send	Dërgo
-download_share	Shpërblim për shkarkim
-chin_padding	Padding
-favorites	Pajisjet e preferuara
-advanced_tip	Këshillë pro: Kombino me FRP/Ngrok ose ZeroTier, dhe plotësoni adresën publike të gjeneruar në Direct Connect.
-toast_input_ip	Ju lutemi shkruani IP-në e njëjtë dhe portin
-cn_upnp_ok_fmt	Addr: %s \\n Lëreni kolegët ta mbushin këtë.
-update_success	Përditësimi
-cn_status_recv_unzip	Të marrë, të nxjerrë...
-saved_to_local	Shpëtuar lokalisht
-stun_tip	NAT Addr: Klikoni sonda në të djathtë
-save_history	Shpëtohet në histori
-ui_size_medium	Mesatare
-network	Rrjeti
-general	Përgjithshëm
-select_mode	Zgjidhni Mode Transfer
-direct_self	Nuk mund të lidhet me veten.
-gen_pin_btn	Zgjidhni File & Gen PIN
-reject	Refuzimi
-total_progress	Përparimet
-send_folder	>> [Shko këtë dosje] <<
-quiet_hours_desc	Ndal pritjen në atë interval dhe pastaj rifillon vetë
-clear	E qartë
-add_blacklist	Shtojne listën e zezë
-follow_system	Ndjek sistemin
-not_probed	Nuk është sonduar
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Të dërgojë... %s KB dërguar
+0	Anulo
+1	Madhësi
+2	Rojtar i shërbimit
+3	Të gjitha të zbatuara
+4	/
+5	Përgatitja dështoi
+6	Merrni kërkesën
+7	Emri i pajisjes
+8	Rundi Opt (Auto)
+9	Shkader i Forcës
+10	Merrni historinë
+11	Pyeti sa herë
+12	Kërkon rrënjë/Shizuku
+13	Shpejtje foto/video në galeri
+14	E pranuar!
+15	Ju lutemi shkruani PIN-in me 6 shifra
+16	Unzip dështoi
+17	Të dërgohen drejtpërdrejt
+18	Prints
+19	[Foldër]
+20	Folder
+21	Ndalo
+22	Madhësia
+23	Dosjet e zgjedhur %d (%s)
+24	Përfshirë dhe marrje
+25	Sistemi i gjuhës
+26	Drejtimi i skedarëve
+27	Fshije të gjitha
+28	Block Exts
+29	Verifikoni frazën
+30	Regjistrimi i eksportit
+31	Kod PIN
+32	I dërguara!
+33	WatchSend Running
+34	Filtru i përditësuar
+35	Automatike Start në Boot
+36	Shkarkohet nga lista
+37	IP-i të krahasuar:Port
+38	Madhësia:
+39	Zgjidhni File & Gen PIN
+40	Mund të ndikojë në pajisjet e vjetra
+41	Mbyll
+42	Rritje të animacioneve të UI
+43	Resume
+44	Suksesi
+45	Aktivizo kthimin brenda aplikacionit
+46	Drejta e kopjes
+48	Për
+49	Ndalon nën 15% pa karikim
+50	Partitë dështuan
+52	Autor: styisme \\n AI Assisted \\n MIT License \\n \\n Kompatibil me LocalSend v2.2
+53	Në pritje për ridërgim
+54	Kërkoj të hartoj portin UPnP...
+55	Hiqja nga favoritetet
+56	Shkruani PIN-in me 6 shifra
+57	Gjuha
+58	Automatikisht pranon të gjitha
+59	Fajlet e leximit dështuan
+60	Automatikisht pranoni favoritetet
+61	Sistemi
+62	Regjistri bosh
+63	Sukses i Unzip
+64	Ruajtje e shpejtë
+65	Save to album
+66	Mode i errët
+67	STUN dështoi (NAT simetrik)
+68	Të hequr nga favoritetet
+69	Përshkrimi
+70	Port
+71	Nisje automatike sipas Wi-Fi
+72	Dështuar: router refuzoi hartimin (%d).
+73	Modifikoni PIN-in
+74	Performanca e ulët
+75	Të marrë dështuar:
+76	Probë STUN
+77	Port
+78	Të marrë skedar
+79	Dje
+80	Të marrësh...
+81	Ndarja e skedarëve
+82	Shkruani IP publik dhe port
+83	%s total
+84	Leximi i dosjeve për dërgimin e drejtpërdrejtë...
+85	Server
+86	Të marrë!
+87	Mode Geek
+88	Për orë të rrumbullakta me barkë (p.sh. Moto 360)
+89	Paketimi i dosjeve...
+90	Koha e diskutimit
+91	Të marrësh...
+92	Transferimi...
+93	IPv6 lokal: Nuk gjendet.
+94	Të dërguara
+95	No received files yet
+96	Të dërgojmë
+97	Të gjithë të pastër
+98	Etiketa
+99	Adresa IP
+100	Installacioni i heshtur
+101	Import nga Clipboard
+102	Hapësirë e pamjaftueshme, pritja u refuzua
+103	Kontributorët
+104	Shpëtohet në:
+105	Kopje rezervë / rikthim
+106	Dosje e panjohur
+107	Ruajtje automatike
+108	Klikoni për të hequr (%d)
+109	Plani i klipit
+110	
+111	Zgjidhni aplikacionin (APK)
+112	Të dërgojë %1 file (s)
+113	NAT Addr
+114	Kthehu prapa
+115	Veprimi
+116	Tekst
+117	dosjet \\n
+118	Battery optimization whitelist
+119	Transferimi
+120	Unified inbox
+121	Plani i klipit është bosh.
+122	Shtojni listën e bardhë
+123	Edit
+124	Shkupa për të shkuar prapa
+125	Qetësi deri
+126	Eksport në klipboard
+127	IP
+128	Po dërgoj...
+129	WatchSend is a geek-level file transfer tool that breaks conventions.\\n1. Fully compatible with LocalSend LAN protocol, supporting Android 2.3+.\\n2. Original 6-digit password cross-network transfer, breaking LAN limits.\\n3. Supports public P2P direct connection, speed and security in your hands.\\nNo server needed, cross-platform.\\n\\nAI-assisted generation, open source: MIT License.
+130	Ndiqni ngjyrat e tapetit të sistemit
+131	Të tjera
+132	Automatike të pranojnë skedarët
+133	Menaxhimi i pajisjeve të besueshme
+134	Dosjet e zgjedhur
+135	Modeli i dritës
+136	Paketimi i dosjeve...
+137	Pa regjistrime
+138	Skedar
+139	Mode i errët
+140	Filloni
+141	Do të të dërgojë dosje.
+142	Po dërgoj...
+143	Kopje rezervë dhe rikthim
+144	Timeout
+145	Të hequr
+146	Lidhje me zë nuk mbështetet
+147	Mobil
+148	Mbrojtja e të jashtëmve të rrezikshëm
+149	Fjalë e ndryshuar
+150	Dërgo te të gjitha pajisjet
+151	Receive location
+152	PIN:
+153	Shpëtohet në:
+154	UI shkallë
+155	Tap to open system settings
+156	Shërbimi
+157	Dështoi:
+158	Activizo ndarjen në internet
+159	Të dërguara, duke pritur një shok.
+160	Already whitelisted
+161	Të marrë dështuar: %s
+162	Shërbimi i plotë!
+163	Pairing QR
+164	Kompreso fotot para dërgimit
+165	gabim: %s
+166	Cilësimet
+167	Të vogla
+168	Përndryshe të ndërprerë krahun
+169	Autor
+170	Prurje
+171	Rrjetet Wi-Fi të ruajtura
+172	IP manual
+173	Të dërgohet dështuar: %s
+174	Kërkimi Timeout
+175	Asnjë skedar i zgjedhur
+176	IPv6 lokal: [%s]:53317 (lidhje direkte)
+177	Të gjeneroni PIN & dërgo
+178	%d File
+179	Shkarko listën e bardhë
+180	Përgatitja dështoi
+181	Shpejtësi në Album/Shkarkime
+182	Mediat
+183	Të dërguara
+184	Automatic
+185	Delete
+186	Do të të dërgojë dosje.
+187	Pauzë kur bateria është e ulët
+188	Po punon
+189	PIN aktual:
+190	Shkenimi...
+191	/
+192	Protokolli
+193	- Shpallja...
+194	PIN: I ndaluar
+195	Të aktivizoni PIN-in
+196	Përmirësimi i sigurimit të marrjes
+197	Qetësi nga
+198	PC
+199	Të marrë skedar
+200	Menaxhoje të listës së bardhë/të zezë
+201	Transferimi i shfletuesit
+202	Lista e zezë
+203	Të marrë
+204	Rreth
+205	Aktiv: kthimi i sistemit bllokohet, kthehet me rrëshqitje në ekran. Joaktiv: kthimi i sistemit rikthehet
+206	Shikoni Lista të zeza
+207	Nuk është vendosur
+208	Dështuar: gabim API router UPnP.
+209	Të hapësh...
+210	Modeli i drejtpërdrejtë P2P
+211	Kufizo transferimin në 1,5 MB/s për më pak nxehtësi e konsum
+212	Ruaj në album
+213	Lista e bardhë/Lista e zezë
+214	Aplikacioni
+215	URL e internetit
+216	Të dërgojmë mesazhe
+217	Nuk ka nevojë për të njëjtën lidhje Wi-Fi, kanale të drejtpërdrejtë të xhiruesit.
+218	Edit
+219	Të drejtohesh në sfond
+220	Zëri
+221	Të marrë
+222	Përfunduar
+223	ETA
+224	Prano
+225	+ Shtoj
+226	Fakti i drejtpërdrejtë dështoi:
+227	Fëmijë
+228	Përgatitja e drejtpërdrejt...
+229	Animacioni i UI
+230	Pajisje
+231	Pajisjet e afërta
+232	Të dërgojë skedar
+233	IPv6 publik nuk gjendet
+234	Shkencimi
+235	Dosja e regjistrimit nuk gjendet
+236	Rrjeti i ndërprerë
+237	Shtenimet e bllokut (komat e ndara, bosh për të inaktivuar)
+238	Pajisjet e afërta
+239	Save dështoi
+240	Forma e ekranit
+241	Përpunim manual
+242	Pa pajisje, prekni për të skanuar
+243	Të marrë, të nxjerrë...
+244	Dosjet: %d
+245	Merr
+246	Ndaluar
+247	Të dërgohen direkt
+248	Activizo HTTPS
+250	Shtohet në listë
+251	Menaxheri i listave
+252	Konfirmo
+253	Ndalo.
+254	Mbulo File
+255	Modifikoni PIN-in
+256	PIN: %s
+257	IPv6 lokal: [%s]:53317 (lidhje direkte)
+258	Scan to pair: address, port and PIN in one code
+259	Të dërgojë skedar
+260	Të zgjedhur
+261	Optoni ekranin e rrumbullakët
+262	Fshije të gjitha
+263	Dështoi: nuk gjeti asnjë router UPnP.
+264	Adresa e hyrjes
+265	>> [Shko këtë dosje] <<
+266	Transferimi i skedarëve LAN gati, prekni për të kthyer
+267	Autor \\n styisme \\n \\n Kontributors \\n AI Assistant (LLM)
+268	Shkarko të gjitha skedarët
+269	Installasion
+270	Nga pajisja
+271	Shtoj IP
+272	Vetëm pajisjet e renditura në listë të bardhë
+273	Shkarko Lista e zezë
+274	NAT Addr Publik: Pa provuar
+275	Të dërgojmë drejtpërdrejt...
+276	Probë STUN
+277	Leximi dështoi
+278	Dosja nuk gjendet
+279	Shtohet në favoritetet
+280	Të dërgojë dështuar
+281	Shpejtësi
+282	I mbushur, duke krijuar kanalet...
+283	Të gjenerojë PIN dhe të dërgojë
+285	Sistemi i ndjekjes
+286	Të dërgojmë përmes publikut të drejtpërdrejtë...
+287	Pajisje & Siguri
+288	Mode theme
+289	Split by date
+290	Shtojni skedarët
+291	Fillo
+292	Ngjyra dinamike
+293	Kalkuloni...
+294	Menaxhimi
+295	Shërbimi i plotë!
+296	Zvogëlo fotot mbi 720 px
+297	Auto Save favorites
+298	Shkencimi i STUN...
+299	Forca e rrotull
+300	Zgjidhni përmbajtjen
+301	Regjistrimi i transferimit të regjistrave
+302	I mbuluar, i lidhur...
+303	%d skedarët e zgjedhur, total %s
+304	Dosja aktuale
+305	Lista është e zbrazët.
+306	PIN-i i gabuar, provoni përsëri
+307	Madhësia e UI
+308	Për lidhjen...
+309	Import
+310	Delete this file?
+311	Shikoni Lista të bardhë
+312	Shtoj në favoritetet
+313	Received files
+314	Fshije regjistrimin
+315	Format i pavlefshëm i IP-së
+316	Modaliteti i ngadaltë
+317	Dështuar: Ruter mund të ketë UPnP të pafunksionuar.
+318	Put received files into date subfolders
+319	Të marrë përmes njoftimit
+320	%d skedarë dështuan herën e kaluar. Të ridërgohen tani?
+321	Setting port
+322	Rinis shërbimin nëse sistemi e mbyll (kontroll çdo ~15 min)
+323	Regjistri
+324	Shkruar në dir aktual
+325	Shkruani PIN-in e marrjes
+326	Kërkesat e filluara
+327	Vlen
+328	dërgimi i drejtpërdrejtë... %d%% (%s/%s KB)
+329	Historiku i pranimit
+330	Kopjuar në klipboard
+331	Asnjë aplikacion
+332	Eksportuar
+333	Nuk ka pajisje — trokit për skanim
+334	Kërkon leje të sistemit
+335	Le pajisjet LAN tërheqin skedarët nga OldSend folderët tuaj përmes LocalSend
+336	Automatike UPnP
+337	Folder bosh
+338	Nuk mund të lidhesh drejtpërdrejt me veten, përdor një pajisje tjetër.
+339	Për lidhjen...
+340	Shërbimi i drejtpërdrejtë dështoi: %s
+341	Web
+342	Zgjidhni gjuhën
+343	NAT Addr:
+344	Dosjet:
+345	Shkruani PIN-in me 6 shifra
+346	Kthehu tek pajisjet
+347	Detaje të pajisjes
+348	Madhësia e panjohur
+349	IPv6 lokal
+350	Orë të qeta
+351	Transferimi në rrjet
+352	Tema e zezë/e bardhë
+353	Pajashtuar
+354	Shkruani këtë URL në shfletuesin tuaj të PC-së
+355	Nuk ka ende favorite, shtyp një pajisje për të shtuar
+356	Nuk mund të hapet
+357	Lista e bardhë
+358	Emri i pajisjes
+359	Dështoi
+360	Pause
+361	Përgatitja...
+362	Fjalë e ndryshuar
+363	Fillon në rrjetin e ruajtur, ndalon kur largohesh
+364	Të marrë... %s KB
+365	Dërgo
+366	Shpërblim për shkarkim
+367	Padding
+368	Pajisjet e preferuara
+369	Këshillë pro: Kombino me FRP/Ngrok ose ZeroTier, dhe plotësoni adresën publike të gjeneruar në Direct Connect.
+370	Ju lutemi shkruani IP-në e njëjtë dhe portin
+371	Addr: %s \\n Lëreni kolegët ta mbushin këtë.
+372	Përditësimi
+373	Të marrë, të nxjerrë...
+374	Shpëtuar lokalisht
+375	NAT Addr: Klikoni sonda në të djathtë
+376	Shpëtohet në histori
+377	Mesatare
+378	Rrjeti
+379	Përgjithshëm
+380	Zgjidhni Mode Transfer
+381	Nuk mund të lidhet me veten.
+382	Zgjidhni File & Gen PIN
+383	Refuzimi
+384	Përparimet
+385	>> [Shko këtë dosje] <<
+386	Ndal pritjen në atë interval dhe pastaj rifillon vetë
+387	E qartë
+388	Shtojne listën e zezë
+389	Ndjek sistemin
+390	Nuk është sonduar
+391	Clear all received files? This cannot be undone
+392	Të dërgojë... %s KB dërguar

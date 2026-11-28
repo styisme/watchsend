@@ -1,393 +1,393 @@
-cancel	取消
-ui_size_large	大
-service_guard	服務自癒
-all_deleted	已全部刪除
-year_suffix	年
-cn_status_prepare_failed	準備失敗
-recv_request	接收請求
-set_name	修改裝置名稱
-shape_auto	圓屏最佳化(自動)
-shape_square	強制方屏
-record	接收記錄
-quick_save_off	每次都詢問
-silent_install_desc	需 Root 或 Shizuku
-save_album_desc	圖片與影片放入相簿
-recv_done	接收完成！已儲存到下載。
-toast_input_pin	請輸入6位純數字密碼
-unzip_fail	解壓失敗
-direct_send	直連傳送
-fingerprint_label	裝置指紋
-folder_prefix	[資料夾] 
-folder	資料夾
-stop	停止
-size	大小
-selected_files_fmt	已選擇 %d 個檔案 (%s)
-connect_recv_btn	連線並接收
-lang_title	語言設定
-sending_title	正在傳送檔案
-delete_all	全部刪除
-filter_dialog_title	攔截字尾
-fingerprint_phrase	核對短語
-export_log	匯出日誌
-pin_code	PIN 碼
-send_done	傳送完成！
-service_running	WatchSend 正在執行
-filter_updated	攔截規則已更新
-auto_start	開機自動啟動
-removed_from_list	已移出名單
-input_direct_ip	對方公網 IP:埠
-size_label	大小: 
-select_file_gen_pin	選擇檔案並生成密碼
-https_enable_desc	可能影響舊裝置相容性
-close	關閉
-low_perf_desc	減弱或關閉UI動畫特效
-resume	繼續
-transfer_success	傳輸成功
-swipe_back	啟用軟體內返回
-copy_fingerprint	複製位址
-resend	重新傳送
-about_title	關於
-battery_stop_desc	電量降到 15% 且未充電時暫停監聽，充電或亮起後恢復
-share_failed	分享失敗
-choose_device_to_send	點選裝置即可傳送
-about_desc_watchsend	作者: styisme\nAI 輔助生成\nMIT License\n\n相容 LocalSend v2.2
-resend_queue	待重發
-cn_status_upnp_req	正在向路由器申請 UPnP 埠對映...
-remove_favorite	取消收藏
-input_pin_hint	輸入6位密碼
-language	語言 (Language)
-quick_save_on	全部自動接收
-cn_read_failed	讀取檔案失敗
-quick_save_paired	僅收藏裝置自動接收
-settings_title	設定
-log_empty	暫無日誌
-unzip_ok	解壓完成
-quick_save	快速儲存
-recv_loc_album	儲存到相簿
-theme_dark	深色模式
-stun_fail	NAT 穿透失敗 (對稱型NAT)
-favorite_removed	已取消收藏
-add	追加
-port_dialog_title	埠
-auto_wifi	依 Wi-Fi 自動啟停
-cn_upnp_rejected_fmt	穿透失敗：路由器拒絕對映請求(%d)。
-modify_pin	修改 PIN 碼
-low_perf_mode	低效能模式
-recv_failed	接收失敗: 
-stun_probe_btn	STUN探測
-port	連接埠
-recv_file_title	我要接收檔案
-day_yesterday	昨天
-receiving_prefix	接收中... 
-share_file	分享檔案
-cn_direct_invalid	請輸入對方公網IP和埠
-total_size_fmt	共 %s
-cn_status_direct_read	正在讀取檔案並準備直連...
-device_server	服務端
-cn_status_recv_done	接收完成！已解壓到 Download 目錄
-geek_mode	極客模式
-chin_padding_desc	針對有下巴的圓表(如Moto 360)
-packing	正在打包檔案...
-timeout	搜尋裝置逾時
-getting	正在獲取...
-transferring	傳輸中...
-ipv6_none	本機 IPv6: 未獲取到公網 IPv6，僅限內網或穿透
-send_success	傳送完成
-received_empty	還沒有收到檔案
-sending_percent	傳送中 
-clear_all	清空所有
-label	標籤
-ip_address	IP 位址
-silent_install	靜默安裝
-backup_import	從剪貼簿匯入設定
-low_space_refused	儲存空間不足，已拒絕接收
-contributors	貢獻者
-save_dir_label	儲存目錄: 
-backup	備份 / 還原設定
-unknown_file	未知檔案
-auto_save	自動儲存
-remove_device_fmt	點選移除裝置 (%d個)
-clipboard	剪貼簿
-day_suffix	日
-select_app	選擇應用程式 (APK)
-send_n_files	傳送 %1 個檔案
-nat_addr	NAT 公網位址
-back_prev	返回上一頁
-action	操作
-text	文字
-files_suffix	 個檔案\n
-battery_opt	電池優化白名單
-transfer_settings	傳輸
-recv_loc_received	統一收件匣
-clipboard_empty	剪貼簿為空
-add_whitelist	加入白名單
-edit_btn	編輯
-swipe_back_toast	請滑動螢幕返回
-quiet_end	靜默結束
-backup_export	匯出設定到剪貼簿
-ip_prefix	IP 
-sending_prefix	傳送中... 
-about_desc	WatchSend 是一款打破常規的極客級檔案傳輸工具。\n1. 完美相容 LocalSend 區域網路協定，最低支援 Android 2.3。\n2. 獨創 6 位密碼跨網傳輸，突破區域網路限制。\n3. 支援公網 P2P 極速直連，速度與安全盡在掌控。\n無需伺服器，全平台通用。\n\nAI 輔助生成，開源協定: MIT License。
-dynamic_color_desc	跟隨系統桌布顏色
-other	其他
-auto_save_desc	免確認直接接收
-manage_acl_desc	管理已信任裝置
-selected_files	待傳送檔案
-theme_light	淺色模式
-cn_status_packing	正在打包檔案...
-no_record	暫無記錄
-file	檔案
-dark_mode	深色模式
-start_service	啟動
-wants_to_send_you	想要傳送檔案給你
-sending	正在傳送檔案
-backup_title	備份與還原
-timeout_dialog_title	搜尋逾時(ms)
-removed	已移除
-voice_unsupported	目前裝置不支援語音輸入
-device_mobile	手機
-filter_ext_title	攔截危險字尾
-restart_tip	切換語言成功
-send_all_devices	傳送給所有線上裝置
-recv_location	接收位置
-pin_prefix	密碼: 
-save_dir_prefix	儲存目錄: 
-ui_scale_dialog_title	無級縮放 UI
-battery_opt_off	點擊前往系統設定加入
-device_headless	服務
-failed_prefix	失敗: 
-web_enable	啟用網頁傳輸
-cn_status_send_done	傳送完成！等待對方接收完畢。
-battery_opt_on	已加入白名單
-cn_status_recv_failed_fmt	接收失敗: %s
-direct_send_done	直連傳送完成！
-pair_qr	配對二維碼
-compress_image	傳送前壓縮圖片
-cn_upnp_exception_fmt	穿透異常: %s
-settings	設定
-ui_size_small	小
-round_screen_opt_desc	防止內容被圓形邊緣遮擋
-author	作者
-interrupted	已中斷
-auto_wifi_list	已記住的 Wi-Fi
-input_ip	手動輸入 IP
-cn_status_send_failed_fmt	傳送失敗: %s
-timeout_settings	搜尋逾時
-not_selected	未選擇檔案
-ipv6_local	本機公網 IPv6: [%s]:53317 (可用直連)
-gen_pin_send	生成 PIN 傳送
-files_count_fmt	%d 個檔案
-remove_whitelist	移除白名單
-prepare_failed	準備失敗
-saved_to_dir_toast	已儲存到相簿/下載目錄
-media	媒體
-send_completed	傳送完成
-recv_loc_auto	自動分類
-delete	刪除
-wants_to_send	想要傳送給你檔案
-battery_stop	低電量暫停服務
-running	執行中
-pin_on	目前 PIN 碼: 
-empty_scanning	掃描中...
-month_suffix	月
-protocol_label	協定
-probing	探測中...
-pin_off	目前 PIN: 未啟用
-use_pin	啟用 PIN 密碼
-use_pin_desc	增強接收安全性
-quiet_start	靜默開始
-device_desktop	電腦
-receiving_title	正在接收檔案
-manage_acl	管理白/黑名單
-web_enable_desc	瀏覽器互傳
-blacklist_title	黑名單
-recv_completed	接收完成
-about	關於 WatchSend
-swipe_back_desc	開啟後停用系統返回，改用介面內滑動返回；關閉則系統返回照常，滑動返回不接管
-view_blacklist	檢視黑名單
-not_set	未設定
-cn_upnp_api_err	對映失敗：路由器 UPnP 介面異常。
-unzipping	正在後臺解壓...
-direct_mode	啟用極速直連
-slow_mode_desc	限速 1.5 MB/s，減少發熱與耗電
-save_album	儲存到相簿
-acl_dialog_title	黑白名單
-app	應用程式
-web_qr	網頁端位址
-input_text	傳送文字
-cross_net_desc	無需連線同一Wi-Fi，極客通道直連。
-edit	編輯
-auto_start_desc	後臺常駐
-voice_input	🎤 語音
-received	已接收
-completed	已完成
-remaining	剩餘
-accept	接受
-add_btn	+ 追加
-direct_failed	直連失敗: 
-remark_label	備註名
-preparing_direct	準備直連...
-anim	介面切換動畫
-device	裝置
-nearby_devices	附近的裝置
-send_file	傳送檔案
-ipv6_not_found	未獲取到公網 IPv6
-scan	掃描
-share_log_missing	日誌檔案不存在
-cross_net	跨網
-filter_ext_hint	攔截字尾 (逗號分隔, 留空為不攔截)
-devices_nearby	附近的裝置
-save_fail	儲存失敗
-screen_shape	螢幕形狀
-manual_device	手動裝置
-no_device_scan	暫無裝置，請點選掃描
-recv_unzipping	接收完成，解壓中...
-file_count	檔案: %d
-receive	接收
-stopped	已停止
-cn_direct_send	直連傳送已選檔案
-https_enable	開啟 HTTPS 加密
-idle_stop_server	螢幕關閉時暫停服務
-added_to_list	已加入名單
-manage_list	名單管理中心
-confirm	確定
-stop_service	停止
-open_file	開啟檔案
-pin_title_dialog	修改 PIN
-cn_pin_prefix_fmt	密碼: %s
-ipv6_format_direct	本機公網 IPv6: [%s]:53317 (可用直連)
-pair_qr_desc	掃碼即得位址、連接埠與 PIN
-send_file_title	我要傳送檔案
-selected_prefix	已選 
-round_screen_opt	圓屏最佳化
-clear_all_files	全部刪除
-cn_upnp_notfound	獲取失敗：未找到支援 UPnP 的路由器。
-input_address	輸入位址
-select_folder_send	>> [傳送此資料夾] <<
-service_ready	區域網路檔案傳輸已就緒，點選返回
-about_credits	作者\nstyisme\n\n貢獻者\nAI 助手 (大語言模型)
-clear_all_files_btn	清空所有檔案
-install_apk	一鍵安裝
-from_device	來自裝置
-add_ip	加IP
-auto_whitelist_desc	僅限白名單裝置
-remove_blacklist	移除黑名單
-nat_public_untested	NAT公網位址: 未探測
-direct_sending	正在直連傳送...
-stun_probe	STUN探測
-read_failed	讀取失敗
-file_not_found	檔案不存在
-favorite_added	已收藏
-send_failed	傳送失敗
-speed	速度
-cn_status_packaged	打包完成，正在建立極客通道...
-cn_gen_pin_send	生成密碼並開始傳送
-idle_stop_server_desc	螢幕關閉 3 分鐘後暫停監聽省電，亮起自動恢復；可能漏接對方主動傳送
-theme_auto	跟隨系統
-cn_status_direct_send	正在透過公網直連傳送...
-device_security	裝置與安全
-theme_mode	主題模式
-recv_by_date	按日期分目錄
-add_files	追加檔案
-start	啟動
-dynamic_color	動態取色
-calculating	計算中...
-manage	管理
-cn_status_direct_done	公網極速直連傳送完成！
-compress_image_desc	僅對圖片生效：長邊超過 720 時縮小並轉 JPEG，傳得更快，對方收到的仍是清晰小圖
-auto_whitelist	自動接收白名單檔案
-stun_wait	STUN 探測中...
-shape_round	強制圓屏
-select_title_desc	選擇內容
-save_history_desc	記錄收發日誌
-packed_connecting	打包完成，正在建立通道...
-cn_selected_fmt	已選擇 %d 個檔案, 總計 %s
-current_file	目前檔案
-list_empty	名單為空
-pin_incorrect	PIN 碼錯誤，請重試
-ui_size	UI 大小
-cn_status_connecting	正在建立連線...
-import_ok	匯入成功
-delete_confirm	確定刪除這個檔案？
-view_whitelist	檢視白名單
-add_favorite	收藏此裝置
-received_files	已接收檔案
-delete_record	刪除記錄
-ip_format_error	IP 格式錯誤
-slow_mode	低速模式
-cn_upnp_off	獲取失敗：路由器可能未開啟 UPnP。
-recv_by_date_desc	接收的檔案依日期放入子目錄
-receive_notif	透過通知欄接收
-resend_queue_fmt	有 %d 個檔案上次沒發成功，現在重發？
-port_settings	埠設定
-service_guard_desc	被系統回收後自動拉起（約 15 分鐘檢查一次）
-log	日誌
-unzip	解壓到目前目錄
-enter_pin	請輸入接收方 PIN 碼
-receive_request	接收檔案請求
-select_title	選擇
-cn_status_direct_pct_fmt	極速傳送中... %d%% (%s/%s KB)
-receive_history	接收記錄
-copied_hint	已複製到剪貼簿
-no_app	無應用程式
-export_ok	匯出成功
-no_device	暫無裝置，請點選掃描
-receive_notif_desc	需系統許可權
-download_share_desc	允許區域網路裝置透過 LocalSend 下載本機 OldSend 目錄裡的檔案
-upnp_punch	一鍵自動穿透
-empty_folder	空資料夾
-cn_status_self	直連失敗: 無法透過公網IP直連本機，請使用另一臺裝置。
-connecting	正在連線...
-cn_status_direct_failed_fmt	直連失敗: %s
-device_web	網頁
-select_lang	選擇語言
-stun_ok	NAT公網位址: 
-files_count_prefix	檔案: 
-cn_pin_invalid	請輸入6位純數字密碼
-return_to_devices	↩ 返回裝置
-device_details	裝置詳情
-unknown_size	未知大小
-local_ipv6	本機 IPv6
-quiet_hours	夜間靜默
-cross_net_title	跨網傳輸
-dark_mode_desc	黑白主題切換
-unknown_device	未知裝置
-web_qr_desc	請在電腦瀏覽器輸入此位址
-favorites_empty	還沒有收藏的裝置，長按裝置即可收藏
-cannot_open	無法開啟
-whitelist_title	白名單
-device_name_title	裝置名稱
-failed	已失敗
-pause	暫停
-preparing	準備中...
-lang_switched	語言已切換
-auto_wifi_desc	連上已記住的網路自動開啟監聽，離開後自動暫停；省電，也省去每次手動開關
-cn_status_receiving_fmt	接收中... 已接收 %s KB
-send	傳送
-download_share	共享下載
-chin_padding	底部避讓
-favorites	收藏的裝置
-advanced_tip	高階玩法：可配合 FRP/Ngrok 或 ZeroTier 組網後，將生成的公網位址填入下方極速直連。
-toast_input_ip	請輸入對方公網IP和埠
-cn_upnp_ok_fmt	穿透成功！你的公網位址是: %s\n請讓對方填入此位址。
-update_success	更新成功
-cn_status_recv_unzip	接收完成，正在解壓...
-saved_to_local	已儲存到本地
-stun_tip	NAT公網位址: 點選右側探測
-save_history	儲存到歷史記錄
-ui_size_medium	標準
-network	網路與自動化
-general	通用
-select_mode	選擇傳輸模式
-direct_self	直連失敗: 無法透過公網IP直連本機。
-gen_pin_btn	選擇檔案並生成6位密碼
-reject	拒絕
-total_progress	總進度
-send_folder	>> [傳送此資料夾] <<
-quiet_hours_desc	時段內暫停接收，到點自動恢復
-clear	清空
-add_blacklist	加入黑名單
-follow_system	跟隨系統
-not_probed	未探測
-clear_all_confirm	確定清空所有已接收檔案？此操作無法復原
-cn_status_sending_fmt	正在傳送... 已傳送 %s KB
+0	取消
+1	大
+2	服務自癒
+3	已全部刪除
+4	年
+5	準備失敗
+6	接收請求
+7	修改裝置名稱
+8	圓屏最佳化(自動)
+9	強制方屏
+10	接收記錄
+11	每次都詢問
+12	需 Root 或 Shizuku
+13	圖片與影片放入相簿
+14	接收完成！已儲存到下載。
+15	請輸入6位純數字密碼
+16	解壓失敗
+17	直連傳送
+18	裝置指紋
+19	[資料夾] 
+20	資料夾
+21	停止
+22	大小
+23	已選擇 %d 個檔案 (%s)
+24	連線並接收
+25	語言設定
+26	正在傳送檔案
+27	全部刪除
+28	攔截字尾
+29	核對短語
+30	匯出日誌
+31	PIN 碼
+32	傳送完成！
+33	WatchSend 正在執行
+34	攔截規則已更新
+35	開機自動啟動
+36	已移出名單
+37	對方公網 IP:埠
+38	大小: 
+39	選擇檔案並生成密碼
+40	可能影響舊裝置相容性
+41	關閉
+42	減弱或關閉UI動畫特效
+43	繼續
+44	傳輸成功
+45	啟用軟體內返回
+46	複製位址
+47	重新傳送
+48	關於
+49	電量降到 15% 且未充電時暫停監聽，充電或亮起後恢復
+50	分享失敗
+51	點選裝置即可傳送
+52	作者: styisme\nAI 輔助生成\nMIT License\n\n相容 LocalSend v2.2
+53	待重發
+54	正在向路由器申請 UPnP 埠對映...
+55	取消收藏
+56	輸入6位密碼
+57	語言 (Language)
+58	全部自動接收
+59	讀取檔案失敗
+60	僅收藏裝置自動接收
+61	設定
+62	暫無日誌
+63	解壓完成
+64	快速儲存
+65	儲存到相簿
+66	深色模式
+67	NAT 穿透失敗 (對稱型NAT)
+68	已取消收藏
+69	追加
+70	埠
+71	依 Wi-Fi 自動啟停
+72	穿透失敗：路由器拒絕對映請求(%d)。
+73	修改 PIN 碼
+74	低效能模式
+75	接收失敗: 
+76	STUN探測
+77	連接埠
+78	我要接收檔案
+79	昨天
+80	接收中... 
+81	分享檔案
+82	請輸入對方公網IP和埠
+83	共 %s
+84	正在讀取檔案並準備直連...
+85	服務端
+86	接收完成！已解壓到 Download 目錄
+87	極客模式
+88	針對有下巴的圓表(如Moto 360)
+89	正在打包檔案...
+90	搜尋裝置逾時
+91	正在獲取...
+92	傳輸中...
+93	本機 IPv6: 未獲取到公網 IPv6，僅限內網或穿透
+94	傳送完成
+95	還沒有收到檔案
+96	傳送中 
+97	清空所有
+98	標籤
+99	IP 位址
+100	靜默安裝
+101	從剪貼簿匯入設定
+102	儲存空間不足，已拒絕接收
+103	貢獻者
+104	儲存目錄: 
+105	備份 / 還原設定
+106	未知檔案
+107	自動儲存
+108	點選移除裝置 (%d個)
+109	剪貼簿
+110	日
+111	選擇應用程式 (APK)
+112	傳送 %1 個檔案
+113	NAT 公網位址
+114	返回上一頁
+115	操作
+116	文字
+117	 個檔案\n
+118	電池優化白名單
+119	傳輸
+120	統一收件匣
+121	剪貼簿為空
+122	加入白名單
+123	編輯
+124	請滑動螢幕返回
+125	靜默結束
+126	匯出設定到剪貼簿
+127	IP 
+128	傳送中... 
+129	WatchSend 是一款打破常規的極客級檔案傳輸工具。\n1. 完美相容 LocalSend 區域網路協定，最低支援 Android 2.3。\n2. 獨創 6 位密碼跨網傳輸，突破區域網路限制。\n3. 支援公網 P2P 極速直連，速度與安全盡在掌控。\n無需伺服器，全平台通用。\n\nAI 輔助生成，開源協定: MIT License。
+130	跟隨系統桌布顏色
+131	其他
+132	免確認直接接收
+133	管理已信任裝置
+134	待傳送檔案
+135	淺色模式
+136	正在打包檔案...
+137	暫無記錄
+138	檔案
+139	深色模式
+140	啟動
+141	想要傳送檔案給你
+142	正在傳送檔案
+143	備份與還原
+144	搜尋逾時(ms)
+145	已移除
+146	目前裝置不支援語音輸入
+147	手機
+148	攔截危險字尾
+149	切換語言成功
+150	傳送給所有線上裝置
+151	接收位置
+152	密碼: 
+153	儲存目錄: 
+154	無級縮放 UI
+155	點擊前往系統設定加入
+156	服務
+157	失敗: 
+158	啟用網頁傳輸
+159	傳送完成！等待對方接收完畢。
+160	已加入白名單
+161	接收失敗: %s
+162	直連傳送完成！
+163	配對二維碼
+164	傳送前壓縮圖片
+165	穿透異常: %s
+166	設定
+167	小
+168	防止內容被圓形邊緣遮擋
+169	作者
+170	已中斷
+171	已記住的 Wi-Fi
+172	手動輸入 IP
+173	傳送失敗: %s
+174	搜尋逾時
+175	未選擇檔案
+176	本機公網 IPv6: [%s]:53317 (可用直連)
+177	生成 PIN 傳送
+178	%d 個檔案
+179	移除白名單
+180	準備失敗
+181	已儲存到相簿/下載目錄
+182	媒體
+183	傳送完成
+184	自動分類
+185	刪除
+186	想要傳送給你檔案
+187	低電量暫停服務
+188	執行中
+189	目前 PIN 碼: 
+190	掃描中...
+191	月
+192	協定
+193	探測中...
+194	目前 PIN: 未啟用
+195	啟用 PIN 密碼
+196	增強接收安全性
+197	靜默開始
+198	電腦
+199	正在接收檔案
+200	管理白/黑名單
+201	瀏覽器互傳
+202	黑名單
+203	接收完成
+204	關於 WatchSend
+205	開啟後停用系統返回，改用介面內滑動返回；關閉則系統返回照常，滑動返回不接管
+206	檢視黑名單
+207	未設定
+208	對映失敗：路由器 UPnP 介面異常。
+209	正在後臺解壓...
+210	啟用極速直連
+211	限速 1.5 MB/s，減少發熱與耗電
+212	儲存到相簿
+213	黑白名單
+214	應用程式
+215	網頁端位址
+216	傳送文字
+217	無需連線同一Wi-Fi，極客通道直連。
+218	編輯
+219	後臺常駐
+220	🎤 語音
+221	已接收
+222	已完成
+223	剩餘
+224	接受
+225	+ 追加
+226	直連失敗: 
+227	備註名
+228	準備直連...
+229	介面切換動畫
+230	裝置
+231	附近的裝置
+232	傳送檔案
+233	未獲取到公網 IPv6
+234	掃描
+235	日誌檔案不存在
+236	跨網
+237	攔截字尾 (逗號分隔, 留空為不攔截)
+238	附近的裝置
+239	儲存失敗
+240	螢幕形狀
+241	手動裝置
+242	暫無裝置，請點選掃描
+243	接收完成，解壓中...
+244	檔案: %d
+245	接收
+246	已停止
+247	直連傳送已選檔案
+248	開啟 HTTPS 加密
+249	螢幕關閉時暫停服務
+250	已加入名單
+251	名單管理中心
+252	確定
+253	停止
+254	開啟檔案
+255	修改 PIN
+256	密碼: %s
+257	本機公網 IPv6: [%s]:53317 (可用直連)
+258	掃碼即得位址、連接埠與 PIN
+259	我要傳送檔案
+260	已選 
+261	圓屏最佳化
+262	全部刪除
+263	獲取失敗：未找到支援 UPnP 的路由器。
+264	輸入位址
+265	>> [傳送此資料夾] <<
+266	區域網路檔案傳輸已就緒，點選返回
+267	作者\nstyisme\n\n貢獻者\nAI 助手 (大語言模型)
+268	清空所有檔案
+269	一鍵安裝
+270	來自裝置
+271	加IP
+272	僅限白名單裝置
+273	移除黑名單
+274	NAT公網位址: 未探測
+275	正在直連傳送...
+276	STUN探測
+277	讀取失敗
+278	檔案不存在
+279	已收藏
+280	傳送失敗
+281	速度
+282	打包完成，正在建立極客通道...
+283	生成密碼並開始傳送
+284	螢幕關閉 3 分鐘後暫停監聽省電，亮起自動恢復；可能漏接對方主動傳送
+285	跟隨系統
+286	正在透過公網直連傳送...
+287	裝置與安全
+288	主題模式
+289	按日期分目錄
+290	追加檔案
+291	啟動
+292	動態取色
+293	計算中...
+294	管理
+295	公網極速直連傳送完成！
+296	僅對圖片生效：長邊超過 720 時縮小並轉 JPEG，傳得更快，對方收到的仍是清晰小圖
+297	自動接收白名單檔案
+298	STUN 探測中...
+299	強制圓屏
+300	選擇內容
+301	記錄收發日誌
+302	打包完成，正在建立通道...
+303	已選擇 %d 個檔案, 總計 %s
+304	目前檔案
+305	名單為空
+306	PIN 碼錯誤，請重試
+307	UI 大小
+308	正在建立連線...
+309	匯入成功
+310	確定刪除這個檔案？
+311	檢視白名單
+312	收藏此裝置
+313	已接收檔案
+314	刪除記錄
+315	IP 格式錯誤
+316	低速模式
+317	獲取失敗：路由器可能未開啟 UPnP。
+318	接收的檔案依日期放入子目錄
+319	透過通知欄接收
+320	有 %d 個檔案上次沒發成功，現在重發？
+321	埠設定
+322	被系統回收後自動拉起（約 15 分鐘檢查一次）
+323	日誌
+324	解壓到目前目錄
+325	請輸入接收方 PIN 碼
+326	接收檔案請求
+327	選擇
+328	極速傳送中... %d%% (%s/%s KB)
+329	接收記錄
+330	已複製到剪貼簿
+331	無應用程式
+332	匯出成功
+333	暫無裝置，請點選掃描
+334	需系統許可權
+335	允許區域網路裝置透過 LocalSend 下載本機 OldSend 目錄裡的檔案
+336	一鍵自動穿透
+337	空資料夾
+338	直連失敗: 無法透過公網IP直連本機，請使用另一臺裝置。
+339	正在連線...
+340	直連失敗: %s
+341	網頁
+342	選擇語言
+343	NAT公網位址: 
+344	檔案: 
+345	請輸入6位純數字密碼
+346	↩ 返回裝置
+347	裝置詳情
+348	未知大小
+349	本機 IPv6
+350	夜間靜默
+351	跨網傳輸
+352	黑白主題切換
+353	未知裝置
+354	請在電腦瀏覽器輸入此位址
+355	還沒有收藏的裝置，長按裝置即可收藏
+356	無法開啟
+357	白名單
+358	裝置名稱
+359	已失敗
+360	暫停
+361	準備中...
+362	語言已切換
+363	連上已記住的網路自動開啟監聽，離開後自動暫停；省電，也省去每次手動開關
+364	接收中... 已接收 %s KB
+365	傳送
+366	共享下載
+367	底部避讓
+368	收藏的裝置
+369	高階玩法：可配合 FRP/Ngrok 或 ZeroTier 組網後，將生成的公網位址填入下方極速直連。
+370	請輸入對方公網IP和埠
+371	穿透成功！你的公網位址是: %s\n請讓對方填入此位址。
+372	更新成功
+373	接收完成，正在解壓...
+374	已儲存到本地
+375	NAT公網位址: 點選右側探測
+376	儲存到歷史記錄
+377	標準
+378	網路與自動化
+379	通用
+380	選擇傳輸模式
+381	直連失敗: 無法透過公網IP直連本機。
+382	選擇檔案並生成6位密碼
+383	拒絕
+384	總進度
+385	>> [傳送此資料夾] <<
+386	時段內暫停接收，到點自動恢復
+387	清空
+388	加入黑名單
+389	跟隨系統
+390	未探測
+391	確定清空所有已接收檔案？此操作無法復原
+392	正在傳送... 已傳送 %s KB

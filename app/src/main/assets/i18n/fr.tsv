@@ -1,394 +1,394 @@
-cancel	Annuler
-ui_size_large	Grand
-service_guard	Surveillance du service
-all_deleted	Tout effacé
-year_suffix	/
-cn_status_prepare_failed	Prepare failed
-recv_request	Demande de réception
-set_name	Nom de l'appareil
-shape_auto	Détection auto
-shape_square	Forcer carré
-record	Historique
-quick_save_off	Demander à chaque fois
-silent_install_desc	Nécessite Root ou Shizuku
-save_album_desc	Enregistrer dans la galerie
-recv_done	Reçu ! Sauvegardé dans Téléchargements.
-toast_input_pin	Entrez le PIN à 6 chiffres
-unzip_fail	Échec de la décompression
-direct_send	Envoi direct
-fingerprint_label	Empreinte
-folder_prefix	[Dossier] 
-folder	Dossier
-stop	Arrêter
-size	Size
-selected_files_fmt	%d fichiers sélectionnés (%s)
-connect_recv_btn	Connecter et recevoir
-lang_title	Paramètres de langue
-sending_title	Envoi du fichier
-delete_all	Tout supprimer
-filter_dialog_title	Bloquer les extensions
-fingerprint_phrase	Phrase de vérification
-export_log	Exporter le journal
-pin_code	PIN Code
-send_done	Envoyé !
-service_running	WatchSend en cours
-filter_updated	Filter updated
-auto_start	Démarrage auto
-removed_from_list	Removed from list
-input_direct_ip	IP:Port du pair
-size_label	Taille : 
-select_file_gen_pin	Choisir fichier & générer PIN
-https_enable_desc	Peut affecter les anciens appareils
-close	Fermer
-low_perf_desc	Réduire les animations
-resume	Reprendre
-transfer_success	Succès
-swipe_back	Activer le retour intégré
-copy_fingerprint	Copier l'adresse
-resend	Renvoyer
-about_title	À propos
-battery_stop_desc	S'arrête sous 15 % hors charge
-share_failed	Share failed
-choose_device_to_send	Touchez un appareil pour envoyer
-about_desc_watchsend	Auteur : styisme\nAssisté par IA\nMIT License\n\nCompatible avec LocalSend v2.2
-resend_queue	En attente de renvoi
-cn_status_upnp_req	Requesting UPnP port mapping...
-remove_favorite	Retirer des favoris
-input_pin_hint	Entrez le code PIN à 6 chiffres
-language	Langue
-quick_save_on	Tout accepter
-cn_read_failed	Read files failed
-quick_save_paired	Accepter les favoris uniquement
-settings_title	Paramètres
-log_empty	Aucun journal
-unzip_ok	Décompression réussie
-quick_save	Enregistrement rapide
-recv_loc_album	Enregistrer dans l'album
-theme_dark	Mode sombre
-stun_fail	Échec STUN (NAT symétrique)
-favorite_removed	Retiré des favoris
-add	Ajouter
-port_dialog_title	Port
-auto_wifi	Démarrage auto selon le Wi-Fi
-cn_upnp_rejected_fmt	Failed: router rejected mapping (%d).
-modify_pin	Modifier le PIN
-low_perf_mode	Basses performances
-recv_failed	Échec de réception : 
-stun_probe_btn	STUN Probe
-port	Port
-recv_file_title	Recevoir un fichier
-day_yesterday	Hier
-receiving_prefix	Réception... 
-share_file	Partager le fichier
-cn_direct_invalid	Entrez l'IP publique et le port
-total_size_fmt	Total %s
-cn_status_direct_read	Reading files for direct send...
-device_server	Serveur
-cn_status_recv_done	Reçu ! Extrait dans Download
-geek_mode	Mode Geek
-chin_padding_desc	Pour les montres rondes avec un menton (ex: Moto 360)
-packing	Empaquetage...
-timeout	Délai de recherche
-getting	Obtention...
-transferring	Transfert...
-ipv6_none	IPv6 locale : Non trouvée. LAN ou tunnel uniquement
-send_success	Sent
-received_empty	Aucun fichier reçu
-sending_percent	Envoi 
-clear_all	Effacer toutes les listes
-label	Étiquette
-ip_address	Adresse IP
-silent_install	Installation silencieuse
-backup_import	Importer du presse-papiers
-low_space_refused	Stockage insuffisant, réception refusée
-contributors	Contributeurs
-save_dir_label	Enregistrer dans : 
-backup	Sauvegarde / Restauration
-unknown_file	Fichier inconnu
-auto_save	Sauvegarde auto
-remove_device_fmt	Tap to remove (%d)
-clipboard	Presse-papiers
-day_suffix	
-select_app	Choisir l'appli (APK)
-send_n_files	Envoyer %1 fichier(s)
-nat_addr	Adresse NAT
-back_prev	Retour
-action	Action
-text	Texte
-files_suffix	fichiers\n
-battery_opt	Optimisation de la batterie
-transfer_settings	Transfert
-recv_loc_received	Boîte de réception
-clipboard_empty	Presse-papiers vide
-add_whitelist	Ajouter à la liste blanche
-edit_btn	Modifier
-swipe_back_toast	Glissez pour revenir
-quiet_end	Calme jusqu'à
-backup_export	Exporter vers le presse-papiers
-ip_prefix	IP 
-sending_prefix	Envoi... 
-about_desc	WatchSend est un outil de transfert de fichiers sans conventions.\n1. Compatible avec le protocole LAN LocalSend (Android 2.3+).\n2. Mot de passe à 6 chiffres pour transférer entre réseaux.\n3. Connexion directe P2P publique.\nAucun serveur, multiplateforme.\n\nGénéré avec l'IA, open source : MIT License.
-dynamic_color_desc	Suivre les couleurs du fond d'écran
-other	Autre
-auto_save_desc	Accepter automatiquement
-manage_acl_desc	Gérer les appareils de confiance
-selected_files	Fichiers sélectionnés
-theme_light	Mode clair
-cn_status_packing	Empaquetage...
-no_record	Aucun historique
-file	Fichier
-dark_mode	Mode sombre
-start_service	Démarrer
-wants_to_send_you	Veut t'envoyer des fichiers
-sending	Sending...
-backup_title	Sauvegarde & Restauration
-timeout_dialog_title	Délai(ms)
-removed	Retiré
-voice_unsupported	Saisie vocale non prise en charge
-device_mobile	Mobile
-filter_ext_title	Bloquer les extensions dangereuses
-restart_tip	Langue modifiée
-send_all_devices	Envoyer à tous les appareils
-recv_location	Emplacement
-pin_prefix	PIN : 
-save_dir_prefix	Enregistrer dans : 
-ui_scale_dialog_title	Échelle de l'UI
-battery_opt_off	Ajouter dans les réglages
-device_headless	Service
-failed_prefix	Échec : 
-web_enable	Partage Web
-cn_status_send_done	Envoyé ! En attente du pair.
-battery_opt_on	Déjà exempté
-cn_status_recv_failed_fmt	Receive failed: %s
-direct_send_done	Envoi direct terminé !
-pair_qr	QR d'appairage
-compress_image	Compresser les images avant l'envoi
-cn_upnp_exception_fmt	Error: %s
-settings	Paramètres
-ui_size_small	Petit
-round_screen_opt_desc	Éviter la coupe des bords
-author	Auteur
-interrupted	Interrompu
-auto_wifi_list	Réseaux Wi-Fi mémorisés
-input_ip	IP manuelle
-cn_status_send_failed_fmt	Send failed: %s
-timeout_settings	Délai de recherche
-not_selected	Aucun fichier
-ipv6_local	IPv6 locale : [%s]:53317 (Connexion directe)
-gen_pin_send	Générer un PIN et envoyer
-files_count_fmt	%d fichiers
-remove_whitelist	Retirer de la liste blanche
-prepare_failed	Échec de préparation
-saved_to_dir_toast	Enregistré dans l'album/Téléchargements
-media	Média
-send_completed	Envoyé
-recv_loc_auto	Automatique
-delete	Supprimer
-wants_to_send	Veut t'envoyer des fichiers
-battery_stop	Pause si batterie faible
-running	En cours
-pin_on	PIN actuel : 
-empty_scanning	Scan...
-month_suffix	/
-protocol_label	Protocole
-probing	Sondage...
-pin_off	PIN : Désactivé
-use_pin	Activer le PIN
-use_pin_desc	Améliorer la sécurité
-quiet_start	Calme dès
-device_desktop	PC
-receiving_title	Réception du fichier
-manage_acl	Gérer liste blanche/noire
-web_enable_desc	Transfert par navigateur
-blacklist_title	Liste noire
-recv_completed	Reçu
-about	À propos d'WatchSend
-swipe_back_desc	Activé : le retour système est bloqué, on revient par glissement dans l’interface. Désactivé : retour système rétabli, le glissement n’est plus capté
-view_blacklist	Voir/Supprimer la liste noire
-not_set	Non défini
-cn_upnp_api_err	Failed: router UPnP API error.
-unzipping	Décompression...
-direct_mode	Mode P2P direct
-slow_mode_desc	Limiter le transfert à 1,5 MB/s pour réduire chauffe et consommation
-save_album	Sauver dans l'album
-acl_dialog_title	Liste blanche/noire
-app	Appli
-web_qr	Adresse Web
-input_text	Envoyer texte
-cross_net_desc	Pas besoin du même Wi-Fi, connexion directe du canal geek.
-edit	Modifier
-auto_start_desc	Exécuter en arrière-plan
-voice_input	🎤 Voix
-received	Received
-completed	Terminé
-remaining	Restant
-accept	Accepter
-add_btn	+ Ajouter
-direct_failed	Échec direct : 
-remark_label	Surnom
-preparing_direct	Préparation directe...
-anim	Animations
-device	Appareil
-nearby_devices	Appareils à proximité
-send_file	Envoyer fichier
-ipv6_not_found	IPv6 publique introuvable
-scan	Scanner
-share_log_missing	Log file not found
-cross_net	Réseau croisé
-filter_ext_hint	Block extensions (comma separated, empty to disable)
-devices_nearby	Appareils à proximité
-save_fail	Échec de sauvegarde
-screen_shape	Forme de l'écran
-save_to_dir	Enregistrer dans : 
-manual_device	Appareil manuel
-no_device_scan	Aucun appareil, scannez
-recv_unzipping	Reçu, extraction...
-file_count	Fichiers : %d
-receive	Recevoir
-stopped	Arrêté
-cn_direct_send	Envoi direct sélection
-https_enable	Activer HTTPS
-idle_stop_server	Suspendre le service en veille
-added_to_list	Ajouté à la liste
-manage_list	Gestion des listes
-confirm	OK
-stop_service	Arrêter
-open_file	Ouvrir le fichier
-pin_title_dialog	Modifier le PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Local IPv6: [%s]:53317 (Direct connect)
-pair_qr_desc	Adresse, port et PIN en un code
-send_file_title	Envoyer un fichier
-selected_prefix	Sélectionné 
-round_screen_opt	Opt. écran rond
-clear_all_files	Tout supprimer
-cn_upnp_notfound	Failed: no UPnP router found.
-input_address	Entrez l'adresse
-select_folder_send	>> [Envoyer ce dossier] <<
-service_ready	Transfert LAN prêt, touchez pour revenir
-about_credits	Author\nstyisme\n\nContributors\nAI Assistant (LLM)
-clear_all_files_btn	Effacer tous les fichiers
-install_apk	Installer
-from_device	De l'appareil
-add_ip	Ajouter IP
-auto_whitelist_desc	Appareils en liste blanche uniquement
-remove_blacklist	Retirer de la liste noire
-nat_public_untested	NAT Public Addr: Untested
-direct_sending	Envoi direct...
-stun_probe	Sonde STUN
-read_failed	Échec de lecture
-file_not_found	Fichier introuvable
-favorite_added	Ajouté aux favoris
-send_failed	Échec de l'envoi
-speed	Vitesse
-cn_status_packaged	Packed, establishing channel...
-cn_gen_pin_send	Générer PIN et envoyer
-idle_stop_server_desc	Coupe l'écoute 3 min après extinction de l'écran pour économiser la batterie ; reprise à l'allumage. Des envois entrants peuvent être manqués
-theme_auto	Suivre le système
-cn_status_direct_send	Sending via public direct...
-device_security	Appareil & Sécurité
-theme_mode	Mode de thème
-recv_by_date	Trier par date
-add_files	Ajouter des fichiers
-start	Démarrer
-dynamic_color	Couleur dynamique
-calculating	Calcul...
-manage	Gérer
-cn_status_direct_done	Direct send complete!
-compress_image_desc	Réduire les images au-delà de 720 px
-auto_whitelist	Sauvegarde auto depuis les favoris
-stun_wait	Sonde STUN en cours...
-shape_round	Forcer rond
-select_title_desc	Sélectionner
-save_history_desc	Enregistrer l'historique
-packed_connecting	Empaqueté, connexion...
-cn_selected_fmt	%d files selected, total %s
-current_file	Fichier actuel
-list_empty	La liste est vide
-pin_incorrect	PIN incorrect
-ui_size	Taille de l'UI
-cn_status_connecting	Connexion...
-import_ok	Importé
-delete_confirm	Supprimer ce fichier ?
-view_whitelist	Voir/Supprimer la liste blanche
-add_favorite	Ajouter aux favoris
-received_files	Fichiers reçus
-delete_record	Supprimer l'enregistrement
-ip_format_error	Format IP invalide
-slow_mode	Mode lent
-cn_upnp_off	Failed: router may have UPnP disabled.
-recv_by_date_desc	Classer par date de réception
-receive_notif	Via notification
-resend_queue_fmt	%d fichier(s) ont échoué la dernière fois. Renvoyer maintenant ?
-port_settings	Paramètres du port
-service_guard_desc	Relance le service si le système l'arrête (contrôle toutes les 15 min environ)
-log	Journal
-unzip	Décompresser
-enter_pin	Entrez le PIN du destinataire
-receive_request	Demande de réception
-select_title	Sélectionner
-cn_status_direct_pct_fmt	Direct sending... %d%% (%s/%s KB)
-receive_history	Historique
-copied_hint	Copié dans le presse-papiers
-no_app	Aucune appli
-export_ok	Exporté
-no_device	Aucun appareil, scannez
-receive_notif_desc	Nécessite une autorisation système
-download_share_desc	Les appareils du LAN peuvent récupérer vos dossiers OldSend via LocalSend
-upnp_punch	Auto UPnP
-empty_folder	Dossier vide
-cn_status_self	Cannot direct-connect to self, use another device.
-connecting	Connexion...
-cn_status_direct_failed_fmt	Direct send failed: %s
-device_web	Web
-select_lang	Choisir la langue
-stun_ok	Adresse publique NAT : 
-files_count_prefix	Fichiers : 
-cn_pin_invalid	Entrez le PIN à 6 chiffres
-return_to_devices	↩ Retour aux appareils
-device_details	Détails de l'appareil
-unknown_size	Taille inconnue
-local_ipv6	IPv6 locale
-quiet_hours	Heures calmes
-cross_net_title	Transfert réseau croisé
-dark_mode_desc	Thème noir/blanc
-unknown_device	Appareil inconnu
-web_qr_desc	Entrez cette adresse dans le navigateur PC
-favorites_empty	Aucun favori. Appuyez longuement sur un appareil
-cannot_open	Impossible d'ouvrir
-whitelist_title	Liste blanche
-device_name_title	Nom de l'appareil
-failed	Failed
-pause	Pause
-preparing	Préparation...
-lang_switched	Langue modifiée
-auto_wifi_desc	Écoute dès la connexion à un réseau mémorisé, pause en le quittant
-cn_status_receiving_fmt	Receiving... %s KB
-send	Envoyer
-download_share	Partage de téléchargement
-chin_padding	Remplissage du menton
-favorites	Appareils favoris
-advanced_tip	Astuce pro : Combinez avec FRP/Ngrok ou ZeroTier et saisissez l'adresse publique générée dans Connexion directe.
-toast_input_ip	Entrez l'IP et le port du pair
-cn_upnp_ok_fmt	Punched! Your public addr: %s\nLet peer fill this in.
-update_success	Updated
-cn_status_recv_unzip	Received, extracting...
-saved_to_local	Sauvegardé localement
-stun_tip	Adresse NAT : Cliquez sur la sonde à droite
-save_history	Sauver dans l'historique
-ui_size_medium	Moyen
-network	Réseau & Automatisation
-general	Général
-select_mode	Select Transfer Mode
-direct_self	Échec direct : Impossible de se connecter à soi-même.
-gen_pin_btn	Sélectionner le fichier et générer un code PIN
-reject	Refuser
-total_progress	Progression
-send_folder	>> [Send this folder] <<
-quiet_hours_desc	Suspend la réception pendant la plage définie, reprise automatique
-clear	Effacer
-add_blacklist	Ajouter à la liste noire
-follow_system	Système
-not_probed	Non sondé
-clear_all_confirm	Supprimer tous les fichiers reçus ? Irréversible
-cn_status_sending_fmt	Sending... %s KB sent
+0	Annuler
+1	Grand
+2	Surveillance du service
+3	Tout effacé
+4	/
+5	Prepare failed
+6	Demande de réception
+7	Nom de l'appareil
+8	Détection auto
+9	Forcer carré
+10	Historique
+11	Demander à chaque fois
+12	Nécessite Root ou Shizuku
+13	Enregistrer dans la galerie
+14	Reçu ! Sauvegardé dans Téléchargements.
+15	Entrez le PIN à 6 chiffres
+16	Échec de la décompression
+17	Envoi direct
+18	Empreinte
+19	[Dossier] 
+20	Dossier
+21	Arrêter
+22	Size
+23	%d fichiers sélectionnés (%s)
+24	Connecter et recevoir
+25	Paramètres de langue
+26	Envoi du fichier
+27	Tout supprimer
+28	Bloquer les extensions
+29	Phrase de vérification
+30	Exporter le journal
+31	PIN Code
+32	Envoyé !
+33	WatchSend en cours
+34	Filter updated
+35	Démarrage auto
+36	Removed from list
+37	IP:Port du pair
+38	Taille : 
+39	Choisir fichier & générer PIN
+40	Peut affecter les anciens appareils
+41	Fermer
+42	Réduire les animations
+43	Reprendre
+44	Succès
+45	Activer le retour intégré
+46	Copier l'adresse
+47	Renvoyer
+48	À propos
+49	S'arrête sous 15 % hors charge
+50	Share failed
+51	Touchez un appareil pour envoyer
+52	Auteur : styisme\nAssisté par IA\nMIT License\n\nCompatible avec LocalSend v2.2
+53	En attente de renvoi
+54	Requesting UPnP port mapping...
+55	Retirer des favoris
+56	Entrez le code PIN à 6 chiffres
+57	Langue
+58	Tout accepter
+59	Read files failed
+60	Accepter les favoris uniquement
+61	Paramètres
+62	Aucun journal
+63	Décompression réussie
+64	Enregistrement rapide
+65	Enregistrer dans l'album
+66	Mode sombre
+67	Échec STUN (NAT symétrique)
+68	Retiré des favoris
+69	Ajouter
+70	Port
+71	Démarrage auto selon le Wi-Fi
+72	Failed: router rejected mapping (%d).
+73	Modifier le PIN
+74	Basses performances
+75	Échec de réception : 
+76	STUN Probe
+77	Port
+78	Recevoir un fichier
+79	Hier
+80	Réception... 
+81	Partager le fichier
+82	Entrez l'IP publique et le port
+83	Total %s
+84	Reading files for direct send...
+85	Serveur
+86	Reçu ! Extrait dans Download
+87	Mode Geek
+88	Pour les montres rondes avec un menton (ex: Moto 360)
+89	Empaquetage...
+90	Délai de recherche
+91	Obtention...
+92	Transfert...
+93	IPv6 locale : Non trouvée. LAN ou tunnel uniquement
+94	Sent
+95	Aucun fichier reçu
+96	Envoi 
+97	Effacer toutes les listes
+98	Étiquette
+99	Adresse IP
+100	Installation silencieuse
+101	Importer du presse-papiers
+102	Stockage insuffisant, réception refusée
+103	Contributeurs
+104	Enregistrer dans : 
+105	Sauvegarde / Restauration
+106	Fichier inconnu
+107	Sauvegarde auto
+108	Tap to remove (%d)
+109	Presse-papiers
+110	
+111	Choisir l'appli (APK)
+112	Envoyer %1 fichier(s)
+113	Adresse NAT
+114	Retour
+115	Action
+116	Texte
+117	fichiers\n
+118	Optimisation de la batterie
+119	Transfert
+120	Boîte de réception
+121	Presse-papiers vide
+122	Ajouter à la liste blanche
+123	Modifier
+124	Glissez pour revenir
+125	Calme jusqu'à
+126	Exporter vers le presse-papiers
+127	IP 
+128	Envoi... 
+129	WatchSend est un outil de transfert de fichiers sans conventions.\n1. Compatible avec le protocole LAN LocalSend (Android 2.3+).\n2. Mot de passe à 6 chiffres pour transférer entre réseaux.\n3. Connexion directe P2P publique.\nAucun serveur, multiplateforme.\n\nGénéré avec l'IA, open source : MIT License.
+130	Suivre les couleurs du fond d'écran
+131	Autre
+132	Accepter automatiquement
+133	Gérer les appareils de confiance
+134	Fichiers sélectionnés
+135	Mode clair
+136	Empaquetage...
+137	Aucun historique
+138	Fichier
+139	Mode sombre
+140	Démarrer
+141	Veut t'envoyer des fichiers
+142	Sending...
+143	Sauvegarde & Restauration
+144	Délai(ms)
+145	Retiré
+146	Saisie vocale non prise en charge
+147	Mobile
+148	Bloquer les extensions dangereuses
+149	Langue modifiée
+150	Envoyer à tous les appareils
+151	Emplacement
+152	PIN : 
+153	Enregistrer dans : 
+154	Échelle de l'UI
+155	Ajouter dans les réglages
+156	Service
+157	Échec : 
+158	Partage Web
+159	Envoyé ! En attente du pair.
+160	Déjà exempté
+161	Receive failed: %s
+162	Envoi direct terminé !
+163	QR d'appairage
+164	Compresser les images avant l'envoi
+165	Error: %s
+166	Paramètres
+167	Petit
+168	Éviter la coupe des bords
+169	Auteur
+170	Interrompu
+171	Réseaux Wi-Fi mémorisés
+172	IP manuelle
+173	Send failed: %s
+174	Délai de recherche
+175	Aucun fichier
+176	IPv6 locale : [%s]:53317 (Connexion directe)
+177	Générer un PIN et envoyer
+178	%d fichiers
+179	Retirer de la liste blanche
+180	Échec de préparation
+181	Enregistré dans l'album/Téléchargements
+182	Média
+183	Envoyé
+184	Automatique
+185	Supprimer
+186	Veut t'envoyer des fichiers
+187	Pause si batterie faible
+188	En cours
+189	PIN actuel : 
+190	Scan...
+191	/
+192	Protocole
+193	Sondage...
+194	PIN : Désactivé
+195	Activer le PIN
+196	Améliorer la sécurité
+197	Calme dès
+198	PC
+199	Réception du fichier
+200	Gérer liste blanche/noire
+201	Transfert par navigateur
+202	Liste noire
+203	Reçu
+204	À propos d'WatchSend
+205	Activé : le retour système est bloqué, on revient par glissement dans l’interface. Désactivé : retour système rétabli, le glissement n’est plus capté
+206	Voir/Supprimer la liste noire
+207	Non défini
+208	Failed: router UPnP API error.
+209	Décompression...
+210	Mode P2P direct
+211	Limiter le transfert à 1,5 MB/s pour réduire chauffe et consommation
+212	Sauver dans l'album
+213	Liste blanche/noire
+214	Appli
+215	Adresse Web
+216	Envoyer texte
+217	Pas besoin du même Wi-Fi, connexion directe du canal geek.
+218	Modifier
+219	Exécuter en arrière-plan
+220	🎤 Voix
+221	Received
+222	Terminé
+223	Restant
+224	Accepter
+225	+ Ajouter
+226	Échec direct : 
+227	Surnom
+228	Préparation directe...
+229	Animations
+230	Appareil
+231	Appareils à proximité
+232	Envoyer fichier
+233	IPv6 publique introuvable
+234	Scanner
+235	Log file not found
+236	Réseau croisé
+237	Block extensions (comma separated, empty to disable)
+238	Appareils à proximité
+239	Échec de sauvegarde
+240	Forme de l'écran
+393	Enregistrer dans : 
+241	Appareil manuel
+242	Aucun appareil, scannez
+243	Reçu, extraction...
+244	Fichiers : %d
+245	Recevoir
+246	Arrêté
+247	Envoi direct sélection
+248	Activer HTTPS
+249	Suspendre le service en veille
+250	Ajouté à la liste
+251	Gestion des listes
+252	OK
+253	Arrêter
+254	Ouvrir le fichier
+255	Modifier le PIN
+256	PIN: %s
+257	Local IPv6: [%s]:53317 (Direct connect)
+258	Adresse, port et PIN en un code
+259	Envoyer un fichier
+260	Sélectionné 
+261	Opt. écran rond
+262	Tout supprimer
+263	Failed: no UPnP router found.
+264	Entrez l'adresse
+265	>> [Envoyer ce dossier] <<
+266	Transfert LAN prêt, touchez pour revenir
+267	Author\nstyisme\n\nContributors\nAI Assistant (LLM)
+268	Effacer tous les fichiers
+269	Installer
+270	De l'appareil
+271	Ajouter IP
+272	Appareils en liste blanche uniquement
+273	Retirer de la liste noire
+274	NAT Public Addr: Untested
+275	Envoi direct...
+276	Sonde STUN
+277	Échec de lecture
+278	Fichier introuvable
+279	Ajouté aux favoris
+280	Échec de l'envoi
+281	Vitesse
+282	Packed, establishing channel...
+283	Générer PIN et envoyer
+284	Coupe l'écoute 3 min après extinction de l'écran pour économiser la batterie ; reprise à l'allumage. Des envois entrants peuvent être manqués
+285	Suivre le système
+286	Sending via public direct...
+287	Appareil & Sécurité
+288	Mode de thème
+289	Trier par date
+290	Ajouter des fichiers
+291	Démarrer
+292	Couleur dynamique
+293	Calcul...
+294	Gérer
+295	Direct send complete!
+296	Réduire les images au-delà de 720 px
+297	Sauvegarde auto depuis les favoris
+298	Sonde STUN en cours...
+299	Forcer rond
+300	Sélectionner
+301	Enregistrer l'historique
+302	Empaqueté, connexion...
+303	%d files selected, total %s
+304	Fichier actuel
+305	La liste est vide
+306	PIN incorrect
+307	Taille de l'UI
+308	Connexion...
+309	Importé
+310	Supprimer ce fichier ?
+311	Voir/Supprimer la liste blanche
+312	Ajouter aux favoris
+313	Fichiers reçus
+314	Supprimer l'enregistrement
+315	Format IP invalide
+316	Mode lent
+317	Failed: router may have UPnP disabled.
+318	Classer par date de réception
+319	Via notification
+320	%d fichier(s) ont échoué la dernière fois. Renvoyer maintenant ?
+321	Paramètres du port
+322	Relance le service si le système l'arrête (contrôle toutes les 15 min environ)
+323	Journal
+324	Décompresser
+325	Entrez le PIN du destinataire
+326	Demande de réception
+327	Sélectionner
+328	Direct sending... %d%% (%s/%s KB)
+329	Historique
+330	Copié dans le presse-papiers
+331	Aucune appli
+332	Exporté
+333	Aucun appareil, scannez
+334	Nécessite une autorisation système
+335	Les appareils du LAN peuvent récupérer vos dossiers OldSend via LocalSend
+336	Auto UPnP
+337	Dossier vide
+338	Cannot direct-connect to self, use another device.
+339	Connexion...
+340	Direct send failed: %s
+341	Web
+342	Choisir la langue
+343	Adresse publique NAT : 
+344	Fichiers : 
+345	Entrez le PIN à 6 chiffres
+346	↩ Retour aux appareils
+347	Détails de l'appareil
+348	Taille inconnue
+349	IPv6 locale
+350	Heures calmes
+351	Transfert réseau croisé
+352	Thème noir/blanc
+353	Appareil inconnu
+354	Entrez cette adresse dans le navigateur PC
+355	Aucun favori. Appuyez longuement sur un appareil
+356	Impossible d'ouvrir
+357	Liste blanche
+358	Nom de l'appareil
+359	Failed
+360	Pause
+361	Préparation...
+362	Langue modifiée
+363	Écoute dès la connexion à un réseau mémorisé, pause en le quittant
+364	Receiving... %s KB
+365	Envoyer
+366	Partage de téléchargement
+367	Remplissage du menton
+368	Appareils favoris
+369	Astuce pro : Combinez avec FRP/Ngrok ou ZeroTier et saisissez l'adresse publique générée dans Connexion directe.
+370	Entrez l'IP et le port du pair
+371	Punched! Your public addr: %s\nLet peer fill this in.
+372	Updated
+373	Received, extracting...
+374	Sauvegardé localement
+375	Adresse NAT : Cliquez sur la sonde à droite
+376	Sauver dans l'historique
+377	Moyen
+378	Réseau & Automatisation
+379	Général
+380	Select Transfer Mode
+381	Échec direct : Impossible de se connecter à soi-même.
+382	Sélectionner le fichier et générer un code PIN
+383	Refuser
+384	Progression
+385	>> [Send this folder] <<
+386	Suspend la réception pendant la plage définie, reprise automatique
+387	Effacer
+388	Ajouter à la liste noire
+389	Système
+390	Non sondé
+391	Supprimer tous les fichiers reçus ? Irréversible
+392	Sending... %s KB sent

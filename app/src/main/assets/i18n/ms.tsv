@@ -1,389 +1,389 @@
-cancel	Batalkan
-ui_size_large	Besar
-service_guard	Pengawal perkhidmatan
-all_deleted	Semua dibenarkan.
-year_suffix	/
-cn_status_prepare_failed	Sediakan gagal
-recv_request	Terima Permintaan
-set_name	Nama peranti
-shape_auto	Putaran Pilihan (Auto)
-shape_square	Square Force
-record	Dapatkan Sejarah
-quick_save_off	Tanyakan setiap kali
-silent_install_desc	memerlukan Root/Shizuku
-save_album_desc	Simpan gambar/video ke galeri
-recv_done	Disimpan untuk dimuat turun.
-toast_input_pin	Sila masukkan PIN 6 digit
-unzip_fail	Unzip gagal
-direct_send	Kirim Langsung
-fingerprint_label	Jambatan jari
-folder_prefix	[Folda]
-folder	Folder
-stop	Berhenti!
-size	Ukuran
-selected_files_fmt	Fail %d yang dipilih (%s)
-connect_recv_btn	Hubungi & Terima
-lang_title	Tetapan Bahasa
-sending_title	Mengirim fail
-delete_all	Hapus Semua
-filter_dialog_title	Blok Exts
-fingerprint_phrase	Periksa Perkataan
-export_log	Log eksport
-pin_code	Kod PIN
-send_done	Diutus!
-service_running	WatchSend Running
-filter_updated	Filter dikemas kini
-auto_start	Mula Otomatik pada Boot
-removed_from_list	Dihapuskan dari senarai
-input_direct_ip	
-size_label	Ukuran:
-select_file_gen_pin	Pilih File & Gen PIN
-https_enable_desc	Mungkin mempengaruhi peranti lama
-close	Dekat
-low_perf_desc	Mengurangkan animasi UI
-resume	Resume
-transfer_success	Kejayaan
-swipe_back	Dayakan kembali dalam aplikasi
-copy_fingerprint	Alamat salinan
-about_title	Mengenai
-battery_stop_desc	Berhenti bawah 15% tanpa cas
-share_failed	Bahagian gagal
-about_desc_watchsend	Pengarang: styisme \\n AI Disokong \\n MIT Lesen \\n \\n Sesuai dengan LocalSend v2.2
-resend_queue	Menunggu hantar semula
-cn_status_upnp_req	Meminta peta port UPnP...
-remove_favorite	Hapus daripada kegemaran
-input_pin_hint	Masukkan PIN 6 digit
-language	Bahasa
-quick_save_on	Auto menerima semua
-cn_read_failed	Membaca fail gagal
-quick_save_paired	Auto menerima kegemaran
-settings_title	Tetapan
-log_empty	Belum ada log
-unzip_ok	Kejayaan Unzip
-quick_save	Simpan Pantas
-recv_loc_album	Save to album
-theme_dark	Mod Kegelapan
-stun_fail	STUN gagal (NAT simetri)
-favorite_removed	Dihapuskan dari kegemaran
-add	Tambah
-port_dialog_title	Pelabuhan
-auto_wifi	Mula automatik ikut Wi-Fi
-cn_upnp_rejected_fmt	Gagal: penghala menolak pemetaan (%d).
-modify_pin	Mengubah PIN
-low_perf_mode	Prestasi yang rendah
-recv_failed	Penerimaan gagal:
-stun_probe_btn	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
-port	Pelabuhan
-recv_file_title	Dapatkan fail
-day_yesterday	Semalam.
-receiving_prefix	Menerima...
-share_file	Bagikan fail
-cn_direct_invalid	Masukkan IP dan port awam
-total_size_fmt	Jumlah %s
-cn_status_direct_read	Membaca fail untuk menghantar langsung...
-device_server	Pelayan
-cn_status_recv_done	Diterjemahkan untuk dimuat turun
-geek_mode	Mod Geek
-chin_padding_desc	Untuk jam lapang dengan dagu (misalnya Moto 360)
-packing	Mengemas fail...
-timeout	Tempoh Penemuan
-getting	Mendapatkan...
-transferring	Memindahkan...
-ipv6_none	IPv6 tempatan: Tidak ditemui. LAN atau terowong sahaja
-send_success	Diutus
-received_empty	No received files yet
-sending_percent	Mengirim
-clear_all	Bersihkan semua.
-label	Etiket
-ip_address	Alamat IP
-silent_install	Pemasangan diam
-backup_import	Import dari Clipboard
-low_space_refused	Ruang tidak cukup, penerimaan ditolak
-contributors	Penyumbang
-save_dir_label	Simpan untuk:
-backup	Memasukan / Kembali
-unknown_file	Fail yang tidak diketahui
-auto_save	Simpan Automatik
-remove_device_fmt	Ketuk untuk mengeluarkan (%d)
-clipboard	Papan klip
-day_suffix	
-select_app	Pilih Aplikasi (APK)
-send_n_files	Kirim fail %1
-nat_addr	Addr
-back_prev	Kembalilah
-action	Tindakan
-text	Teks
-files_suffix	fail \\n
-battery_opt	Battery optimization whitelist
-transfer_settings	Pemindahan
-recv_loc_received	Unified inbox
-clipboard_empty	Clipboard kosong
-add_whitelist	Tambah Daftar Putih
-edit_btn	Sunting
-swipe_back_toast	Swipe untuk kembali
-quiet_end	Senyap hingga
-backup_export	Eksport ke Clipboard
-ip_prefix	IP
-sending_prefix	Mengirim...
-about_desc	WatchSend adalah alat pemindahan fail peringkat geek yang memecahkan konvensi. \\n 1. Sesuai sepenuhnya dengan protokol LocalSend LAN, menyokong Android 2.3+. \\n 2. Pemindahan laluan silang rangkaian 6 digit asli, memecahkan had LAN. \\n 3. menyokong sambungan langsung P2P awam, kelajuan dan keselamatan di tangan anda. \\n Tiada pelayan diperlukan, pelbagai platform. \\n \\n generasi yang disokong oleh AI, sumber terbuka: MIT Lesen.
-dynamic_color_desc	Ikuti warna wallpaper sistem
-other	Lain-lain
-auto_save_desc	Mengaku fail secara automatik
-manage_acl_desc	Mengurus peranti yang boleh dipercayai
-selected_files	Fail yang Terpilih
-theme_light	Mod cahaya
-cn_status_packing	Mengemas fail...
-no_record	Tiada rekod
-file	Fail
-dark_mode	Mod Kegelapan
-start_service	Mulakan
-wants_to_send_you	Dia nak hantar fail.
-sending	Menghantar...
-backup_title	Memasuki & Kembalikan
-timeout_dialog_title	Tempoh (ms)
-removed	Dihapuskan
-voice_unsupported	Masukan suara tidak disokong
-device_mobile	Ponsel
-filter_ext_title	Memblokir exts berbahaya
-restart_tip	Bahasa berubah
-send_all_devices	Hantar ke semua peranti
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Simpan untuk:
-ui_scale_dialog_title	UI skala
-battery_opt_off	Tap to open system settings
-device_headless	Perkhidmatan
-failed_prefix	Gagal:
-web_enable	Membolehkan Perkongsian Web
-cn_status_send_done	Diutus menunggu rakan sebaya.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Penerimaan gagal: %s
-direct_send_done	Penghantaran langsung lengkap!
-pair_qr	Pairing QR
-compress_image	Mampat imej sebelum hantar
-cn_upnp_exception_fmt	Kesalahan: %s
-settings	Tetapan
-ui_size_small	Kecil
-round_screen_opt_desc	Mencegah pemotongan tepi
-author	Penulis
-interrupted	Terganggu
-auto_wifi_list	Wi-Fi diingati
-input_ip	IP manual
-cn_status_send_failed_fmt	Kirim gagal: %s
-timeout_settings	Mencari Timeout
-not_selected	Tiada fail yang dipilih
-ipv6_local	IPv6 tempatan: [%s]:53317 (Hubungan Langsung)
-gen_pin_send	Menjana PIN & Kirim
-files_count_fmt	Fail %d
-remove_whitelist	Hapus Whiteelist
-prepare_failed	Sediakan gagal
-saved_to_dir_toast	Disimpan ke Album/Download
-media	Media
-send_completed	Diutus
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Dia nak hantar fail.
-battery_stop	Jeda bila bateri rendah
-running	Berlari
-pin_on	PIN semasa:
-empty_scanning	Mengimbas...
-month_suffix	/
-protocol_label	Protokol
-probing	Menyiasat...
-pin_off	PIN: Dimatikan
-use_pin	Mengaktifkan PIN
-use_pin_desc	Meningkatkan penerimaan keselamatan
-quiet_start	Senyap dari
-device_desktop	PC
-receiving_title	Mengambil fail
-manage_acl	Mengurus senarai putih/hitam
-web_enable_desc	Pemindahan penyemak imbas
-blacklist_title	Senarai Hitam
-recv_completed	diterima
-about	Mengenai WatchSend
-swipe_back_desc	Hidup: kembali sistem disekat dan kembali dengan leret pada skrin. Mati: kembali sistem pulih
-view_blacklist	Lihat Daftar Hitam
-not_set	Tidak ditetapkan
-cn_upnp_api_err	Gagal: router UPnP API ralat.
-unzipping	Menghapuskan...
-direct_mode	Mod P2P Langsung
-slow_mode_desc	Hadkan pemindahan pada 1.5 MB/s untuk kurangkan haba dan bateri
-save_album	Simpan ke Album
-acl_dialog_title	Daftar putih/Daftar hitam
-app	Aplikasi
-web_qr	URL Web
-input_text	Kirim SMS
-cross_net_desc	Tidak perlu sambungan Wi-Fi yang sama, saluran geek langsung.
-edit	Sunting
-auto_start_desc	Berjalan di latar belakang
-voice_input	Suara
-received	diterima
-completed	Selesai
-remaining	ETA
-accept	Menerima
-add_btn	+ Tambah
-direct_failed	Kesilapan langsung:
-remark_label	Nama panggilan
-preparing_direct	Menyiapkan langsung...
-anim	Animasi UI
-device	Peranti
-nearby_devices	Peranti Berdekatan
-send_file	Kirim fail
-ipv6_not_found	IPv6 awam tidak ditemui
-scan	Mengimbas
-share_log_missing	Fail log tidak ditemui
-cross_net	Rangkaian silang
-filter_ext_hint	Peningkatan blok (comma dipisahkan, kosong untuk menonaktifkan)
-devices_nearby	Peranti Berdekatan
-save_fail	Simpan gagal
-screen_shape	Bentuk skrin
-manual_device	Peranti Manual
-no_device_scan	Tiada peranti, ketuk untuk memindai
-recv_unzipping	Dapatkan, mengekstrak...
-file_count	Fail: %d
-receive	Dapatkan
-stopped	Berhenti
-cn_direct_send	Kirim Langsung Terpilih
-https_enable	Mengaktifkan HTTPS
-added_to_list	Ditambah ke senarai
-manage_list	Pengurus Senarai
-confirm	Sahkan
-stop_service	Berhenti!
-open_file	Buka fail
-pin_title_dialog	Mengubah PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	IPv6 tempatan: [%s]:53317 (Hubungan Langsung)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Kirim fail
-selected_prefix	Dipilih
-round_screen_opt	Pilihan skrin bulat
-clear_all_files	Hapus Semua
-cn_upnp_notfound	Gagal: tiada penghala UPnP ditemui.
-input_address	Alamat input
-select_folder_send	>> [Kirim folder ini] <<
-service_ready	Penghantaran fail LAN siap, ketuk untuk kembali
-about_credits	Pengarang \\n styisme \\n \\n Kontributor \\nQ Asisten AI (LLM)
-clear_all_files_btn	Hapus Semua Fail
-install_apk	Pemasangan
-from_device	Dari Peranti
-add_ip	Tambah IP
-auto_whitelist_desc	Hanya peranti dalam senarai putih
-remove_blacklist	Hapus Daftar Hitam
-nat_public_untested	Addr awam NAT: Tidak diuji
-direct_sending	Penghantaran langsung...
-stun_probe	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
-read_failed	Baca gagal
-file_not_found	Fail tidak ditemui
-favorite_added	Ditambah ke kegemaran
-send_failed	Kirim gagal
-speed	Kelajuan
-cn_status_packaged	Dibungkus, menubuhkan saluran...
-cn_gen_pin_send	Menjana PIN dan Kirim
-theme_auto	Mengikuti Sistem
-cn_status_direct_send	Menghantar melalui awam langsung...
-device_security	Peranti & Keselamatan
-theme_mode	Mod Tema
-recv_by_date	Split by date
-add_files	Tambah fail
-start	Mulakan
-dynamic_color	Warna Dinamis
-calculating	Menghitung...
-manage	Mengurus
-cn_status_direct_done	Penghantaran langsung lengkap!
-compress_image_desc	Kecilkan imej melebihi 720 px
-auto_whitelist	Auto save kegemaran
-stun_wait	STUN Pengujian...
-shape_round	Putaran Kekuatan
-select_title_desc	Pilih Kandungan
-save_history_desc	Rekod log pemindahan
-packed_connecting	Dibungkus, menyambung...
-cn_selected_fmt	fail %d yang dipilih, jumlah %s
-current_file	Fail semasa
-list_empty	Senarai kosong
-pin_incorrect	PIN yang salah, cuba lagi
-ui_size	Ukuran UI
-cn_status_connecting	Menghubungkan...
-import_ok	Diimport
-delete_confirm	Delete this file?
-view_whitelist	Lihat senarai putih
-add_favorite	Tambah ke kegemaran
-received_files	Received files
-delete_record	Hapus Rekod
-ip_format_error	Format IP yang tidak sah
-slow_mode	Mod perlahan
-cn_upnp_off	Gagal: router mungkin disable UPnP.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Dapatkan melalui pemberitahuan
-resend_queue_fmt	%d fail gagal dihantar kali lalu. Hantar semula sekarang?
-port_settings	Tetapan Port
-service_guard_desc	Memulakan semula perkhidmatan jika sistem menutupnya (semak setiap ~15 min)
-log	Log
-unzip	Unzip ke dir semasa
-enter_pin	Masukkan PIN Penerima
-receive_request	Permintaan fail yang masuk
-select_title	Pilih
-cn_status_direct_pct_fmt	Penghantaran langsung... %d%% (%s/%s KB)
-receive_history	Sejarah Penerimaan
-copied_hint	Dipinda ke papan klip
-no_app	Tiada aplikasi
-export_ok	Dieksport
-no_device	Tiada peranti, pencetakan pemindaian
-receive_notif_desc	Memerlukan kebenaran sistem
-download_share_desc	Biarkan peranti LAN menarik fail dari folder OldSend anda melalui LocalSend
-upnp_punch	Auto UPnP
-empty_folder	Folder kosong
-cn_status_self	Tidak boleh bersambung langsung dengan diri sendiri, gunakan peranti lain.
-connecting	Menghubungkan...
-cn_status_direct_failed_fmt	Penghantaran langsung gagal: %s
-device_web	Web
-select_lang	Pilih Bahasa
-stun_ok	NAT Addr:
-files_count_prefix	Fail:
-cn_pin_invalid	Masukkan PIN 6 digit
-return_to_devices	Kembali ke Peranti
-device_details	Perincian peranti
-unknown_size	Ukuran yang Tidak Diketahui
-local_ipv6	IPv6 tempatan
-quiet_hours	Waktu senyap
-cross_net_title	Pemindahan lintas-jaringan
-dark_mode_desc	Tema hitam/putih
-unknown_device	Peranti yang Tidak Dikenali
-web_qr_desc	Ketik URL ini dalam penyemak imbas PC anda
-favorites_empty	Belum ada kegemaran, tekan peranti untuk menambah
-cannot_open	Tidak boleh dibuka
-whitelist_title	Daftar putih
-device_name_title	Nama peranti
-failed	Gagal
-pause	Pause
-preparing	Bersiap-siap...
-lang_switched	Bahasa berubah
-auto_wifi_desc	Mula mendengar pada rangkaian diingati, jeda bila keluar
-cn_status_receiving_fmt	Menerima... %s KB
-send	Kirim
-download_share	Bagikan untuk dimuat turun
-chin_padding	Padding Chin
-favorites	Peranti kegemaran
-advanced_tip	Petua Pro: Gabungkan dengan FRP/Ngrok atau ZeroTier, dan isi alamat awam yang dihasilkan ke Direct Connect.
-toast_input_ip	Sila masukkan IP dan port rakan sebaya
-cn_upnp_ok_fmt	Punched! Your public addr: %s\\nLet peer fill this in.
-update_success	Diupdate
-cn_status_recv_unzip	Dapatkan, mengekstrak...
-saved_to_local	Disimpan secara tempatan
-stun_tip	NAT Addr: Klik probe di sebelah kanan
-save_history	Menyimpan dalam Sejarah
-ui_size_medium	Medium
-network	Rangkaian & Automasi
-general	Jeneral
-select_mode	Pilih Mod Pemindahan
-direct_self	Tak boleh connect dengan diri sendiri.
-gen_pin_btn	Pilih File & Gen PIN
-reject	Menolak
-total_progress	Kemajuan
-send_folder	>> [Kirim folder ini] <<
-quiet_hours_desc	Jeda penerimaan dalam tempoh ini dan sambung semula sendiri
-clear	Jelas
-add_blacklist	Tambahkan Daftar Hitam
-follow_system	Mengikuti Sistem
-not_probed	Tidak diuji
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Kiriman... %s KB dihantar
+0	Batalkan
+1	Besar
+2	Pengawal perkhidmatan
+3	Semua dibenarkan.
+4	/
+5	Sediakan gagal
+6	Terima Permintaan
+7	Nama peranti
+8	Putaran Pilihan (Auto)
+9	Square Force
+10	Dapatkan Sejarah
+11	Tanyakan setiap kali
+12	memerlukan Root/Shizuku
+13	Simpan gambar/video ke galeri
+14	Disimpan untuk dimuat turun.
+15	Sila masukkan PIN 6 digit
+16	Unzip gagal
+17	Kirim Langsung
+18	Jambatan jari
+19	[Folda]
+20	Folder
+21	Berhenti!
+22	Ukuran
+23	Fail %d yang dipilih (%s)
+24	Hubungi & Terima
+25	Tetapan Bahasa
+26	Mengirim fail
+27	Hapus Semua
+28	Blok Exts
+29	Periksa Perkataan
+30	Log eksport
+31	Kod PIN
+32	Diutus!
+33	WatchSend Running
+34	Filter dikemas kini
+35	Mula Otomatik pada Boot
+36	Dihapuskan dari senarai
+37	
+38	Ukuran:
+39	Pilih File & Gen PIN
+40	Mungkin mempengaruhi peranti lama
+41	Dekat
+42	Mengurangkan animasi UI
+43	Resume
+44	Kejayaan
+45	Dayakan kembali dalam aplikasi
+46	Alamat salinan
+48	Mengenai
+49	Berhenti bawah 15% tanpa cas
+50	Bahagian gagal
+52	Pengarang: styisme \\n AI Disokong \\n MIT Lesen \\n \\n Sesuai dengan LocalSend v2.2
+53	Menunggu hantar semula
+54	Meminta peta port UPnP...
+55	Hapus daripada kegemaran
+56	Masukkan PIN 6 digit
+57	Bahasa
+58	Auto menerima semua
+59	Membaca fail gagal
+60	Auto menerima kegemaran
+61	Tetapan
+62	Belum ada log
+63	Kejayaan Unzip
+64	Simpan Pantas
+65	Save to album
+66	Mod Kegelapan
+67	STUN gagal (NAT simetri)
+68	Dihapuskan dari kegemaran
+69	Tambah
+70	Pelabuhan
+71	Mula automatik ikut Wi-Fi
+72	Gagal: penghala menolak pemetaan (%d).
+73	Mengubah PIN
+74	Prestasi yang rendah
+75	Penerimaan gagal:
+76	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
+77	Pelabuhan
+78	Dapatkan fail
+79	Semalam.
+80	Menerima...
+81	Bagikan fail
+82	Masukkan IP dan port awam
+83	Jumlah %s
+84	Membaca fail untuk menghantar langsung...
+85	Pelayan
+86	Diterjemahkan untuk dimuat turun
+87	Mod Geek
+88	Untuk jam lapang dengan dagu (misalnya Moto 360)
+89	Mengemas fail...
+90	Tempoh Penemuan
+91	Mendapatkan...
+92	Memindahkan...
+93	IPv6 tempatan: Tidak ditemui. LAN atau terowong sahaja
+94	Diutus
+95	No received files yet
+96	Mengirim
+97	Bersihkan semua.
+98	Etiket
+99	Alamat IP
+100	Pemasangan diam
+101	Import dari Clipboard
+102	Ruang tidak cukup, penerimaan ditolak
+103	Penyumbang
+104	Simpan untuk:
+105	Memasukan / Kembali
+106	Fail yang tidak diketahui
+107	Simpan Automatik
+108	Ketuk untuk mengeluarkan (%d)
+109	Papan klip
+110	
+111	Pilih Aplikasi (APK)
+112	Kirim fail %1
+113	Addr
+114	Kembalilah
+115	Tindakan
+116	Teks
+117	fail \\n
+118	Battery optimization whitelist
+119	Pemindahan
+120	Unified inbox
+121	Clipboard kosong
+122	Tambah Daftar Putih
+123	Sunting
+124	Swipe untuk kembali
+125	Senyap hingga
+126	Eksport ke Clipboard
+127	IP
+128	Mengirim...
+129	WatchSend adalah alat pemindahan fail peringkat geek yang memecahkan konvensi. \\n 1. Sesuai sepenuhnya dengan protokol LocalSend LAN, menyokong Android 2.3+. \\n 2. Pemindahan laluan silang rangkaian 6 digit asli, memecahkan had LAN. \\n 3. menyokong sambungan langsung P2P awam, kelajuan dan keselamatan di tangan anda. \\n Tiada pelayan diperlukan, pelbagai platform. \\n \\n generasi yang disokong oleh AI, sumber terbuka: MIT Lesen.
+130	Ikuti warna wallpaper sistem
+131	Lain-lain
+132	Mengaku fail secara automatik
+133	Mengurus peranti yang boleh dipercayai
+134	Fail yang Terpilih
+135	Mod cahaya
+136	Mengemas fail...
+137	Tiada rekod
+138	Fail
+139	Mod Kegelapan
+140	Mulakan
+141	Dia nak hantar fail.
+142	Menghantar...
+143	Memasuki & Kembalikan
+144	Tempoh (ms)
+145	Dihapuskan
+146	Masukan suara tidak disokong
+147	Ponsel
+148	Memblokir exts berbahaya
+149	Bahasa berubah
+150	Hantar ke semua peranti
+151	Receive location
+152	PIN:
+153	Simpan untuk:
+154	UI skala
+155	Tap to open system settings
+156	Perkhidmatan
+157	Gagal:
+158	Membolehkan Perkongsian Web
+159	Diutus menunggu rakan sebaya.
+160	Already whitelisted
+161	Penerimaan gagal: %s
+162	Penghantaran langsung lengkap!
+163	Pairing QR
+164	Mampat imej sebelum hantar
+165	Kesalahan: %s
+166	Tetapan
+167	Kecil
+168	Mencegah pemotongan tepi
+169	Penulis
+170	Terganggu
+171	Wi-Fi diingati
+172	IP manual
+173	Kirim gagal: %s
+174	Mencari Timeout
+175	Tiada fail yang dipilih
+176	IPv6 tempatan: [%s]:53317 (Hubungan Langsung)
+177	Menjana PIN & Kirim
+178	Fail %d
+179	Hapus Whiteelist
+180	Sediakan gagal
+181	Disimpan ke Album/Download
+182	Media
+183	Diutus
+184	Automatic
+185	Delete
+186	Dia nak hantar fail.
+187	Jeda bila bateri rendah
+188	Berlari
+189	PIN semasa:
+190	Mengimbas...
+191	/
+192	Protokol
+193	Menyiasat...
+194	PIN: Dimatikan
+195	Mengaktifkan PIN
+196	Meningkatkan penerimaan keselamatan
+197	Senyap dari
+198	PC
+199	Mengambil fail
+200	Mengurus senarai putih/hitam
+201	Pemindahan penyemak imbas
+202	Senarai Hitam
+203	diterima
+204	Mengenai WatchSend
+205	Hidup: kembali sistem disekat dan kembali dengan leret pada skrin. Mati: kembali sistem pulih
+206	Lihat Daftar Hitam
+207	Tidak ditetapkan
+208	Gagal: router UPnP API ralat.
+209	Menghapuskan...
+210	Mod P2P Langsung
+211	Hadkan pemindahan pada 1.5 MB/s untuk kurangkan haba dan bateri
+212	Simpan ke Album
+213	Daftar putih/Daftar hitam
+214	Aplikasi
+215	URL Web
+216	Kirim SMS
+217	Tidak perlu sambungan Wi-Fi yang sama, saluran geek langsung.
+218	Sunting
+219	Berjalan di latar belakang
+220	Suara
+221	diterima
+222	Selesai
+223	ETA
+224	Menerima
+225	+ Tambah
+226	Kesilapan langsung:
+227	Nama panggilan
+228	Menyiapkan langsung...
+229	Animasi UI
+230	Peranti
+231	Peranti Berdekatan
+232	Kirim fail
+233	IPv6 awam tidak ditemui
+234	Mengimbas
+235	Fail log tidak ditemui
+236	Rangkaian silang
+237	Peningkatan blok (comma dipisahkan, kosong untuk menonaktifkan)
+238	Peranti Berdekatan
+239	Simpan gagal
+240	Bentuk skrin
+241	Peranti Manual
+242	Tiada peranti, ketuk untuk memindai
+243	Dapatkan, mengekstrak...
+244	Fail: %d
+245	Dapatkan
+246	Berhenti
+247	Kirim Langsung Terpilih
+248	Mengaktifkan HTTPS
+250	Ditambah ke senarai
+251	Pengurus Senarai
+252	Sahkan
+253	Berhenti!
+254	Buka fail
+255	Mengubah PIN
+256	PIN: %s
+257	IPv6 tempatan: [%s]:53317 (Hubungan Langsung)
+258	Scan to pair: address, port and PIN in one code
+259	Kirim fail
+260	Dipilih
+261	Pilihan skrin bulat
+262	Hapus Semua
+263	Gagal: tiada penghala UPnP ditemui.
+264	Alamat input
+265	>> [Kirim folder ini] <<
+266	Penghantaran fail LAN siap, ketuk untuk kembali
+267	Pengarang \\n styisme \\n \\n Kontributor \\nQ Asisten AI (LLM)
+268	Hapus Semua Fail
+269	Pemasangan
+270	Dari Peranti
+271	Tambah IP
+272	Hanya peranti dalam senarai putih
+273	Hapus Daftar Hitam
+274	Addr awam NAT: Tidak diuji
+275	Penghantaran langsung...
+276	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
+277	Baca gagal
+278	Fail tidak ditemui
+279	Ditambah ke kegemaran
+280	Kirim gagal
+281	Kelajuan
+282	Dibungkus, menubuhkan saluran...
+283	Menjana PIN dan Kirim
+285	Mengikuti Sistem
+286	Menghantar melalui awam langsung...
+287	Peranti & Keselamatan
+288	Mod Tema
+289	Split by date
+290	Tambah fail
+291	Mulakan
+292	Warna Dinamis
+293	Menghitung...
+294	Mengurus
+295	Penghantaran langsung lengkap!
+296	Kecilkan imej melebihi 720 px
+297	Auto save kegemaran
+298	STUN Pengujian...
+299	Putaran Kekuatan
+300	Pilih Kandungan
+301	Rekod log pemindahan
+302	Dibungkus, menyambung...
+303	fail %d yang dipilih, jumlah %s
+304	Fail semasa
+305	Senarai kosong
+306	PIN yang salah, cuba lagi
+307	Ukuran UI
+308	Menghubungkan...
+309	Diimport
+310	Delete this file?
+311	Lihat senarai putih
+312	Tambah ke kegemaran
+313	Received files
+314	Hapus Rekod
+315	Format IP yang tidak sah
+316	Mod perlahan
+317	Gagal: router mungkin disable UPnP.
+318	Put received files into date subfolders
+319	Dapatkan melalui pemberitahuan
+320	%d fail gagal dihantar kali lalu. Hantar semula sekarang?
+321	Tetapan Port
+322	Memulakan semula perkhidmatan jika sistem menutupnya (semak setiap ~15 min)
+323	Log
+324	Unzip ke dir semasa
+325	Masukkan PIN Penerima
+326	Permintaan fail yang masuk
+327	Pilih
+328	Penghantaran langsung... %d%% (%s/%s KB)
+329	Sejarah Penerimaan
+330	Dipinda ke papan klip
+331	Tiada aplikasi
+332	Dieksport
+333	Tiada peranti, pencetakan pemindaian
+334	Memerlukan kebenaran sistem
+335	Biarkan peranti LAN menarik fail dari folder OldSend anda melalui LocalSend
+336	Auto UPnP
+337	Folder kosong
+338	Tidak boleh bersambung langsung dengan diri sendiri, gunakan peranti lain.
+339	Menghubungkan...
+340	Penghantaran langsung gagal: %s
+341	Web
+342	Pilih Bahasa
+343	NAT Addr:
+344	Fail:
+345	Masukkan PIN 6 digit
+346	Kembali ke Peranti
+347	Perincian peranti
+348	Ukuran yang Tidak Diketahui
+349	IPv6 tempatan
+350	Waktu senyap
+351	Pemindahan lintas-jaringan
+352	Tema hitam/putih
+353	Peranti yang Tidak Dikenali
+354	Ketik URL ini dalam penyemak imbas PC anda
+355	Belum ada kegemaran, tekan peranti untuk menambah
+356	Tidak boleh dibuka
+357	Daftar putih
+358	Nama peranti
+359	Gagal
+360	Pause
+361	Bersiap-siap...
+362	Bahasa berubah
+363	Mula mendengar pada rangkaian diingati, jeda bila keluar
+364	Menerima... %s KB
+365	Kirim
+366	Bagikan untuk dimuat turun
+367	Padding Chin
+368	Peranti kegemaran
+369	Petua Pro: Gabungkan dengan FRP/Ngrok atau ZeroTier, dan isi alamat awam yang dihasilkan ke Direct Connect.
+370	Sila masukkan IP dan port rakan sebaya
+371	Punched! Your public addr: %s\\nLet peer fill this in.
+372	Diupdate
+373	Dapatkan, mengekstrak...
+374	Disimpan secara tempatan
+375	NAT Addr: Klik probe di sebelah kanan
+376	Menyimpan dalam Sejarah
+377	Medium
+378	Rangkaian & Automasi
+379	Jeneral
+380	Pilih Mod Pemindahan
+381	Tak boleh connect dengan diri sendiri.
+382	Pilih File & Gen PIN
+383	Menolak
+384	Kemajuan
+385	>> [Kirim folder ini] <<
+386	Jeda penerimaan dalam tempoh ini dan sambung semula sendiri
+387	Jelas
+388	Tambahkan Daftar Hitam
+389	Mengikuti Sistem
+390	Tidak diuji
+391	Clear all received files? This cannot be undone
+392	Kiriman... %s KB dihantar

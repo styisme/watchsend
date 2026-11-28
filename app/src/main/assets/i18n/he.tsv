@@ -1,389 +1,389 @@
-cancel	ביטול
-ui_size_large	גדול
-service_guard	שומר השירות
-all_deleted	כל הסדר
-year_suffix	/
-cn_status_prepare_failed	תכנן נכשל
-recv_request	לקבלת בקשה
-set_name	כינוי:
-shape_auto	סיבוב אופט (אוטו)
-shape_square	שכר הכוח
-record	קבלו היסטוריה
-quick_save_off	שאל כל פעם
-silent_install_desc	דורש שורש/שיזוקו
-save_album_desc	שמור תמונות/וידיאו בגלריה
-recv_done	קיבלתי, שמתי לורדות.
-toast_input_pin	אנא הכנס את הסימן הסיווג של 6 ספרות
-unzip_fail	Unzip נכשל
-direct_send	שלח ישירות
-fingerprint_label	טביעת אצבע
-folder_prefix	תיקייה
-folder	תיקייה
-stop	עצור
-size	גודל:
-selected_files_fmt	קבצים %d נבחרים (%s)
-connect_recv_btn	חיבור וקבל
-lang_title	הגדרות שפה
-sending_title	שולח קבוצה
-delete_all	מחק הכל
-filter_dialog_title	בלאק אקסט
-fingerprint_phrase	בדוק את הביטוי
-export_log	ספרי היצוא
-pin_code	קוד PIN
-send_done	נשלח!
-service_running	צפה, שיחת רוץ
-filter_updated	הפילטר מעודכן
-auto_start	התחלה אוטומטית על Boot
-removed_from_list	הוסרה מהרשימה
-input_direct_ip	IP של שוויון:מעלה
-size_label	גודל:
-select_file_gen_pin	בחר קובץ & ג'ן PIN
-https_enable_desc	יכול להשפיע על מכשירים ישנים
-close	סגור
-low_perf_desc	להפחית את האנימציות של UI
-resume	Resume
-transfer_success	הצלחה
-swipe_back	הפעלת חזרה בתוך האפליקציה
-copy_fingerprint	כתובת עותקת
-about_title	על
-battery_stop_desc	עוצר מתחת ל-15% ללא טעינה
-share_failed	חלק נכשל
-about_desc_watchsend	מחבר: styisme \\n AI Assisted \\n רישיון MIT \\n \\n תואם עם LocalSend v2.2
-resend_queue	ממתין לשליחה חוזרת
-cn_status_upnp_req	מבקש מאפיית נמל UPnP...
-remove_favorite	תורידו מהפופולריים
-input_pin_hint	הכניסה של PIN 6 ספרות
-language	שפה
-quick_save_on	אוטומטית מקבלת את כל
-cn_read_failed	קובץ קריאה נכשל
-quick_save_paired	אוטומטית לקבלת המועדפים
-settings_title	הגדרות
-log_empty	היומן ריק
-unzip_ok	הצלחה של Unzip
-quick_save	שמירה מהירה
-recv_loc_album	Save to album
-theme_dark	מצב אפל
-stun_fail	STUN נכשל (NAT סימטרי)
-favorite_removed	נלקח מהפופולריים
-add	הוספה
-port_dialog_title	יציאה:
-auto_wifi	הפעלה אוטומטית לפי Wi-Fi
-cn_upnp_rejected_fmt	נכשל: ההדרכה של ההדרכה דחה (%d).
-modify_pin	לשנות PIN
-low_perf_mode	ביצועים נמוכים
-recv_failed	התקבל נכשל:
-stun_probe_btn	סופ STUN
-port	יציאה:
-recv_file_title	קבל קבוצה
-day_yesterday	אתמול.
-receiving_prefix	מקבלים...
-share_file	שיתוף קבצים
-cn_direct_invalid	הכניס את ה-IP הציבורי של השותפים והסמל
-total_size_fmt	סך הכל %s
-cn_status_direct_read	קריאת קבצים עבור שליחת ישירה...
-device_server	שרת
-cn_status_recv_done	קיבלנו!
-geek_mode	מצב ג'יק
-chin_padding_desc	עבור שעונים עגולים עם שרק (כגון מוטו 360)
-packing	ארוז קבצים...
-timeout	זמן קצוב לגילוי
-getting	אני מקבל...
-transferring	העברת...
-ipv6_none	IPv6 מקומי: לא נמצא. רק LAN או מנהרה
-send_success	נשלח
-received_empty	No received files yet
-sending_percent	שולח
-clear_all	תירגעו.
-label	תווית
-ip_address	כתובת ה-IP
-silent_install	התקנת שקטה
-backup_import	ייבוא מקרש
-low_space_refused	אין מספיק מקום, הקבלה נדחתה
-contributors	תורמים
-save_dir_label	שמור ל:
-backup	גיבוי / החזרת
-unknown_file	קבוצה לא ידועה
-auto_save	שמירה אוטומטית
-remove_device_fmt	תלחץ כדי להסיר (%d)
-clipboard	לוח צלצול
-day_suffix	
-select_app	בחר אפליקציה (APK)
-send_n_files	לשלוח קבוצה %1
-nat_addr	NAT Addr
-back_prev	תחזור
-action	פעולה
-text	טקסט
-files_suffix	קבצים
-battery_opt	Battery optimization whitelist
-transfer_settings	העברה
-recv_loc_received	Unified inbox
-clipboard_empty	לוח הקליפ ריק.
-add_whitelist	הוסף רשימת לבן
-edit_btn	עריכה
-swipe_back_toast	סוויפ כדי לחזור
-quiet_end	שקט עד
-backup_export	ייצוא לקליפבורד
-ip_prefix	IP
-sending_prefix	שולחים...
-about_desc	WatchSend הוא כלי העברת קבצים ברמה של ג'יק אשר שובר אמנות. \\n 1. תואם לחלוטין עם פרוטוקול LocalSend LAN, תומך באנדרואיד 2.3+. \\n 2. העברת סיסמה מקודשת של 6 ספרות, הפרת גבולות LAN. \\n 3. תומך חיבור P2P ישיר ציבורי, מהירות וביטחון בידייך. \\n אין צורך בשרת, צל-פלטפורמה. \\n \\n דור עזר באיי, מקור פתוח: רישיון MIT.
-dynamic_color_desc	עקבו אחר צבעי הקלטת של מערכת
-other	אחר
-auto_save_desc	קובץ אוטומטי
-manage_acl_desc	ניהול מכשירים אמינים
-selected_files	קבצים נבחרים
-theme_light	מצב אור
-cn_status_packing	ארוז קבצים...
-no_record	אין רשומות
-file	קובץ
-dark_mode	מצב אפל
-start_service	התחל
-wants_to_send_you	רוצה לשלוח לך קבצים
-sending	אני שולח...
-backup_title	תיקון אחסון
-timeout_dialog_title	זמן
-removed	הוסרת
-voice_unsupported	הכניסה בקול לא נתמכת
-device_mobile	נייד
-filter_ext_title	חוסם סוגי סחר מסוכנים
-restart_tip	שפה השתנתה
-send_all_devices	שלח לכל ההתקנים
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	שמור ל:
-ui_scale_dialog_title	UI בקנה מידה
-battery_opt_off	Tap to open system settings
-device_headless	שירות
-failed_prefix	נכשל
-web_enable	אפשרות שיתוף אינטרנט
-cn_status_send_done	נשלח, מחכה לשניים.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	התקבל נכשל: %s
-direct_send_done	הפרישה הישירה מלאה!
-pair_qr	Pairing QR
-compress_image	כווץ תמונות לפני שליחה
-cn_upnp_exception_fmt	שגיאה: %s
-settings	הגדרות
-ui_size_small	קטנים
-round_screen_opt_desc	למנוע חותך קצה
-author	יוצר
-interrupted	מפריע
-auto_wifi_list	רשתות Wi-Fi שמורות
-input_ip	IP ידנית
-cn_status_send_failed_fmt	הפסקה נכשלה: %s
-timeout_settings	חיפוש זמן
-not_selected	לא נבחר קובץ
-ipv6_local	IPv6 מקומי: [%s]:53317 (חבר ישיר)
-gen_pin_send	ליצור PIN & לשלוח
-files_count_fmt	%d קבצים
-remove_whitelist	הסיר את רשימת הלבנים
-prepare_failed	תכנן נכשל
-saved_to_dir_toast	הושמר לאלבום/הורדות
-media	מדיה
-send_completed	נשלח
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	רוצה לשלוח לך קבצים
-battery_stop	השהה בסוללה נמוכה
-running	פועל
-pin_on	PIN זמני:
-empty_scanning	סריקה...
-month_suffix	/
-protocol_label	פרוטוקול
-probing	חקירה...
-pin_off	PIN: כבוי
-use_pin	תפעיל PIN
-use_pin_desc	שיפור מקבל ביטחון
-quiet_start	שקט מ
-device_desktop	PC
-receiving_title	קובץ קבלה
-manage_acl	לנהל רשימת לבן/שחור
-web_enable_desc	העברת הדפדפן
-blacklist_title	רשימה שחורה
-recv_completed	קיבלתי
-about	אודות
-swipe_back_desc	פועל: חזרת המערכת נחסמת והחזרה נעשית בהחלקה במסך. כבוי: חזרת המערכת חוזרת
-view_blacklist	צפה רשימת שחור
-not_set	לא הוסדר
-cn_upnp_api_err	נכשל: טעות API של הרוטר UPnP.
-unzipping	פותחת את המפרק...
-direct_mode	מצב P2P ישיר
-slow_mode_desc	הגבלת ההעברה ל-1.5 MB/s כדי לצמצם חום וצריכת סוללה
-save_album	שמור לאלבום
-acl_dialog_title	רשימת לבן/רשימת שחורה
-app	אפליקציה
-web_qr	URL האינטרנט
-input_text	שלח הודעות
-cross_net_desc	אין צורך באותו Wi-Fi, קישור ישיר של ערוץ geek.
-edit	עריכה
-auto_start_desc	תסתלקו בעקבות
-voice_input	קול
-received	קיבלתי
-completed	הושלם
-remaining	תשעון
-accept	אישור
-add_btn	+ להוסיף
-direct_failed	נכשלת ישירה:
-remark_label	שם כינוי
-preparing_direct	מתכוננים ישירות...
-anim	אנמיציה UI
-device	מכשיר
-nearby_devices	מכשירים בקרבת מקום
-send_file	לשלוח קבוצה
-ipv6_not_found	IPv6 ציבורי לא נמצא
-scan	סריקה
-share_log_missing	קבוצה לא נמצאה
-cross_net	רשת צלחת
-filter_ext_hint	הורחבות בלוק (הפרדה של קמה, ריק עד פסקת)
-devices_nearby	מכשירים בקרבת מקום
-save_fail	הצילום נכשל
-screen_shape	צורה של המסך
-manual_device	מכשיר ידני
-no_device_scan	אין מכשירים, תנעלו כדי לסרפן
-recv_unzipping	קיבלתי, גייסתי...
-file_count	קבצים: %d
-receive	קבלה
-stopped	עצור
-cn_direct_send	הפרישה ישירה נבחרת
-https_enable	תפעיל HTTPS
-added_to_list	הוספת לרשימה
-manage_list	מנהל רשימות
-confirm	אישור
-stop_service	עצור
-open_file	פתח קובץ
-pin_title_dialog	לשנות PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	IPv6 מקומי: [%s]:53317 (חבר ישיר)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	לשלוח קבוצה
-selected_prefix	נבחר
-round_screen_opt	תצוגה מסך עגול
-clear_all_files	מחק הכל
-cn_upnp_notfound	נכשל: לא נמצא מנהל UPnP.
-input_address	כתובת הכניסה
-select_folder_send	>> [שלח את התיקייה הזאת] <<
-service_ready	העברת קבצים LAN מוכנה, ללחוץ כדי להחזיר
-about_credits	מחבר \\n styisme \\n \\n משתתפים \\n AI עוזר (LLM)
-clear_all_files_btn	נקה את כל הקבצים
-install_apk	תקין
-from_device	מהמכשיר
-add_ip	הוסף IP
-auto_whitelist_desc	רק מכשירים ברשימת הלבנים
-remove_blacklist	הסיר רשימת שחור
-nat_public_untested	נאט פובליק Addr: לא מבחן
-direct_sending	שיחת ישירה...
-stun_probe	סופ STUN
-read_failed	קריאה נכשלה
-file_not_found	קבוצה לא נמצאה
-favorite_added	הוספת לפופולריים
-send_failed	שלח נכשל
-speed	מהירות
-cn_status_packaged	ארוז, הקמת ערוץ...
-cn_gen_pin_send	ליצור PIN ולשלוח
-theme_auto	מערכת עוקב
-cn_status_direct_send	שיחת דרך ציבור ישירה...
-device_security	מכשיר & אבטחה
-theme_mode	מצב הנושא
-recv_by_date	Split by date
-add_files	תוספת קבצים
-start	התחל
-dynamic_color	צבע דינמי
-calculating	מחשובים...
-manage	לנהל
-cn_status_direct_done	הפרישה הישירה מלאה!
-compress_image_desc	הקטן תמונות מעל 720 פיקסלים
-auto_whitelist	אוטומטי לשמור מועדפים
-stun_wait	סריקה STUN...
-shape_round	סבב כוח
-select_title_desc	בחר תוכן
-save_history_desc	רישומים של שינויים
-packed_connecting	ארוז, חיבור...
-cn_selected_fmt	קבצים %d נבחרו, סך %s
-current_file	קבוצה זמנית
-list_empty	הרשימה היא ריקה.
-pin_incorrect	סימן הסימן לא נכון, נסה שוב.
-ui_size	גודל UI
-cn_status_connecting	חיבור...
-import_ok	יבוא
-delete_confirm	Delete this file?
-view_whitelist	צפו בלוח הזיכרון
-add_favorite	הוסף למועדפים
-received_files	Received files
-delete_record	למחוק רישום
-ip_format_error	פורמט IP לא נכון
-slow_mode	מצב איטי
-cn_upnp_off	כשל: הרוטר עשוי להיות מופרע UPnP.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	לקבלת באמצעות הודעה
-resend_queue_fmt	%d קבצים נכשלו בפעם הקודמת. לשלוח שוב עכשיו?
-port_settings	הגדרות הנמל
-service_guard_desc	מפעיל מחדש את השירות אם המערכת סוגרת אותו (בדיקה כל כ-15 דקות)
-log	יומן
-unzip	פותח את הדיר הנוכחי
-enter_pin	הכניסה PIN של המקבל
-receive_request	בקשה קבצים נכנסת
-select_title	בחירה
-cn_status_direct_pct_fmt	שליחת ישירה... %d%% (%s/%s KB)
-receive_history	היסטוריית קבלה
-copied_hint	הועתק ללוח
-no_app	אין אפליקציות
-export_ok	מוצרי חוץ
-no_device	אין מכשירים — הקש לסריקה
-receive_notif_desc	דורש אישור מערכת
-download_share_desc	תנו למכשירים של LAN למשוך קבצים מהקוביות של OldSend שלך באמצעות LocalSend
-upnp_punch	AUTO UPnP
-empty_folder	תיק ריק
-cn_status_self	לא יכול להתחבר ישירות אל עצמי, השתמש במכשיר אחר.
-connecting	חיבור...
-cn_status_direct_failed_fmt	הפרישה הישירה נכשלה: %s
-device_web	אינטרנט
-select_lang	בחר שפה
-stun_ok	נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נא
-files_count_prefix	קבצים
-cn_pin_invalid	הכניסה של PIN 6 ספרות
-return_to_devices	חזרה למכשירים
-device_details	פרטי מכשיר
-unknown_size	גודל לא ידוע
-local_ipv6	IPv6 מקומי
-quiet_hours	שעות שקט
-cross_net_title	העברה בין רשתות
-dark_mode_desc	נושא שחור/לב
-unknown_device	מכשיר לא ידוע
-web_qr_desc	תכתוב את ה-URL הזה בדפדפן המחשב שלך
-favorites_empty	אין פובריטים עדיין, לחץ ארוך מכשיר כדי להוסיף
-cannot_open	לא יכול לפתוח.
-whitelist_title	רשימה לבנה
-device_name_title	כינוי:
-failed	נכשל
-pause	Pause
-preparing	-המתכונן...
-lang_switched	שפה השתנתה
-auto_wifi_desc	מתחיל ברשת שמורה, נעצר ביציאה
-cn_status_receiving_fmt	מקבלת... %s KB
-send	שליחה
-download_share	שיתוף עבור הורדה
-chin_padding	פדדיית ציפור
-favorites	מכשירים מועדפים
-advanced_tip	עצה מקצועית: שילוב עם FRP/Ngrok או ZeroTier, ולמלא את הכתובת הציבורית המוצא לתוך Direct Connect.
-toast_input_ip	אנא הכניסי IP של עמיתים וחיבור
-cn_upnp_ok_fmt	הודעה הציבורית שלך: %s \\n תן לשעבר למלא את זה.
-update_success	מעודכנת
-cn_status_recv_unzip	קיבלתי, גייסתי...
-saved_to_local	חוסך מקומית
-stun_tip	נט אדר: לחץ על סופדה בצד ימין
-save_history	שמור בהיסטוריה
-ui_size_medium	בינוני
-network	רשת
-general	כללי
-select_mode	בחר מצב העברה
-direct_self	לא יכול להתחבר אל עצמי.
-gen_pin_btn	בחר קובץ & ג'ן PIN
-reject	דחייה
-total_progress	התקדמות
-send_folder	>> [שלח את התיקייה הזאת] <<
-quiet_hours_desc	הקבלה מושהית בטווח הזה ומתחדשת אוטומטית
-clear	ברור
-add_blacklist	הוספת רשימת שחור
-follow_system	לפי המערכת
-not_probed	לא נבדק
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	שולח... %s KB שולח
+0	ביטול
+1	גדול
+2	שומר השירות
+3	כל הסדר
+4	/
+5	תכנן נכשל
+6	לקבלת בקשה
+7	כינוי:
+8	סיבוב אופט (אוטו)
+9	שכר הכוח
+10	קבלו היסטוריה
+11	שאל כל פעם
+12	דורש שורש/שיזוקו
+13	שמור תמונות/וידיאו בגלריה
+14	קיבלתי, שמתי לורדות.
+15	אנא הכנס את הסימן הסיווג של 6 ספרות
+16	Unzip נכשל
+17	שלח ישירות
+18	טביעת אצבע
+19	תיקייה
+20	תיקייה
+21	עצור
+22	גודל:
+23	קבצים %d נבחרים (%s)
+24	חיבור וקבל
+25	הגדרות שפה
+26	שולח קבוצה
+27	מחק הכל
+28	בלאק אקסט
+29	בדוק את הביטוי
+30	ספרי היצוא
+31	קוד PIN
+32	נשלח!
+33	צפה, שיחת רוץ
+34	הפילטר מעודכן
+35	התחלה אוטומטית על Boot
+36	הוסרה מהרשימה
+37	IP של שוויון:מעלה
+38	גודל:
+39	בחר קובץ & ג'ן PIN
+40	יכול להשפיע על מכשירים ישנים
+41	סגור
+42	להפחית את האנימציות של UI
+43	Resume
+44	הצלחה
+45	הפעלת חזרה בתוך האפליקציה
+46	כתובת עותקת
+48	על
+49	עוצר מתחת ל-15% ללא טעינה
+50	חלק נכשל
+52	מחבר: styisme \\n AI Assisted \\n רישיון MIT \\n \\n תואם עם LocalSend v2.2
+53	ממתין לשליחה חוזרת
+54	מבקש מאפיית נמל UPnP...
+55	תורידו מהפופולריים
+56	הכניסה של PIN 6 ספרות
+57	שפה
+58	אוטומטית מקבלת את כל
+59	קובץ קריאה נכשל
+60	אוטומטית לקבלת המועדפים
+61	הגדרות
+62	היומן ריק
+63	הצלחה של Unzip
+64	שמירה מהירה
+65	Save to album
+66	מצב אפל
+67	STUN נכשל (NAT סימטרי)
+68	נלקח מהפופולריים
+69	הוספה
+70	יציאה:
+71	הפעלה אוטומטית לפי Wi-Fi
+72	נכשל: ההדרכה של ההדרכה דחה (%d).
+73	לשנות PIN
+74	ביצועים נמוכים
+75	התקבל נכשל:
+76	סופ STUN
+77	יציאה:
+78	קבל קבוצה
+79	אתמול.
+80	מקבלים...
+81	שיתוף קבצים
+82	הכניס את ה-IP הציבורי של השותפים והסמל
+83	סך הכל %s
+84	קריאת קבצים עבור שליחת ישירה...
+85	שרת
+86	קיבלנו!
+87	מצב ג'יק
+88	עבור שעונים עגולים עם שרק (כגון מוטו 360)
+89	ארוז קבצים...
+90	זמן קצוב לגילוי
+91	אני מקבל...
+92	העברת...
+93	IPv6 מקומי: לא נמצא. רק LAN או מנהרה
+94	נשלח
+95	No received files yet
+96	שולח
+97	תירגעו.
+98	תווית
+99	כתובת ה-IP
+100	התקנת שקטה
+101	ייבוא מקרש
+102	אין מספיק מקום, הקבלה נדחתה
+103	תורמים
+104	שמור ל:
+105	גיבוי / החזרת
+106	קבוצה לא ידועה
+107	שמירה אוטומטית
+108	תלחץ כדי להסיר (%d)
+109	לוח צלצול
+110	
+111	בחר אפליקציה (APK)
+112	לשלוח קבוצה %1
+113	NAT Addr
+114	תחזור
+115	פעולה
+116	טקסט
+117	קבצים
+118	Battery optimization whitelist
+119	העברה
+120	Unified inbox
+121	לוח הקליפ ריק.
+122	הוסף רשימת לבן
+123	עריכה
+124	סוויפ כדי לחזור
+125	שקט עד
+126	ייצוא לקליפבורד
+127	IP
+128	שולחים...
+129	WatchSend הוא כלי העברת קבצים ברמה של ג'יק אשר שובר אמנות. \\n 1. תואם לחלוטין עם פרוטוקול LocalSend LAN, תומך באנדרואיד 2.3+. \\n 2. העברת סיסמה מקודשת של 6 ספרות, הפרת גבולות LAN. \\n 3. תומך חיבור P2P ישיר ציבורי, מהירות וביטחון בידייך. \\n אין צורך בשרת, צל-פלטפורמה. \\n \\n דור עזר באיי, מקור פתוח: רישיון MIT.
+130	עקבו אחר צבעי הקלטת של מערכת
+131	אחר
+132	קובץ אוטומטי
+133	ניהול מכשירים אמינים
+134	קבצים נבחרים
+135	מצב אור
+136	ארוז קבצים...
+137	אין רשומות
+138	קובץ
+139	מצב אפל
+140	התחל
+141	רוצה לשלוח לך קבצים
+142	אני שולח...
+143	תיקון אחסון
+144	זמן
+145	הוסרת
+146	הכניסה בקול לא נתמכת
+147	נייד
+148	חוסם סוגי סחר מסוכנים
+149	שפה השתנתה
+150	שלח לכל ההתקנים
+151	Receive location
+152	PIN:
+153	שמור ל:
+154	UI בקנה מידה
+155	Tap to open system settings
+156	שירות
+157	נכשל
+158	אפשרות שיתוף אינטרנט
+159	נשלח, מחכה לשניים.
+160	Already whitelisted
+161	התקבל נכשל: %s
+162	הפרישה הישירה מלאה!
+163	Pairing QR
+164	כווץ תמונות לפני שליחה
+165	שגיאה: %s
+166	הגדרות
+167	קטנים
+168	למנוע חותך קצה
+169	יוצר
+170	מפריע
+171	רשתות Wi-Fi שמורות
+172	IP ידנית
+173	הפסקה נכשלה: %s
+174	חיפוש זמן
+175	לא נבחר קובץ
+176	IPv6 מקומי: [%s]:53317 (חבר ישיר)
+177	ליצור PIN & לשלוח
+178	%d קבצים
+179	הסיר את רשימת הלבנים
+180	תכנן נכשל
+181	הושמר לאלבום/הורדות
+182	מדיה
+183	נשלח
+184	Automatic
+185	Delete
+186	רוצה לשלוח לך קבצים
+187	השהה בסוללה נמוכה
+188	פועל
+189	PIN זמני:
+190	סריקה...
+191	/
+192	פרוטוקול
+193	חקירה...
+194	PIN: כבוי
+195	תפעיל PIN
+196	שיפור מקבל ביטחון
+197	שקט מ
+198	PC
+199	קובץ קבלה
+200	לנהל רשימת לבן/שחור
+201	העברת הדפדפן
+202	רשימה שחורה
+203	קיבלתי
+204	אודות
+205	פועל: חזרת המערכת נחסמת והחזרה נעשית בהחלקה במסך. כבוי: חזרת המערכת חוזרת
+206	צפה רשימת שחור
+207	לא הוסדר
+208	נכשל: טעות API של הרוטר UPnP.
+209	פותחת את המפרק...
+210	מצב P2P ישיר
+211	הגבלת ההעברה ל-1.5 MB/s כדי לצמצם חום וצריכת סוללה
+212	שמור לאלבום
+213	רשימת לבן/רשימת שחורה
+214	אפליקציה
+215	URL האינטרנט
+216	שלח הודעות
+217	אין צורך באותו Wi-Fi, קישור ישיר של ערוץ geek.
+218	עריכה
+219	תסתלקו בעקבות
+220	קול
+221	קיבלתי
+222	הושלם
+223	תשעון
+224	אישור
+225	+ להוסיף
+226	נכשלת ישירה:
+227	שם כינוי
+228	מתכוננים ישירות...
+229	אנמיציה UI
+230	מכשיר
+231	מכשירים בקרבת מקום
+232	לשלוח קבוצה
+233	IPv6 ציבורי לא נמצא
+234	סריקה
+235	קבוצה לא נמצאה
+236	רשת צלחת
+237	הורחבות בלוק (הפרדה של קמה, ריק עד פסקת)
+238	מכשירים בקרבת מקום
+239	הצילום נכשל
+240	צורה של המסך
+241	מכשיר ידני
+242	אין מכשירים, תנעלו כדי לסרפן
+243	קיבלתי, גייסתי...
+244	קבצים: %d
+245	קבלה
+246	עצור
+247	הפרישה ישירה נבחרת
+248	תפעיל HTTPS
+250	הוספת לרשימה
+251	מנהל רשימות
+252	אישור
+253	עצור
+254	פתח קובץ
+255	לשנות PIN
+256	PIN: %s
+257	IPv6 מקומי: [%s]:53317 (חבר ישיר)
+258	Scan to pair: address, port and PIN in one code
+259	לשלוח קבוצה
+260	נבחר
+261	תצוגה מסך עגול
+262	מחק הכל
+263	נכשל: לא נמצא מנהל UPnP.
+264	כתובת הכניסה
+265	>> [שלח את התיקייה הזאת] <<
+266	העברת קבצים LAN מוכנה, ללחוץ כדי להחזיר
+267	מחבר \\n styisme \\n \\n משתתפים \\n AI עוזר (LLM)
+268	נקה את כל הקבצים
+269	תקין
+270	מהמכשיר
+271	הוסף IP
+272	רק מכשירים ברשימת הלבנים
+273	הסיר רשימת שחור
+274	נאט פובליק Addr: לא מבחן
+275	שיחת ישירה...
+276	סופ STUN
+277	קריאה נכשלה
+278	קבוצה לא נמצאה
+279	הוספת לפופולריים
+280	שלח נכשל
+281	מהירות
+282	ארוז, הקמת ערוץ...
+283	ליצור PIN ולשלוח
+285	מערכת עוקב
+286	שיחת דרך ציבור ישירה...
+287	מכשיר & אבטחה
+288	מצב הנושא
+289	Split by date
+290	תוספת קבצים
+291	התחל
+292	צבע דינמי
+293	מחשובים...
+294	לנהל
+295	הפרישה הישירה מלאה!
+296	הקטן תמונות מעל 720 פיקסלים
+297	אוטומטי לשמור מועדפים
+298	סריקה STUN...
+299	סבב כוח
+300	בחר תוכן
+301	רישומים של שינויים
+302	ארוז, חיבור...
+303	קבצים %d נבחרו, סך %s
+304	קבוצה זמנית
+305	הרשימה היא ריקה.
+306	סימן הסימן לא נכון, נסה שוב.
+307	גודל UI
+308	חיבור...
+309	יבוא
+310	Delete this file?
+311	צפו בלוח הזיכרון
+312	הוסף למועדפים
+313	Received files
+314	למחוק רישום
+315	פורמט IP לא נכון
+316	מצב איטי
+317	כשל: הרוטר עשוי להיות מופרע UPnP.
+318	Put received files into date subfolders
+319	לקבלת באמצעות הודעה
+320	%d קבצים נכשלו בפעם הקודמת. לשלוח שוב עכשיו?
+321	הגדרות הנמל
+322	מפעיל מחדש את השירות אם המערכת סוגרת אותו (בדיקה כל כ-15 דקות)
+323	יומן
+324	פותח את הדיר הנוכחי
+325	הכניסה PIN של המקבל
+326	בקשה קבצים נכנסת
+327	בחירה
+328	שליחת ישירה... %d%% (%s/%s KB)
+329	היסטוריית קבלה
+330	הועתק ללוח
+331	אין אפליקציות
+332	מוצרי חוץ
+333	אין מכשירים — הקש לסריקה
+334	דורש אישור מערכת
+335	תנו למכשירים של LAN למשוך קבצים מהקוביות של OldSend שלך באמצעות LocalSend
+336	AUTO UPnP
+337	תיק ריק
+338	לא יכול להתחבר ישירות אל עצמי, השתמש במכשיר אחר.
+339	חיבור...
+340	הפרישה הישירה נכשלה: %s
+341	אינטרנט
+342	בחר שפה
+343	נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נאט נא
+344	קבצים
+345	הכניסה של PIN 6 ספרות
+346	חזרה למכשירים
+347	פרטי מכשיר
+348	גודל לא ידוע
+349	IPv6 מקומי
+350	שעות שקט
+351	העברה בין רשתות
+352	נושא שחור/לב
+353	מכשיר לא ידוע
+354	תכתוב את ה-URL הזה בדפדפן המחשב שלך
+355	אין פובריטים עדיין, לחץ ארוך מכשיר כדי להוסיף
+356	לא יכול לפתוח.
+357	רשימה לבנה
+358	כינוי:
+359	נכשל
+360	Pause
+361	-המתכונן...
+362	שפה השתנתה
+363	מתחיל ברשת שמורה, נעצר ביציאה
+364	מקבלת... %s KB
+365	שליחה
+366	שיתוף עבור הורדה
+367	פדדיית ציפור
+368	מכשירים מועדפים
+369	עצה מקצועית: שילוב עם FRP/Ngrok או ZeroTier, ולמלא את הכתובת הציבורית המוצא לתוך Direct Connect.
+370	אנא הכניסי IP של עמיתים וחיבור
+371	הודעה הציבורית שלך: %s \\n תן לשעבר למלא את זה.
+372	מעודכנת
+373	קיבלתי, גייסתי...
+374	חוסך מקומית
+375	נט אדר: לחץ על סופדה בצד ימין
+376	שמור בהיסטוריה
+377	בינוני
+378	רשת
+379	כללי
+380	בחר מצב העברה
+381	לא יכול להתחבר אל עצמי.
+382	בחר קובץ & ג'ן PIN
+383	דחייה
+384	התקדמות
+385	>> [שלח את התיקייה הזאת] <<
+386	הקבלה מושהית בטווח הזה ומתחדשת אוטומטית
+387	ברור
+388	הוספת רשימת שחור
+389	לפי המערכת
+390	לא נבדק
+391	Clear all received files? This cannot be undone
+392	שולח... %s KB שולח

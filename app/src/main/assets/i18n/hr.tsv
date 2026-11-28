@@ -1,389 +1,389 @@
-cancel	Odustani
-ui_size_large	Veliki
-service_guard	Čuvar usluge
-all_deleted	Sve je očistilo.
-year_suffix	/
-cn_status_prepare_failed	Pripremite neuspješan
-recv_request	Prihvatite zahtjev
-set_name	Ime uređaja
-shape_auto	Raund Opt (Auto)
-shape_square	Slatina sile
-record	Prihvati povijest
-quick_save_off	Pitaj svaki put
-silent_install_desc	Zahtijeva Root/Shizuku
-save_album_desc	Čuvajte slike/vidjografske snimke u galeriju
-recv_done	Prihvaćeno!
-toast_input_pin	Molimo ubaciš šestcifreni PIN
-unzip_fail	Unzip nije uspješno
-direct_send	Direktna pošiljka
-fingerprint_label	Odtisci prstiju
-folder_prefix	[Platka]
-folder	Uložak
-stop	Stop
-size	Veličina
-selected_files_fmt	Selected %d files (%s)
-connect_recv_btn	Povezivanje i primanje
-lang_title	Nastavke jezika
-sending_title	Poslanje datoteke
-delete_all	Izbrišite sve
-filter_dialog_title	Blok Exts
-fingerprint_phrase	Provjerite frazu
-export_log	Izvozni dnevnik
-pin_code	PIN kod
-send_done	Poslan!
-service_running	Sljedeći članakSend Running
-filter_updated	Filter ažuriran
-auto_start	Auto pokret na pokret
-removed_from_list	Uklonjen s liste
-input_direct_ip	IP-nacjenik: Port
-size_label	Veličina:
-select_file_gen_pin	Izberite PIN datoteke i generacije
-https_enable_desc	Mogao bi utjecati na stare uređaje
-close	Zatvori
-low_perf_desc	Smanjenje animacija UI-a
-resume	Resume
-transfer_success	Uspjeh
-swipe_back	Uključi vraćanje unutar aplikacije
-copy_fingerprint	Kopiranje adrese
-about_title	O
-battery_stop_desc	Pauza ispod 15% bez punjenja
-share_failed	Dijela je propala
-about_desc_watchsend	Autori: styisme \\n AI Assisted \\n MIT License \\n \\n Kompatibilan s LocalSend v2.2
-resend_queue	Čeka ponovno slanje
-cn_status_upnp_req	Tražim upnp mapu port...
-remove_favorite	Uklonite iz omiljenih
-input_pin_hint	Ubaci šestcifreni PIN
-language	Jezik
-quick_save_on	Automatski prihvaćanje svih
-cn_read_failed	Neprobavi čitanje datoteka
-quick_save_paired	Automatski prihvaćanje favorita
-settings_title	Nastavljanje
-log_empty	Dnevnik je prazan
-unzip_ok	Uspješno otključavanje
-quick_save	Brzo čuvanje
-recv_loc_album	Save to album
-theme_dark	Mrak način
-stun_fail	STUN je propao (Symmetric NAT)
-favorite_removed	Uklonjen iz omiljenih
-add	Dodavanje
-port_dialog_title	Port
-auto_wifi	Automatsko pokretanje prema Wi-Fi
-cn_upnp_rejected_fmt	Nepostignut: router je odbio mapiranje (%d).
-modify_pin	Modificiraj PIN
-low_perf_mode	Niska učinkovitost
-recv_failed	Primljena nije uspjela:
-stun_probe_btn	STUN prob
-port	Port
-recv_file_title	Primljen datoteka
-day_yesterday	Jučer.
-receiving_prefix	Prihvaćam...
-share_file	Podjeljenje datoteke
-cn_direct_invalid	Ustavite javni IP i port
-total_size_fmt	Total %s
-cn_status_direct_read	Čitanje datoteka za direktnu pošiljku...
-device_server	Server
-cn_status_recv_done	Primio!
-geek_mode	Geek Mode
-chin_padding_desc	Za okrugle satove s bradom (npr. Moto 360)
-packing	Pakiranje datoteka...
-timeout	Događaj za otkriće
-getting	-U redu je.
-transferring	Prenosi...
-ipv6_none	Lokalni IPv6: Ne pronađen.
-send_success	Poslan
-received_empty	No received files yet
-sending_percent	Poslanje
-clear_all	Sve očistite.
-label	Naziv
-ip_address	IP adresa
-silent_install	Tiha instalacija
-backup_import	Uvoz iz ploče za klip
-low_space_refused	Nema dovoljno prostora, prijem odbijen
-contributors	Ponudili
-save_dir_label	Zaštitite:
-backup	Zaštita / Obnova
-unknown_file	Nepoznata datoteka
-auto_save	Automatsko čuvanje
-remove_device_fmt	Tap to remove (%d)
-clipboard	Snimka
-day_suffix	
-select_app	Izberite aplikaciju (APK)
-send_n_files	Pošaljite datoteku %1
-nat_addr	NAT Addr
-back_prev	Vrati se
-action	Akcije
-text	Tekst
-files_suffix	datoteke \\n
-battery_opt	Battery optimization whitelist
-transfer_settings	Prenos
-recv_loc_received	Unified inbox
-clipboard_empty	-Slika je prazna.
-add_whitelist	Dodajte Bjelist
-edit_btn	Editiranje
-swipe_back_toast	-Povratite se.
-quiet_end	Tiho do
-backup_export	Izvoz na ploču za klip
-ip_prefix	IP 
-sending_prefix	Poslanjem...
-about_desc	WatchSend je alat za prenos datoteka na razini geeka koji prekida konvencije. \\n 1. Potpuno kompatibilan s LocalSend LAN protokolom, podržava Android 2.3+. \\n 2. Originalni 6-cifreni lozinki prekidaju mrežu, prekidajući LAN granice. \\n 3. Podržava javnu P2P direktnu povezanost, brzinu i sigurnost u vašim rukama. \\n Nema potreba za serveru, prekršeni platformi. \\n \\n AI-upomirena generacija, otvoren izvor: MIT licenca.
-dynamic_color_desc	Slijede sustav boje tapeta
-other	S druge strane
-auto_save_desc	Automatski prihvaćanje datoteka
-manage_acl_desc	Upravljanje pouzdano uređajima
-selected_files	Odabranim datotekama
-theme_light	Mjesto svjetlosti
-cn_status_packing	Pakiranje datoteka...
-no_record	Nema zapisa
-file	Datoteka
-dark_mode	Mrak način
-start_service	Počnite
-wants_to_send_you	Želi ti poslati datoteke.
-sending	Poslanjem...
-backup_title	Zaštita i obnoviti
-timeout_dialog_title	Vreme za odlazak
-removed	Uklonjeno
-voice_unsupported	Glasovni ulaz nije podržan
-device_mobile	Mobilni
-filter_ext_title	Zabranite opasne ex-tests
-restart_tip	Promjena jezika
-send_all_devices	Pošalji svim uređajima
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Zaštitite:
-ui_scale_dialog_title	UZ razmjera
-battery_opt_off	Tap to open system settings
-device_headless	Služba
-failed_prefix	Nepostignut:
-web_enable	Olakšavanje dijeljenja na internetu
-cn_status_send_done	Čekajući na vršnjake.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Nepostignut: %s
-direct_send_done	Potpuno direktno poslanje!
-pair_qr	Pairing QR
-compress_image	Sažmi slike prije slanja
-cn_upnp_exception_fmt	Greška: %s
-settings	Postavke
-ui_size_small	Malim
-round_screen_opt_desc	Preuštiti prekida oblaka
-author	Autor:
-interrupted	Prekinuto
-auto_wifi_list	Zapamćene Wi-Fi mreže
-input_ip	Uvodni IP
-cn_status_send_failed_fmt	Poslati neuspješno: %s
-timeout_settings	Traži vrijeme
-not_selected	Ne odabrani datoteka
-ipv6_local	Lokalni IPv6: [%s]:53317 (Direktna povezivanje)
-gen_pin_send	Napraviti PIN i poslati
-files_count_fmt	%d datoteke
-remove_whitelist	Uklonite liste
-prepare_failed	Pripremite neuspješan
-saved_to_dir_toast	Sačuvani na album/Natsupit
-media	Mediji
-send_completed	Poslan
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Želi ti poslati datoteke.
-battery_stop	Pauza pri niskoj bateriji
-running	Radi
-pin_on	Trenutni PIN:
-empty_scanning	Skeniranje...
-month_suffix	/
-protocol_label	Protokol
-probing	-Probiranje...
-pin_off	PIN: Disabled
-use_pin	Uključite PIN
-use_pin_desc	Povećanje sigurnosti
-quiet_start	Tiho od
-device_desktop	PC
-receiving_title	Dobivanje datoteke
-manage_acl	Upravljanje bijelom/crnom listom
-web_enable_desc	Prenos preglednika
-blacklist_title	Crna lista
-recv_completed	Dobiće
-about	O aplikaciji
-swipe_back_desc	Uključeno: sustavno vraćanje je blokirano, natrag se ide povlačenjem u sučelju. Isključeno: sustavno vraćanje radi
-view_blacklist	Prikaži crnu listu
-not_set	Ne postavljeno
-cn_upnp_api_err	Nepostignut: router UPnP API greška.
-unzipping	Otključavanje...
-direct_mode	Direktni P2P način
-slow_mode_desc	Ograniči prijenos na 1,5 MB/s radi manjeg zagrijavanja i potrošnje
-save_album	Spremi u album
-acl_dialog_title	U slučaju da je to moguće, u skladu s člankom 3.
-app	Aplikacija
-web_qr	Web URL
-input_text	Pošaljite poruke
-cross_net_desc	Nema potrebe za istom Wi-Fi, geek kanal direktno povezivanje.
-edit	Editiranje
-auto_start_desc	Ulazi u pozadin
-voice_input	Glas
-received	Dobiće
-completed	Dovršeno
-remaining	Dolaska
-accept	Prihvati
-add_btn	+ Dodavanje
-direct_failed	Direktno neuspjeha:
-remark_label	Prvenstvo
-preparing_direct	Pripremaju direktno...
-anim	Ugrađivanje UI
-device	Uređaj
-nearby_devices	U blizini uređaja
-send_file	Pošaljite datoteku
-ipv6_not_found	Javni IPv6 nije pronađen
-scan	Skeniranje
-share_log_missing	Dosje dnevnika nije pronađen
-cross_net	Srednja mreža
-filter_ext_hint	Uloženi su u blokove.
-devices_nearby	U blizini uređaja
-save_fail	Spasio je
-screen_shape	Oblik ekrana
-manual_device	Ruke uređaje
-no_device_scan	Nema uređaja, pritisnite na skeniranje
-recv_unzipping	Primljen, izvlačen...
-file_count	Datoteke: %d
-receive	Primi
-stopped	Zaustavljeno
-cn_direct_send	Direktna pošiljka izabrana
-https_enable	Aktivirajte HTTPS
-added_to_list	Dodavanje na popis
-manage_list	Upravitelj popisova
-confirm	Potvrdi
-stop_service	Prestani!
-open_file	Otvoreni datoteka
-pin_title_dialog	Modificiraj PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Lokalni IPv6: [%s]:53317 (Direktna povezivanje)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Pošaljite datoteku
-selected_prefix	Odabran
-round_screen_opt	Okružni ekran
-clear_all_files	Izbrišite sve
-cn_upnp_notfound	Nepostignut: nije pronađen UPnP router.
-input_address	Uvodni adres
-select_folder_send	>> [Pustite ovaj folder] <<
-service_ready	LAN prenos datoteke spremna, pritisnite da vratite
-about_credits	Autor \\n styisme \\n \\n Ponudavatelji \\n AI pomoćnik (LLM)
-clear_all_files_btn	Isprazni sve datoteke
-install_apk	Instalirajte
-from_device	Iz uređaja
-add_ip	Dodavanje IP-a
-auto_whitelist_desc	Samo uređaji na bijeloj listi
-remove_blacklist	Ukloniti crnu listu
-nat_public_untested	NAT javni govornik: Neprobavan
-direct_sending	Direktno šaljanje...
-stun_probe	STUN prob
-read_failed	Čitanje nije uspjelo
-file_not_found	Dosje nije pronađen
-favorite_added	Dodaju se omiljenim
-send_failed	Poslati neuspješno
-speed	Brzina
-cn_status_packaged	Pakirana, postavlja kanal...
-cn_gen_pin_send	Napraviti PIN i poslati
-theme_auto	Slijedi sustav
-cn_status_direct_send	Poslanje putem javnog direktnog...
-device_security	Naprava i sigurnost
-theme_mode	Režim teme
-recv_by_date	Split by date
-add_files	Priloga datoteka
-start	Start
-dynamic_color	Dinamična boja
-calculating	Računavanje...
-manage	Upravljaj
-cn_status_direct_done	Potpuno direktno poslanje!
-compress_image_desc	Smanji slike veće od 720 px
-auto_whitelist	Automatski čuvanje omiljenih
-stun_wait	-Stražnja...
-shape_round	Sila okrug
-select_title_desc	Izbor sadržaja
-save_history_desc	Prenos podataka
-packed_connecting	Pakirana, povezivanje...
-cn_selected_fmt	Odabranim datotekama %d, ukupno %s
-current_file	Trenutni datoteka
-list_empty	Popis je prazan.
-pin_incorrect	Neispravna PIN, pokušajte opet.
-ui_size	Veličina UI-a
-cn_status_connecting	Povezivanje...
-import_ok	Uvoz
-delete_confirm	Delete this file?
-view_whitelist	Pogledajte Bijeli popis
-add_favorite	Dodajte u omiljene
-received_files	Received files
-delete_record	Izbrišite zapis
-ip_format_error	Nevaljan IP format
-slow_mode	Spori način
-cn_upnp_off	Nepostignut: router može imati UPnP isključen.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Prijavite se putem obavijesti
-resend_queue_fmt	%d datoteka nije poslano prošli put. Poslati ponovno?
-port_settings	Nastavljanje luka
-service_guard_desc	Ponovno pokreće uslugu ako je sustav zatvori (provjera otprilike svakih 15 min)
-log	Dnevnik
-unzip	Otključajte u trenutnu dir
-enter_pin	Ubaci PIN-a prijemača
-receive_request	Došao zahtjev za datoteke
-select_title	Izbor
-cn_status_direct_pct_fmt	Direktno šaljanje... %d%% (%s/%s KB)
-receive_history	Povijest prijema
-copied_hint	Kopiranje na ploču za klipavanje
-no_app	Nema aplikacija
-export_ok	Izvezeni
-no_device	Nema uređaja — dodirnite za skeniranje
-receive_notif_desc	Zahtijeva sustavna dozvola
-download_share_desc	Neka LAN uređaji izvuku datoteke iz OldSend složaka putem LocalSend
-upnp_punch	Automatski UPnP
-empty_folder	Prazan folder
-cn_status_self	Ne mogu se direktno povezati sa sobom, koristite drugi uređaj.
-connecting	Povezivanje...
-cn_status_direct_failed_fmt	Direktno slanje nije uspjelo: %s
-device_web	Web
-select_lang	Izaberite jezik
-stun_ok	NAT javni savjetnik:
-files_count_prefix	Datoteke:
-cn_pin_invalid	Ubaci šestcifreni PIN
-return_to_devices	Vratimo se na uređaje
-device_details	Detalji uređaja
-unknown_size	Nepoznata veličina
-local_ipv6	Lokalni IPv6
-quiet_hours	Tihi sati
-cross_net_title	Transfer preko mreže
-dark_mode_desc	Tematska tema crno-bijela
-unknown_device	Nepoznato uređaj
-web_qr_desc	Upiši ovaj URL u pregledniku za PC
-favorites_empty	Još nema favorita, dugotrajno pritisnite uređaj da dodate
-cannot_open	Ne mogu otvoriti.
-whitelist_title	Bjelistički popis
-device_name_title	Ime uređaja
-failed	Ne uspješno
-pause	Pause
-preparing	Pripremam...
-lang_switched	Promjena jezika
-auto_wifi_desc	Počinje na zapamćenoj mreži, pauza pri odlasku
-cn_status_receiving_fmt	Primanje... %s KB
-send	Pošalji
-download_share	Podjeljenje za preuzimanje
-chin_padding	Čin padding
-favorites	Najdraže uređaje
-advanced_tip	Pro tip: Kombinujte s FRP/Ngrok ili ZeroTier, i popunite generirani javni adres u Direct Connect.
-toast_input_ip	Molimo ubaci IP i port
-cn_upnp_ok_fmt	Vaš javni adres: %s \\n Neka vršnjaci popunite ovo.
-update_success	Uprovedeno
-cn_status_recv_unzip	Primljen, izvlačen...
-saved_to_local	Lokalno se čuva
-stun_tip	NAT Addr: Kliknite sonde desno
-save_history	Čuva se u povijesti
-ui_size_medium	Srednja
-network	Mreža
-general	Generalni
-select_mode	Izberite način prijenosa
-direct_self	Ne mogu se povezati sa sobom.
-gen_pin_btn	Izberite PIN datoteke i generacije
-reject	Odbijanje
-total_progress	Napredak
-send_folder	>> [Pustite ovaj folder] <<
-quiet_hours_desc	Pauzira prijem u tom razdoblju i zatim se automatski nastavlja
-clear	Jasno
-add_blacklist	Dodavanje crne liste
-follow_system	Prati sustav
-not_probed	Ne ispitano
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Pošaljanje... %s KB poslat
+0	Odustani
+1	Veliki
+2	Čuvar usluge
+3	Sve je očistilo.
+4	/
+5	Pripremite neuspješan
+6	Prihvatite zahtjev
+7	Ime uređaja
+8	Raund Opt (Auto)
+9	Slatina sile
+10	Prihvati povijest
+11	Pitaj svaki put
+12	Zahtijeva Root/Shizuku
+13	Čuvajte slike/vidjografske snimke u galeriju
+14	Prihvaćeno!
+15	Molimo ubaciš šestcifreni PIN
+16	Unzip nije uspješno
+17	Direktna pošiljka
+18	Odtisci prstiju
+19	[Platka]
+20	Uložak
+21	Stop
+22	Veličina
+23	Selected %d files (%s)
+24	Povezivanje i primanje
+25	Nastavke jezika
+26	Poslanje datoteke
+27	Izbrišite sve
+28	Blok Exts
+29	Provjerite frazu
+30	Izvozni dnevnik
+31	PIN kod
+32	Poslan!
+33	Sljedeći članakSend Running
+34	Filter ažuriran
+35	Auto pokret na pokret
+36	Uklonjen s liste
+37	IP-nacjenik: Port
+38	Veličina:
+39	Izberite PIN datoteke i generacije
+40	Mogao bi utjecati na stare uređaje
+41	Zatvori
+42	Smanjenje animacija UI-a
+43	Resume
+44	Uspjeh
+45	Uključi vraćanje unutar aplikacije
+46	Kopiranje adrese
+48	O
+49	Pauza ispod 15% bez punjenja
+50	Dijela je propala
+52	Autori: styisme \\n AI Assisted \\n MIT License \\n \\n Kompatibilan s LocalSend v2.2
+53	Čeka ponovno slanje
+54	Tražim upnp mapu port...
+55	Uklonite iz omiljenih
+56	Ubaci šestcifreni PIN
+57	Jezik
+58	Automatski prihvaćanje svih
+59	Neprobavi čitanje datoteka
+60	Automatski prihvaćanje favorita
+61	Nastavljanje
+62	Dnevnik je prazan
+63	Uspješno otključavanje
+64	Brzo čuvanje
+65	Save to album
+66	Mrak način
+67	STUN je propao (Symmetric NAT)
+68	Uklonjen iz omiljenih
+69	Dodavanje
+70	Port
+71	Automatsko pokretanje prema Wi-Fi
+72	Nepostignut: router je odbio mapiranje (%d).
+73	Modificiraj PIN
+74	Niska učinkovitost
+75	Primljena nije uspjela:
+76	STUN prob
+77	Port
+78	Primljen datoteka
+79	Jučer.
+80	Prihvaćam...
+81	Podjeljenje datoteke
+82	Ustavite javni IP i port
+83	Total %s
+84	Čitanje datoteka za direktnu pošiljku...
+85	Server
+86	Primio!
+87	Geek Mode
+88	Za okrugle satove s bradom (npr. Moto 360)
+89	Pakiranje datoteka...
+90	Događaj za otkriće
+91	-U redu je.
+92	Prenosi...
+93	Lokalni IPv6: Ne pronađen.
+94	Poslan
+95	No received files yet
+96	Poslanje
+97	Sve očistite.
+98	Naziv
+99	IP adresa
+100	Tiha instalacija
+101	Uvoz iz ploče za klip
+102	Nema dovoljno prostora, prijem odbijen
+103	Ponudili
+104	Zaštitite:
+105	Zaštita / Obnova
+106	Nepoznata datoteka
+107	Automatsko čuvanje
+108	Tap to remove (%d)
+109	Snimka
+110	
+111	Izberite aplikaciju (APK)
+112	Pošaljite datoteku %1
+113	NAT Addr
+114	Vrati se
+115	Akcije
+116	Tekst
+117	datoteke \\n
+118	Battery optimization whitelist
+119	Prenos
+120	Unified inbox
+121	-Slika je prazna.
+122	Dodajte Bjelist
+123	Editiranje
+124	-Povratite se.
+125	Tiho do
+126	Izvoz na ploču za klip
+127	IP 
+128	Poslanjem...
+129	WatchSend je alat za prenos datoteka na razini geeka koji prekida konvencije. \\n 1. Potpuno kompatibilan s LocalSend LAN protokolom, podržava Android 2.3+. \\n 2. Originalni 6-cifreni lozinki prekidaju mrežu, prekidajući LAN granice. \\n 3. Podržava javnu P2P direktnu povezanost, brzinu i sigurnost u vašim rukama. \\n Nema potreba za serveru, prekršeni platformi. \\n \\n AI-upomirena generacija, otvoren izvor: MIT licenca.
+130	Slijede sustav boje tapeta
+131	S druge strane
+132	Automatski prihvaćanje datoteka
+133	Upravljanje pouzdano uređajima
+134	Odabranim datotekama
+135	Mjesto svjetlosti
+136	Pakiranje datoteka...
+137	Nema zapisa
+138	Datoteka
+139	Mrak način
+140	Počnite
+141	Želi ti poslati datoteke.
+142	Poslanjem...
+143	Zaštita i obnoviti
+144	Vreme za odlazak
+145	Uklonjeno
+146	Glasovni ulaz nije podržan
+147	Mobilni
+148	Zabranite opasne ex-tests
+149	Promjena jezika
+150	Pošalji svim uređajima
+151	Receive location
+152	PIN:
+153	Zaštitite:
+154	UZ razmjera
+155	Tap to open system settings
+156	Služba
+157	Nepostignut:
+158	Olakšavanje dijeljenja na internetu
+159	Čekajući na vršnjake.
+160	Already whitelisted
+161	Nepostignut: %s
+162	Potpuno direktno poslanje!
+163	Pairing QR
+164	Sažmi slike prije slanja
+165	Greška: %s
+166	Postavke
+167	Malim
+168	Preuštiti prekida oblaka
+169	Autor:
+170	Prekinuto
+171	Zapamćene Wi-Fi mreže
+172	Uvodni IP
+173	Poslati neuspješno: %s
+174	Traži vrijeme
+175	Ne odabrani datoteka
+176	Lokalni IPv6: [%s]:53317 (Direktna povezivanje)
+177	Napraviti PIN i poslati
+178	%d datoteke
+179	Uklonite liste
+180	Pripremite neuspješan
+181	Sačuvani na album/Natsupit
+182	Mediji
+183	Poslan
+184	Automatic
+185	Delete
+186	Želi ti poslati datoteke.
+187	Pauza pri niskoj bateriji
+188	Radi
+189	Trenutni PIN:
+190	Skeniranje...
+191	/
+192	Protokol
+193	-Probiranje...
+194	PIN: Disabled
+195	Uključite PIN
+196	Povećanje sigurnosti
+197	Tiho od
+198	PC
+199	Dobivanje datoteke
+200	Upravljanje bijelom/crnom listom
+201	Prenos preglednika
+202	Crna lista
+203	Dobiće
+204	O aplikaciji
+205	Uključeno: sustavno vraćanje je blokirano, natrag se ide povlačenjem u sučelju. Isključeno: sustavno vraćanje radi
+206	Prikaži crnu listu
+207	Ne postavljeno
+208	Nepostignut: router UPnP API greška.
+209	Otključavanje...
+210	Direktni P2P način
+211	Ograniči prijenos na 1,5 MB/s radi manjeg zagrijavanja i potrošnje
+212	Spremi u album
+213	U slučaju da je to moguće, u skladu s člankom 3.
+214	Aplikacija
+215	Web URL
+216	Pošaljite poruke
+217	Nema potrebe za istom Wi-Fi, geek kanal direktno povezivanje.
+218	Editiranje
+219	Ulazi u pozadin
+220	Glas
+221	Dobiće
+222	Dovršeno
+223	Dolaska
+224	Prihvati
+225	+ Dodavanje
+226	Direktno neuspjeha:
+227	Prvenstvo
+228	Pripremaju direktno...
+229	Ugrađivanje UI
+230	Uređaj
+231	U blizini uređaja
+232	Pošaljite datoteku
+233	Javni IPv6 nije pronađen
+234	Skeniranje
+235	Dosje dnevnika nije pronađen
+236	Srednja mreža
+237	Uloženi su u blokove.
+238	U blizini uređaja
+239	Spasio je
+240	Oblik ekrana
+241	Ruke uređaje
+242	Nema uređaja, pritisnite na skeniranje
+243	Primljen, izvlačen...
+244	Datoteke: %d
+245	Primi
+246	Zaustavljeno
+247	Direktna pošiljka izabrana
+248	Aktivirajte HTTPS
+250	Dodavanje na popis
+251	Upravitelj popisova
+252	Potvrdi
+253	Prestani!
+254	Otvoreni datoteka
+255	Modificiraj PIN
+256	PIN: %s
+257	Lokalni IPv6: [%s]:53317 (Direktna povezivanje)
+258	Scan to pair: address, port and PIN in one code
+259	Pošaljite datoteku
+260	Odabran
+261	Okružni ekran
+262	Izbrišite sve
+263	Nepostignut: nije pronađen UPnP router.
+264	Uvodni adres
+265	>> [Pustite ovaj folder] <<
+266	LAN prenos datoteke spremna, pritisnite da vratite
+267	Autor \\n styisme \\n \\n Ponudavatelji \\n AI pomoćnik (LLM)
+268	Isprazni sve datoteke
+269	Instalirajte
+270	Iz uređaja
+271	Dodavanje IP-a
+272	Samo uređaji na bijeloj listi
+273	Ukloniti crnu listu
+274	NAT javni govornik: Neprobavan
+275	Direktno šaljanje...
+276	STUN prob
+277	Čitanje nije uspjelo
+278	Dosje nije pronađen
+279	Dodaju se omiljenim
+280	Poslati neuspješno
+281	Brzina
+282	Pakirana, postavlja kanal...
+283	Napraviti PIN i poslati
+285	Slijedi sustav
+286	Poslanje putem javnog direktnog...
+287	Naprava i sigurnost
+288	Režim teme
+289	Split by date
+290	Priloga datoteka
+291	Start
+292	Dinamična boja
+293	Računavanje...
+294	Upravljaj
+295	Potpuno direktno poslanje!
+296	Smanji slike veće od 720 px
+297	Automatski čuvanje omiljenih
+298	-Stražnja...
+299	Sila okrug
+300	Izbor sadržaja
+301	Prenos podataka
+302	Pakirana, povezivanje...
+303	Odabranim datotekama %d, ukupno %s
+304	Trenutni datoteka
+305	Popis je prazan.
+306	Neispravna PIN, pokušajte opet.
+307	Veličina UI-a
+308	Povezivanje...
+309	Uvoz
+310	Delete this file?
+311	Pogledajte Bijeli popis
+312	Dodajte u omiljene
+313	Received files
+314	Izbrišite zapis
+315	Nevaljan IP format
+316	Spori način
+317	Nepostignut: router može imati UPnP isključen.
+318	Put received files into date subfolders
+319	Prijavite se putem obavijesti
+320	%d datoteka nije poslano prošli put. Poslati ponovno?
+321	Nastavljanje luka
+322	Ponovno pokreće uslugu ako je sustav zatvori (provjera otprilike svakih 15 min)
+323	Dnevnik
+324	Otključajte u trenutnu dir
+325	Ubaci PIN-a prijemača
+326	Došao zahtjev za datoteke
+327	Izbor
+328	Direktno šaljanje... %d%% (%s/%s KB)
+329	Povijest prijema
+330	Kopiranje na ploču za klipavanje
+331	Nema aplikacija
+332	Izvezeni
+333	Nema uređaja — dodirnite za skeniranje
+334	Zahtijeva sustavna dozvola
+335	Neka LAN uređaji izvuku datoteke iz OldSend složaka putem LocalSend
+336	Automatski UPnP
+337	Prazan folder
+338	Ne mogu se direktno povezati sa sobom, koristite drugi uređaj.
+339	Povezivanje...
+340	Direktno slanje nije uspjelo: %s
+341	Web
+342	Izaberite jezik
+343	NAT javni savjetnik:
+344	Datoteke:
+345	Ubaci šestcifreni PIN
+346	Vratimo se na uređaje
+347	Detalji uređaja
+348	Nepoznata veličina
+349	Lokalni IPv6
+350	Tihi sati
+351	Transfer preko mreže
+352	Tematska tema crno-bijela
+353	Nepoznato uređaj
+354	Upiši ovaj URL u pregledniku za PC
+355	Još nema favorita, dugotrajno pritisnite uređaj da dodate
+356	Ne mogu otvoriti.
+357	Bjelistički popis
+358	Ime uređaja
+359	Ne uspješno
+360	Pause
+361	Pripremam...
+362	Promjena jezika
+363	Počinje na zapamćenoj mreži, pauza pri odlasku
+364	Primanje... %s KB
+365	Pošalji
+366	Podjeljenje za preuzimanje
+367	Čin padding
+368	Najdraže uređaje
+369	Pro tip: Kombinujte s FRP/Ngrok ili ZeroTier, i popunite generirani javni adres u Direct Connect.
+370	Molimo ubaci IP i port
+371	Vaš javni adres: %s \\n Neka vršnjaci popunite ovo.
+372	Uprovedeno
+373	Primljen, izvlačen...
+374	Lokalno se čuva
+375	NAT Addr: Kliknite sonde desno
+376	Čuva se u povijesti
+377	Srednja
+378	Mreža
+379	Generalni
+380	Izberite način prijenosa
+381	Ne mogu se povezati sa sobom.
+382	Izberite PIN datoteke i generacije
+383	Odbijanje
+384	Napredak
+385	>> [Pustite ovaj folder] <<
+386	Pauzira prijem u tom razdoblju i zatim se automatski nastavlja
+387	Jasno
+388	Dodavanje crne liste
+389	Prati sustav
+390	Ne ispitano
+391	Clear all received files? This cannot be undone
+392	Pošaljanje... %s KB poslat

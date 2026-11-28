@@ -1,389 +1,389 @@
-cancel	Cancel·la
-ui_size_large	Gran
-service_guard	Guarda del servei
-all_deleted	Tot clar.
-year_suffix	/
-cn_status_prepare_failed	Preparar fallida
-recv_request	Recepció de la petició
-set_name	Nom del dispositiu:
-shape_auto	Round Opt (Auto)
-shape_square	Plaça de la força
-record	Recepció de la història
-quick_save_off	Pregunta cada vegada
-silent_install_desc	Requereix Root/Shizuku
-save_album_desc	Guardar fotografies/vides a la galeria
-recv_done	Recebits!
-toast_input_pin	Introduir el PIN de 6 dígits
-unzip_fail	Unzip fallit
-direct_send	Enviar directament
-fingerprint_label	Impressió digital
-folder_prefix	Carpeta
-folder	Carpeta
-stop	Atura
-size	Mida:
-selected_files_fmt	Seleccionats arxius %d (%s)
-connect_recv_btn	Conectar i rebre
-lang_title	Configuracions de llengua
-sending_title	Enviament de fitxer
-delete_all	Elimina-ho tot
-filter_dialog_title	Blocs extens
-fingerprint_phrase	Verificar la frase
-export_log	Registre d'exportació
-pin_code	Codi PIN
-send_done	Enviat!
-service_running	VigilarEnviar Correr
-filter_updated	Filtre actualitzat
-auto_start	Automattic arranc en Boot
-removed_from_list	Eliminat de la llista
-input_direct_ip	IP de la mateixa categoria:Port
-size_label	Mida:
-select_file_gen_pin	Seleccioneu el codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi
-https_enable_desc	Pot afectar els dispositius antics
-close	Tanca
-low_perf_desc	Reducir animacions de la interfaç d'interface
-resume	Resume
-transfer_success	El èxit
-swipe_back	Activa el retrocés dins l’app
-copy_fingerprint	Direcció de còpia
-about_title	Sobre
-battery_stop_desc	S'atura per sota del 15% sense càrrega
-share_failed	Part fall·la
-about_desc_watchsend	Autor: styisme \\n AI Assisted \\n MIT Licència \\n \\n Compatible amb LocalSend v2.2
-resend_queue	Pendent de reenviament
-cn_status_upnp_req	Solicitant la cartografia de puertos UPnP...
-remove_favorite	Eliminar dels favorits
-input_pin_hint	Introdueix el PIN de 6 dígits
-language	Llengua
-quick_save_on	Automàticament accepta tots
-cn_read_failed	Factura de fitxers fallit
-quick_save_paired	Automàtic acceptar favorits
-settings_title	Configuració
-log_empty	Registre buit
-unzip_ok	Unzip èxit
-quick_save	Desament ràpid
-recv_loc_album	Save to album
-theme_dark	Mode fosc
-stun_fail	STUN fallat (NAT simètric)
-favorite_removed	Es retira de les preferides
-add	Afegeix
-port_dialog_title	Port
-auto_wifi	Inici automàtic per Wi-Fi
-cn_upnp_rejected_fmt	Fallit: el router ha rebutjat la mapejada (%d).
-modify_pin	Modificar PIN
-low_perf_mode	Bas rendiment
-recv_failed	Recepció fallida:
-stun_probe_btn	Probe de STUN
-port	Port
-recv_file_title	Recepció de fitxer
-day_yesterday	Ahir.
-receiving_prefix	Recepció...
-share_file	Compartir fitxer
-cn_direct_invalid	Introducir IP i port públic
-total_size_fmt	%s Total
-cn_status_direct_read	Llegir fitxers per enviar directament...
-device_server	Servidor
-cn_status_recv_done	Recepció!
-geek_mode	Mode Geek
-chin_padding_desc	Per a rellotges rodons amb barbilla (por exemple, Moto 360)
-packing	Empachar fitxers...
-timeout	Temps d'espera de descobriment
-getting	- Estic fent...
-transferring	Transferir...
-ipv6_none	IPv6 local: no es troba.
-send_success	Enviat
-received_empty	No received files yet
-sending_percent	Enviant
-clear_all	Despejar tot
-label	Etiqueta
-ip_address	Adreça IP
-silent_install	Installació silenciosa
-backup_import	Importació des de Clipboard
-low_space_refused	Espai insuficient, recepció rebutjada
-contributors	Col·laboradors
-save_dir_label	Respecte a:
-backup	Backup / Restauració
-unknown_file	Arxiu desconegut
-auto_save	Salvar automàticament
-remove_device_fmt	Tap per eliminar (%d)
-clipboard	Clipboard
-day_suffix	
-select_app	Seleccionar Aplicació (APK)
-send_n_files	Enviar el fichier %1
-nat_addr	NAT Addr
-back_prev	Torna a casa
-action	Acció
-text	Text
-files_suffix	Fitxers
-battery_opt	Battery optimization whitelist
-transfer_settings	Transferència
-recv_loc_received	Unified inbox
-clipboard_empty	La taula de gravació està buit.
-add_whitelist	Ajuda a la llista blanca
-edit_btn	Edita
-swipe_back_toast	Desligueu per tornar
-quiet_end	Silenci fins a
-backup_export	Exportació a la placa de gravació
-ip_prefix	IP
-sending_prefix	Enviant...
-about_desc	WatchSend és una eina de transferència de fitxers de nivell geek que trenca convencions. \\n 1. Compatible amb el protocol LocalSend LAN, que dóna suport a Android 2.3+. \\n 2. Original 6 dígits de transferència de contrasenya a través de la xarxa, trencant els límits de la LAN. \\n 3. Suporta connexió P2P directa pública, velocitat i seguretat en les mans. \\n No es necessita servidor, multiplataforma. \\n \\n generació assistida per IA, codi obert: MIT Licència.
-dynamic_color_desc	Seguir el sistema colors de papers de paret
-other	Altres
-auto_save_desc	Automacta acceptar arxius
-manage_acl_desc	Gestionar dispositius de confiança
-selected_files	Arxius seleccionats
-theme_light	Mode de llum
-cn_status_packing	Empachar fitxers...
-no_record	No hi ha registres
-file	Fitxer
-dark_mode	Mode fosc
-start_service	Inicia
-wants_to_send_you	Vol enviar-vos arxius
-sending	Enviant...
-backup_title	Backup i restauració
-timeout_dialog_title	Temps de sortida
-removed	Es retira
-voice_unsupported	Entrada de veu no suportada
-device_mobile	Mobile
-filter_ext_title	Bloquejar exts perillosos
-restart_tip	Canvia de llengua
-send_all_devices	Envia a tots els dispositius
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Respecte a:
-ui_scale_dialog_title	Interfaça d'interface de escala
-battery_opt_off	Tap to open system settings
-device_headless	Servei
-failed_prefix	Ha fallat
-web_enable	Abilitar el compartir a la web
-cn_status_send_done	Enviat, esperant a un pari.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Recebre fallit: %s
-direct_send_done	Envi direct complet!
-pair_qr	Pairing QR
-compress_image	Comprimeix imatges abans d'enviar
-cn_upnp_exception_fmt	Error: %s
-settings	Configuració
-ui_size_small	Petit
-round_screen_opt_desc	Prevenir la ruptura de la vora
-author	Autor
-interrupted	Interrompuda
-auto_wifi_list	Xarxes Wi-Fi recordades
-input_ip	IP manual
-cn_status_send_failed_fmt	Enviar fallit: %s
-timeout_settings	Recerca de temps de sortida
-not_selected	No s'ha seleccionat fixi
-ipv6_local	IPv6 local: [%s]:53317 (con connexió directa)
-gen_pin_send	Generar PIN i enviar
-files_count_fmt	%d Arxius
-remove_whitelist	Eliminar la llista blanca
-prepare_failed	Preparar fallida
-saved_to_dir_toast	Es guardà en àlbum/descargades
-media	Multimèdia
-send_completed	Enviat
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Vol enviar-vos arxius
-battery_stop	Pausa amb bateria baixa
-running	En marxa
-pin_on	PIN actual:
-empty_scanning	Escanir...
-month_suffix	/
-protocol_label	Protocol
-probing	- La sonda...
-pin_off	PIN: desactivat
-use_pin	Abilitar el PIN
-use_pin_desc	Mantenir la seguretat
-quiet_start	Silenci des de
-device_desktop	PC
-receiving_title	Recepció de fitxer
-manage_acl	Gestionar la llista blanca/negra
-web_enable_desc	Transferència de navegador
-blacklist_title	Llista de denegades
-recv_completed	Recepció
-about	Quant a
-swipe_back_desc	Activat: es bloqueja el retrocés del sistema i es fa servir el gest dins la interfície. Desactivat: torna el retrocés del sistema
-view_blacklist	Visualizació de listes negres
-not_set	No està establert
-cn_upnp_api_err	Fallit: error de l'API del router UPnP.
-unzipping	Desferir-se...
-direct_mode	Mode P2P directe
-slow_mode_desc	Limita la transferència a 1,5 MB/s per reduir calor i consum
-save_album	Desa a l'àlbum
-acl_dialog_title	Lista blanca/lista negra
-app	Aplicació
-web_qr	URL web
-input_text	Enviar un missatge
-cross_net_desc	No cal la mateixa connexió Wi-Fi, canal de geek.
-edit	Edita
-auto_start_desc	Correr en fons
-voice_input	Voces
-received	Recepció
-completed	Completat
-remaining	ETA
-accept	Accepta
-add_btn	+ Ajuntar
-direct_failed	Direct fallida:
-remark_label	Sobrenom
-preparing_direct	Preparant direct...
-anim	Animació de la UI
-device	Dispositiu
-nearby_devices	Dispositius propers
-send_file	Enviar fitxer
-ipv6_not_found	IPv6 públic no es troba
-scan	Escanir
-share_log_missing	File de registre no es troba
-cross_net	La xarxa transversal
-filter_ext_hint	Extensions de bloc (comma separada, vaga per desactivar)
-devices_nearby	Dispositius propers
-save_fail	Salvar fallida
-screen_shape	Forma de pantalla
-manual_device	Dispositiu manual
-no_device_scan	Sense dispositius, toqueu per escanejar
-recv_unzipping	Recepció, extracció...
-file_count	Arxius: %d
-receive	Recepció
-stopped	Aturat
-cn_direct_send	Enviar directament Seleccionat
-https_enable	Abilitar HTTPS
-added_to_list	Aregut a la llista
-manage_list	Gestió de listes
-confirm	Confirma
-stop_service	Atura
-open_file	Obre el fitxer
-pin_title_dialog	Modificar PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	IPv6 local: [%s]:53317 (con connexió directa)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Enviar fitxer
-selected_prefix	Seleccionat
-round_screen_opt	Opt de pantalla rodona
-clear_all_files	Elimina-ho tot
-cn_upnp_notfound	Fallit: no es troba cap router UPnP.
-input_address	Direcció d'entrada
-select_folder_send	>> [Enviar aquesta carpeta] <<
-service_ready	Transferència de fitxer LAN preparada, toqueu per retornar
-about_credits	Autor \\n styisme \\n \\n Contribuents \\n AI Assistent (LLM)
-clear_all_files_btn	Esborrar tots els arxius
-install_apk	Installació
-from_device	Des de l'aparell
-add_ip	Ajuda IP
-auto_whitelist_desc	Només dispositius de llista blanca
-remove_blacklist	Eliminar l'lista negra
-nat_public_untested	NAT Public Addr: No comprovat
-direct_sending	Envi directe...
-stun_probe	Probe de STUN
-read_failed	La lectura fallida
-file_not_found	File no trobat
-favorite_added	A més de les preferides
-send_failed	Enviar fracassat
-speed	Velocitat
-cn_status_packaged	Empachats, estableixent canal...
-cn_gen_pin_send	Generar PIN i enviar
-theme_auto	Seguir el sistema
-cn_status_direct_send	Enviant per via pública directa...
-device_security	Dispositiu i seguretat
-theme_mode	Mode de tema
-recv_by_date	Split by date
-add_files	Anexar arxius
-start	Inicia
-dynamic_color	Color dinàmic
-calculating	Calculant...
-manage	Gestionar
-cn_status_direct_done	Envi direct complet!
-compress_image_desc	Redueix imatges de més de 720 px
-auto_whitelist	Auto salvar favorits
-stun_wait	Estoc de la sonda...
-shape_round	Ronda de força
-select_title_desc	Seleccionar contingut
-save_history_desc	Registros de transferència
-packed_connecting	Empachats, connectant...
-cn_selected_fmt	%d arxius seleccionats, total de %s
-current_file	Arxiu actual
-list_empty	La llista és buit.
-pin_incorrect	El PIN incorrecte, torna a intentar-ho.
-ui_size	Dimensió de la UI
-cn_status_connecting	Conectar...
-import_ok	Importats
-delete_confirm	Delete this file?
-view_whitelist	Vista de la llista blanca
-add_favorite	Afegeix als preferits
-received_files	Received files
-delete_record	Eliminar registres
-ip_format_error	Format IP inváli
-slow_mode	Mode lent
-cn_upnp_off	Fallit: el router pot tenir UPnP desactivat.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Recepció mitjançant notificació
-resend_queue_fmt	%d fitxers van fallar l'última vegada. Reenviar ara?
-port_settings	Configuracions de port
-service_guard_desc	Reinicia el servei si el sistema el tanca (comprovació cada ~15 min)
-log	Registre
-unzip	Desliure a la dirrent actual
-enter_pin	Introducir el PIN del receptor
-receive_request	Request de fitxers entrants
-select_title	Seleccioneu
-cn_status_direct_pct_fmt	Enviament directe... %d%% (%s/%s KB)
-receive_history	Historial de recepció
-copied_hint	S'ha copiat al porta-retalls
-no_app	No hi ha aplicacions
-export_ok	Exportats
-no_device	Cap dispositiu — toca per escanejar
-receive_notif_desc	Requereix permís del sistema
-download_share_desc	Deixar que els dispositius LAN treguin arxius de les seves carregades OldSend a través de LocalSend
-upnp_punch	Autoproclamada
-empty_folder	Carregador buit
-cn_status_self	No es pot connectar directament amb si mateix, utilitza un altre dispositiu.
-connecting	Conectar...
-cn_status_direct_failed_fmt	Enviament directe fallit: %s
-device_web	Web
-select_lang	Seleccionar la llengua
-stun_ok	NAT Addr públic:
-files_count_prefix	Fitxers
-cn_pin_invalid	Introdueix el PIN de 6 dígits
-return_to_devices	Tornar als dispositius
-device_details	Detalls del dispositiu
-unknown_size	Dimensió desconeguda
-local_ipv6	IPv6 local
-quiet_hours	Hores silencioses
-cross_net_title	Transferència transnacional
-dark_mode_desc	Temàtica en blanc/negre
-unknown_device	Dispositiu desconegut
-web_qr_desc	Escriure aquesta URL en el navegador de la PC
-favorites_empty	No hi ha favorits encara, premeu un dispositiu per afegir
-cannot_open	No es pot obrir
-whitelist_title	Llista de permeses
-device_name_title	Nom del dispositiu:
-failed	Ha fallat
-pause	Pause
-preparing	Preparar-se...
-lang_switched	Canvia de llengua
-auto_wifi_desc	Comença a escoltar en una xarxa recordada i s'atura en sortir
-cn_status_receiving_fmt	Recebre... %s KB
-send	Envia
-download_share	Compartir per descarregar
-chin_padding	Padding de la camina
-favorites	Dispositius preferits
-advanced_tip	Propòsit: Combina amb FRP/Ngrok o ZeroTier, i rellena l'adreça pública generada en Direct Connect.
-toast_input_ip	Introduir IP i port de la seva parella
-cn_upnp_ok_fmt	La seva adreça pública: %s \\n Deixeu que el seu company omplieu això.
-update_success	Actualitzat
-cn_status_recv_unzip	Recepció, extracció...
-saved_to_local	Salvadors locals
-stun_tip	NAT Addr: Clica en la sonda a la dreta
-save_history	Desa a l'historial
-ui_size_medium	Mediu
-network	Xarxa
-general	General
-select_mode	Seleccioneu el mode de transferència
-direct_self	No es pot connectar amb el mateix.
-gen_pin_btn	Seleccioneu el codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi
-reject	Rejecció
-total_progress	Progressos
-send_folder	>> [Enviar aquesta carpeta] <<
-quiet_hours_desc	Pausa la recepció en aquest interval i es reprèn sola
-clear	Clar
-add_blacklist	Ajuda a la llista negra
-follow_system	Segueix el sistema
-not_probed	No sondat
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Enviant... %s KB enviat
+0	Cancel·la
+1	Gran
+2	Guarda del servei
+3	Tot clar.
+4	/
+5	Preparar fallida
+6	Recepció de la petició
+7	Nom del dispositiu:
+8	Round Opt (Auto)
+9	Plaça de la força
+10	Recepció de la història
+11	Pregunta cada vegada
+12	Requereix Root/Shizuku
+13	Guardar fotografies/vides a la galeria
+14	Recebits!
+15	Introduir el PIN de 6 dígits
+16	Unzip fallit
+17	Enviar directament
+18	Impressió digital
+19	Carpeta
+20	Carpeta
+21	Atura
+22	Mida:
+23	Seleccionats arxius %d (%s)
+24	Conectar i rebre
+25	Configuracions de llengua
+26	Enviament de fitxer
+27	Elimina-ho tot
+28	Blocs extens
+29	Verificar la frase
+30	Registre d'exportació
+31	Codi PIN
+32	Enviat!
+33	VigilarEnviar Correr
+34	Filtre actualitzat
+35	Automattic arranc en Boot
+36	Eliminat de la llista
+37	IP de la mateixa categoria:Port
+38	Mida:
+39	Seleccioneu el codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi
+40	Pot afectar els dispositius antics
+41	Tanca
+42	Reducir animacions de la interfaç d'interface
+43	Resume
+44	El èxit
+45	Activa el retrocés dins l’app
+46	Direcció de còpia
+48	Sobre
+49	S'atura per sota del 15% sense càrrega
+50	Part fall·la
+52	Autor: styisme \\n AI Assisted \\n MIT Licència \\n \\n Compatible amb LocalSend v2.2
+53	Pendent de reenviament
+54	Solicitant la cartografia de puertos UPnP...
+55	Eliminar dels favorits
+56	Introdueix el PIN de 6 dígits
+57	Llengua
+58	Automàticament accepta tots
+59	Factura de fitxers fallit
+60	Automàtic acceptar favorits
+61	Configuració
+62	Registre buit
+63	Unzip èxit
+64	Desament ràpid
+65	Save to album
+66	Mode fosc
+67	STUN fallat (NAT simètric)
+68	Es retira de les preferides
+69	Afegeix
+70	Port
+71	Inici automàtic per Wi-Fi
+72	Fallit: el router ha rebutjat la mapejada (%d).
+73	Modificar PIN
+74	Bas rendiment
+75	Recepció fallida:
+76	Probe de STUN
+77	Port
+78	Recepció de fitxer
+79	Ahir.
+80	Recepció...
+81	Compartir fitxer
+82	Introducir IP i port públic
+83	%s Total
+84	Llegir fitxers per enviar directament...
+85	Servidor
+86	Recepció!
+87	Mode Geek
+88	Per a rellotges rodons amb barbilla (por exemple, Moto 360)
+89	Empachar fitxers...
+90	Temps d'espera de descobriment
+91	- Estic fent...
+92	Transferir...
+93	IPv6 local: no es troba.
+94	Enviat
+95	No received files yet
+96	Enviant
+97	Despejar tot
+98	Etiqueta
+99	Adreça IP
+100	Installació silenciosa
+101	Importació des de Clipboard
+102	Espai insuficient, recepció rebutjada
+103	Col·laboradors
+104	Respecte a:
+105	Backup / Restauració
+106	Arxiu desconegut
+107	Salvar automàticament
+108	Tap per eliminar (%d)
+109	Clipboard
+110	
+111	Seleccionar Aplicació (APK)
+112	Enviar el fichier %1
+113	NAT Addr
+114	Torna a casa
+115	Acció
+116	Text
+117	Fitxers
+118	Battery optimization whitelist
+119	Transferència
+120	Unified inbox
+121	La taula de gravació està buit.
+122	Ajuda a la llista blanca
+123	Edita
+124	Desligueu per tornar
+125	Silenci fins a
+126	Exportació a la placa de gravació
+127	IP
+128	Enviant...
+129	WatchSend és una eina de transferència de fitxers de nivell geek que trenca convencions. \\n 1. Compatible amb el protocol LocalSend LAN, que dóna suport a Android 2.3+. \\n 2. Original 6 dígits de transferència de contrasenya a través de la xarxa, trencant els límits de la LAN. \\n 3. Suporta connexió P2P directa pública, velocitat i seguretat en les mans. \\n No es necessita servidor, multiplataforma. \\n \\n generació assistida per IA, codi obert: MIT Licència.
+130	Seguir el sistema colors de papers de paret
+131	Altres
+132	Automacta acceptar arxius
+133	Gestionar dispositius de confiança
+134	Arxius seleccionats
+135	Mode de llum
+136	Empachar fitxers...
+137	No hi ha registres
+138	Fitxer
+139	Mode fosc
+140	Inicia
+141	Vol enviar-vos arxius
+142	Enviant...
+143	Backup i restauració
+144	Temps de sortida
+145	Es retira
+146	Entrada de veu no suportada
+147	Mobile
+148	Bloquejar exts perillosos
+149	Canvia de llengua
+150	Envia a tots els dispositius
+151	Receive location
+152	PIN:
+153	Respecte a:
+154	Interfaça d'interface de escala
+155	Tap to open system settings
+156	Servei
+157	Ha fallat
+158	Abilitar el compartir a la web
+159	Enviat, esperant a un pari.
+160	Already whitelisted
+161	Recebre fallit: %s
+162	Envi direct complet!
+163	Pairing QR
+164	Comprimeix imatges abans d'enviar
+165	Error: %s
+166	Configuració
+167	Petit
+168	Prevenir la ruptura de la vora
+169	Autor
+170	Interrompuda
+171	Xarxes Wi-Fi recordades
+172	IP manual
+173	Enviar fallit: %s
+174	Recerca de temps de sortida
+175	No s'ha seleccionat fixi
+176	IPv6 local: [%s]:53317 (con connexió directa)
+177	Generar PIN i enviar
+178	%d Arxius
+179	Eliminar la llista blanca
+180	Preparar fallida
+181	Es guardà en àlbum/descargades
+182	Multimèdia
+183	Enviat
+184	Automatic
+185	Delete
+186	Vol enviar-vos arxius
+187	Pausa amb bateria baixa
+188	En marxa
+189	PIN actual:
+190	Escanir...
+191	/
+192	Protocol
+193	- La sonda...
+194	PIN: desactivat
+195	Abilitar el PIN
+196	Mantenir la seguretat
+197	Silenci des de
+198	PC
+199	Recepció de fitxer
+200	Gestionar la llista blanca/negra
+201	Transferència de navegador
+202	Llista de denegades
+203	Recepció
+204	Quant a
+205	Activat: es bloqueja el retrocés del sistema i es fa servir el gest dins la interfície. Desactivat: torna el retrocés del sistema
+206	Visualizació de listes negres
+207	No està establert
+208	Fallit: error de l'API del router UPnP.
+209	Desferir-se...
+210	Mode P2P directe
+211	Limita la transferència a 1,5 MB/s per reduir calor i consum
+212	Desa a l'àlbum
+213	Lista blanca/lista negra
+214	Aplicació
+215	URL web
+216	Enviar un missatge
+217	No cal la mateixa connexió Wi-Fi, canal de geek.
+218	Edita
+219	Correr en fons
+220	Voces
+221	Recepció
+222	Completat
+223	ETA
+224	Accepta
+225	+ Ajuntar
+226	Direct fallida:
+227	Sobrenom
+228	Preparant direct...
+229	Animació de la UI
+230	Dispositiu
+231	Dispositius propers
+232	Enviar fitxer
+233	IPv6 públic no es troba
+234	Escanir
+235	File de registre no es troba
+236	La xarxa transversal
+237	Extensions de bloc (comma separada, vaga per desactivar)
+238	Dispositius propers
+239	Salvar fallida
+240	Forma de pantalla
+241	Dispositiu manual
+242	Sense dispositius, toqueu per escanejar
+243	Recepció, extracció...
+244	Arxius: %d
+245	Recepció
+246	Aturat
+247	Enviar directament Seleccionat
+248	Abilitar HTTPS
+250	Aregut a la llista
+251	Gestió de listes
+252	Confirma
+253	Atura
+254	Obre el fitxer
+255	Modificar PIN
+256	PIN: %s
+257	IPv6 local: [%s]:53317 (con connexió directa)
+258	Scan to pair: address, port and PIN in one code
+259	Enviar fitxer
+260	Seleccionat
+261	Opt de pantalla rodona
+262	Elimina-ho tot
+263	Fallit: no es troba cap router UPnP.
+264	Direcció d'entrada
+265	>> [Enviar aquesta carpeta] <<
+266	Transferència de fitxer LAN preparada, toqueu per retornar
+267	Autor \\n styisme \\n \\n Contribuents \\n AI Assistent (LLM)
+268	Esborrar tots els arxius
+269	Installació
+270	Des de l'aparell
+271	Ajuda IP
+272	Només dispositius de llista blanca
+273	Eliminar l'lista negra
+274	NAT Public Addr: No comprovat
+275	Envi directe...
+276	Probe de STUN
+277	La lectura fallida
+278	File no trobat
+279	A més de les preferides
+280	Enviar fracassat
+281	Velocitat
+282	Empachats, estableixent canal...
+283	Generar PIN i enviar
+285	Seguir el sistema
+286	Enviant per via pública directa...
+287	Dispositiu i seguretat
+288	Mode de tema
+289	Split by date
+290	Anexar arxius
+291	Inicia
+292	Color dinàmic
+293	Calculant...
+294	Gestionar
+295	Envi direct complet!
+296	Redueix imatges de més de 720 px
+297	Auto salvar favorits
+298	Estoc de la sonda...
+299	Ronda de força
+300	Seleccionar contingut
+301	Registros de transferència
+302	Empachats, connectant...
+303	%d arxius seleccionats, total de %s
+304	Arxiu actual
+305	La llista és buit.
+306	El PIN incorrecte, torna a intentar-ho.
+307	Dimensió de la UI
+308	Conectar...
+309	Importats
+310	Delete this file?
+311	Vista de la llista blanca
+312	Afegeix als preferits
+313	Received files
+314	Eliminar registres
+315	Format IP inváli
+316	Mode lent
+317	Fallit: el router pot tenir UPnP desactivat.
+318	Put received files into date subfolders
+319	Recepció mitjançant notificació
+320	%d fitxers van fallar l'última vegada. Reenviar ara?
+321	Configuracions de port
+322	Reinicia el servei si el sistema el tanca (comprovació cada ~15 min)
+323	Registre
+324	Desliure a la dirrent actual
+325	Introducir el PIN del receptor
+326	Request de fitxers entrants
+327	Seleccioneu
+328	Enviament directe... %d%% (%s/%s KB)
+329	Historial de recepció
+330	S'ha copiat al porta-retalls
+331	No hi ha aplicacions
+332	Exportats
+333	Cap dispositiu — toca per escanejar
+334	Requereix permís del sistema
+335	Deixar que els dispositius LAN treguin arxius de les seves carregades OldSend a través de LocalSend
+336	Autoproclamada
+337	Carregador buit
+338	No es pot connectar directament amb si mateix, utilitza un altre dispositiu.
+339	Conectar...
+340	Enviament directe fallit: %s
+341	Web
+342	Seleccionar la llengua
+343	NAT Addr públic:
+344	Fitxers
+345	Introdueix el PIN de 6 dígits
+346	Tornar als dispositius
+347	Detalls del dispositiu
+348	Dimensió desconeguda
+349	IPv6 local
+350	Hores silencioses
+351	Transferència transnacional
+352	Temàtica en blanc/negre
+353	Dispositiu desconegut
+354	Escriure aquesta URL en el navegador de la PC
+355	No hi ha favorits encara, premeu un dispositiu per afegir
+356	No es pot obrir
+357	Llista de permeses
+358	Nom del dispositiu:
+359	Ha fallat
+360	Pause
+361	Preparar-se...
+362	Canvia de llengua
+363	Comença a escoltar en una xarxa recordada i s'atura en sortir
+364	Recebre... %s KB
+365	Envia
+366	Compartir per descarregar
+367	Padding de la camina
+368	Dispositius preferits
+369	Propòsit: Combina amb FRP/Ngrok o ZeroTier, i rellena l'adreça pública generada en Direct Connect.
+370	Introduir IP i port de la seva parella
+371	La seva adreça pública: %s \\n Deixeu que el seu company omplieu això.
+372	Actualitzat
+373	Recepció, extracció...
+374	Salvadors locals
+375	NAT Addr: Clica en la sonda a la dreta
+376	Desa a l'historial
+377	Mediu
+378	Xarxa
+379	General
+380	Seleccioneu el mode de transferència
+381	No es pot connectar amb el mateix.
+382	Seleccioneu el codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi de codi
+383	Rejecció
+384	Progressos
+385	>> [Enviar aquesta carpeta] <<
+386	Pausa la recepció en aquest interval i es reprèn sola
+387	Clar
+388	Ajuda a la llista negra
+389	Segueix el sistema
+390	No sondat
+391	Clear all received files? This cannot be undone
+392	Enviant... %s KB enviat

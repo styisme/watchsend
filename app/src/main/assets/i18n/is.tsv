@@ -1,389 +1,389 @@
-cancel	Hætta við
-ui_size_large	Stór
-service_guard	Þjónustuvörður
-all_deleted	Allt í lagi.
-year_suffix	/
-cn_status_prepare_failed	Búið að undirbúa mistekkið
-recv_request	Fáðu inn beiðni
-set_name	Nöfn tæki
-shape_auto	Umsókn (Auto)
-shape_square	Orkutorg
-record	Láttu sögu heyra
-quick_save_off	Spurdu alltaf.
-silent_install_desc	Krafist af Root/Shizuku
-save_album_desc	Geymdu myndum/myndum í galleríu
-recv_done	Fékkst! Lagt í niðurhal.
-toast_input_pin	Vinsamlegast skráðu 6 stafræna PIN-númer
-unzip_fail	Unzip mislögð
-direct_send	Sendaðu beint
-fingerprint_label	Fingrafar
-folder_prefix	[Földa]
-folder	Skilti
-stop	Stöðva
-size	Stærð
-selected_files_fmt	Veldu %d gögnum (%s)
-connect_recv_btn	Tengdu og fá
-lang_title	Talstiltökur
-sending_title	Sending skrá
-delete_all	Skildu allt
-filter_dialog_title	Hlutfall á aðalhlutverki
-fingerprint_phrase	Gakktu úr sögunni
-export_log	Útflutningsskrá
-pin_code	PIN kóða
-send_done	Sendađ!
-service_running	HorfðuSend Running
-filter_updated	Uppfærð sía
-auto_start	Sjálfvirk upphaf á kjarn
-removed_from_list	Afslátt úr lista
-input_direct_ip	Samtals IP:Stórt
-size_label	Stærð:
-select_file_gen_pin	Veldu skrá og kynslóð PIN
-https_enable_desc	Getur haft áhrif á gamla tæki
-close	Loka
-low_perf_desc	Færðu niður snertingu á notkunartímabilinu
-resume	Resume
-transfer_success	Árangur
-swipe_back	Virkja bakvagn innan apps
-copy_fingerprint	Útgáfa
-about_title	Um
-battery_stop_desc	Stöðvast undir 15% án hleðslu
-share_failed	Hlutfall
-about_desc_watchsend	Höfundur: styisme \\n AI aðstoðað \\n MIT leyfi \\n \\n Samhæft við LocalSend v2.2
-resend_queue	Bíður endursendingar
-cn_status_upnp_req	Ég biđ um uppsjá á UPnP-portum...
-remove_favorite	Afsækja úr uppáhalds
-input_pin_hint	Settu inn 6 stafræna PIN
-language	Tungumál
-quick_save_on	Sjálfvirk samþykki allt
-cn_read_failed	Lestu skrá ekki
-quick_save_paired	Sjálfvirk samþykki uppáhalds
-settings_title	Stillingar
-log_empty	Log er tómt
-unzip_ok	Afslátt af skránni
-quick_save	Hraðvistun
-recv_loc_album	Save to album
-theme_dark	Dunkra aðferð
-stun_fail	STUN mislögð (Symmetric NAT)
-favorite_removed	Taktu úr uppáhalds
-add	Að bæta við
-port_dialog_title	Hafn
-auto_wifi	Sjálfvirk ræsing eftir Wi-Fi
-cn_upnp_rejected_fmt	Hrædd: Ruter hafnaði kortun (%d).
-modify_pin	Breyta PIN-num
-low_perf_mode	Lágur árangur
-recv_failed	Fylgist ekki:
-stun_probe_btn	Stunningskönnun
-port	Hafn
-recv_file_title	Fáðu skrá
-day_yesterday	Í gær.
-receiving_prefix	Ég er að fá...
-share_file	Deildu skrá
-cn_direct_invalid	Sækja póst og IP-skipulag
-total_size_fmt	Total %s
-cn_status_direct_read	Lesir skrá til ađ senda beint...
-device_server	Þjónn
-cn_status_recv_done	Fékkst! Útflutningsflutnaður
-geek_mode	Geek stíl
-chin_padding_desc	Til hringlaga klukkustunda með kin (t.d. Moto 360)
-packing	Pakka gögnum...
-timeout	Uppdagingarstímur
-getting	Ég er ađ...
-transferring	-Færir mig...
-ipv6_none	Lokalt IPv6: Ekki fundið.
-send_success	Sendað
-received_empty	No received files yet
-sending_percent	Sending
-clear_all	Skildu allt.
-label	Merkingar
-ip_address	IP-síminn
-silent_install	Sákinn uppsetningur
-backup_import	Innflutningur frá klippborði
-low_space_refused	Ekki nóg pláss, móttöku hafnað
-contributors	Framleiðendur
-save_dir_label	Sláðu í:
-backup	Stöfn / endurreisn
-unknown_file	Óþekkt skrá
-auto_save	Sjálfvirk vistun
-remove_device_fmt	Tökum til að fjarlægja (%d)
-clipboard	Flipflötur
-day_suffix	
-select_app	Veldu App (APK)
-send_n_files	Sendaðu %1 skrá (s)
-nat_addr	NAT Addr
-back_prev	Farðu aftur.
-action	Aðgerðir
-text	Texti
-files_suffix	skrár \\n
-battery_opt	Battery optimization whitelist
-transfer_settings	Útfærsla
-recv_loc_received	Unified inbox
-clipboard_empty	Skráningskjöldin eru tómar.
-add_whitelist	Bæta við hvítum lista
-edit_btn	Ritsettu
-swipe_back_toast	Svísa til að fara aftur
-quiet_end	Þögn til
-backup_export	Útflutningur til klippaborðs
-ip_prefix	IP
-sending_prefix	Sending...
-about_desc	WatchSend er geek-þétt skrá flutning tól sem brýtur samningar. \\n 1. Fullt samhæft við LocalSend LAN forrit, styðja Android 2.3 + \\n 2. upprunalegt 6 stafrænt lykilorð milli netflutningur, brjóta LAN mörk. \\n 3. Styrkir opinber P2P beina tengingu, hraða og öryggi í höndum þínum. \\n Engin netþjónn þarf, fjöl-vettvang. \\n \\n AI-stuðnuð kynslóð, opinn heimild: MIT leyfi.
-dynamic_color_desc	Fylgdu kerfi veggfóður litum
-other	Önnur
-auto_save_desc	Sjálfvirk samþykki skrár
-manage_acl_desc	Stjórnaðu áreiðanlegum tækjum
-selected_files	Veldu skráir
-theme_light	Ljóstilgangur
-cn_status_packing	Pakka gögnum...
-no_record	Engin skrá
-file	Skrá
-dark_mode	Dunkra aðferð
-start_service	Byrjaðu
-wants_to_send_you	Hann vill senda þér skrár.
-sending	Sending...
-backup_title	Aðstaða og endurreisn
-timeout_dialog_title	Tímaskipti
-removed	Afslátt
-voice_unsupported	Röddar innfærslur ekki styðtar
-device_mobile	Fjarlægur
-filter_ext_title	Fjarlægja hættulega útflutning
-restart_tip	Tölur breytist
-send_all_devices	Sendu á öll tæki
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Sláðu í:
-ui_scale_dialog_title	Hlutverk fyrir notendur
-battery_opt_off	Tap to open system settings
-device_headless	Þjónusta
-failed_prefix	Hringinn:
-web_enable	Leyfaðu að deila á netinu
-cn_status_send_done	Sendir, bíđandi eftir félagi.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Fylgist ekki: %s
-direct_send_done	Strax sending fullkominn!
-pair_qr	Pairing QR
-compress_image	Þjappa myndum fyrir sendingu
-cn_upnp_exception_fmt	Ráðstefna: %s
-settings	Stillingar
-ui_size_small	Lítil
-round_screen_opt_desc	Til að koma í veg fyrir að brúnin sé skorin
-author	Höfundur
-interrupted	Styttur
-auto_wifi_list	Skráð Wi-Fi net
-input_ip	Handvirk IP
-cn_status_send_failed_fmt	Senda ekki: %s
-timeout_settings	Leitaðu á tíma
-not_selected	Ekki valinn skrá
-ipv6_local	Lokalt IPv6: [%s]:53317 (Skraut tenging)
-gen_pin_send	Gerðu PIN og sendu
-files_count_fmt	%d skrár
-remove_whitelist	Afnema hvítlista
-prepare_failed	Búið að undirbúa mistekkið
-saved_to_dir_toast	Geymt í plötu / niðurhal
-media	Fjölmiðlar
-send_completed	Sendað
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Hann vill senda þér skrár.
-battery_stop	Hlé við lága rafhlöðu
-running	Í gangi
-pin_on	Núverandi PIN:
-empty_scanning	Skanning...
-month_suffix	/
-protocol_label	Umræður
-probing	Sķndunar...
-pin_off	PIN: Óvirkt
-use_pin	Hægt að hafa PIN-númer
-use_pin_desc	Stærja öryggi
-quiet_start	Þögn frá
-device_desktop	PC
-receiving_title	Fylginn sem er að fá
-manage_acl	Stjórna hvítu / svarta lista
-web_enable_desc	Browser flutningur
-blacklist_title	Svart lista
-recv_completed	Fékk
-about	Um
-swipe_back_desc	Kveikt: kerfisbakvagn er lokað og farið til baka með stroki á skjánum. Slökkt: kerfisbakvagn virkar aftur
-view_blacklist	Sjá svart lista
-not_set	Ekki sett
-cn_upnp_api_err	Hrædd: router uppnP API mistök.
-unzipping	- Ég er ađ opna...
-direct_mode	Bein P2P-aðferð
-slow_mode_desc	Takmarka flutning við 1,5 MB/s til að minnka hita og orku
-save_album	Vista í albúmi
-acl_dialog_title	Hvítur list/svarur list
-app	App
-web_qr	Vefsýni
-input_text	Senduðu sms
-cross_net_desc	Ekki ūarf sama Wi-Fi, geek-kanala.
-edit	Ritsettu
-auto_start_desc	Hræðju í bakgrunni
-voice_input	Rödd
-received	Fékk
-completed	Lokið
-remaining	Framkvæmdahorf
-accept	Samþykkja
-add_btn	+ Bættu við
-direct_failed	Beint mistekist:
-remark_label	Hægt að hafa
-preparing_direct	Ég er að undirbúa beint...
-anim	Gengivefnismynd
-device	Tæki
-nearby_devices	Tæki í nágrenninu
-send_file	Senda skrá
-ipv6_not_found	Almenni IPv6 fannst ekki
-scan	Skanning
-share_log_missing	Ekki fundist skrá
-cross_net	Þverfjarn
-filter_ext_hint	Fjarlægingar fyrir blokkar (slátt með komma, tómt til að útiloka)
-devices_nearby	Tæki í nágrenninu
-save_fail	Slátt
-screen_shape	Skjáform
-manual_device	Handbúnaður
-no_device_scan	Engar tæki, snerttu til að skanna
-recv_unzipping	Fékk, tók...
-file_count	Skrár: %d
-receive	Móttaka
-stopped	Stoppað
-cn_direct_send	Senda beint valinn
-https_enable	Að leyfa HTTPS
-added_to_list	Bætt við lista
-manage_list	Listaforstjóri
-confirm	Staðfesta
-stop_service	Hættu.
-open_file	Opnuð skrá
-pin_title_dialog	Breyta PIN-num
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Lokalt IPv6: [%s]:53317 (Skraut tenging)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Senda skrá
-selected_prefix	Velduð
-round_screen_opt	Runda skjár val
-clear_all_files	Skildu allt
-cn_upnp_notfound	Hringinn: engin UPnP leiðara fannst.
-input_address	Indasöfn
-select_folder_send	>> [Send þetta möppu] <<
-service_ready	LAN skrá flutningur tilbúinn, smelltu til að skila
-about_credits	Höfundur \\n styisme \\n \\n þátttakendur \\n AI aðstoðarmaður (LLM)
-clear_all_files_btn	Afslátu allar skrár
-install_apk	Setja upp
-from_device	Frá tækinu
-add_ip	Bæta við IP
-auto_whitelist_desc	Aðeins tækin sem eru á hvíta lista
-remove_blacklist	Afnema svartlista
-nat_public_untested	NAT opinberur viðmælendur: Óprófað
-direct_sending	Beint sending...
-stun_probe	Stunningskönnun
-read_failed	Lestu ekki
-file_not_found	Skrár ekki fundin
-favorite_added	Bætt í uppáhalds
-send_failed	Sendað ekki
-speed	Hrað
-cn_status_packaged	Pakkað, stofnað kanal...
-cn_gen_pin_send	Gerðu PIN og sendu
-theme_auto	Fylgstu kerfinu
-cn_status_direct_send	Sending í gegnum almenning beint...
-device_security	Tæki og öryggi
-theme_mode	Þemalag
-recv_by_date	Split by date
-add_files	Lögðu skrá í
-start	Byrja
-dynamic_color	Dýrfarinn
-calculating	Ég reikna út...
-manage	Stjórnaðu
-cn_status_direct_done	Strax sending fullkominn!
-compress_image_desc	Minnka myndir yfir 720 px
-auto_whitelist	Sjálfvirk spara uppáhalds
-stun_wait	Stunning...
-shape_round	Styrkjuhringur
-select_title_desc	Veldu efni
-save_history_desc	Skrásetningar á flutningskrá
-packed_connecting	Pakkað, tengt...
-cn_selected_fmt	Vörðuð %d skrá, samtals %s
-current_file	Núverandi skrá
-list_empty	Listið er tómt.
-pin_incorrect	Rangur PIN, prófaðu aftur.
-ui_size	Stærð við notkunartíma
-cn_status_connecting	Hlutverk.
-import_ok	Útflutnings
-delete_confirm	Delete this file?
-view_whitelist	Sjá hvítlist
-add_favorite	Bæta í uppáhalds
-received_files	Received files
-delete_record	Skildu skrá
-ip_format_error	Ógildi IP-skrá
-slow_mode	Hægur hamur
-cn_upnp_off	Hrædd: Rútari getur verið með UPnP slökkt.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Fylgstu með tilkynningu
-resend_queue_fmt	%d skrár mistókust síðast. Senda aftur núna?
-port_settings	Stöðvun á höfn
-service_guard_desc	Endurræsir þjónustuna ef kerfið stöðvar hana (athugun u.þ.b. á 15 mín. fresti)
-log	Log
-unzip	Skildu af stað á núverandi
-enter_pin	Fylltu inn PIN móttakarinnar
-receive_request	Innkomandi skráarsöfnun
-select_title	Veldu
-cn_status_direct_pct_fmt	Beint sending... %d%% (%s/%s KB)
-receive_history	Móttökusaga
-copied_hint	Skýrt á klippborð
-no_app	Engar forrit
-export_ok	Útflutningsverð
-no_device	Engin tæki — ýttu til að skanna
-receive_notif_desc	Krafist að leyfi fyrir kerfið
-download_share_desc	Láttu LAN tæki draga skrár úr OldSend möppunum þínum með LocalSend
-upnp_punch	Sjálfvirk uppbygging
-empty_folder	Töldu möppuna
-cn_status_self	Ekki hægt að tengjast sjálf, nota aðra tæki.
-connecting	Hlutverk.
-cn_status_direct_failed_fmt	Sending fellur ekki: %s
-device_web	Vefur
-select_lang	Veldu tungumál
-stun_ok	NAT opinberur viðmælendur:
-files_count_prefix	Skrár:
-cn_pin_invalid	Settu inn 6 stafræna PIN
-return_to_devices	Til baka við tæki
-device_details	Upplýsingar um tækið
-unknown_size	Óþekkt stærð
-local_ipv6	Umhverfis IPv6
-quiet_hours	Þöglar klukkustundir
-cross_net_title	Þverfjarlægur flutningur
-dark_mode_desc	Svart/hvit þema
-unknown_device	Óþekkt tæki
-web_qr_desc	Smellið þessa URL í tölvu vafra
-favorites_empty	Ekki uppáhalds enn, lengd-þrýma tæki til að bæta
-cannot_open	Ekki hægt að opna
-whitelist_title	Hvítur listur
-device_name_title	Nöfn tæki
-failed	Ekki gengið
-pause	Pause
-preparing	Ég er að undirbúa...
-lang_switched	Tölur breytist
-auto_wifi_desc	Byrjar á skráðu neti, stöðvast þegar þú ferð
-cn_status_receiving_fmt	Fylgist við... %s KB
-send	Senda
-download_share	Deildu fyrir niðurhal
-chin_padding	Hringur
-favorites	Læstu tæki
-advanced_tip	Vinnuhópur: Setjið saman FRP/Ngrok eða ZeroTier og fylgið út upplýst almenningssíðu í Direct Connect.
-toast_input_ip	Vinsamlegast skráðu IP og höfn
-cn_upnp_ok_fmt	Punched! Your public addr: %s\\nLet peer fill this in.
-update_success	Uppfærð
-cn_status_recv_unzip	Fékk, tók...
-saved_to_local	Slátt á staðnum
-stun_tip	NAT Addr: Smelltu á svöruninni til hægri
-save_history	Geymd í sögu
-ui_size_medium	Meðal
-network	Net
-general	Alþýðuskipti
-select_mode	Veldu flutningshátt
-direct_self	Ég get ekki tengst mér.
-gen_pin_btn	Veldu skrá og kynslóð PIN
-reject	Afsókn
-total_progress	Framfarir
-send_folder	>> [Send þetta möppu] <<
-quiet_hours_desc	Stoppar móttöku á þessu tímabili og heldur sjálfkrafa áfram
-clear	Hreint
-add_blacklist	Bæta við svartlista
-follow_system	Fylgja kerfi
-not_probed	Ekki skoðað
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Sending... %s KB sent
+0	Hætta við
+1	Stór
+2	Þjónustuvörður
+3	Allt í lagi.
+4	/
+5	Búið að undirbúa mistekkið
+6	Fáðu inn beiðni
+7	Nöfn tæki
+8	Umsókn (Auto)
+9	Orkutorg
+10	Láttu sögu heyra
+11	Spurdu alltaf.
+12	Krafist af Root/Shizuku
+13	Geymdu myndum/myndum í galleríu
+14	Fékkst! Lagt í niðurhal.
+15	Vinsamlegast skráðu 6 stafræna PIN-númer
+16	Unzip mislögð
+17	Sendaðu beint
+18	Fingrafar
+19	[Földa]
+20	Skilti
+21	Stöðva
+22	Stærð
+23	Veldu %d gögnum (%s)
+24	Tengdu og fá
+25	Talstiltökur
+26	Sending skrá
+27	Skildu allt
+28	Hlutfall á aðalhlutverki
+29	Gakktu úr sögunni
+30	Útflutningsskrá
+31	PIN kóða
+32	Sendađ!
+33	HorfðuSend Running
+34	Uppfærð sía
+35	Sjálfvirk upphaf á kjarn
+36	Afslátt úr lista
+37	Samtals IP:Stórt
+38	Stærð:
+39	Veldu skrá og kynslóð PIN
+40	Getur haft áhrif á gamla tæki
+41	Loka
+42	Færðu niður snertingu á notkunartímabilinu
+43	Resume
+44	Árangur
+45	Virkja bakvagn innan apps
+46	Útgáfa
+48	Um
+49	Stöðvast undir 15% án hleðslu
+50	Hlutfall
+52	Höfundur: styisme \\n AI aðstoðað \\n MIT leyfi \\n \\n Samhæft við LocalSend v2.2
+53	Bíður endursendingar
+54	Ég biđ um uppsjá á UPnP-portum...
+55	Afsækja úr uppáhalds
+56	Settu inn 6 stafræna PIN
+57	Tungumál
+58	Sjálfvirk samþykki allt
+59	Lestu skrá ekki
+60	Sjálfvirk samþykki uppáhalds
+61	Stillingar
+62	Log er tómt
+63	Afslátt af skránni
+64	Hraðvistun
+65	Save to album
+66	Dunkra aðferð
+67	STUN mislögð (Symmetric NAT)
+68	Taktu úr uppáhalds
+69	Að bæta við
+70	Hafn
+71	Sjálfvirk ræsing eftir Wi-Fi
+72	Hrædd: Ruter hafnaði kortun (%d).
+73	Breyta PIN-num
+74	Lágur árangur
+75	Fylgist ekki:
+76	Stunningskönnun
+77	Hafn
+78	Fáðu skrá
+79	Í gær.
+80	Ég er að fá...
+81	Deildu skrá
+82	Sækja póst og IP-skipulag
+83	Total %s
+84	Lesir skrá til ađ senda beint...
+85	Þjónn
+86	Fékkst! Útflutningsflutnaður
+87	Geek stíl
+88	Til hringlaga klukkustunda með kin (t.d. Moto 360)
+89	Pakka gögnum...
+90	Uppdagingarstímur
+91	Ég er ađ...
+92	-Færir mig...
+93	Lokalt IPv6: Ekki fundið.
+94	Sendað
+95	No received files yet
+96	Sending
+97	Skildu allt.
+98	Merkingar
+99	IP-síminn
+100	Sákinn uppsetningur
+101	Innflutningur frá klippborði
+102	Ekki nóg pláss, móttöku hafnað
+103	Framleiðendur
+104	Sláðu í:
+105	Stöfn / endurreisn
+106	Óþekkt skrá
+107	Sjálfvirk vistun
+108	Tökum til að fjarlægja (%d)
+109	Flipflötur
+110	
+111	Veldu App (APK)
+112	Sendaðu %1 skrá (s)
+113	NAT Addr
+114	Farðu aftur.
+115	Aðgerðir
+116	Texti
+117	skrár \\n
+118	Battery optimization whitelist
+119	Útfærsla
+120	Unified inbox
+121	Skráningskjöldin eru tómar.
+122	Bæta við hvítum lista
+123	Ritsettu
+124	Svísa til að fara aftur
+125	Þögn til
+126	Útflutningur til klippaborðs
+127	IP
+128	Sending...
+129	WatchSend er geek-þétt skrá flutning tól sem brýtur samningar. \\n 1. Fullt samhæft við LocalSend LAN forrit, styðja Android 2.3 + \\n 2. upprunalegt 6 stafrænt lykilorð milli netflutningur, brjóta LAN mörk. \\n 3. Styrkir opinber P2P beina tengingu, hraða og öryggi í höndum þínum. \\n Engin netþjónn þarf, fjöl-vettvang. \\n \\n AI-stuðnuð kynslóð, opinn heimild: MIT leyfi.
+130	Fylgdu kerfi veggfóður litum
+131	Önnur
+132	Sjálfvirk samþykki skrár
+133	Stjórnaðu áreiðanlegum tækjum
+134	Veldu skráir
+135	Ljóstilgangur
+136	Pakka gögnum...
+137	Engin skrá
+138	Skrá
+139	Dunkra aðferð
+140	Byrjaðu
+141	Hann vill senda þér skrár.
+142	Sending...
+143	Aðstaða og endurreisn
+144	Tímaskipti
+145	Afslátt
+146	Röddar innfærslur ekki styðtar
+147	Fjarlægur
+148	Fjarlægja hættulega útflutning
+149	Tölur breytist
+150	Sendu á öll tæki
+151	Receive location
+152	PIN:
+153	Sláðu í:
+154	Hlutverk fyrir notendur
+155	Tap to open system settings
+156	Þjónusta
+157	Hringinn:
+158	Leyfaðu að deila á netinu
+159	Sendir, bíđandi eftir félagi.
+160	Already whitelisted
+161	Fylgist ekki: %s
+162	Strax sending fullkominn!
+163	Pairing QR
+164	Þjappa myndum fyrir sendingu
+165	Ráðstefna: %s
+166	Stillingar
+167	Lítil
+168	Til að koma í veg fyrir að brúnin sé skorin
+169	Höfundur
+170	Styttur
+171	Skráð Wi-Fi net
+172	Handvirk IP
+173	Senda ekki: %s
+174	Leitaðu á tíma
+175	Ekki valinn skrá
+176	Lokalt IPv6: [%s]:53317 (Skraut tenging)
+177	Gerðu PIN og sendu
+178	%d skrár
+179	Afnema hvítlista
+180	Búið að undirbúa mistekkið
+181	Geymt í plötu / niðurhal
+182	Fjölmiðlar
+183	Sendað
+184	Automatic
+185	Delete
+186	Hann vill senda þér skrár.
+187	Hlé við lága rafhlöðu
+188	Í gangi
+189	Núverandi PIN:
+190	Skanning...
+191	/
+192	Umræður
+193	Sķndunar...
+194	PIN: Óvirkt
+195	Hægt að hafa PIN-númer
+196	Stærja öryggi
+197	Þögn frá
+198	PC
+199	Fylginn sem er að fá
+200	Stjórna hvítu / svarta lista
+201	Browser flutningur
+202	Svart lista
+203	Fékk
+204	Um
+205	Kveikt: kerfisbakvagn er lokað og farið til baka með stroki á skjánum. Slökkt: kerfisbakvagn virkar aftur
+206	Sjá svart lista
+207	Ekki sett
+208	Hrædd: router uppnP API mistök.
+209	- Ég er ađ opna...
+210	Bein P2P-aðferð
+211	Takmarka flutning við 1,5 MB/s til að minnka hita og orku
+212	Vista í albúmi
+213	Hvítur list/svarur list
+214	App
+215	Vefsýni
+216	Senduðu sms
+217	Ekki ūarf sama Wi-Fi, geek-kanala.
+218	Ritsettu
+219	Hræðju í bakgrunni
+220	Rödd
+221	Fékk
+222	Lokið
+223	Framkvæmdahorf
+224	Samþykkja
+225	+ Bættu við
+226	Beint mistekist:
+227	Hægt að hafa
+228	Ég er að undirbúa beint...
+229	Gengivefnismynd
+230	Tæki
+231	Tæki í nágrenninu
+232	Senda skrá
+233	Almenni IPv6 fannst ekki
+234	Skanning
+235	Ekki fundist skrá
+236	Þverfjarn
+237	Fjarlægingar fyrir blokkar (slátt með komma, tómt til að útiloka)
+238	Tæki í nágrenninu
+239	Slátt
+240	Skjáform
+241	Handbúnaður
+242	Engar tæki, snerttu til að skanna
+243	Fékk, tók...
+244	Skrár: %d
+245	Móttaka
+246	Stoppað
+247	Senda beint valinn
+248	Að leyfa HTTPS
+250	Bætt við lista
+251	Listaforstjóri
+252	Staðfesta
+253	Hættu.
+254	Opnuð skrá
+255	Breyta PIN-num
+256	PIN: %s
+257	Lokalt IPv6: [%s]:53317 (Skraut tenging)
+258	Scan to pair: address, port and PIN in one code
+259	Senda skrá
+260	Velduð
+261	Runda skjár val
+262	Skildu allt
+263	Hringinn: engin UPnP leiðara fannst.
+264	Indasöfn
+265	>> [Send þetta möppu] <<
+266	LAN skrá flutningur tilbúinn, smelltu til að skila
+267	Höfundur \\n styisme \\n \\n þátttakendur \\n AI aðstoðarmaður (LLM)
+268	Afslátu allar skrár
+269	Setja upp
+270	Frá tækinu
+271	Bæta við IP
+272	Aðeins tækin sem eru á hvíta lista
+273	Afnema svartlista
+274	NAT opinberur viðmælendur: Óprófað
+275	Beint sending...
+276	Stunningskönnun
+277	Lestu ekki
+278	Skrár ekki fundin
+279	Bætt í uppáhalds
+280	Sendað ekki
+281	Hrað
+282	Pakkað, stofnað kanal...
+283	Gerðu PIN og sendu
+285	Fylgstu kerfinu
+286	Sending í gegnum almenning beint...
+287	Tæki og öryggi
+288	Þemalag
+289	Split by date
+290	Lögðu skrá í
+291	Byrja
+292	Dýrfarinn
+293	Ég reikna út...
+294	Stjórnaðu
+295	Strax sending fullkominn!
+296	Minnka myndir yfir 720 px
+297	Sjálfvirk spara uppáhalds
+298	Stunning...
+299	Styrkjuhringur
+300	Veldu efni
+301	Skrásetningar á flutningskrá
+302	Pakkað, tengt...
+303	Vörðuð %d skrá, samtals %s
+304	Núverandi skrá
+305	Listið er tómt.
+306	Rangur PIN, prófaðu aftur.
+307	Stærð við notkunartíma
+308	Hlutverk.
+309	Útflutnings
+310	Delete this file?
+311	Sjá hvítlist
+312	Bæta í uppáhalds
+313	Received files
+314	Skildu skrá
+315	Ógildi IP-skrá
+316	Hægur hamur
+317	Hrædd: Rútari getur verið með UPnP slökkt.
+318	Put received files into date subfolders
+319	Fylgstu með tilkynningu
+320	%d skrár mistókust síðast. Senda aftur núna?
+321	Stöðvun á höfn
+322	Endurræsir þjónustuna ef kerfið stöðvar hana (athugun u.þ.b. á 15 mín. fresti)
+323	Log
+324	Skildu af stað á núverandi
+325	Fylltu inn PIN móttakarinnar
+326	Innkomandi skráarsöfnun
+327	Veldu
+328	Beint sending... %d%% (%s/%s KB)
+329	Móttökusaga
+330	Skýrt á klippborð
+331	Engar forrit
+332	Útflutningsverð
+333	Engin tæki — ýttu til að skanna
+334	Krafist að leyfi fyrir kerfið
+335	Láttu LAN tæki draga skrár úr OldSend möppunum þínum með LocalSend
+336	Sjálfvirk uppbygging
+337	Töldu möppuna
+338	Ekki hægt að tengjast sjálf, nota aðra tæki.
+339	Hlutverk.
+340	Sending fellur ekki: %s
+341	Vefur
+342	Veldu tungumál
+343	NAT opinberur viðmælendur:
+344	Skrár:
+345	Settu inn 6 stafræna PIN
+346	Til baka við tæki
+347	Upplýsingar um tækið
+348	Óþekkt stærð
+349	Umhverfis IPv6
+350	Þöglar klukkustundir
+351	Þverfjarlægur flutningur
+352	Svart/hvit þema
+353	Óþekkt tæki
+354	Smellið þessa URL í tölvu vafra
+355	Ekki uppáhalds enn, lengd-þrýma tæki til að bæta
+356	Ekki hægt að opna
+357	Hvítur listur
+358	Nöfn tæki
+359	Ekki gengið
+360	Pause
+361	Ég er að undirbúa...
+362	Tölur breytist
+363	Byrjar á skráðu neti, stöðvast þegar þú ferð
+364	Fylgist við... %s KB
+365	Senda
+366	Deildu fyrir niðurhal
+367	Hringur
+368	Læstu tæki
+369	Vinnuhópur: Setjið saman FRP/Ngrok eða ZeroTier og fylgið út upplýst almenningssíðu í Direct Connect.
+370	Vinsamlegast skráðu IP og höfn
+371	Punched! Your public addr: %s\\nLet peer fill this in.
+372	Uppfærð
+373	Fékk, tók...
+374	Slátt á staðnum
+375	NAT Addr: Smelltu á svöruninni til hægri
+376	Geymd í sögu
+377	Meðal
+378	Net
+379	Alþýðuskipti
+380	Veldu flutningshátt
+381	Ég get ekki tengst mér.
+382	Veldu skrá og kynslóð PIN
+383	Afsókn
+384	Framfarir
+385	>> [Send þetta möppu] <<
+386	Stoppar móttöku á þessu tímabili og heldur sjálfkrafa áfram
+387	Hreint
+388	Bæta við svartlista
+389	Fylgja kerfi
+390	Ekki skoðað
+391	Clear all received files? This cannot be undone
+392	Sending... %s KB sent

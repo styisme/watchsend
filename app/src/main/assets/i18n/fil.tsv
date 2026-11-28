@@ -1,389 +1,389 @@
-cancel	Kanselahin
-ui_size_large	Malalaking
-service_guard	Bantay ng serbisyo
-all_deleted	Lahat ay malinis
-year_suffix	/
-cn_status_prepare_failed	Maghanda ay nabigo
-recv_request	Tumanggap ng Paghingi
-set_name	Pangalan ng aparato
-shape_auto	Round Opt (Auto)
-shape_square	Force Square
-record	Tumanggap ng Kasaysayan
-quick_save_off	Tinanong mo tuwing
-silent_install_desc	Kinakailangan Root/Shizuku
-save_album_desc	I-save ang mga larawan/video sa gallery
-recv_done	Nakatanggap! Na-save sa mga download.
-toast_input_pin	Mangyaring ipasok ang 6-digit na PIN
-unzip_fail	Nabalitaan ang Unzip
-direct_send	Ipadala nang direkta
-fingerprint_label	Mga pag-print ng daliri
-folder_prefix	[Folder]
-folder	Mga folder
-stop	Huminto ka.
-size	Ang laki
-selected_files_fmt	Piniling mga file ng %d (%s)
-connect_recv_btn	Makipag-ugnay at Tumanggap
-lang_title	Pag-iisa ng wika
-sending_title	Pagpadala ng File
-delete_all	I-delete ang Lahat
-filter_dialog_title	Block Exts
-fingerprint_phrase	I-verify ang Phrase
-export_log	Tagalog ng pag-export
-pin_code	PIN
-send_done	Nagpadala!
-service_running	WatchSend Running
-filter_updated	Na-update ang filter
-auto_start	Auto Start sa Boot
-removed_from_list	Inalis mula sa listahan
-input_direct_ip	Peer IP: Port
-size_label	Ang laki:
-select_file_gen_pin	Pumili ng File & Gen PIN
-https_enable_desc	Maaaring makaapekto sa mga lumang aparato
-close	Malapit
-low_perf_desc	Pababawasan ang mga animasyon ng UI
-resume	Resume
-transfer_success	Katagumpay
-swipe_back	I-enable ang back sa loob ng app
-copy_fingerprint	Address ng kopya
-about_title	Tungkol
-battery_stop_desc	Humihinto sa ilalim ng 15% kung hindi nagcha-charge
-share_failed	Nabalitaan ang pagbabahagi
-about_desc_watchsend	Author: styisme \\n AI Assisted \\n MIT License \\n \\n Kompatible sa LocalSend v2.2
-resend_queue	Naghihintay ng muling pagpapadala
-cn_status_upnp_req	Pinapayagan ang UPnP pagmapa ng port...
-remove_favorite	Alisin mula sa mga paborito
-input_pin_hint	I-enter ang 6-digit na PIN
-language	wika
-quick_save_on	Automatic tanggapin ang lahat
-cn_read_failed	Nagkamali ang pagbabasa ng mga file
-quick_save_paired	Automatic na tanggapin ang mga paborito
-settings_title	Mga setting
-log_empty	Walang logs pa
-unzip_ok	Unzip tagumpay
-quick_save	Mabilis na pag-save
-recv_loc_album	Save to album
-theme_dark	Dilim Mode
-stun_fail	Ang STUN ay nabigo (Symmetric NAT)
-favorite_removed	Inalis mula sa mga paborito
-add	Magdagdag
-port_dialog_title	Puerto
-auto_wifi	Auto-start ayon sa Wi-Fi
-cn_upnp_rejected_fmt	Nabalitaan: itinulak ng router ang mapping (%d).
-modify_pin	Baguhin ang PIN
-low_perf_mode	Mababang Pagganap
-recv_failed	Nagtagumpay ang pagtanggap:
-stun_probe_btn	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
-port	Puerto
-recv_file_title	Tumanggap ng File
-day_yesterday	Noong kahapon
-receiving_prefix	Nakatanggap ng...
-share_file	Ibahagi ang File
-cn_direct_invalid	Ipasok ang IP at port ng publiko
-total_size_fmt	Total na %s
-cn_status_direct_read	Pagbabasa ng mga file para sa direktang magpadala...
-device_server	Server
-cn_status_recv_done	Nakatanggap!
-geek_mode	Mode ng Geek
-chin_padding_desc	Para sa mga round watch na may chin (hal. Moto 360)
-packing	Pag-pack ng mga file...
-timeout	Ang Discoveries Timeout
-getting	Ang pagkuha ...
-transferring	Paglipat...
-ipv6_none	Local IPv6: Hindi natagpuan. LAN o tunnel lamang
-send_success	Nagpadala
-received_empty	No received files yet
-sending_percent	Pagpadala
-clear_all	I-clear ang lahat
-label	Tag
-ip_address	IP address
-silent_install	Tahimik na Pag-install
-backup_import	Import mula sa Clipboard
-low_space_refused	Kulang ang storage, tinanggihan ang pagtanggap
-contributors	Mga Nag-aambag
-save_dir_label	I-save sa:
-backup	Pag-backup / Pagbabalik
-unknown_file	Hindi kilalang file
-auto_save	Auto I-save
-remove_device_fmt	Tap upang alisin (%d)
-clipboard	
-day_suffix	
-select_app	Pumili ng App (APK)
-send_n_files	Ipadala ang %1 file(s)
-nat_addr	Addr
-back_prev	Magbalik
-action	Pagkilos
-text	Teksto
-files_suffix	mga file \\n
-battery_opt	Battery optimization whitelist
-transfer_settings	Paglipat
-recv_loc_received	Unified inbox
-clipboard_empty	Ang clipboard ay walang laman
-add_whitelist	Magdagdag ng Whitelist
-edit_btn	I-edit
-swipe_back_toast	I-swipe upang bumalik
-quiet_end	Tahimik hanggang
-backup_export	Pag-export sa Clipboard
-ip_prefix	IP
-sending_prefix	Nagpadala ako ng...
-about_desc	Ang WatchSend ay isang tool sa paglilipat ng file sa antas ng geek na sumisira sa mga kombensiyon. \\n 1. ganap na nakikipag-ugnay sa LocalSend LAN protocol, sumusuporta sa Android 2.3+. \\n 2. Original 6-digit na password cross-network transfer, sumisira sa mga limitasyon ng LAN. \\n 3. Sumusuporta sa pampublikong P2P direktang koneksyon, bilis at seguridad sa iyong mga kamay. \\n Hindi kinakailangan ng server, cross-platform. \\n \\nQ AI-assisted generation, open source: MIT License.
-dynamic_color_desc	Sundin ang mga kulay ng system wallpaper
-other	Iba pang
-auto_save_desc	Auto tanggapin ang mga file
-manage_acl_desc	Manage ang mga mapagkakatiwalaang aparato
-selected_files	Pinili na Mga File
-theme_light	Mode ng Liwanag
-cn_status_packing	Pag-pack ng mga file...
-no_record	Walang talaan
-file	File
-dark_mode	Dilim Mode
-start_service	Magsimula
-wants_to_send_you	Gusto niyang magpadala sa iyo ng mga file
-sending	Nagpadala...
-backup_title	Pag-backup at Pagbabalik
-timeout_dialog_title	Timeout ((ms)
-removed	Inalis
-voice_unsupported	Hindi suportado ang input ng boses
-device_mobile	Mobile
-filter_ext_title	I-block ang mapanganib na exts
-restart_tip	Nagbago ang wika
-send_all_devices	Ipadala sa lahat ng device
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	I-save sa:
-ui_scale_dialog_title	Skala UI
-battery_opt_off	Tap to open system settings
-device_headless	Serbisyo
-failed_prefix	Nabalitaan:
-web_enable	I-enable ang Pagbahagi sa Web
-cn_status_send_done	Naghihintay ng kasamahan.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Receive failed: %s
-direct_send_done	Nakumpleto ang direktang pagpapadala!
-pair_qr	Pairing QR
-compress_image	I-compress ang larawan bago ipadala
-cn_upnp_exception_fmt	Pagkamali: %s
-settings	Mga setting
-ui_size_small	Maliit
-round_screen_opt_desc	Iwasan ang pagputol ng gilid
-author	Magsusulat
-interrupted	Na-interrupt
-auto_wifi_list	Nakaalalang Wi-Fi
-input_ip	Manual na IP
-cn_status_send_failed_fmt	Ipadala ay nabigo: %s
-timeout_settings	Paghahanap ng Timeout
-not_selected	Walang napili na file
-ipv6_local	Lokal na IPv6: [%s]:53317 (Direct connection)
-gen_pin_send	Paglikha ng PIN & Ipadala
-files_count_fmt	%d Mga file
-remove_whitelist	Alisin ang Whitelist
-prepare_failed	Maghanda ay nabigo
-saved_to_dir_toast	Na-save sa Album / Downloads
-media	Media
-send_completed	Nagpadala
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Gusto niyang magpadala sa iyo ng mga file
-battery_stop	I-pause kapag mahina ang baterya
-running	Tumakbo
-pin_on	kasalukuyang PIN:
-empty_scanning	Pag-scan...
-month_suffix	/
-protocol_label	Protocol
-probing	Pag-usisa...
-pin_off	PIN: Di-aktibo
-use_pin	I-enable ang PIN
-use_pin_desc	Pagpapalakas ng pagtanggap ng seguridad
-quiet_start	Tahimik mula
-device_desktop	PC
-receiving_title	Pagpapasa ng File
-manage_acl	Manage white/blacklist
-web_enable_desc	Paglipat ng browser
-blacklist_title	Batang listahan
-recv_completed	Nakatanggap
-about	Tungkol sa WatchSend
-swipe_back_desc	Naka-on: hinaharangan ang system back at gumamit ng swipe sa loob ng app. Naka-off: bumabalik ang system back
-view_blacklist	Tingnan ang Blacklist
-not_set	Hindi naka-set
-cn_upnp_api_err	Nabalitaan: error ng UPnP API ng router.
-unzipping	Pagbubuksan ng...
-direct_mode	Direct P2P Mode
-slow_mode_desc	Limitahan ang transfer sa 1.5 MB/s para less init at battery
-save_album	I-save sa Album
-acl_dialog_title	Listahan ng Puti/Lista ng Itom
-app	App
-web_qr	URL ng Web
-input_text	Magpadala ng SMS
-cross_net_desc	Hindi na kailangan ng parehong Wi-Fi, direktang koneksyon ng channel ng geek.
-edit	I-edit
-auto_start_desc	Tumakbo sa background
-voice_input	Ang boses
-received	Nakatanggap
-completed	Nakumpleto
-remaining	ETA
-accept	tanggapin mo
-add_btn	+ Magdagdag
-direct_failed	Direct failure:
-remark_label	Pangalan
-preparing_direct	Naghahanda ng direktang...
-anim	Animasyon ng UI
-device	Mga kagamitan
-nearby_devices	Mga Disposisyon sa Dapit
-send_file	Ipadala ang File
-ipv6_not_found	Public IPv6 hindi natagpuan
-scan	Pag-scan
-share_log_missing	Hindi natagpuan ang file ng log
-cross_net	Cross-net
-filter_ext_hint	Ang mga extension ng block (komma na nakahiwalay, walang laman upang i-deactivate)
-devices_nearby	Mga Disposisyon sa Dapit
-save_fail	Ang pag-save ay nabigo
-screen_shape	Form ng Screen
-manual_device	Manual na aparato
-no_device_scan	Walang mga aparato, tap upang i-scan
-recv_unzipping	Tinanggap, pagkuha...
-file_count	Mga file: %d
-receive	Tumanggap
-stopped	Tumigil
-cn_direct_send	Direktong Ipadala Pinili
-https_enable	I-enable ang HTTPS
-added_to_list	Nagdagdag sa listahan
-manage_list	Manager ng listahan
-confirm	Kumpirmahin
-stop_service	Huminto ka.
-open_file	Buksan ang File
-pin_title_dialog	Baguhin ang PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Lokal na IPv6: [%s]:53317 (Direct connection)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Ipadala ang File
-selected_prefix	Pinili
-round_screen_opt	Pagpili ng Round Screen
-clear_all_files	I-delete ang Lahat
-cn_upnp_notfound	Nawala: walang UPnP router natagpuan.
-input_address	Address ng Input
-select_folder_send	>> [Ipadala ang folder na ito] <<
-service_ready	LAN file transfer handa, pindutin upang bumalik
-about_credits	Author \\n styisme \\n \\n Contributors \\n AI Assistant (LLM)
-clear_all_files_btn	I-clear ang Lahat ng Mga File
-install_apk	I-install
-from_device	Mula sa Device
-add_ip	Magdagdag ng IP
-auto_whitelist_desc	Mga aparato lamang na may whitelist
-remove_blacklist	I-delete ang Blacklist
-nat_public_untested	NAT Public Addr: Hindi nasubok
-direct_sending	Ang direktang pagpapadala...
-stun_probe	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
-read_failed	Nabalitaan ay nabigo
-file_not_found	Hindi natagpuan ang file
-favorite_added	Nagdagdag sa mga paborito
-send_failed	Ipadala na Nagtagumpay
-speed	bilis
-cn_status_packaged	Nag-pack, nagtataguyod ng channel...
-cn_gen_pin_send	Paglikha ng PIN at Ipadala
-theme_auto	Sundin ang Sistema
-cn_status_direct_send	Nagpadala sa pamamagitan ng pampublikong direktang...
-device_security	
-theme_mode	Mode ng Tema
-recv_by_date	Split by date
-add_files	I-apend ang mga file
-start	Magsimula
-dynamic_color	Dinamisong kulay
-calculating	Ang pagkalkula...
-manage	
-cn_status_direct_done	Nakumpleto ang direktang pagpapadala!
-compress_image_desc	Paliitin ang larawang higit sa 720 px
-auto_whitelist	Auto i-save ang mga paborito
-stun_wait	Ang STUN probing...
-shape_round	Force Round
-select_title_desc	Pumili ng nilalaman
-save_history_desc	Mga log ng paglipat ng rekord
-packed_connecting	Naka-pack, pag-uugnay...
-cn_selected_fmt	Ang mga file ng %d na pinili, kabuuang %s
-current_file	kasalukuyang file
-list_empty	Ang listahan ay walang
-pin_incorrect	Mali na PIN, subukan muli
-ui_size	Ukol ng UI
-cn_status_connecting	Pagkakonekta...
-import_ok	Importado
-delete_confirm	Delete this file?
-view_whitelist	Tingnan ang Whitelist
-add_favorite	Magdagdag sa mga paborito
-received_files	Received files
-delete_record	I-delete ang talaan
-ip_format_error	Invalid na format ng IP
-slow_mode	Mabagal na mode
-cn_upnp_off	Nagkamali: maaaring naka-deactivate ang UPnP ng router.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Tumanggap sa pamamagitan ng Notification
-resend_queue_fmt	%d file ang nabigo noong nakaraan. Ipadala muli ngayon?
-port_settings	Mga Pag-set ng Port
-service_guard_desc	Inuumpisahan muli ang serbisyo kung isara ito ng system (tsek kada ~15 min)
-log	Tagalog
-unzip	Unzip sa kasalukuyang dir
-enter_pin	I-enter ang PIN ng nagreceive
-receive_request	
-select_title	Pumili ng
-cn_status_direct_pct_fmt	Direct sending... %d%% (%s/%s KB)
-receive_history	Kasaysayan ng Pagtanggap
-copied_hint	Na-copy sa clipboard
-no_app	Walang mga app
-export_ok	Nag-export
-no_device	Walang mga aparato, tap scan
-receive_notif_desc	Kinakailangan ng pahintulot ng sistema
-download_share_desc	Hayaan ang mga aparato ng LAN na dalhin ang mga file mula sa iyong OldSend folders sa pamamagitan ng LocalSend
-upnp_punch	Auto UPnP
-empty_folder	Walang folder
-cn_status_self	Hindi maaaring direktang kumonekta sa sarili, gumamit ng ibang aparato.
-connecting	Pagkakonekta...
-cn_status_direct_failed_fmt	Hindi na nakamit ang direktang pagpapadala: %s
-device_web	Web
-select_lang	Pumili ng wika
-stun_ok	NAT Public Addr:
-files_count_prefix	Mga file:
-cn_pin_invalid	I-enter ang 6-digit na PIN
-return_to_devices	Magbalik sa mga Disposisyon
-device_details	Mga detalye ng aparato
-unknown_size	Di-kilala ang laki
-local_ipv6	Lokal na IPv6
-quiet_hours	Mga tahimik na oras
-cross_net_title	Paglipat sa pamamagitan ng network
-dark_mode_desc	Batang itim/puti
-unknown_device	Di-kilala na Device
-web_qr_desc	I-type ang URL na ito sa iyong browser sa PC
-favorites_empty	Walang mga paborito pa, long-press isang aparato upang magdagdag
-cannot_open	Hindi maaaring buksan
-whitelist_title	Ang listahan ng mga puti
-device_name_title	Pangalan ng aparato
-failed	Nagtagumpay
-pause	Pause
-preparing	Naghahanda...
-lang_switched	Nagbago ang wika
-auto_wifi_desc	Nagsisimula sa nakaalalaang network, humihinto kapag umalis
-cn_status_receiving_fmt	Nakatanggap... %s KB
-send	Ipadala
-download_share	Ibahagi para sa pag-download
-chin_padding	Pag-aayos ng mga pinggan
-favorites	Mga paboritong aparato
-advanced_tip	Pro Tip: Ipasok sa FRP/Ngrok o ZeroTier, at punan ang generated public address sa Direct Connect.
-toast_input_ip	Mangyaring ipasok ang peer IP at port
-cn_upnp_ok_fmt	Ang iyong pampublikong address: %s\\n.
-update_success	Na-update
-cn_status_recv_unzip	Tinanggap, pagkuha...
-saved_to_local	Na-save sa lokal
-stun_tip	NAT Addr: I-click ang probe sa kanan
-save_history	I-save sa Kasaysayan
-ui_size_medium	Medium
-network	Network
-general	Karaniwang
-select_mode	Pumili ng Mode ng Paglipat
-direct_self	Hindi ko kayang kumonekta sa sarili ko.
-gen_pin_btn	Pumili ng File & Gen PIN
-reject	Tanggihan
-total_progress	Pag-unlad
-send_folder	>> [Ipadala ang folder na ito] <<
-quiet_hours_desc	Naka-pause ang pagtanggap sa oras na ito at awtomatikong magpapatuloy
-clear	Malinaw
-add_blacklist	Magdagdag ng Blacklist
-follow_system	Sundin ang Sistema
-not_probed	Hindi sinusundan
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Nagpadala... %s KB nagpadala
+0	Kanselahin
+1	Malalaking
+2	Bantay ng serbisyo
+3	Lahat ay malinis
+4	/
+5	Maghanda ay nabigo
+6	Tumanggap ng Paghingi
+7	Pangalan ng aparato
+8	Round Opt (Auto)
+9	Force Square
+10	Tumanggap ng Kasaysayan
+11	Tinanong mo tuwing
+12	Kinakailangan Root/Shizuku
+13	I-save ang mga larawan/video sa gallery
+14	Nakatanggap! Na-save sa mga download.
+15	Mangyaring ipasok ang 6-digit na PIN
+16	Nabalitaan ang Unzip
+17	Ipadala nang direkta
+18	Mga pag-print ng daliri
+19	[Folder]
+20	Mga folder
+21	Huminto ka.
+22	Ang laki
+23	Piniling mga file ng %d (%s)
+24	Makipag-ugnay at Tumanggap
+25	Pag-iisa ng wika
+26	Pagpadala ng File
+27	I-delete ang Lahat
+28	Block Exts
+29	I-verify ang Phrase
+30	Tagalog ng pag-export
+31	PIN
+32	Nagpadala!
+33	WatchSend Running
+34	Na-update ang filter
+35	Auto Start sa Boot
+36	Inalis mula sa listahan
+37	Peer IP: Port
+38	Ang laki:
+39	Pumili ng File & Gen PIN
+40	Maaaring makaapekto sa mga lumang aparato
+41	Malapit
+42	Pababawasan ang mga animasyon ng UI
+43	Resume
+44	Katagumpay
+45	I-enable ang back sa loob ng app
+46	Address ng kopya
+48	Tungkol
+49	Humihinto sa ilalim ng 15% kung hindi nagcha-charge
+50	Nabalitaan ang pagbabahagi
+52	Author: styisme \\n AI Assisted \\n MIT License \\n \\n Kompatible sa LocalSend v2.2
+53	Naghihintay ng muling pagpapadala
+54	Pinapayagan ang UPnP pagmapa ng port...
+55	Alisin mula sa mga paborito
+56	I-enter ang 6-digit na PIN
+57	wika
+58	Automatic tanggapin ang lahat
+59	Nagkamali ang pagbabasa ng mga file
+60	Automatic na tanggapin ang mga paborito
+61	Mga setting
+62	Walang logs pa
+63	Unzip tagumpay
+64	Mabilis na pag-save
+65	Save to album
+66	Dilim Mode
+67	Ang STUN ay nabigo (Symmetric NAT)
+68	Inalis mula sa mga paborito
+69	Magdagdag
+70	Puerto
+71	Auto-start ayon sa Wi-Fi
+72	Nabalitaan: itinulak ng router ang mapping (%d).
+73	Baguhin ang PIN
+74	Mababang Pagganap
+75	Nagtagumpay ang pagtanggap:
+76	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
+77	Puerto
+78	Tumanggap ng File
+79	Noong kahapon
+80	Nakatanggap ng...
+81	Ibahagi ang File
+82	Ipasok ang IP at port ng publiko
+83	Total na %s
+84	Pagbabasa ng mga file para sa direktang magpadala...
+85	Server
+86	Nakatanggap!
+87	Mode ng Geek
+88	Para sa mga round watch na may chin (hal. Moto 360)
+89	Pag-pack ng mga file...
+90	Ang Discoveries Timeout
+91	Ang pagkuha ...
+92	Paglipat...
+93	Local IPv6: Hindi natagpuan. LAN o tunnel lamang
+94	Nagpadala
+95	No received files yet
+96	Pagpadala
+97	I-clear ang lahat
+98	Tag
+99	IP address
+100	Tahimik na Pag-install
+101	Import mula sa Clipboard
+102	Kulang ang storage, tinanggihan ang pagtanggap
+103	Mga Nag-aambag
+104	I-save sa:
+105	Pag-backup / Pagbabalik
+106	Hindi kilalang file
+107	Auto I-save
+108	Tap upang alisin (%d)
+109	
+110	
+111	Pumili ng App (APK)
+112	Ipadala ang %1 file(s)
+113	Addr
+114	Magbalik
+115	Pagkilos
+116	Teksto
+117	mga file \\n
+118	Battery optimization whitelist
+119	Paglipat
+120	Unified inbox
+121	Ang clipboard ay walang laman
+122	Magdagdag ng Whitelist
+123	I-edit
+124	I-swipe upang bumalik
+125	Tahimik hanggang
+126	Pag-export sa Clipboard
+127	IP
+128	Nagpadala ako ng...
+129	Ang WatchSend ay isang tool sa paglilipat ng file sa antas ng geek na sumisira sa mga kombensiyon. \\n 1. ganap na nakikipag-ugnay sa LocalSend LAN protocol, sumusuporta sa Android 2.3+. \\n 2. Original 6-digit na password cross-network transfer, sumisira sa mga limitasyon ng LAN. \\n 3. Sumusuporta sa pampublikong P2P direktang koneksyon, bilis at seguridad sa iyong mga kamay. \\n Hindi kinakailangan ng server, cross-platform. \\n \\nQ AI-assisted generation, open source: MIT License.
+130	Sundin ang mga kulay ng system wallpaper
+131	Iba pang
+132	Auto tanggapin ang mga file
+133	Manage ang mga mapagkakatiwalaang aparato
+134	Pinili na Mga File
+135	Mode ng Liwanag
+136	Pag-pack ng mga file...
+137	Walang talaan
+138	File
+139	Dilim Mode
+140	Magsimula
+141	Gusto niyang magpadala sa iyo ng mga file
+142	Nagpadala...
+143	Pag-backup at Pagbabalik
+144	Timeout ((ms)
+145	Inalis
+146	Hindi suportado ang input ng boses
+147	Mobile
+148	I-block ang mapanganib na exts
+149	Nagbago ang wika
+150	Ipadala sa lahat ng device
+151	Receive location
+152	PIN:
+153	I-save sa:
+154	Skala UI
+155	Tap to open system settings
+156	Serbisyo
+157	Nabalitaan:
+158	I-enable ang Pagbahagi sa Web
+159	Naghihintay ng kasamahan.
+160	Already whitelisted
+161	Receive failed: %s
+162	Nakumpleto ang direktang pagpapadala!
+163	Pairing QR
+164	I-compress ang larawan bago ipadala
+165	Pagkamali: %s
+166	Mga setting
+167	Maliit
+168	Iwasan ang pagputol ng gilid
+169	Magsusulat
+170	Na-interrupt
+171	Nakaalalang Wi-Fi
+172	Manual na IP
+173	Ipadala ay nabigo: %s
+174	Paghahanap ng Timeout
+175	Walang napili na file
+176	Lokal na IPv6: [%s]:53317 (Direct connection)
+177	Paglikha ng PIN & Ipadala
+178	%d Mga file
+179	Alisin ang Whitelist
+180	Maghanda ay nabigo
+181	Na-save sa Album / Downloads
+182	Media
+183	Nagpadala
+184	Automatic
+185	Delete
+186	Gusto niyang magpadala sa iyo ng mga file
+187	I-pause kapag mahina ang baterya
+188	Tumakbo
+189	kasalukuyang PIN:
+190	Pag-scan...
+191	/
+192	Protocol
+193	Pag-usisa...
+194	PIN: Di-aktibo
+195	I-enable ang PIN
+196	Pagpapalakas ng pagtanggap ng seguridad
+197	Tahimik mula
+198	PC
+199	Pagpapasa ng File
+200	Manage white/blacklist
+201	Paglipat ng browser
+202	Batang listahan
+203	Nakatanggap
+204	Tungkol sa WatchSend
+205	Naka-on: hinaharangan ang system back at gumamit ng swipe sa loob ng app. Naka-off: bumabalik ang system back
+206	Tingnan ang Blacklist
+207	Hindi naka-set
+208	Nabalitaan: error ng UPnP API ng router.
+209	Pagbubuksan ng...
+210	Direct P2P Mode
+211	Limitahan ang transfer sa 1.5 MB/s para less init at battery
+212	I-save sa Album
+213	Listahan ng Puti/Lista ng Itom
+214	App
+215	URL ng Web
+216	Magpadala ng SMS
+217	Hindi na kailangan ng parehong Wi-Fi, direktang koneksyon ng channel ng geek.
+218	I-edit
+219	Tumakbo sa background
+220	Ang boses
+221	Nakatanggap
+222	Nakumpleto
+223	ETA
+224	tanggapin mo
+225	+ Magdagdag
+226	Direct failure:
+227	Pangalan
+228	Naghahanda ng direktang...
+229	Animasyon ng UI
+230	Mga kagamitan
+231	Mga Disposisyon sa Dapit
+232	Ipadala ang File
+233	Public IPv6 hindi natagpuan
+234	Pag-scan
+235	Hindi natagpuan ang file ng log
+236	Cross-net
+237	Ang mga extension ng block (komma na nakahiwalay, walang laman upang i-deactivate)
+238	Mga Disposisyon sa Dapit
+239	Ang pag-save ay nabigo
+240	Form ng Screen
+241	Manual na aparato
+242	Walang mga aparato, tap upang i-scan
+243	Tinanggap, pagkuha...
+244	Mga file: %d
+245	Tumanggap
+246	Tumigil
+247	Direktong Ipadala Pinili
+248	I-enable ang HTTPS
+250	Nagdagdag sa listahan
+251	Manager ng listahan
+252	Kumpirmahin
+253	Huminto ka.
+254	Buksan ang File
+255	Baguhin ang PIN
+256	PIN: %s
+257	Lokal na IPv6: [%s]:53317 (Direct connection)
+258	Scan to pair: address, port and PIN in one code
+259	Ipadala ang File
+260	Pinili
+261	Pagpili ng Round Screen
+262	I-delete ang Lahat
+263	Nawala: walang UPnP router natagpuan.
+264	Address ng Input
+265	>> [Ipadala ang folder na ito] <<
+266	LAN file transfer handa, pindutin upang bumalik
+267	Author \\n styisme \\n \\n Contributors \\n AI Assistant (LLM)
+268	I-clear ang Lahat ng Mga File
+269	I-install
+270	Mula sa Device
+271	Magdagdag ng IP
+272	Mga aparato lamang na may whitelist
+273	I-delete ang Blacklist
+274	NAT Public Addr: Hindi nasubok
+275	Ang direktang pagpapadala...
+276	️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️
+277	Nabalitaan ay nabigo
+278	Hindi natagpuan ang file
+279	Nagdagdag sa mga paborito
+280	Ipadala na Nagtagumpay
+281	bilis
+282	Nag-pack, nagtataguyod ng channel...
+283	Paglikha ng PIN at Ipadala
+285	Sundin ang Sistema
+286	Nagpadala sa pamamagitan ng pampublikong direktang...
+287	
+288	Mode ng Tema
+289	Split by date
+290	I-apend ang mga file
+291	Magsimula
+292	Dinamisong kulay
+293	Ang pagkalkula...
+294	
+295	Nakumpleto ang direktang pagpapadala!
+296	Paliitin ang larawang higit sa 720 px
+297	Auto i-save ang mga paborito
+298	Ang STUN probing...
+299	Force Round
+300	Pumili ng nilalaman
+301	Mga log ng paglipat ng rekord
+302	Naka-pack, pag-uugnay...
+303	Ang mga file ng %d na pinili, kabuuang %s
+304	kasalukuyang file
+305	Ang listahan ay walang
+306	Mali na PIN, subukan muli
+307	Ukol ng UI
+308	Pagkakonekta...
+309	Importado
+310	Delete this file?
+311	Tingnan ang Whitelist
+312	Magdagdag sa mga paborito
+313	Received files
+314	I-delete ang talaan
+315	Invalid na format ng IP
+316	Mabagal na mode
+317	Nagkamali: maaaring naka-deactivate ang UPnP ng router.
+318	Put received files into date subfolders
+319	Tumanggap sa pamamagitan ng Notification
+320	%d file ang nabigo noong nakaraan. Ipadala muli ngayon?
+321	Mga Pag-set ng Port
+322	Inuumpisahan muli ang serbisyo kung isara ito ng system (tsek kada ~15 min)
+323	Tagalog
+324	Unzip sa kasalukuyang dir
+325	I-enter ang PIN ng nagreceive
+326	
+327	Pumili ng
+328	Direct sending... %d%% (%s/%s KB)
+329	Kasaysayan ng Pagtanggap
+330	Na-copy sa clipboard
+331	Walang mga app
+332	Nag-export
+333	Walang mga aparato, tap scan
+334	Kinakailangan ng pahintulot ng sistema
+335	Hayaan ang mga aparato ng LAN na dalhin ang mga file mula sa iyong OldSend folders sa pamamagitan ng LocalSend
+336	Auto UPnP
+337	Walang folder
+338	Hindi maaaring direktang kumonekta sa sarili, gumamit ng ibang aparato.
+339	Pagkakonekta...
+340	Hindi na nakamit ang direktang pagpapadala: %s
+341	Web
+342	Pumili ng wika
+343	NAT Public Addr:
+344	Mga file:
+345	I-enter ang 6-digit na PIN
+346	Magbalik sa mga Disposisyon
+347	Mga detalye ng aparato
+348	Di-kilala ang laki
+349	Lokal na IPv6
+350	Mga tahimik na oras
+351	Paglipat sa pamamagitan ng network
+352	Batang itim/puti
+353	Di-kilala na Device
+354	I-type ang URL na ito sa iyong browser sa PC
+355	Walang mga paborito pa, long-press isang aparato upang magdagdag
+356	Hindi maaaring buksan
+357	Ang listahan ng mga puti
+358	Pangalan ng aparato
+359	Nagtagumpay
+360	Pause
+361	Naghahanda...
+362	Nagbago ang wika
+363	Nagsisimula sa nakaalalaang network, humihinto kapag umalis
+364	Nakatanggap... %s KB
+365	Ipadala
+366	Ibahagi para sa pag-download
+367	Pag-aayos ng mga pinggan
+368	Mga paboritong aparato
+369	Pro Tip: Ipasok sa FRP/Ngrok o ZeroTier, at punan ang generated public address sa Direct Connect.
+370	Mangyaring ipasok ang peer IP at port
+371	Ang iyong pampublikong address: %s\\n.
+372	Na-update
+373	Tinanggap, pagkuha...
+374	Na-save sa lokal
+375	NAT Addr: I-click ang probe sa kanan
+376	I-save sa Kasaysayan
+377	Medium
+378	Network
+379	Karaniwang
+380	Pumili ng Mode ng Paglipat
+381	Hindi ko kayang kumonekta sa sarili ko.
+382	Pumili ng File & Gen PIN
+383	Tanggihan
+384	Pag-unlad
+385	>> [Ipadala ang folder na ito] <<
+386	Naka-pause ang pagtanggap sa oras na ito at awtomatikong magpapatuloy
+387	Malinaw
+388	Magdagdag ng Blacklist
+389	Sundin ang Sistema
+390	Hindi sinusundan
+391	Clear all received files? This cannot be undone
+392	Nagpadala... %s KB nagpadala

@@ -1,389 +1,389 @@
-cancel	Batal
-ui_size_large	Besar
-service_guard	Penjaga layanan
-all_deleted	Semua dihapus
-year_suffix	/
-cn_status_prepare_failed	Gagal menyiapkan
-recv_request	Permintaan terima
-set_name	Nama perangkat
-shape_auto	Optimasi bulat (otomatis)
-shape_square	Paksa persegi
-record	Riwayat penerimaan
-quick_save_off	Tanya setiap kali
-silent_install_desc	Memerlukan Root/Shizuku
-save_album_desc	Simpan foto/video ke galeri
-recv_done	Diterima! Disimpan ke Download
-toast_input_pin	Masukkan PIN 6 digit
-unzip_fail	Ekstrak gagal
-direct_send	Kirim langsung
-fingerprint_label	Sidik jari
-folder_prefix	[Folder] 
-folder	Folder
-stop	Hentikan
-size	Ukuran
-selected_files_fmt	%d berkas dipilih (%s)
-connect_recv_btn	Hubungkan dan terima
-lang_title	Pengaturan bahasa
-sending_title	Mengirim berkas
-delete_all	Hapus semua
-filter_dialog_title	Blokir ekstensi
-fingerprint_phrase	Frasa verifikasi
-export_log	Ekspor log
-pin_code	Kode PIN
-send_done	Terkirim!
-service_running	WatchSend berjalan
-filter_updated	Filter diperbarui
-auto_start	Mulai saat boot
-removed_from_list	Dihapus dari daftar
-input_direct_ip	IP:port pihak lain
-size_label	Ukuran: 
-select_file_gen_pin	Pilih berkas dan buat PIN
-https_enable_desc	Dapat memengaruhi perangkat lama
-close	Tutup
-low_perf_desc	Kurangi animasi antarmuka
-resume	Resume
-transfer_success	Berhasil
-swipe_back	Aktifkan kembali dalam aplikasi
-copy_fingerprint	Salin alamat
-about_title	Tentang
-battery_stop_desc	Berhenti di bawah 15% tanpa cas
-share_failed	Gagal berbagi
-about_desc_watchsend	Penulis: styisme\nBerbantuan AI\nLisensi MIT\n\nKompatibel dengan LocalSend v2.2
-resend_queue	Menunggu kirim ulang
-cn_status_upnp_req	Meminta pemetaan port UPnP...
-remove_favorite	Hapus dari favorit
-input_pin_hint	Masukkan PIN 6 digit
-language	Bahasa
-quick_save_on	Terima semua otomatis
-cn_read_failed	Gagal membaca
-quick_save_paired	Terima favorit
-settings_title	Pengaturan
-log_empty	Belum ada log
-unzip_ok	Ekstrak berhasil
-quick_save	Simpan cepat
-recv_loc_album	Save to album
-theme_dark	Tema gelap
-stun_fail	STUN gagal (NAT simetris)
-favorite_removed	Dihapus dari favorit
-add	Tambah
-port_dialog_title	Port
-auto_wifi	Mulai otomatis menurut Wi-Fi
-cn_upnp_rejected_fmt	Gagal: router menolak pemetaan (%d).
-modify_pin	Ubah PIN
-low_perf_mode	Performa rendah
-recv_failed	Gagal menerima: 
-stun_probe_btn	Uji STUN
-port	Port
-recv_file_title	Terima berkas
-day_yesterday	Kemarin
-receiving_prefix	Menerima... 
-share_file	Bagikan berkas
-cn_direct_invalid	Masukkan IP publik dan port pihak lain
-total_size_fmt	Total %s
-cn_status_direct_read	Membaca berkas untuk kirim langsung...
-device_server	Server
-cn_status_recv_done	Diterima! Diekstrak ke Download
-geek_mode	Mode geek
-chin_padding_desc	Untuk jam bulat berdagu (mis. Moto 360)
-packing	Mengemas berkas...
-timeout	Batas waktu pencarian
-getting	Mengambil...
-transferring	Mentransfer...
-ipv6_none	IPv6 lokal: tidak ditemukan. Hanya LAN atau tunnel
-send_success	Terkirim
-received_empty	No received files yet
-sending_percent	Mengirim 
-clear_all	Bersihkan semua
-label	Label
-ip_address	Alamat IP
-silent_install	Pemasangan senyap
-backup_import	Impor dari papan klip
-low_space_refused	Ruang penyimpanan kurang, penerimaan ditolak
-contributors	Kontributor
-save_dir_label	Simpan ke: 
-backup	Cadangkan / Pulihkan
-unknown_file	Berkas tidak dikenal
-auto_save	Simpan otomatis
-remove_device_fmt	Ketuk untuk menghapus (%d)
-clipboard	Papan klip
-day_suffix	
-select_app	Pilih aplikasi (APK)
-send_n_files	Kirim %1 berkas
-nat_addr	Alamat NAT
-back_prev	Kembali
-action	Tindakan
-text	Teks
-files_suffix	 berkas\n
-battery_opt	Battery optimization whitelist
-transfer_settings	Transfer
-recv_loc_received	Unified inbox
-clipboard_empty	Papan klip kosong
-add_whitelist	Tambah daftar putih
-edit_btn	Ubah
-swipe_back_toast	Geser untuk kembali
-quiet_end	Sunyi sampai
-backup_export	Ekspor ke papan klip
-ip_prefix	IP 
-sending_prefix	Mengirim... 
-about_desc	WatchSend adalah alat transfer berkas geek yang melanggar kebiasaan.\n1. Sepenuhnya kompatibel dengan protokol LAN LocalSend, mendukung Android 2.3+.\n2. Transfer di jaringan luas dengan kata sandi asli 6 digit, melampaui batas LAN.\n3. Mendukung koneksi langsung P2P publik, kecepatan dan keamanan di tangan Anda.\nTanpa server, lintas platform.\n\nDibuat dengan bantuan AI, sumber terbuka: lisensi MIT.
-dynamic_color_desc	Ikuti warna wallpaper sistem
-other	Lainnya
-auto_save_desc	Terima berkas otomatis
-manage_acl_desc	Kelola perangkat tepercaya
-selected_files	Berkas dipilih
-theme_light	Tema terang
-cn_status_packing	Menyiapkan berkas...
-no_record	Tidak ada catatan
-file	Berkas
-dark_mode	Tema gelap
-start_service	Mulai
-wants_to_send_you	Ingin mengirim berkas ke Anda
-sending	Mengirim...
-backup_title	Cadangkan dan pulihkan
-timeout_dialog_title	Batas waktu (ms)
-removed	Dihapus
-voice_unsupported	Input suara tidak didukung
-device_mobile	Ponsel
-filter_ext_title	Blokir ekstensi berbahaya
-restart_tip	Bahasa diubah
-send_all_devices	Kirim ke semua perangkat
-recv_location	Receive location
-pin_prefix	PIN: 
-save_dir_prefix	Simpan ke: 
-ui_scale_dialog_title	Skala antarmuka
-battery_opt_off	Tap to open system settings
-device_headless	Layanan
-failed_prefix	Gagal: 
-web_enable	Aktifkan berbagi web
-cn_status_send_done	Terkirim! Menunggu pihak lain.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Gagal menerima: %s
-direct_send_done	Kirim langsung selesai!
-pair_qr	Pairing QR
-compress_image	Kompres gambar sebelum kirim
-cn_upnp_exception_fmt	Kesalahan: %s
-settings	Pengaturan
-ui_size_small	Kecil
-round_screen_opt_desc	Mencegah tepi terpotong
-author	Penulis
-interrupted	Terputus
-auto_wifi_list	Wi-Fi tersimpan
-input_ip	IP manual
-cn_status_send_failed_fmt	Gagal mengirim: %s
-timeout_settings	Batas waktu pencarian
-not_selected	Belum ada berkas dipilih
-ipv6_local	IPv6 lokal: [%s]:53317 (koneksi langsung)
-gen_pin_send	Buat PIN dan kirim
-files_count_fmt	%d berkas
-remove_whitelist	Hapus daftar putih
-prepare_failed	Gagal menyiapkan
-saved_to_dir_toast	Disimpan ke Galeri/Download
-media	Media
-send_completed	Terkirim
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Ingin mengirim berkas ke Anda
-battery_stop	Jeda saat baterai lemah
-running	Berjalan
-pin_on	PIN saat ini: 
-empty_scanning	Memindai...
-month_suffix	/
-protocol_label	Protokol
-probing	Menguji...
-pin_off	PIN: Nonaktif
-use_pin	Aktifkan PIN
-use_pin_desc	Tingkatkan keamanan penerimaan
-quiet_start	Sunyi mulai
-device_desktop	PC
-receiving_title	Menerima berkas
-manage_acl	Kelola daftar putih/hitam
-web_enable_desc	Transfer lewat browser
-blacklist_title	Daftar hitam
-recv_completed	Diterima
-about	Tentang WatchSend
-swipe_back_desc	Aktif: tombol kembali sistem diblokir dan kembali dengan geser di layar. Nonaktif: kembali sistem pulih
-view_blacklist	Lihat daftar hitam
-not_set	Belum diatur
-cn_upnp_api_err	Gagal: kesalahan API UPnP router.
-unzipping	Mengekstrak...
-direct_mode	Mode P2P langsung
-slow_mode_desc	Batasi transfer 1,5 MB/s agar tidak panas dan boros
-save_album	Simpan ke galeri
-acl_dialog_title	Daftar putih/hitam
-app	Aplikasi
-web_qr	URL web
-input_text	Kirim teks
-cross_net_desc	Tidak perlu Wi-Fi sama: koneksi langsung geek.
-edit	Ubah
-auto_start_desc	Berjalan di latar belakang
-voice_input	🎤 Suara
-received	Diterima
-completed	Selesai
-remaining	Tersisa
-accept	Terima
-add_btn	+ Tambah
-direct_failed	Direct gagal: 
-remark_label	Nama panggilan
-preparing_direct	Menyiapkan direct...
-anim	Animasi antarmuka
-device	Perangkat
-nearby_devices	Perangkat terdekat
-send_file	Kirim berkas
-ipv6_not_found	IPv6 publik tidak ditemukan
-scan	Pindai
-share_log_missing	Berkas log tidak ditemukan
-cross_net	Lintas jaringan
-filter_ext_hint	Ekstensi yang diblokir (pisahkan koma, kosong = nonaktif)
-devices_nearby	Perangkat terdekat
-save_fail	Gagal menyimpan
-screen_shape	Bentuk layar
-manual_device	Perangkat manual
-no_device_scan	Tidak ada perangkat, ketuk untuk memindai
-recv_unzipping	Diterima, mengekstrak...
-file_count	Berkas: %d
-receive	Terima
-stopped	Dihentikan
-cn_direct_send	Kirim langsung yang dipilih
-https_enable	Aktifkan HTTPS
-added_to_list	Ditambahkan ke daftar
-manage_list	Kelola daftar
-confirm	OK
-stop_service	Hentikan
-open_file	Buka berkas
-pin_title_dialog	Ubah PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	IPv6 lokal: [%s]:53317 (koneksi langsung)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Kirim berkas
-selected_prefix	Dipilih 
-round_screen_opt	Optimasi layar bulat
-clear_all_files	Hapus semua
-cn_upnp_notfound	Gagal: tidak ada router UPnP ditemukan.
-input_address	Masukkan alamat
-select_folder_send	>> [Kirim folder ini] <<
-service_ready	Transfer LAN siap, ketuk untuk kembali
-about_credits	Penulis\nstyisme\n\nKontributor\nAsisten AI (LLM)
-clear_all_files_btn	Bersihkan semua berkas
-install_apk	Pasang
-from_device	Dari perangkat
-add_ip	Tambah IP
-auto_whitelist_desc	Hanya perangkat daftar putih
-remove_blacklist	Hapus daftar hitam
-nat_public_untested	Alamat NAT publik: belum diuji
-direct_sending	Kirim langsung...
-stun_probe	Uji STUN
-read_failed	Gagal membaca
-file_not_found	Berkas tidak ditemukan
-favorite_added	Ditambahkan ke favorit
-send_failed	Gagal mengirim
-speed	Kecepatan
-cn_status_packaged	Siap, membuka kanal...
-cn_gen_pin_send	Buat PIN dan kirim
-theme_auto	Ikuti sistem
-cn_status_direct_send	Mengirim via direct publik...
-device_security	Perangkat dan keamanan
-theme_mode	Tema
-recv_by_date	Split by date
-add_files	Tambah berkas
-start	Mulai
-dynamic_color	Warna dinamis
-calculating	Menghitung...
-manage	Kelola
-cn_status_direct_done	Kirim langsung selesai!
-compress_image_desc	Perkecil gambar di atas 720 px
-auto_whitelist	Simpan favorit otomatis
-stun_wait	Menguji STUN...
-shape_round	Paksa bulat
-select_title_desc	Pilih konten
-save_history_desc	Catat log transfer
-packed_connecting	Dikemas, menghubungkan...
-cn_selected_fmt	%d berkas dipilih, total %s
-current_file	Berkas saat ini
-list_empty	Daftar kosong
-pin_incorrect	PIN salah, coba lagi
-ui_size	Ukuran antarmuka
-cn_status_connecting	Menghubungkan...
-import_ok	Diimpor
-delete_confirm	Delete this file?
-view_whitelist	Lihat daftar putih
-add_favorite	Tambah ke favorit
-received_files	Received files
-delete_record	Hapus catatan
-ip_format_error	Format IP tidak valid
-slow_mode	Mode lambat
-cn_upnp_off	Gagal: router mungkin menonaktifkan UPnP.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Terima via notifikasi
-resend_queue_fmt	%d berkas gagal terkirim tadi. Kirim ulang sekarang?
-port_settings	Pengaturan port
-service_guard_desc	Menjalankan ulang layanan jika sistem menghentikannya (cek tiap ~15 menit)
-log	Log
-unzip	Ekstrak ke folder ini
-enter_pin	Masukkan PIN penerima
-receive_request	Permintaan menerima berkas
-select_title	Pilih
-cn_status_direct_pct_fmt	Kirim langsung... %d%% (%s/%s KB)
-receive_history	Riwayat penerimaan
-copied_hint	Disalin ke papan klip
-no_app	Tidak ada aplikasi
-export_ok	Diekspor
-no_device	Tidak ada perangkat, ketuk untuk memindai
-receive_notif_desc	Memerlukan izin sistem
-download_share_desc	Izinkan perangkat LAN mengambil berkas dari folder OldSend via LocalSend
-upnp_punch	UPnP otomatis
-empty_folder	Folder kosong
-cn_status_self	Tidak bisa terhubung ke diri sendiri, gunakan perangkat lain.
-connecting	Menghubungkan...
-cn_status_direct_failed_fmt	Kirim langsung gagal: %s
-device_web	Web
-select_lang	Pilih bahasa
-stun_ok	Alamat NAT publik: 
-files_count_prefix	Berkas: 
-cn_pin_invalid	Masukkan PIN 6 digit
-return_to_devices	↩ Kembali ke perangkat
-device_details	Detail perangkat
-unknown_size	Ukuran tidak diketahui
-local_ipv6	IPv6 lokal
-quiet_hours	Jam sunyi
-cross_net_title	Transfer lintas jaringan
-dark_mode_desc	Tema hitam/putih
-unknown_device	Perangkat tidak dikenal
-web_qr_desc	Ketik URL ini di browser PC Anda
-favorites_empty	Belum ada favorit, tekan lama perangkat untuk menambah
-cannot_open	Tidak dapat membuka
-whitelist_title	Daftar putih
-device_name_title	Nama perangkat
-failed	Gagal
-pause	Pause
-preparing	Menyiapkan...
-lang_switched	Bahasa diubah
-auto_wifi_desc	Mulai mendengarkan di jaringan tersimpan, jeda saat pergi
-cn_status_receiving_fmt	Menerima... %s KB
-send	Kirim
-download_share	Bagikan untuk unduhan
-chin_padding	Padding dagu
-favorites	Perangkat favorit
-advanced_tip	Tips: gabungkan dengan FRP/Ngrok atau ZeroTier lalu masukkan alamat publik di Koneksi langsung.
-toast_input_ip	Masukkan IP dan port pihak lain
-cn_upnp_ok_fmt	Terbuka! Alamat publik Anda: %s\nMinta pihak lain memasukkannya.
-update_success	Diperbarui
-cn_status_recv_unzip	Diterima, mengekstrak...
-saved_to_local	Disimpan lokal
-stun_tip	Alamat NAT: ketuk uji di kanan
-save_history	Simpan ke riwayat
-ui_size_medium	Sedang
-network	Jaringan dan otomatisasi
-general	Umum
-select_mode	Pilih mode transfer
-direct_self	Tidak bisa terhubung ke diri sendiri.
-gen_pin_btn	Pilih berkas dan buat PIN
-reject	Tolak
-total_progress	Kemajuan
-send_folder	>> [Kirim folder ini] <<
-quiet_hours_desc	Jeda penerimaan pada rentang itu, lanjut otomatis setelahnya
-clear	Bersihkan
-add_blacklist	Tambah daftar hitam
-follow_system	Ikuti sistem
-not_probed	Belum diuji
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Mengirim... %s KB terkirim
+0	Batal
+1	Besar
+2	Penjaga layanan
+3	Semua dihapus
+4	/
+5	Gagal menyiapkan
+6	Permintaan terima
+7	Nama perangkat
+8	Optimasi bulat (otomatis)
+9	Paksa persegi
+10	Riwayat penerimaan
+11	Tanya setiap kali
+12	Memerlukan Root/Shizuku
+13	Simpan foto/video ke galeri
+14	Diterima! Disimpan ke Download
+15	Masukkan PIN 6 digit
+16	Ekstrak gagal
+17	Kirim langsung
+18	Sidik jari
+19	[Folder] 
+20	Folder
+21	Hentikan
+22	Ukuran
+23	%d berkas dipilih (%s)
+24	Hubungkan dan terima
+25	Pengaturan bahasa
+26	Mengirim berkas
+27	Hapus semua
+28	Blokir ekstensi
+29	Frasa verifikasi
+30	Ekspor log
+31	Kode PIN
+32	Terkirim!
+33	WatchSend berjalan
+34	Filter diperbarui
+35	Mulai saat boot
+36	Dihapus dari daftar
+37	IP:port pihak lain
+38	Ukuran: 
+39	Pilih berkas dan buat PIN
+40	Dapat memengaruhi perangkat lama
+41	Tutup
+42	Kurangi animasi antarmuka
+43	Resume
+44	Berhasil
+45	Aktifkan kembali dalam aplikasi
+46	Salin alamat
+48	Tentang
+49	Berhenti di bawah 15% tanpa cas
+50	Gagal berbagi
+52	Penulis: styisme\nBerbantuan AI\nLisensi MIT\n\nKompatibel dengan LocalSend v2.2
+53	Menunggu kirim ulang
+54	Meminta pemetaan port UPnP...
+55	Hapus dari favorit
+56	Masukkan PIN 6 digit
+57	Bahasa
+58	Terima semua otomatis
+59	Gagal membaca
+60	Terima favorit
+61	Pengaturan
+62	Belum ada log
+63	Ekstrak berhasil
+64	Simpan cepat
+65	Save to album
+66	Tema gelap
+67	STUN gagal (NAT simetris)
+68	Dihapus dari favorit
+69	Tambah
+70	Port
+71	Mulai otomatis menurut Wi-Fi
+72	Gagal: router menolak pemetaan (%d).
+73	Ubah PIN
+74	Performa rendah
+75	Gagal menerima: 
+76	Uji STUN
+77	Port
+78	Terima berkas
+79	Kemarin
+80	Menerima... 
+81	Bagikan berkas
+82	Masukkan IP publik dan port pihak lain
+83	Total %s
+84	Membaca berkas untuk kirim langsung...
+85	Server
+86	Diterima! Diekstrak ke Download
+87	Mode geek
+88	Untuk jam bulat berdagu (mis. Moto 360)
+89	Mengemas berkas...
+90	Batas waktu pencarian
+91	Mengambil...
+92	Mentransfer...
+93	IPv6 lokal: tidak ditemukan. Hanya LAN atau tunnel
+94	Terkirim
+95	No received files yet
+96	Mengirim 
+97	Bersihkan semua
+98	Label
+99	Alamat IP
+100	Pemasangan senyap
+101	Impor dari papan klip
+102	Ruang penyimpanan kurang, penerimaan ditolak
+103	Kontributor
+104	Simpan ke: 
+105	Cadangkan / Pulihkan
+106	Berkas tidak dikenal
+107	Simpan otomatis
+108	Ketuk untuk menghapus (%d)
+109	Papan klip
+110	
+111	Pilih aplikasi (APK)
+112	Kirim %1 berkas
+113	Alamat NAT
+114	Kembali
+115	Tindakan
+116	Teks
+117	 berkas\n
+118	Battery optimization whitelist
+119	Transfer
+120	Unified inbox
+121	Papan klip kosong
+122	Tambah daftar putih
+123	Ubah
+124	Geser untuk kembali
+125	Sunyi sampai
+126	Ekspor ke papan klip
+127	IP 
+128	Mengirim... 
+129	WatchSend adalah alat transfer berkas geek yang melanggar kebiasaan.\n1. Sepenuhnya kompatibel dengan protokol LAN LocalSend, mendukung Android 2.3+.\n2. Transfer di jaringan luas dengan kata sandi asli 6 digit, melampaui batas LAN.\n3. Mendukung koneksi langsung P2P publik, kecepatan dan keamanan di tangan Anda.\nTanpa server, lintas platform.\n\nDibuat dengan bantuan AI, sumber terbuka: lisensi MIT.
+130	Ikuti warna wallpaper sistem
+131	Lainnya
+132	Terima berkas otomatis
+133	Kelola perangkat tepercaya
+134	Berkas dipilih
+135	Tema terang
+136	Menyiapkan berkas...
+137	Tidak ada catatan
+138	Berkas
+139	Tema gelap
+140	Mulai
+141	Ingin mengirim berkas ke Anda
+142	Mengirim...
+143	Cadangkan dan pulihkan
+144	Batas waktu (ms)
+145	Dihapus
+146	Input suara tidak didukung
+147	Ponsel
+148	Blokir ekstensi berbahaya
+149	Bahasa diubah
+150	Kirim ke semua perangkat
+151	Receive location
+152	PIN: 
+153	Simpan ke: 
+154	Skala antarmuka
+155	Tap to open system settings
+156	Layanan
+157	Gagal: 
+158	Aktifkan berbagi web
+159	Terkirim! Menunggu pihak lain.
+160	Already whitelisted
+161	Gagal menerima: %s
+162	Kirim langsung selesai!
+163	Pairing QR
+164	Kompres gambar sebelum kirim
+165	Kesalahan: %s
+166	Pengaturan
+167	Kecil
+168	Mencegah tepi terpotong
+169	Penulis
+170	Terputus
+171	Wi-Fi tersimpan
+172	IP manual
+173	Gagal mengirim: %s
+174	Batas waktu pencarian
+175	Belum ada berkas dipilih
+176	IPv6 lokal: [%s]:53317 (koneksi langsung)
+177	Buat PIN dan kirim
+178	%d berkas
+179	Hapus daftar putih
+180	Gagal menyiapkan
+181	Disimpan ke Galeri/Download
+182	Media
+183	Terkirim
+184	Automatic
+185	Delete
+186	Ingin mengirim berkas ke Anda
+187	Jeda saat baterai lemah
+188	Berjalan
+189	PIN saat ini: 
+190	Memindai...
+191	/
+192	Protokol
+193	Menguji...
+194	PIN: Nonaktif
+195	Aktifkan PIN
+196	Tingkatkan keamanan penerimaan
+197	Sunyi mulai
+198	PC
+199	Menerima berkas
+200	Kelola daftar putih/hitam
+201	Transfer lewat browser
+202	Daftar hitam
+203	Diterima
+204	Tentang WatchSend
+205	Aktif: tombol kembali sistem diblokir dan kembali dengan geser di layar. Nonaktif: kembali sistem pulih
+206	Lihat daftar hitam
+207	Belum diatur
+208	Gagal: kesalahan API UPnP router.
+209	Mengekstrak...
+210	Mode P2P langsung
+211	Batasi transfer 1,5 MB/s agar tidak panas dan boros
+212	Simpan ke galeri
+213	Daftar putih/hitam
+214	Aplikasi
+215	URL web
+216	Kirim teks
+217	Tidak perlu Wi-Fi sama: koneksi langsung geek.
+218	Ubah
+219	Berjalan di latar belakang
+220	🎤 Suara
+221	Diterima
+222	Selesai
+223	Tersisa
+224	Terima
+225	+ Tambah
+226	Direct gagal: 
+227	Nama panggilan
+228	Menyiapkan direct...
+229	Animasi antarmuka
+230	Perangkat
+231	Perangkat terdekat
+232	Kirim berkas
+233	IPv6 publik tidak ditemukan
+234	Pindai
+235	Berkas log tidak ditemukan
+236	Lintas jaringan
+237	Ekstensi yang diblokir (pisahkan koma, kosong = nonaktif)
+238	Perangkat terdekat
+239	Gagal menyimpan
+240	Bentuk layar
+241	Perangkat manual
+242	Tidak ada perangkat, ketuk untuk memindai
+243	Diterima, mengekstrak...
+244	Berkas: %d
+245	Terima
+246	Dihentikan
+247	Kirim langsung yang dipilih
+248	Aktifkan HTTPS
+250	Ditambahkan ke daftar
+251	Kelola daftar
+252	OK
+253	Hentikan
+254	Buka berkas
+255	Ubah PIN
+256	PIN: %s
+257	IPv6 lokal: [%s]:53317 (koneksi langsung)
+258	Scan to pair: address, port and PIN in one code
+259	Kirim berkas
+260	Dipilih 
+261	Optimasi layar bulat
+262	Hapus semua
+263	Gagal: tidak ada router UPnP ditemukan.
+264	Masukkan alamat
+265	>> [Kirim folder ini] <<
+266	Transfer LAN siap, ketuk untuk kembali
+267	Penulis\nstyisme\n\nKontributor\nAsisten AI (LLM)
+268	Bersihkan semua berkas
+269	Pasang
+270	Dari perangkat
+271	Tambah IP
+272	Hanya perangkat daftar putih
+273	Hapus daftar hitam
+274	Alamat NAT publik: belum diuji
+275	Kirim langsung...
+276	Uji STUN
+277	Gagal membaca
+278	Berkas tidak ditemukan
+279	Ditambahkan ke favorit
+280	Gagal mengirim
+281	Kecepatan
+282	Siap, membuka kanal...
+283	Buat PIN dan kirim
+285	Ikuti sistem
+286	Mengirim via direct publik...
+287	Perangkat dan keamanan
+288	Tema
+289	Split by date
+290	Tambah berkas
+291	Mulai
+292	Warna dinamis
+293	Menghitung...
+294	Kelola
+295	Kirim langsung selesai!
+296	Perkecil gambar di atas 720 px
+297	Simpan favorit otomatis
+298	Menguji STUN...
+299	Paksa bulat
+300	Pilih konten
+301	Catat log transfer
+302	Dikemas, menghubungkan...
+303	%d berkas dipilih, total %s
+304	Berkas saat ini
+305	Daftar kosong
+306	PIN salah, coba lagi
+307	Ukuran antarmuka
+308	Menghubungkan...
+309	Diimpor
+310	Delete this file?
+311	Lihat daftar putih
+312	Tambah ke favorit
+313	Received files
+314	Hapus catatan
+315	Format IP tidak valid
+316	Mode lambat
+317	Gagal: router mungkin menonaktifkan UPnP.
+318	Put received files into date subfolders
+319	Terima via notifikasi
+320	%d berkas gagal terkirim tadi. Kirim ulang sekarang?
+321	Pengaturan port
+322	Menjalankan ulang layanan jika sistem menghentikannya (cek tiap ~15 menit)
+323	Log
+324	Ekstrak ke folder ini
+325	Masukkan PIN penerima
+326	Permintaan menerima berkas
+327	Pilih
+328	Kirim langsung... %d%% (%s/%s KB)
+329	Riwayat penerimaan
+330	Disalin ke papan klip
+331	Tidak ada aplikasi
+332	Diekspor
+333	Tidak ada perangkat, ketuk untuk memindai
+334	Memerlukan izin sistem
+335	Izinkan perangkat LAN mengambil berkas dari folder OldSend via LocalSend
+336	UPnP otomatis
+337	Folder kosong
+338	Tidak bisa terhubung ke diri sendiri, gunakan perangkat lain.
+339	Menghubungkan...
+340	Kirim langsung gagal: %s
+341	Web
+342	Pilih bahasa
+343	Alamat NAT publik: 
+344	Berkas: 
+345	Masukkan PIN 6 digit
+346	↩ Kembali ke perangkat
+347	Detail perangkat
+348	Ukuran tidak diketahui
+349	IPv6 lokal
+350	Jam sunyi
+351	Transfer lintas jaringan
+352	Tema hitam/putih
+353	Perangkat tidak dikenal
+354	Ketik URL ini di browser PC Anda
+355	Belum ada favorit, tekan lama perangkat untuk menambah
+356	Tidak dapat membuka
+357	Daftar putih
+358	Nama perangkat
+359	Gagal
+360	Pause
+361	Menyiapkan...
+362	Bahasa diubah
+363	Mulai mendengarkan di jaringan tersimpan, jeda saat pergi
+364	Menerima... %s KB
+365	Kirim
+366	Bagikan untuk unduhan
+367	Padding dagu
+368	Perangkat favorit
+369	Tips: gabungkan dengan FRP/Ngrok atau ZeroTier lalu masukkan alamat publik di Koneksi langsung.
+370	Masukkan IP dan port pihak lain
+371	Terbuka! Alamat publik Anda: %s\nMinta pihak lain memasukkannya.
+372	Diperbarui
+373	Diterima, mengekstrak...
+374	Disimpan lokal
+375	Alamat NAT: ketuk uji di kanan
+376	Simpan ke riwayat
+377	Sedang
+378	Jaringan dan otomatisasi
+379	Umum
+380	Pilih mode transfer
+381	Tidak bisa terhubung ke diri sendiri.
+382	Pilih berkas dan buat PIN
+383	Tolak
+384	Kemajuan
+385	>> [Kirim folder ini] <<
+386	Jeda penerimaan pada rentang itu, lanjut otomatis setelahnya
+387	Bersihkan
+388	Tambah daftar hitam
+389	Ikuti sistem
+390	Belum diuji
+391	Clear all received files? This cannot be undone
+392	Mengirim... %s KB terkirim

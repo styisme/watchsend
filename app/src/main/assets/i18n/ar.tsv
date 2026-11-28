@@ -1,389 +1,389 @@
-cancel	ألغِ
-ui_size_large	كبيرة
-service_guard	حارس الخدمة
-all_deleted	كل شيء واضح
-year_suffix	/
-cn_status_prepare_failed	إعداد فشل
-recv_request	استلام الطلب
-set_name	اسم الجهاز:
-shape_auto	الإختيار الجاري (أوتوموبيل)
-shape_square	مربع القوة
-record	استلموا التاريخ
-quick_save_off	اسأل كل مرة
-silent_install_desc	يتطلب الجذر/شيزوكو
-save_album_desc	حفظ الصور/فيديو إلى المعرض
-recv_done	تم استلامه تم حفظه للتنزيل
-toast_input_pin	من فضلكم ادخلوا رقم PIN الستة أرقام
-unzip_fail	فشل إزالة الزر
-direct_send	إرسال مباشر
-fingerprint_label	بصمة الأصابع
-folder_prefix	مجلد
-folder	مجلد
-stop	قف
-size	الحجم:
-selected_files_fmt	الملفات %d المختارة (%s)
-connect_recv_btn	الاتصال والاتصال
-lang_title	إعدادات اللغة
-sending_title	إرسال الملف
-delete_all	احذف الكل
-filter_dialog_title	المجموعة الإضافية
-fingerprint_phrase	التحقق من العبارة
-export_log	سجل الصادرات
-pin_code	رمز الرقم الحاسم
-send_done	أرسلت
-service_running	شاهدواإرسال الركض
-filter_updated	تم تحديث الفلتر
-auto_start	البدء التلقائي على Boot
-removed_from_list	إزالة من القائمة
-input_direct_ip	IP:الميناء
-size_label	الحجم:
-select_file_gen_pin	حدد ملف و رقم PIN
-https_enable_desc	قد يؤثر على الأجهزة القديمة
-close	أغلِق
-low_perf_desc	خفض الرسوم المتحركة في واجهة المستخدم
-resume	Resume
-transfer_success	النجاح
-swipe_back	تفعيل الرجوع داخل التطبيق
-copy_fingerprint	عنوان النسخ
-about_title	حول
-battery_stop_desc	يتوقف تحت 15٪ وعند عدم الشحن
-share_failed	حصة فشلت
-about_desc_watchsend	مصدر: styisme \\n AI Assisted \\n رخصة MIT \\n \\n متوافقة مع LocalSend v2.2
-resend_queue	بانتظار إعادة الإرسال
-cn_status_upnp_req	تطلب خريطة محطة UPnP...
-remove_favorite	إزالة من المفضلة
-input_pin_hint	إدخال رقم PIN 6 خانات
-language	اللغة
-quick_save_on	تلقائي قبول كل
-cn_read_failed	فشل قراءة الملفات
-quick_save_paired	تلقائي قبول المفضلة
-settings_title	الإعدادات
-log_empty	لا توجد سجلات
-unzip_ok	إعادة إرسال النتائج
-quick_save	حفظ سريع
-recv_loc_album	Save to album
-theme_dark	وضع الظلام
-stun_fail	فشل STUN (NAT المماثل)
-favorite_removed	تم إزالة من المفضلة
-add	إضافة
-port_dialog_title	منفذ:
-auto_wifi	بدء تلقائي حسب Wi-Fi
-cn_upnp_rejected_fmt	فشل: رفض الجهاز التوجيه خريطة (%d).
-modify_pin	تعديل رقم PIN
-low_perf_mode	أداء منخفض
-recv_failed	الإستقبال فشل:
-stun_probe_btn	استبوب STUN
-port	منفذ:
-recv_file_title	استلام الملف
-day_yesterday	البارحة
-receiving_prefix	تلقيت...
-share_file	مشاركة الملف
-cn_direct_invalid	إدخال IP العامة و منفذ
-total_size_fmt	%s إجمالي
-cn_status_direct_read	قراءة الملفات لإرسال مباشرة...
-device_server	الخادم
-cn_status_recv_done	تم استلامها
-geek_mode	وضع المهرجين
-chin_padding_desc	للوحات المكسرة ذات الذقن (مثل موتو 360)
-packing	-إغلاق الملفات
-timeout	مهلة الاكتشاف
-getting	...أحصل
-transferring	نقل...
-ipv6_none	IPv6 المحلي: لم يتم العثور عليه.
-send_success	أرسلت
-received_empty	No received files yet
-sending_percent	إرسال
-clear_all	أزيلوا كل شيء
-label	اللقب
-ip_address	عنوان IP
-silent_install	التثبيت الصامت
-backup_import	الاستيراد من المقطع
-low_space_refused	المساحة غير كافية، رُفض الاستقبال
-contributors	المساهمون
-save_dir_label	إحتفظ به
-backup	النسخة الاحتياطية / استعادة
-unknown_file	ملف غير معروف
-auto_save	حفظ تلقائي
-remove_device_fmt	اضغط على إزالة (%d)
-clipboard	المقطع
-day_suffix	
-select_app	اختر التطبيق (APK)
-send_n_files	أرسل ملف %1
-nat_addr	(NAT Addr)
-back_prev	عُد
-action	الإجراءات
-text	نص
-files_suffix	ملفات
-battery_opt	Battery optimization whitelist
-transfer_settings	النقل
-recv_loc_received	Unified inbox
-clipboard_empty	لوح المقطع فارغ
-add_whitelist	إضافة قائمة البيضاء
-edit_btn	عدِّل
-swipe_back_toast	إزعج للعودة
-quiet_end	الهدوء حتى
-backup_export	تصدير إلى المقطع
-ip_prefix	IP
-sending_prefix	إرسال...
-about_desc	WatchSend هي أداة نقل الملفات على مستوى المهرجين التي تكسر الاتفاقيات. \\n 1. متوافقة بالكامل مع بروتوكول LocalSend LAN ، تدعم أندرويد 2.3 + \\n 2. نقل كلمة مرور الأصلية عبر الشبكة 6 خانات ، كسر حدود LAN. \\n 3. يدعم الاتصال المباشر P2P العام ، والسرعة والأمن في يديك. \\n لا حاجة إلى خادم ، عبر المنصة. \\n \\n جيل مساعدة الذكاء الاصطناعي ، المصدر المفتوح: رخصة MIT.
-dynamic_color_desc	اتبع ألوانهم نظام خلفيات
-other	أخرى
-auto_save_desc	تقبل الملفات تلقائيًا
-manage_acl_desc	إدارة الأجهزة الموثوق بها
-selected_files	الملفات المختارة
-theme_light	وضع الضوء
-cn_status_packing	-إغلاق الملفات
-no_record	لا يوجد سجل
-file	ملف
-dark_mode	وضع الظلام
-start_service	ابدأ
-wants_to_send_you	يريد أن يرسل لك ملفات
-sending	إرسال...
-backup_title	النسخة الاحتياطية واستعادة
-timeout_dialog_title	وقت الإنتظار
-removed	إزالة
-voice_unsupported	إدخال الصوت غير مدعوم
-device_mobile	الهاتف المحمول
-filter_ext_title	حظر الخروج الخطر
-restart_tip	تغير اللغة
-send_all_devices	إرسال إلى جميع الأجهزة
-recv_location	Receive location
-pin_prefix	رقم PIN:
-save_dir_prefix	إحتفظ به
-ui_scale_dialog_title	مستوى UI
-battery_opt_off	Tap to open system settings
-device_headless	الخدمة
-failed_prefix	فشل
-web_enable	تمكين مشاركة الويب
-cn_status_send_done	أرسلوا، ينتظرون زميل
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	فشل الاستلام: %s
-direct_send_done	الإرسال المباشر كامل!
-pair_qr	Pairing QR
-compress_image	ضغط الصور قبل الإرسال
-cn_upnp_exception_fmt	خطأ: %s
-settings	الإعدادات
-ui_size_small	صغيرة
-round_screen_opt_desc	منع قطع الحافة
-author	المؤلف
-interrupted	تم إيقافها
-auto_wifi_list	شبكات Wi-Fi المحفوظة
-input_ip	المعلومات المستندة إلى المعلومات
-cn_status_send_failed_fmt	إرسال فشل: %s
-timeout_settings	البحث عن وقت
-not_selected	لا يوجد ملف تم تحديده
-ipv6_local	IPv6 المحلي: [%s]:53317 (الارتباط المباشر)
-gen_pin_send	توليد PIN وإرسال
-files_count_fmt	%d الملفات
-remove_whitelist	إزالة القائمة البيضاء
-prepare_failed	إعداد فشل
-saved_to_dir_toast	تم حفظها إلى الألبوم/التحميل
-media	وسائط
-send_completed	أرسلت
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	يريد أن يرسل لك ملفات
-battery_stop	إيقاف مؤقت عند انخفاض البطارية
-running	قيد التشغيل
-pin_on	رقم PIN الحالي:
-empty_scanning	-تسحيف
-month_suffix	/
-protocol_label	البروتوكول
-probing	...تجربة
-pin_off	PIN: معطل
-use_pin	تمكين رقم PIN
-use_pin_desc	تحسين الأمن
-quiet_start	الهدوء من
-device_desktop	PC
-receiving_title	تلقي الملف
-manage_acl	إدارة القائمة البيضاء/السوداء
-web_enable_desc	نقل المتصفح
-blacklist_title	القائمة السوداء
-recv_completed	تلقيت
-about	حول
-swipe_back_desc	عند التفعيل يُعطَّل رجوع النظام ويُستخدم السحب داخل الواجهة؛ وعند الإيقاف يعود رجوع النظام ولا يُحتجز السحب
-view_blacklist	مشاهدة القائمة السوداء
-not_set	لا يتم تعيينها
-cn_upnp_api_err	فشل: خطأ في API UPnP.
-unzipping	-تفكيك الحلّة
-direct_mode	وضع P2P المباشر
-slow_mode_desc	تقييد النقل عند 1,5 ميغابايت/ث لتقليل الحرارة والاستهلاك
-save_album	حفظ في الألبوم
-acl_dialog_title	القائمة البيضاء/القائمة السوداء
-app	تطبيق
-web_qr	عنوان الويب
-input_text	أرسل رسائل
-cross_net_desc	لا حاجة لنفس اتصال ويفاي، قناة المهرجين مباشرة.
-edit	عدِّل
-auto_start_desc	إشغال في الخلفية
-voice_input	صوت
-received	تلقيت
-completed	مكتمل
-remaining	الموعد المحدد
-accept	اقبل
-add_btn	+ إضافة
-direct_failed	فشل مباشر:
-remark_label	الاسم الأسمي
-preparing_direct	إعداد مباشرة...
-anim	الرسوم المتحركة
-device	الجهاز
-nearby_devices	الأجهزة القريبة
-send_file	إرسال الملف
-ipv6_not_found	لا يوجد IPv6 العام
-scan	المسح
-share_log_missing	ملف السجل لم يتم العثور عليه
-cross_net	شبكة عبر
-filter_ext_hint	تمديدات الكتل (فصل الفصل، فارغة إلى غير فعالة)
-devices_nearby	الأجهزة القريبة
-save_fail	إنقاذ فشل
-screen_shape	شكل الشاشة
-manual_device	الجهاز اليدوي
-no_device_scan	لا أجهزة، اضغط على المسح
-recv_unzipping	استلمت، استخراج...
-file_count	الملفات: %d
-receive	استلام
-stopped	متوقف
-cn_direct_send	إرسال مباشر مختار
-https_enable	تمكين HTTPS
-added_to_list	إضافة إلى القائمة
-manage_list	مدير القائمة
-confirm	تأكيد
-stop_service	قف
-open_file	افتح الملف
-pin_title_dialog	تعديل رقم PIN
-cn_pin_prefix_fmt	رقم PIN: %s
-ipv6_format_direct	IPv6 المحلي: [%s]:53317 (الارتباط المباشر)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	إرسال الملف
-selected_prefix	مختارة
-round_screen_opt	إختيار الشاشة المستديرة
-clear_all_files	احذف الكل
-cn_upnp_notfound	فشل: لا يوجد جهاز توجيه UPnP
-input_address	عنوان المدخل
-select_folder_send	>> [رسل هذا المجلد] <<
-service_ready	نقل ملفات LAN جاهز، اضغط على العودة
-about_credits	مؤلف \\n styisme \\n \\n المساهمون \\n مساعد الذكاء الاصطناعي (LLM)
-clear_all_files_btn	إزالة جميع الملفات
-install_apk	إثباط
-from_device	من الجهاز
-add_ip	إضافة IP
-auto_whitelist_desc	الأجهزة المذكورة في القائمة البيضاء فقط
-remove_blacklist	إزالة القائمة السوداء
-nat_public_untested	الجهة العامة: غير مختبرة
-direct_sending	إرسال مباشر...
-stun_probe	استبوب STUN
-read_failed	القراءة فشلت
-file_not_found	الملف غير موجود
-favorite_added	إضافة إلى المفضلة
-send_failed	أرسلت فشلت
-speed	السرعة
-cn_status_packaged	حزمة، إنشاء القناة...
-cn_gen_pin_send	توليد الرقم الرقمية والرسالة
-theme_auto	نظام التبع
-cn_status_direct_send	إرسال عبر الرسمية مباشرة...
-device_security	الجهاز والأمن
-theme_mode	وضع الموضوع
-recv_by_date	Split by date
-add_files	إضافة الملفات
-start	ابدأ
-dynamic_color	لون متحرك
-calculating	الحسابات...
-manage	إدارة
-cn_status_direct_done	الإرسال المباشر كامل!
-compress_image_desc	تصغير الصور التي يزيد طولها عن 720 بكسل
-auto_whitelist	حفظ المفضلة تلقائيًا
-stun_wait	-إختبار (ستون)...
-shape_round	القوة الجولة
-select_title_desc	إختيار المحتوى
-save_history_desc	سجلات نقل السجلات
-packed_connecting	حزمة، التواصل...
-cn_selected_fmt	الملفات %d المختارة، إجمالي %s
-current_file	الملف الحالي
-list_empty	القائمة فارغة
-pin_incorrect	رقم PIN خاطئ، حاول مرة أخرى
-ui_size	حجم UI
-cn_status_connecting	التواصل
-import_ok	المستوردين
-delete_confirm	Delete this file?
-view_whitelist	مشاهدة قائمة البيضاء
-add_favorite	أضف إلى المفضلات
-received_files	Received files
-delete_record	إزالة السجل
-ip_format_error	تنسيق IP غير صالح
-slow_mode	الوضع البطيء
-cn_upnp_off	فشل: قد يكون جهاز التوجيه معطل UPnP.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	استلام عن طريق الإخطار
-resend_queue_fmt	%d ملفات فشل إرسالها آخر مرة. إعادة الإرسال الآن؟
-port_settings	إعدادات الميناء
-service_guard_desc	يعيد تشغيل الخدمة إذا أوقفها النظام (فحص كل 15 دقيقة تقريبًا)
-log	السجل
-unzip	إزالة إرسال إلى التشغيل الحالي
-enter_pin	إدخال رقم رسيد المتلقي
-receive_request	طلب ملفات قادمة
-select_title	حدّد
-cn_status_direct_pct_fmt	إرسال مباشر... %d%% (%s/%s KB)
-receive_history	سجل الاستلام
-copied_hint	نُسخ إلى الحافظة
-no_app	لا تطبيقات
-export_ok	الصادرات
-no_device	لا توجد أجهزة — اضغط للبحث
-receive_notif_desc	يتطلب إذن النظام
-download_share_desc	دع أجهزة LAN تسحب الملفات من مجلدات OldSend الخاص بك عن طريق LocalSend
-upnp_punch	النظام الآلي
-empty_folder	المجلد الفارغ
-cn_status_self	لا يمكن الاتصال مباشرة بنفسي، استخدم جهاز آخر.
-connecting	التواصل
-cn_status_direct_failed_fmt	فشل في إرسال المباشر: %s
-device_web	شبكة الإنترنت
-select_lang	إختيار اللغة
-stun_ok	الـ NAT Public Addr:
-files_count_prefix	ملفات
-cn_pin_invalid	إدخال رقم PIN 6 خانات
-return_to_devices	العودة إلى الأجهزة
-device_details	تفاصيل الجهاز
-unknown_size	حجم غير معروف
-local_ipv6	IPv6 المحلي
-quiet_hours	ساعات الهدوء
-cross_net_title	نقل عبر الشبكة
-dark_mode_desc	موضوع أسود/بيض
-unknown_device	جهاز غير معروف
-web_qr_desc	اكتب هذا عنوان URL في متصفح الكمبيوتر الخاص بك
-favorites_empty	لا يوجد مفضلات بعد، اضغط على جهاز لإضافة
-cannot_open	لا يمكن فتحها
-whitelist_title	القائمة البيضاء
-device_name_title	اسم الجهاز:
-failed	فشل
-pause	Pause
-preparing	إعداد...
-lang_switched	تغير اللغة
-auto_wifi_desc	يبدأ الاستماع عند الاتصال بشبكة محفوظة ويتوقف عند مغادرتها
-cn_status_receiving_fmt	تلقي... %s KB
-send	إرسال
-download_share	مشاركة للتنزيل
-chin_padding	التدريب على الحصين
-favorites	الأجهزة المفضلة
-advanced_tip	نصيحة المحتملة: مزج مع FRP/Ngrok أو ZeroTier، وملء العنوان العام المولد في Direct Connect.
-toast_input_ip	يرجى إدخال عنوان IP و منفذ
-cn_upnp_ok_fmt	إضافة عامة: %s \\n دع زميلك ملء هذا.
-update_success	تحديث
-cn_status_recv_unzip	استلمت، استخراج...
-saved_to_local	تم حفظها محلياً
-stun_tip	ناتو إد: انقر على الصوف على اليمين
-save_history	حفظ في التاريخ
-ui_size_medium	المتوسط
-network	الشبكة
-general	عام
-select_mode	اختر وضع النقل
-direct_self	لا أستطيع الاتصال بنفسي
-gen_pin_btn	حدد ملف و رقم PIN
-reject	رفض
-total_progress	التقدم
-send_folder	>> [رسل هذا المجلد] <<
-quiet_hours_desc	إيقاف الاستقبال في هذه الفترة ثم استئنافه تلقائيًا
-clear	واضح
-add_blacklist	إضافة القائمة السوداء
-follow_system	اتبع النظام
-not_probed	لا يتم مسحها
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	إرسال... %s KB إرسال
+0	ألغِ
+1	كبيرة
+2	حارس الخدمة
+3	كل شيء واضح
+4	/
+5	إعداد فشل
+6	استلام الطلب
+7	اسم الجهاز:
+8	الإختيار الجاري (أوتوموبيل)
+9	مربع القوة
+10	استلموا التاريخ
+11	اسأل كل مرة
+12	يتطلب الجذر/شيزوكو
+13	حفظ الصور/فيديو إلى المعرض
+14	تم استلامه تم حفظه للتنزيل
+15	من فضلكم ادخلوا رقم PIN الستة أرقام
+16	فشل إزالة الزر
+17	إرسال مباشر
+18	بصمة الأصابع
+19	مجلد
+20	مجلد
+21	قف
+22	الحجم:
+23	الملفات %d المختارة (%s)
+24	الاتصال والاتصال
+25	إعدادات اللغة
+26	إرسال الملف
+27	احذف الكل
+28	المجموعة الإضافية
+29	التحقق من العبارة
+30	سجل الصادرات
+31	رمز الرقم الحاسم
+32	أرسلت
+33	شاهدواإرسال الركض
+34	تم تحديث الفلتر
+35	البدء التلقائي على Boot
+36	إزالة من القائمة
+37	IP:الميناء
+38	الحجم:
+39	حدد ملف و رقم PIN
+40	قد يؤثر على الأجهزة القديمة
+41	أغلِق
+42	خفض الرسوم المتحركة في واجهة المستخدم
+43	Resume
+44	النجاح
+45	تفعيل الرجوع داخل التطبيق
+46	عنوان النسخ
+48	حول
+49	يتوقف تحت 15٪ وعند عدم الشحن
+50	حصة فشلت
+52	مصدر: styisme \\n AI Assisted \\n رخصة MIT \\n \\n متوافقة مع LocalSend v2.2
+53	بانتظار إعادة الإرسال
+54	تطلب خريطة محطة UPnP...
+55	إزالة من المفضلة
+56	إدخال رقم PIN 6 خانات
+57	اللغة
+58	تلقائي قبول كل
+59	فشل قراءة الملفات
+60	تلقائي قبول المفضلة
+61	الإعدادات
+62	لا توجد سجلات
+63	إعادة إرسال النتائج
+64	حفظ سريع
+65	Save to album
+66	وضع الظلام
+67	فشل STUN (NAT المماثل)
+68	تم إزالة من المفضلة
+69	إضافة
+70	منفذ:
+71	بدء تلقائي حسب Wi-Fi
+72	فشل: رفض الجهاز التوجيه خريطة (%d).
+73	تعديل رقم PIN
+74	أداء منخفض
+75	الإستقبال فشل:
+76	استبوب STUN
+77	منفذ:
+78	استلام الملف
+79	البارحة
+80	تلقيت...
+81	مشاركة الملف
+82	إدخال IP العامة و منفذ
+83	%s إجمالي
+84	قراءة الملفات لإرسال مباشرة...
+85	الخادم
+86	تم استلامها
+87	وضع المهرجين
+88	للوحات المكسرة ذات الذقن (مثل موتو 360)
+89	-إغلاق الملفات
+90	مهلة الاكتشاف
+91	...أحصل
+92	نقل...
+93	IPv6 المحلي: لم يتم العثور عليه.
+94	أرسلت
+95	No received files yet
+96	إرسال
+97	أزيلوا كل شيء
+98	اللقب
+99	عنوان IP
+100	التثبيت الصامت
+101	الاستيراد من المقطع
+102	المساحة غير كافية، رُفض الاستقبال
+103	المساهمون
+104	إحتفظ به
+105	النسخة الاحتياطية / استعادة
+106	ملف غير معروف
+107	حفظ تلقائي
+108	اضغط على إزالة (%d)
+109	المقطع
+110	
+111	اختر التطبيق (APK)
+112	أرسل ملف %1
+113	(NAT Addr)
+114	عُد
+115	الإجراءات
+116	نص
+117	ملفات
+118	Battery optimization whitelist
+119	النقل
+120	Unified inbox
+121	لوح المقطع فارغ
+122	إضافة قائمة البيضاء
+123	عدِّل
+124	إزعج للعودة
+125	الهدوء حتى
+126	تصدير إلى المقطع
+127	IP
+128	إرسال...
+129	WatchSend هي أداة نقل الملفات على مستوى المهرجين التي تكسر الاتفاقيات. \\n 1. متوافقة بالكامل مع بروتوكول LocalSend LAN ، تدعم أندرويد 2.3 + \\n 2. نقل كلمة مرور الأصلية عبر الشبكة 6 خانات ، كسر حدود LAN. \\n 3. يدعم الاتصال المباشر P2P العام ، والسرعة والأمن في يديك. \\n لا حاجة إلى خادم ، عبر المنصة. \\n \\n جيل مساعدة الذكاء الاصطناعي ، المصدر المفتوح: رخصة MIT.
+130	اتبع ألوانهم نظام خلفيات
+131	أخرى
+132	تقبل الملفات تلقائيًا
+133	إدارة الأجهزة الموثوق بها
+134	الملفات المختارة
+135	وضع الضوء
+136	-إغلاق الملفات
+137	لا يوجد سجل
+138	ملف
+139	وضع الظلام
+140	ابدأ
+141	يريد أن يرسل لك ملفات
+142	إرسال...
+143	النسخة الاحتياطية واستعادة
+144	وقت الإنتظار
+145	إزالة
+146	إدخال الصوت غير مدعوم
+147	الهاتف المحمول
+148	حظر الخروج الخطر
+149	تغير اللغة
+150	إرسال إلى جميع الأجهزة
+151	Receive location
+152	رقم PIN:
+153	إحتفظ به
+154	مستوى UI
+155	Tap to open system settings
+156	الخدمة
+157	فشل
+158	تمكين مشاركة الويب
+159	أرسلوا، ينتظرون زميل
+160	Already whitelisted
+161	فشل الاستلام: %s
+162	الإرسال المباشر كامل!
+163	Pairing QR
+164	ضغط الصور قبل الإرسال
+165	خطأ: %s
+166	الإعدادات
+167	صغيرة
+168	منع قطع الحافة
+169	المؤلف
+170	تم إيقافها
+171	شبكات Wi-Fi المحفوظة
+172	المعلومات المستندة إلى المعلومات
+173	إرسال فشل: %s
+174	البحث عن وقت
+175	لا يوجد ملف تم تحديده
+176	IPv6 المحلي: [%s]:53317 (الارتباط المباشر)
+177	توليد PIN وإرسال
+178	%d الملفات
+179	إزالة القائمة البيضاء
+180	إعداد فشل
+181	تم حفظها إلى الألبوم/التحميل
+182	وسائط
+183	أرسلت
+184	Automatic
+185	Delete
+186	يريد أن يرسل لك ملفات
+187	إيقاف مؤقت عند انخفاض البطارية
+188	قيد التشغيل
+189	رقم PIN الحالي:
+190	-تسحيف
+191	/
+192	البروتوكول
+193	...تجربة
+194	PIN: معطل
+195	تمكين رقم PIN
+196	تحسين الأمن
+197	الهدوء من
+198	PC
+199	تلقي الملف
+200	إدارة القائمة البيضاء/السوداء
+201	نقل المتصفح
+202	القائمة السوداء
+203	تلقيت
+204	حول
+205	عند التفعيل يُعطَّل رجوع النظام ويُستخدم السحب داخل الواجهة؛ وعند الإيقاف يعود رجوع النظام ولا يُحتجز السحب
+206	مشاهدة القائمة السوداء
+207	لا يتم تعيينها
+208	فشل: خطأ في API UPnP.
+209	-تفكيك الحلّة
+210	وضع P2P المباشر
+211	تقييد النقل عند 1,5 ميغابايت/ث لتقليل الحرارة والاستهلاك
+212	حفظ في الألبوم
+213	القائمة البيضاء/القائمة السوداء
+214	تطبيق
+215	عنوان الويب
+216	أرسل رسائل
+217	لا حاجة لنفس اتصال ويفاي، قناة المهرجين مباشرة.
+218	عدِّل
+219	إشغال في الخلفية
+220	صوت
+221	تلقيت
+222	مكتمل
+223	الموعد المحدد
+224	اقبل
+225	+ إضافة
+226	فشل مباشر:
+227	الاسم الأسمي
+228	إعداد مباشرة...
+229	الرسوم المتحركة
+230	الجهاز
+231	الأجهزة القريبة
+232	إرسال الملف
+233	لا يوجد IPv6 العام
+234	المسح
+235	ملف السجل لم يتم العثور عليه
+236	شبكة عبر
+237	تمديدات الكتل (فصل الفصل، فارغة إلى غير فعالة)
+238	الأجهزة القريبة
+239	إنقاذ فشل
+240	شكل الشاشة
+241	الجهاز اليدوي
+242	لا أجهزة، اضغط على المسح
+243	استلمت، استخراج...
+244	الملفات: %d
+245	استلام
+246	متوقف
+247	إرسال مباشر مختار
+248	تمكين HTTPS
+250	إضافة إلى القائمة
+251	مدير القائمة
+252	تأكيد
+253	قف
+254	افتح الملف
+255	تعديل رقم PIN
+256	رقم PIN: %s
+257	IPv6 المحلي: [%s]:53317 (الارتباط المباشر)
+258	Scan to pair: address, port and PIN in one code
+259	إرسال الملف
+260	مختارة
+261	إختيار الشاشة المستديرة
+262	احذف الكل
+263	فشل: لا يوجد جهاز توجيه UPnP
+264	عنوان المدخل
+265	>> [رسل هذا المجلد] <<
+266	نقل ملفات LAN جاهز، اضغط على العودة
+267	مؤلف \\n styisme \\n \\n المساهمون \\n مساعد الذكاء الاصطناعي (LLM)
+268	إزالة جميع الملفات
+269	إثباط
+270	من الجهاز
+271	إضافة IP
+272	الأجهزة المذكورة في القائمة البيضاء فقط
+273	إزالة القائمة السوداء
+274	الجهة العامة: غير مختبرة
+275	إرسال مباشر...
+276	استبوب STUN
+277	القراءة فشلت
+278	الملف غير موجود
+279	إضافة إلى المفضلة
+280	أرسلت فشلت
+281	السرعة
+282	حزمة، إنشاء القناة...
+283	توليد الرقم الرقمية والرسالة
+285	نظام التبع
+286	إرسال عبر الرسمية مباشرة...
+287	الجهاز والأمن
+288	وضع الموضوع
+289	Split by date
+290	إضافة الملفات
+291	ابدأ
+292	لون متحرك
+293	الحسابات...
+294	إدارة
+295	الإرسال المباشر كامل!
+296	تصغير الصور التي يزيد طولها عن 720 بكسل
+297	حفظ المفضلة تلقائيًا
+298	-إختبار (ستون)...
+299	القوة الجولة
+300	إختيار المحتوى
+301	سجلات نقل السجلات
+302	حزمة، التواصل...
+303	الملفات %d المختارة، إجمالي %s
+304	الملف الحالي
+305	القائمة فارغة
+306	رقم PIN خاطئ، حاول مرة أخرى
+307	حجم UI
+308	التواصل
+309	المستوردين
+310	Delete this file?
+311	مشاهدة قائمة البيضاء
+312	أضف إلى المفضلات
+313	Received files
+314	إزالة السجل
+315	تنسيق IP غير صالح
+316	الوضع البطيء
+317	فشل: قد يكون جهاز التوجيه معطل UPnP.
+318	Put received files into date subfolders
+319	استلام عن طريق الإخطار
+320	%d ملفات فشل إرسالها آخر مرة. إعادة الإرسال الآن؟
+321	إعدادات الميناء
+322	يعيد تشغيل الخدمة إذا أوقفها النظام (فحص كل 15 دقيقة تقريبًا)
+323	السجل
+324	إزالة إرسال إلى التشغيل الحالي
+325	إدخال رقم رسيد المتلقي
+326	طلب ملفات قادمة
+327	حدّد
+328	إرسال مباشر... %d%% (%s/%s KB)
+329	سجل الاستلام
+330	نُسخ إلى الحافظة
+331	لا تطبيقات
+332	الصادرات
+333	لا توجد أجهزة — اضغط للبحث
+334	يتطلب إذن النظام
+335	دع أجهزة LAN تسحب الملفات من مجلدات OldSend الخاص بك عن طريق LocalSend
+336	النظام الآلي
+337	المجلد الفارغ
+338	لا يمكن الاتصال مباشرة بنفسي، استخدم جهاز آخر.
+339	التواصل
+340	فشل في إرسال المباشر: %s
+341	شبكة الإنترنت
+342	إختيار اللغة
+343	الـ NAT Public Addr:
+344	ملفات
+345	إدخال رقم PIN 6 خانات
+346	العودة إلى الأجهزة
+347	تفاصيل الجهاز
+348	حجم غير معروف
+349	IPv6 المحلي
+350	ساعات الهدوء
+351	نقل عبر الشبكة
+352	موضوع أسود/بيض
+353	جهاز غير معروف
+354	اكتب هذا عنوان URL في متصفح الكمبيوتر الخاص بك
+355	لا يوجد مفضلات بعد، اضغط على جهاز لإضافة
+356	لا يمكن فتحها
+357	القائمة البيضاء
+358	اسم الجهاز:
+359	فشل
+360	Pause
+361	إعداد...
+362	تغير اللغة
+363	يبدأ الاستماع عند الاتصال بشبكة محفوظة ويتوقف عند مغادرتها
+364	تلقي... %s KB
+365	إرسال
+366	مشاركة للتنزيل
+367	التدريب على الحصين
+368	الأجهزة المفضلة
+369	نصيحة المحتملة: مزج مع FRP/Ngrok أو ZeroTier، وملء العنوان العام المولد في Direct Connect.
+370	يرجى إدخال عنوان IP و منفذ
+371	إضافة عامة: %s \\n دع زميلك ملء هذا.
+372	تحديث
+373	استلمت، استخراج...
+374	تم حفظها محلياً
+375	ناتو إد: انقر على الصوف على اليمين
+376	حفظ في التاريخ
+377	المتوسط
+378	الشبكة
+379	عام
+380	اختر وضع النقل
+381	لا أستطيع الاتصال بنفسي
+382	حدد ملف و رقم PIN
+383	رفض
+384	التقدم
+385	>> [رسل هذا المجلد] <<
+386	إيقاف الاستقبال في هذه الفترة ثم استئنافه تلقائيًا
+387	واضح
+388	إضافة القائمة السوداء
+389	اتبع النظام
+390	لا يتم مسحها
+391	Clear all received files? This cannot be undone
+392	إرسال... %s KB إرسال

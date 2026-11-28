@@ -2,7 +2,7 @@
 
 For anyone changing strings, adding a language, or asking "why is this screen in English?". Three parts: how the language data is organised, what is covered today, and where to touch when adding or fixing something.
 
-> Short version: the app ships **52 languages / 19,391 strings** (376-377 for the 10 base languages, 372 for the other 42); the web page carries a separate **10-language** dictionary; **ar / fa / he / ur are right-to-left**, and since 1.9.0 the whole UI mirrors for them.
+> Short version: the app ships **52 languages / 20,275 strings** (376-377 for the 10 base languages, 389 for the other 42); the web page carries a separate **10-language** dictionary; **ar / fa / he / ur are right-to-left**, and since 1.9.0 the whole UI mirrors for them.
 
 ---
 
@@ -10,8 +10,8 @@ For anyone changing strings, adding a language, or asking "why is this screen in
 
 | Surface | Languages | Strings | Implementation | Switching |
 | --- | --- | --- | --- | --- |
-| App UI (watch) | 52 | 372-377 per language, 19,391 total | `I18nManager` (Java string tables, lazy-loaded) | Settings - General - Language, or follow system |
-| Web page (WebShare) | 10 | about 30 | JS dictionary inside `assets/index.html` | Browser language detection, dropdown on the page |
+| App UI (watch) | 52 | 389-377 per language, 20,275 total | `I18nManager` (Java string tables, lazy-loaded) | Settings - General - Language, or follow system |
+| Web page (WebShare) | 52 listed (10 translated) | about 30 | JS dictionary inside `assets/index.html` | Browser language detection, dropdown on the page |
 
 The web page only carries 10 languages (zh / zh_TW / en / ja / ko / de / fr / es / ru / pt) because it is a temporary browser page with a small string count. The app is where the full 52 live. Do not mix the two numbers.
 
@@ -31,58 +31,58 @@ The web page only carries 10 languages (zh / zh_TW / en / ja / ko / de / fr / es
 
 | Language | Code | Strings | Direction | Translation source |
 | --- | --- | --- | --- | --- |
-| 简体中文 | `zh` | 376 | Left-to-right | Human-maintained |
-| 繁體中文 | `zh_TW` | 376 | Left-to-right | Human-maintained |
-| English | `en` | 376 | Left-to-right | Human-maintained |
-| 日本語 | `ja` | 377 | Left-to-right | Human-maintained |
-| 한국어 | `ko` | 377 | Left-to-right | Human-maintained |
-| Deutsch | `de` | 377 | Left-to-right | Human-maintained |
-| Français | `fr` | 377 | Left-to-right | Human-maintained |
-| Español | `es` | 377 | Left-to-right | Human-maintained |
-| Русский | `ru` | 377 | Left-to-right | Human-maintained |
-| Português | `pt` | 377 | Left-to-right | Human-maintained |
-| Italiano | `it` | 372 | Left-to-right | Human-maintained |
-| العربية | `ar` | 372 | Right-to-left | Human + MT |
-| Azərbaycan | `az` | 372 | Left-to-right | Human + MT |
-| Български | `bg` | 372 | Left-to-right | Human + MT |
-| বাংলা | `bn` | 372 | Left-to-right | Human + MT |
-| Bosanski | `bs` | 372 | Left-to-right | Human + MT |
-| Català | `ca` | 372 | Left-to-right | Human + MT |
-| Čeština | `cs` | 372 | Left-to-right | Human + MT |
-| Dansk | `da` | 372 | Left-to-right | Human + MT |
-| Ελληνικά | `el` | 372 | Left-to-right | Human + MT |
-| Eesti | `et` | 372 | Left-to-right | Human + MT |
-| Euskara | `eu` | 372 | Left-to-right | Human + MT |
-| فارسی | `fa` | 372 | Right-to-left | Human + MT |
-| Suomi | `fi` | 372 | Left-to-right | Human + MT |
-| Filipino | `fil` | 372 | Left-to-right | Human + MT |
-| עברית | `he` | 372 | Right-to-left | Human + MT |
-| हिन्दी | `hi` | 372 | Left-to-right | Human + MT |
-| Hrvatski | `hr` | 372 | Left-to-right | Human + MT |
-| Magyar | `hu` | 372 | Left-to-right | Human + MT |
-| Bahasa Indonesia | `id` | 372 | Left-to-right | Human-maintained |
-| Íslenska | `is` | 372 | Left-to-right | Human + MT |
-| Lietuvių | `lt` | 372 | Left-to-right | Human + MT |
-| Latviešu | `lv` | 372 | Left-to-right | Human + MT |
-| Македонски | `mk` | 372 | Left-to-right | Human + MT |
-| Bahasa Melayu | `ms` | 372 | Left-to-right | Human + MT |
-| Norsk bokmål | `nb` | 372 | Left-to-right | Human + MT |
-| नेपाली | `ne` | 372 | Left-to-right | Human + MT |
-| Nederlands | `nl` | 372 | Left-to-right | Human-maintained |
-| Polski | `pl` | 372 | Left-to-right | Human-maintained |
-| Română | `ro` | 372 | Left-to-right | Human + MT |
-| Slovenčina | `sk` | 372 | Left-to-right | Human + MT |
-| Slovenščina | `sl` | 372 | Left-to-right | Human + MT |
-| Shqip | `sq` | 372 | Left-to-right | Human + MT |
-| Српски | `sr` | 372 | Left-to-right | Human + MT |
-| Svenska | `sv` | 372 | Left-to-right | Human + MT |
-| Kiswahili | `sw` | 372 | Left-to-right | Human + MT |
-| ไทย | `th` | 372 | Left-to-right | Human + MT |
-| Türkçe | `tr` | 372 | Left-to-right | Human-maintained |
-| Українська | `uk` | 372 | Left-to-right | Human + MT |
-| اردو | `ur` | 372 | Right-to-left | Human + MT |
-| Oʻzbekcha | `uz` | 372 | Left-to-right | Human + MT |
-| Tiếng Việt | `vi` | 372 | Left-to-right | Human-maintained |
+| 简体中文 | `zh` | 393 | Left-to-right | Human-maintained |
+| 繁體中文 | `zh_TW` | 393 | Left-to-right | Human-maintained |
+| English | `en` | 393 | Left-to-right | Human-maintained |
+| 日本語 | `ja` | 394 | Left-to-right | Human-maintained |
+| 한국어 | `ko` | 394 | Left-to-right | Human-maintained |
+| Deutsch | `de` | 394 | Left-to-right | Human-maintained |
+| Français | `fr` | 394 | Left-to-right | Human-maintained |
+| Español | `es` | 394 | Left-to-right | Human-maintained |
+| Русский | `ru` | 394 | Left-to-right | Human-maintained |
+| Português | `pt` | 394 | Left-to-right | Human-maintained |
+| Italiano | `it` | 389 | Left-to-right | Human-maintained |
+| العربية | `ar` | 389 | Right-to-left | Human + MT |
+| Azərbaycan | `az` | 389 | Left-to-right | Human + MT |
+| Български | `bg` | 389 | Left-to-right | Human + MT |
+| বাংলা | `bn` | 389 | Left-to-right | Human + MT |
+| Bosanski | `bs` | 389 | Left-to-right | Human + MT |
+| Català | `ca` | 389 | Left-to-right | Human + MT |
+| Čeština | `cs` | 389 | Left-to-right | Human + MT |
+| Dansk | `da` | 389 | Left-to-right | Human + MT |
+| Ελληνικά | `el` | 389 | Left-to-right | Human + MT |
+| Eesti | `et` | 389 | Left-to-right | Human + MT |
+| Euskara | `eu` | 389 | Left-to-right | Human + MT |
+| فارسی | `fa` | 389 | Right-to-left | Human + MT |
+| Suomi | `fi` | 389 | Left-to-right | Human + MT |
+| Filipino | `fil` | 389 | Left-to-right | Human + MT |
+| עברית | `he` | 389 | Right-to-left | Human + MT |
+| हिन्दी | `hi` | 389 | Left-to-right | Human + MT |
+| Hrvatski | `hr` | 389 | Left-to-right | Human + MT |
+| Magyar | `hu` | 389 | Left-to-right | Human + MT |
+| Bahasa Indonesia | `id` | 389 | Left-to-right | Human-maintained |
+| Íslenska | `is` | 389 | Left-to-right | Human + MT |
+| Lietuvių | `lt` | 389 | Left-to-right | Human + MT |
+| Latviešu | `lv` | 389 | Left-to-right | Human + MT |
+| Македонски | `mk` | 389 | Left-to-right | Human + MT |
+| Bahasa Melayu | `ms` | 389 | Left-to-right | Human + MT |
+| Norsk bokmål | `nb` | 389 | Left-to-right | Human + MT |
+| नेपाली | `ne` | 389 | Left-to-right | Human + MT |
+| Nederlands | `nl` | 389 | Left-to-right | Human-maintained |
+| Polski | `pl` | 389 | Left-to-right | Human-maintained |
+| Română | `ro` | 389 | Left-to-right | Human + MT |
+| Slovenčina | `sk` | 389 | Left-to-right | Human + MT |
+| Slovenščina | `sl` | 389 | Left-to-right | Human + MT |
+| Shqip | `sq` | 389 | Left-to-right | Human + MT |
+| Српски | `sr` | 389 | Left-to-right | Human + MT |
+| Svenska | `sv` | 389 | Left-to-right | Human + MT |
+| Kiswahili | `sw` | 389 | Left-to-right | Human + MT |
+| ไทย | `th` | 389 | Left-to-right | Human + MT |
+| Türkçe | `tr` | 389 | Left-to-right | Human-maintained |
+| Українська | `uk` | 389 | Left-to-right | Human + MT |
+| اردو | `ur` | 389 | Right-to-left | Human + MT |
+| Oʻzbekcha | `uz` | 389 | Left-to-right | Human + MT |
+| Tiếng Việt | `vi` | 389 | Left-to-right | Human-maintained |
 
 The string counts above are measured, not estimated: reflect `I18nManager` on a desktop JVM, force every package to load, count each map. Why they differ is in the next section.
 
@@ -90,14 +90,14 @@ The string counts above are measured, not estimated: reflect `I18nManager` on a 
 
 ## 4. How the totals add up
 
-**3 x 376 + 7 x 377 + 42 x 372 = 19,391.**
+**3 x 376 + 7 x 377 + 42 x 389 = 20,275.**
 
-- **42 languages have 372 strings:** 353 plus the 8 strings added in 1.11.0 and the 11 added in 1.12.0. All of them still miss the same four keys: `resend`, `choose_device_to_send`, `idle_stop_server`, `idle_stop_server_desc`. Those were added in 1.7.12 and only translated into the 10 base languages, so in the other 42 they fall back to English.
+- **42 languages have 389 strings:** 353 plus the 8 strings added in 1.11.0 and the 11 added in 1.12.0. All of them still miss the same four keys: `resend`, `choose_device_to_send`, `idle_stop_server`, `idle_stop_server_desc`. Those were added in 1.7.12 and only translated into the 10 base languages, so in the other 42 they fall back to English.
 - **ja / ko / de / fr / es / ru / pt have 377.** That is 353 + those four + one legacy key `save_to_dir` that only ever existed in these seven packages (`en` does not have it) + 8 from 1.11.0 + 11 from 1.12.0.
 - **zh / zh_TW / en have 376.** That is 353 + those four + 8 from 1.11.0 (`auto_wifi`, `auto_wifi_desc`, `auto_wifi_list`, `battery_stop`, `battery_stop_desc`, `compress_image`, `compress_image_desc`, `send_all_devices`) + 11 from 1.12.0 (`slow_mode`, `slow_mode_desc`, `quiet_hours`, `quiet_hours_desc`, `quiet_start`, `quiet_end`, `service_guard`, `service_guard_desc`, `low_space_refused`, `resend_queue`, `resend_queue_fmt`).
 - A previous revision of this document claimed "7 packages with 354 entries, 18,363 total". That miscounted both the legacy key and the four base-language strings and is superseded by this section and the 1.7.13 CHANGELOG entry.
 
-To verify: compile `I18nManager`, reflect the private `ensureLoaded(code)`, and count. Static initialisation holds 10 packages; after loading all codes you get 52 packages and 19,391 strings.
+To verify: compile `I18nManager`, reflect the private `ensureLoaded(code)`, and count. Static initialisation holds 10 packages; after loading all codes you get 52 packages and 20,275 strings.
 
 ---
 
@@ -187,12 +187,12 @@ The other 42 languages have no separate manual; the English guide plus the in-ap
 
 ### A new language
 
-1. Write an `installFullXx()` with 372 strings (copy the `en` map as a template);
+1. Write an `installFullXx()` with 389 strings (copy the `en` map as a template);
 2. add the code to `CODES` and `LABELS` (that order is the order in Settings; `system` is always first);
 3. **register a branch in `ensureLoaded()`**, otherwise the package never loads and the UI stays English;
 4. for an RTL language, add the code to `RtlSupport.RTL_LANGS`;
 5. add legacy system codes to `normalizeCode()`;
-6. verify: 10 packages after static init, 52 after full load, 372 strings each; for RTL also check that the chevron, progress bar and swipe edge mirror.
+6. verify: 10 packages after static init, 52 after full load, 389 strings each; for RTL also check that the chevron, progress bar and swipe edge mirror.
 
 ### Before committing
 

@@ -1,389 +1,389 @@
-cancel	Zrušiť
-ui_size_large	Veľké
-service_guard	Strážca služby
-all_deleted	Všetko je čisté.
-year_suffix	/
-cn_status_prepare_failed	Pripravte sa
-recv_request	Prijme žiadosť
-set_name	Názov zariadenia:
-shape_auto	Runda Opt (Auto)
-shape_square	Síla námestí
-record	Získajte históriu
-quick_save_off	Pýtaj sa vždy
-silent_install_desc	Vyžaduje Root/Shizuku
-save_album_desc	Uložte fotky/videá do galérie
-recv_done	Prijatý!
-toast_input_pin	Vložte 6-ciferný PIN
-unzip_fail	Odstránenie zlyhania
-direct_send	Priame odoslanie
-fingerprint_label	Odtlačky prstov
-folder_prefix	Priečinok
-folder	Priečinok
-stop	Zastaviť
-size	Veľkosť:
-selected_files_fmt	Vyberané súbory %d (%s)
-connect_recv_btn	Pripojenie a prijímanie
-lang_title	Nastavenia jazyka
-sending_title	Posielacie súbory
-delete_all	Vymazať všetky
-filter_dialog_title	Block Exts
-fingerprint_phrase	Zkontrolujte frázu
-export_log	Vývozný denník
-pin_code	PIN kód
-send_done	Poslané!
-service_running	Pošlite na beh
-filter_updated	Aktualizovaný filtr
-auto_start	Automatický začiatok na odbočku
-removed_from_list	Z listiny odstránené
-input_direct_ip	Peer IP:Port
-size_label	Veľkosť:
-select_file_gen_pin	Vyberte súbor a generálny PIN
-https_enable_desc	Môže ovplyvniť staré zariadenia
-close	Zavrieť
-low_perf_desc	Znížiť animácie UI
-resume	Resume
-transfer_success	Úspech
-swipe_back	Zapnúť návrat v aplikácii
-copy_fingerprint	Kopírovacia adresa
-about_title	O
-battery_stop_desc	Pozastaví pod 15 % bez nabíjania
-share_failed	Podieľanie sa nezdalilo
-about_desc_watchsend	Autor: styisme \\n AI Assisted \\n MIT Licencia \\n \\n Súdržný s LocalSend v2.2
-resend_queue	Čaká na opätovné odoslanie
-cn_status_upnp_req	Žiadame mapovanie portov UPnP...
-remove_favorite	Odstráňte z obľúbených
-input_pin_hint	Vlož 6 číselný PIN
-language	Jazyk
-quick_save_on	Automaticky prijímajú všetko
-cn_read_failed	Zlyhanie čítania súborov
-quick_save_paired	Automaticky prijímajte obľúbené
-settings_title	Nastavenia
-log_empty	Protokol je prázdny
-unzip_ok	Úspech odstavenia
-quick_save	Rýchle uloženie
-recv_loc_album	Save to album
-theme_dark	Temný režim
-stun_fail	STUN Zlyhal (symetrický NAT)
-favorite_removed	Z obľúbených
-add	Pridať
-port_dialog_title	Prístav
-auto_wifi	Automatické spustenie podľa Wi-Fi
-cn_upnp_rejected_fmt	Zlyhal: router odmietol mapovanie (%d).
-modify_pin	Zmeniť PIN
-low_perf_mode	Nízka výkonnosť
-recv_failed	Zlyhanie:
-stun_probe_btn	STUN Probe
-port	Prístav
-recv_file_title	Príjem súboru
-day_yesterday	Včera.
-receiving_prefix	- Získam...
-share_file	Spolupráca súborov
-cn_direct_invalid	Vložte IP a port pre peer public
-total_size_fmt	Celkové %s
-cn_status_direct_read	Čítať súbory pre priame odoslanie...
-device_server	Server
-cn_status_recv_done	Dostal som!
-geek_mode	V režime geek
-chin_padding_desc	Na okrúhlé hodinky s bradou (napr. Moto 360)
-packing	Zbalenie súborov...
-timeout	Časový limit hľadania
-getting	- Už som...
-transferring	Prenos...
-ipv6_none	Lokálny IPv6: Nevyšiel. Len LAN alebo tunel
-send_success	Poslané
-received_empty	No received files yet
-sending_percent	Poslanie
-clear_all	Vyčisti všetko
-label	Etička
-ip_address	IP adresa
-silent_install	Ticho inštalácia
-backup_import	Import z klipovej dosky
-low_space_refused	Málo miesta, príjem odmietnutý
-contributors	Prispievatelia
-save_dir_label	Ušetriť:
-backup	Záloha / obnovenie
-unknown_file	Neznáma sústava
-auto_save	Automatické ukladanie
-remove_device_fmt	Kliknite na odstránenie (%d)
-clipboard	Vytvorenie
-day_suffix	
-select_app	Vyberte aplikáciu (APK)
-send_n_files	Posielať súbor %1 (s)
-nat_addr	NAT Addr
-back_prev	Vráť sa späť
-action	Akcia
-text	Text
-files_suffix	Súbory
-battery_opt	Battery optimization whitelist
-transfer_settings	Prenos
-recv_loc_received	Unified inbox
-clipboard_empty	Pláca je prázdna.
-add_whitelist	Pridať biely zoznam
-edit_btn	Upraviť
-swipe_back_toast	Zvyčisti sa späť
-quiet_end	Ticho do
-backup_export	Vývoz do klipovej dosky
-ip_prefix	IP
-sending_prefix	Posielať...
-about_desc	WatchSend je nástroj pre prenos súborov na úrovni geekov, ktorý porušuje konvencie. \\n 1. Úplne kompatibilný s protokolom LocalSend LAN, podporujúci Android 2.3+. \\n 2. Originálny 6-ciferný heslo cez sieťový prenos, prekračujúci hranice LAN. \\n 3. Podporuje verejné P2P priame pripojenie, rýchlosť a bezpečnosť v rukách. \\n Žiaden server nie je potrebný, cross-platform. \\n \\n AI-assisted generácia, otvorený zdroj: MIT License.
-dynamic_color_desc	Sledujte farby tapety systému
-other	Iné
-auto_save_desc	Automaticky prijímať súbory
-manage_acl_desc	Správa dôveryhodných zariadení
-selected_files	Vybrané súbory
-theme_light	Svetelný režim
-cn_status_packing	Zbalenie súborov...
-no_record	Žiadne záznamy
-file	Súbor
-dark_mode	Temný režim
-start_service	Spustiť
-wants_to_send_you	Chce vám poslať súbory
-sending	Posielať...
-backup_title	Záloha a obnovenie
-timeout_dialog_title	Časová výška
-removed	Odstránené
-voice_unsupported	Hlasové vstupy nepodporované
-device_mobile	Mobilné
-filter_ext_title	Zablokovať nebezpečné ex-ty
-restart_tip	Zmena jazyka
-send_all_devices	Odoslať všetkým zariadeniam
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Ušetriť:
-ui_scale_dialog_title	Vstupné UI
-battery_opt_off	Tap to open system settings
-device_headless	Služba
-failed_prefix	Zlyhalo
-web_enable	Umožniť zdieľanie na webe
-cn_status_send_done	Poslaný, čakajúci na rovného.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Nedostúpenie: %s
-direct_send_done	Priame vyslanie kompletné!
-pair_qr	Pairing QR
-compress_image	Komprimovať obrázky pred odoslaním
-cn_upnp_exception_fmt	Chyb: %s
-settings	Nastavenia
-ui_size_small	Malé
-round_screen_opt_desc	Predchádzanie prerušeniu okraje
-author	Autor
-interrupted	Prerušená
-auto_wifi_list	Uložené Wi-Fi siete
-input_ip	Manuálna IP
-cn_status_send_failed_fmt	Poslanie zlyhalo: %s
-timeout_settings	Vyhľadávanie Timeout
-not_selected	Žiaden súbor nevybraný
-ipv6_local	Lokálny IPv6: [%s]:53317 (priame pripojenie)
-gen_pin_send	Generovať PIN a odoslať
-files_count_fmt	Súbory %d
-remove_whitelist	Odstraňte Biely zoznam
-prepare_failed	Pripravte sa
-saved_to_dir_toast	Uložené na album/sťahovanie
-media	Médiá
-send_completed	Poslané
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Chce vám poslať súbory
-battery_stop	Pozastaviť pri slabej batérii
-running	Beží
-pin_on	Aktuálny PIN:
-empty_scanning	Skenovanie...
-month_suffix	/
-protocol_label	Protokol
-probing	Zobraziť...
-pin_off	PIN: vypnuté
-use_pin	Vypnite PIN
-use_pin_desc	Zlepšiť príjem zabezpečenia
-quiet_start	Ticho od
-device_desktop	PC
-receiving_title	Príjem súborov
-manage_acl	Správa bielych/čiernych zoznamov
-web_enable_desc	Prenos prehliadača
-blacklist_title	Zoznam zakázaných
-recv_completed	Príjem
-about	O aplikácii
-swipe_back_desc	Zap.: systémové späť je blokované, späť sa ide potiahnutím v rozhraní. Vyp.: systémové späť funguje
-view_blacklist	Pozrite čiernu zoznam
-not_set	Neuradené
-cn_upnp_api_err	Zlyhal: chyba API routera UPnP.
-unzipping	Odstrelenie...
-direct_mode	Priamy režim P2P
-slow_mode_desc	Obmedziť prenos na 1,5 MB/s kvôli menšiemu zahrievaniu a spotrebe
-save_album	Uložiť do albumu
-acl_dialog_title	Biely/čierny zoznam
-app	Aplikácia
-web_qr	Webový adresár
-input_text	Pošlite text
-cross_net_desc	Nie je potrebné mať rovnaký Wi-Fi, priame pripojenie na geek kanály.
-edit	Upraviť
-auto_start_desc	Vytáčaj v pozadí
-voice_input	Hlas
-received	Príjem
-completed	Dokončené
-remaining	ETA
-accept	Prijať
-add_btn	+ Pridať
-direct_failed	Priame zlyhanie:
-remark_label	Názov
-preparing_direct	Pripravovanie priame...
-anim	Animácia UI
-device	Zariadenie
-nearby_devices	Zariadenia v blízkosti
-send_file	Posielať súbor
-ipv6_not_found	Verejný IPv6 sa nenašiel
-scan	Skenovanie
-share_log_missing	Záznamový súbor sa nenašiel
-cross_net	Vnútroštátna sieť
-filter_ext_hint	Rozšírenia blokov (oddelené od kómy, prázdne až deaktivované)
-devices_nearby	Zariadenia v blízkosti
-save_fail	Splatenie zlyhalo
-screen_shape	Obrázok obrazovky
-manual_device	Ručné zariadenie
-no_device_scan	Žiadne zariadenia, stlačte na skenovanie
-recv_unzipping	Prijatá, vyťažená...
-file_count	Súbory: %d
-receive	Prijať
-stopped	Zastavené
-cn_direct_send	Priame odoslanie vybrané
-https_enable	Aktivujte HTTPS
-added_to_list	Pridané do zoznamu
-manage_list	Správca zoznamu
-confirm	Potvrdiť
-stop_service	Zastaviť
-open_file	Otvoriť súbor
-pin_title_dialog	Zmeniť PIN
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Lokálny IPv6: [%s]:53317 (priame pripojenie)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Posielať súbor
-selected_prefix	Vyberané
-round_screen_opt	Optovanie okrúhlyho obrazovky
-clear_all_files	Vymazať všetky
-cn_upnp_notfound	Zlyhal: žiadny UPnP router nebol nájdený.
-input_address	Vstupná adresa
-select_folder_send	>> [Posielať tento priebeh] <<
-service_ready	Prenos LAN súbory pripravený, kliknite na návrat
-about_credits	Autor \\n styisme \\n \\n Prostredkovatelia \\n AI asistent (LLM)
-clear_all_files_btn	Vymazať všetky súbory
-install_apk	Vstaviť
-from_device	Z zariadenia
-add_ip	Pridať IP
-auto_whitelist_desc	Iba zariadenia na biely zoznam
-remove_blacklist	Zbavte sa čiernej zoznamu
-nat_public_untested	NAT Public Addr: Neotestované
-direct_sending	Priame vyslanie...
-stun_probe	STUN Probe
-read_failed	Čítať sa neúspešne
-file_not_found	Súbor nenašiel
-favorite_added	Pridané do obľúbených
-send_failed	Posielať neúspešné
-speed	Rýchlosť
-cn_status_packaged	Zbalené, vytvorenie kanálu...
-cn_gen_pin_send	Generovať PIN a odoslať
-theme_auto	Sledujte systém
-cn_status_direct_send	Posielať cez verejnú priame...
-device_security	Zariadenie a bezpečnosť
-theme_mode	Témový režim
-recv_by_date	Split by date
-add_files	Pridať súbory
-start	Spustiť
-dynamic_color	Dynamická farba
-calculating	- Vypočítať...
-manage	Správa
-cn_status_direct_done	Priame vyslanie kompletné!
-compress_image_desc	Zmenšiť obrázky nad 720 px
-auto_whitelist	Automatické uloženie obľúbených
-stun_wait	STUN Zobrazenie...
-shape_round	Sila sa obráti
-select_title_desc	Vyberte obsah
-save_history_desc	Záznamové záznamy o prenose
-packed_connecting	Zbalené, pripojenie...
-cn_selected_fmt	Vyberané súbory %d, celkové %s
-current_file	Aktuálny súbor
-list_empty	Zoznam je prázdny
-pin_incorrect	Nie je to správny PIN, skúste znova.
-ui_size	Veľkosť UI
-cn_status_connecting	Spájať...
-import_ok	Dovoz
-delete_confirm	Delete this file?
-view_whitelist	Pozrite si Biely zoznam
-add_favorite	Pridať k obľúbeným
-received_files	Received files
-delete_record	Zmazanie záznamu
-ip_format_error	Neplatný IP formát
-slow_mode	Pomalý režim
-cn_upnp_off	Zlyhanie: router môže mať vypnutý UPnP.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Príjem prostredníctvom oznámenia
-resend_queue_fmt	%d súborov sa minule nepodarilo odoslať. Odoslať znova?
-port_settings	Nastavenia prístavu
-service_guard_desc	Reštartuje službu, ak ju systém ukončí (kontrola približne každých 15 min)
-log	Protokol
-unzip	Odstráňte odtuľovanie na súčasný dir
-enter_pin	Vložte PIN prijímača
-receive_request	Príchádzajúci súborový žiadosť
-select_title	Vybrať
-cn_status_direct_pct_fmt	Priame odoslanie... %d%% (%s/%s KB)
-receive_history	História prijímania
-copied_hint	Skopírované do schránky
-no_app	Žiadne aplikácie
-export_ok	Vývoz
-no_device	Žiadne zariadenia — klepnite na skenovanie
-receive_notif_desc	Vyžaduje systémové povolenie
-download_share_desc	Nechajte LAN zariadenia vytiahnuť súbory z OldSend priečinkov prostredníctvom LocalSend
-upnp_punch	Automatická UPnP
-empty_folder	Prázdny priebeh
-cn_status_self	Nemôžem sa priamo pripojiť k sebe, použij iné zariadenie.
-connecting	Spájať...
-cn_status_direct_failed_fmt	Priamy odoslanie zlyhalo: %s
-device_web	Web
-select_lang	Vyberte jazyk
-stun_ok	NAT verejný hovorca:
-files_count_prefix	Súbory
-cn_pin_invalid	Vlož 6 číselný PIN
-return_to_devices	Vráť sa k zariadeniam
-device_details	Podrobnosti o zariadení
-unknown_size	Neznámy rozmer
-local_ipv6	Lokálny IPv6
-quiet_hours	Tiché hodiny
-cross_net_title	Prenos cez sieť
-dark_mode_desc	Tematické černo/biely
-unknown_device	Neznámy zariadenie
-web_qr_desc	Využite tento URL v prehliadači počítača
-favorites_empty	Ešte žiadne obľúbené, stlačte zariadenie na pridanie
-cannot_open	Nemôžem otvoriť
-whitelist_title	Zoznam povolených
-device_name_title	Názov zariadenia:
-failed	Zlyhalo
-pause	Pause
-preparing	Pripravovanie...
-lang_switched	Zmena jazyka
-auto_wifi_desc	Začne na uloženej sieti, pri odchode pauza
-cn_status_receiving_fmt	Prijímanie... %s KB
-send	Odoslať
-download_share	Podieľanie na stiahnutie
-chin_padding	Číňové náplasti
-favorites	Obľúbené zariadenia
-advanced_tip	Tip: Kombinovať s FRP/Ngrok alebo ZeroTier a vyplniť generovanú verejnú adresu do Direct Connect.
-toast_input_ip	Prosím zadajte IP a port
-cn_upnp_ok_fmt	Váš verejný adresár: %s \\n Nechajte peera vyplniť toto.
-update_success	Aktualizované
-cn_status_recv_unzip	Prijatá, vyťažená...
-saved_to_local	Lokálne uložené
-stun_tip	NAT Addr: Kliknite na sondy vpravo
-save_history	Uložiť do histórie
-ui_size_medium	stredná
-network	Sieť
-general	Všeobecné
-select_mode	Vyberte spôsob prenosu
-direct_self	Nemôžem sa spojiť s sebou.
-gen_pin_btn	Vyberte súbor a generálny PIN
-reject	Odmietnutie
-total_progress	Pokroky
-send_folder	>> [Posielať tento priebeh] <<
-quiet_hours_desc	V danom intervale pozastaví príjem a potom sa automaticky obnoví
-clear	Čistá
-add_blacklist	Pridať čierne zoznamy
-follow_system	Podľa systému
-not_probed	Nevyšetrené
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Posielať... %s KB zaslaný
+0	Zrušiť
+1	Veľké
+2	Strážca služby
+3	Všetko je čisté.
+4	/
+5	Pripravte sa
+6	Prijme žiadosť
+7	Názov zariadenia:
+8	Runda Opt (Auto)
+9	Síla námestí
+10	Získajte históriu
+11	Pýtaj sa vždy
+12	Vyžaduje Root/Shizuku
+13	Uložte fotky/videá do galérie
+14	Prijatý!
+15	Vložte 6-ciferný PIN
+16	Odstránenie zlyhania
+17	Priame odoslanie
+18	Odtlačky prstov
+19	Priečinok
+20	Priečinok
+21	Zastaviť
+22	Veľkosť:
+23	Vyberané súbory %d (%s)
+24	Pripojenie a prijímanie
+25	Nastavenia jazyka
+26	Posielacie súbory
+27	Vymazať všetky
+28	Block Exts
+29	Zkontrolujte frázu
+30	Vývozný denník
+31	PIN kód
+32	Poslané!
+33	Pošlite na beh
+34	Aktualizovaný filtr
+35	Automatický začiatok na odbočku
+36	Z listiny odstránené
+37	Peer IP:Port
+38	Veľkosť:
+39	Vyberte súbor a generálny PIN
+40	Môže ovplyvniť staré zariadenia
+41	Zavrieť
+42	Znížiť animácie UI
+43	Resume
+44	Úspech
+45	Zapnúť návrat v aplikácii
+46	Kopírovacia adresa
+48	O
+49	Pozastaví pod 15 % bez nabíjania
+50	Podieľanie sa nezdalilo
+52	Autor: styisme \\n AI Assisted \\n MIT Licencia \\n \\n Súdržný s LocalSend v2.2
+53	Čaká na opätovné odoslanie
+54	Žiadame mapovanie portov UPnP...
+55	Odstráňte z obľúbených
+56	Vlož 6 číselný PIN
+57	Jazyk
+58	Automaticky prijímajú všetko
+59	Zlyhanie čítania súborov
+60	Automaticky prijímajte obľúbené
+61	Nastavenia
+62	Protokol je prázdny
+63	Úspech odstavenia
+64	Rýchle uloženie
+65	Save to album
+66	Temný režim
+67	STUN Zlyhal (symetrický NAT)
+68	Z obľúbených
+69	Pridať
+70	Prístav
+71	Automatické spustenie podľa Wi-Fi
+72	Zlyhal: router odmietol mapovanie (%d).
+73	Zmeniť PIN
+74	Nízka výkonnosť
+75	Zlyhanie:
+76	STUN Probe
+77	Prístav
+78	Príjem súboru
+79	Včera.
+80	- Získam...
+81	Spolupráca súborov
+82	Vložte IP a port pre peer public
+83	Celkové %s
+84	Čítať súbory pre priame odoslanie...
+85	Server
+86	Dostal som!
+87	V režime geek
+88	Na okrúhlé hodinky s bradou (napr. Moto 360)
+89	Zbalenie súborov...
+90	Časový limit hľadania
+91	- Už som...
+92	Prenos...
+93	Lokálny IPv6: Nevyšiel. Len LAN alebo tunel
+94	Poslané
+95	No received files yet
+96	Poslanie
+97	Vyčisti všetko
+98	Etička
+99	IP adresa
+100	Ticho inštalácia
+101	Import z klipovej dosky
+102	Málo miesta, príjem odmietnutý
+103	Prispievatelia
+104	Ušetriť:
+105	Záloha / obnovenie
+106	Neznáma sústava
+107	Automatické ukladanie
+108	Kliknite na odstránenie (%d)
+109	Vytvorenie
+110	
+111	Vyberte aplikáciu (APK)
+112	Posielať súbor %1 (s)
+113	NAT Addr
+114	Vráť sa späť
+115	Akcia
+116	Text
+117	Súbory
+118	Battery optimization whitelist
+119	Prenos
+120	Unified inbox
+121	Pláca je prázdna.
+122	Pridať biely zoznam
+123	Upraviť
+124	Zvyčisti sa späť
+125	Ticho do
+126	Vývoz do klipovej dosky
+127	IP
+128	Posielať...
+129	WatchSend je nástroj pre prenos súborov na úrovni geekov, ktorý porušuje konvencie. \\n 1. Úplne kompatibilný s protokolom LocalSend LAN, podporujúci Android 2.3+. \\n 2. Originálny 6-ciferný heslo cez sieťový prenos, prekračujúci hranice LAN. \\n 3. Podporuje verejné P2P priame pripojenie, rýchlosť a bezpečnosť v rukách. \\n Žiaden server nie je potrebný, cross-platform. \\n \\n AI-assisted generácia, otvorený zdroj: MIT License.
+130	Sledujte farby tapety systému
+131	Iné
+132	Automaticky prijímať súbory
+133	Správa dôveryhodných zariadení
+134	Vybrané súbory
+135	Svetelný režim
+136	Zbalenie súborov...
+137	Žiadne záznamy
+138	Súbor
+139	Temný režim
+140	Spustiť
+141	Chce vám poslať súbory
+142	Posielať...
+143	Záloha a obnovenie
+144	Časová výška
+145	Odstránené
+146	Hlasové vstupy nepodporované
+147	Mobilné
+148	Zablokovať nebezpečné ex-ty
+149	Zmena jazyka
+150	Odoslať všetkým zariadeniam
+151	Receive location
+152	PIN:
+153	Ušetriť:
+154	Vstupné UI
+155	Tap to open system settings
+156	Služba
+157	Zlyhalo
+158	Umožniť zdieľanie na webe
+159	Poslaný, čakajúci na rovného.
+160	Already whitelisted
+161	Nedostúpenie: %s
+162	Priame vyslanie kompletné!
+163	Pairing QR
+164	Komprimovať obrázky pred odoslaním
+165	Chyb: %s
+166	Nastavenia
+167	Malé
+168	Predchádzanie prerušeniu okraje
+169	Autor
+170	Prerušená
+171	Uložené Wi-Fi siete
+172	Manuálna IP
+173	Poslanie zlyhalo: %s
+174	Vyhľadávanie Timeout
+175	Žiaden súbor nevybraný
+176	Lokálny IPv6: [%s]:53317 (priame pripojenie)
+177	Generovať PIN a odoslať
+178	Súbory %d
+179	Odstraňte Biely zoznam
+180	Pripravte sa
+181	Uložené na album/sťahovanie
+182	Médiá
+183	Poslané
+184	Automatic
+185	Delete
+186	Chce vám poslať súbory
+187	Pozastaviť pri slabej batérii
+188	Beží
+189	Aktuálny PIN:
+190	Skenovanie...
+191	/
+192	Protokol
+193	Zobraziť...
+194	PIN: vypnuté
+195	Vypnite PIN
+196	Zlepšiť príjem zabezpečenia
+197	Ticho od
+198	PC
+199	Príjem súborov
+200	Správa bielych/čiernych zoznamov
+201	Prenos prehliadača
+202	Zoznam zakázaných
+203	Príjem
+204	O aplikácii
+205	Zap.: systémové späť je blokované, späť sa ide potiahnutím v rozhraní. Vyp.: systémové späť funguje
+206	Pozrite čiernu zoznam
+207	Neuradené
+208	Zlyhal: chyba API routera UPnP.
+209	Odstrelenie...
+210	Priamy režim P2P
+211	Obmedziť prenos na 1,5 MB/s kvôli menšiemu zahrievaniu a spotrebe
+212	Uložiť do albumu
+213	Biely/čierny zoznam
+214	Aplikácia
+215	Webový adresár
+216	Pošlite text
+217	Nie je potrebné mať rovnaký Wi-Fi, priame pripojenie na geek kanály.
+218	Upraviť
+219	Vytáčaj v pozadí
+220	Hlas
+221	Príjem
+222	Dokončené
+223	ETA
+224	Prijať
+225	+ Pridať
+226	Priame zlyhanie:
+227	Názov
+228	Pripravovanie priame...
+229	Animácia UI
+230	Zariadenie
+231	Zariadenia v blízkosti
+232	Posielať súbor
+233	Verejný IPv6 sa nenašiel
+234	Skenovanie
+235	Záznamový súbor sa nenašiel
+236	Vnútroštátna sieť
+237	Rozšírenia blokov (oddelené od kómy, prázdne až deaktivované)
+238	Zariadenia v blízkosti
+239	Splatenie zlyhalo
+240	Obrázok obrazovky
+241	Ručné zariadenie
+242	Žiadne zariadenia, stlačte na skenovanie
+243	Prijatá, vyťažená...
+244	Súbory: %d
+245	Prijať
+246	Zastavené
+247	Priame odoslanie vybrané
+248	Aktivujte HTTPS
+250	Pridané do zoznamu
+251	Správca zoznamu
+252	Potvrdiť
+253	Zastaviť
+254	Otvoriť súbor
+255	Zmeniť PIN
+256	PIN: %s
+257	Lokálny IPv6: [%s]:53317 (priame pripojenie)
+258	Scan to pair: address, port and PIN in one code
+259	Posielať súbor
+260	Vyberané
+261	Optovanie okrúhlyho obrazovky
+262	Vymazať všetky
+263	Zlyhal: žiadny UPnP router nebol nájdený.
+264	Vstupná adresa
+265	>> [Posielať tento priebeh] <<
+266	Prenos LAN súbory pripravený, kliknite na návrat
+267	Autor \\n styisme \\n \\n Prostredkovatelia \\n AI asistent (LLM)
+268	Vymazať všetky súbory
+269	Vstaviť
+270	Z zariadenia
+271	Pridať IP
+272	Iba zariadenia na biely zoznam
+273	Zbavte sa čiernej zoznamu
+274	NAT Public Addr: Neotestované
+275	Priame vyslanie...
+276	STUN Probe
+277	Čítať sa neúspešne
+278	Súbor nenašiel
+279	Pridané do obľúbených
+280	Posielať neúspešné
+281	Rýchlosť
+282	Zbalené, vytvorenie kanálu...
+283	Generovať PIN a odoslať
+285	Sledujte systém
+286	Posielať cez verejnú priame...
+287	Zariadenie a bezpečnosť
+288	Témový režim
+289	Split by date
+290	Pridať súbory
+291	Spustiť
+292	Dynamická farba
+293	- Vypočítať...
+294	Správa
+295	Priame vyslanie kompletné!
+296	Zmenšiť obrázky nad 720 px
+297	Automatické uloženie obľúbených
+298	STUN Zobrazenie...
+299	Sila sa obráti
+300	Vyberte obsah
+301	Záznamové záznamy o prenose
+302	Zbalené, pripojenie...
+303	Vyberané súbory %d, celkové %s
+304	Aktuálny súbor
+305	Zoznam je prázdny
+306	Nie je to správny PIN, skúste znova.
+307	Veľkosť UI
+308	Spájať...
+309	Dovoz
+310	Delete this file?
+311	Pozrite si Biely zoznam
+312	Pridať k obľúbeným
+313	Received files
+314	Zmazanie záznamu
+315	Neplatný IP formát
+316	Pomalý režim
+317	Zlyhanie: router môže mať vypnutý UPnP.
+318	Put received files into date subfolders
+319	Príjem prostredníctvom oznámenia
+320	%d súborov sa minule nepodarilo odoslať. Odoslať znova?
+321	Nastavenia prístavu
+322	Reštartuje službu, ak ju systém ukončí (kontrola približne každých 15 min)
+323	Protokol
+324	Odstráňte odtuľovanie na súčasný dir
+325	Vložte PIN prijímača
+326	Príchádzajúci súborový žiadosť
+327	Vybrať
+328	Priame odoslanie... %d%% (%s/%s KB)
+329	História prijímania
+330	Skopírované do schránky
+331	Žiadne aplikácie
+332	Vývoz
+333	Žiadne zariadenia — klepnite na skenovanie
+334	Vyžaduje systémové povolenie
+335	Nechajte LAN zariadenia vytiahnuť súbory z OldSend priečinkov prostredníctvom LocalSend
+336	Automatická UPnP
+337	Prázdny priebeh
+338	Nemôžem sa priamo pripojiť k sebe, použij iné zariadenie.
+339	Spájať...
+340	Priamy odoslanie zlyhalo: %s
+341	Web
+342	Vyberte jazyk
+343	NAT verejný hovorca:
+344	Súbory
+345	Vlož 6 číselný PIN
+346	Vráť sa k zariadeniam
+347	Podrobnosti o zariadení
+348	Neznámy rozmer
+349	Lokálny IPv6
+350	Tiché hodiny
+351	Prenos cez sieť
+352	Tematické černo/biely
+353	Neznámy zariadenie
+354	Využite tento URL v prehliadači počítača
+355	Ešte žiadne obľúbené, stlačte zariadenie na pridanie
+356	Nemôžem otvoriť
+357	Zoznam povolených
+358	Názov zariadenia:
+359	Zlyhalo
+360	Pause
+361	Pripravovanie...
+362	Zmena jazyka
+363	Začne na uloženej sieti, pri odchode pauza
+364	Prijímanie... %s KB
+365	Odoslať
+366	Podieľanie na stiahnutie
+367	Číňové náplasti
+368	Obľúbené zariadenia
+369	Tip: Kombinovať s FRP/Ngrok alebo ZeroTier a vyplniť generovanú verejnú adresu do Direct Connect.
+370	Prosím zadajte IP a port
+371	Váš verejný adresár: %s \\n Nechajte peera vyplniť toto.
+372	Aktualizované
+373	Prijatá, vyťažená...
+374	Lokálne uložené
+375	NAT Addr: Kliknite na sondy vpravo
+376	Uložiť do histórie
+377	stredná
+378	Sieť
+379	Všeobecné
+380	Vyberte spôsob prenosu
+381	Nemôžem sa spojiť s sebou.
+382	Vyberte súbor a generálny PIN
+383	Odmietnutie
+384	Pokroky
+385	>> [Posielať tento priebeh] <<
+386	V danom intervale pozastaví príjem a potom sa automaticky obnoví
+387	Čistá
+388	Pridať čierne zoznamy
+389	Podľa systému
+390	Nevyšetrené
+391	Clear all received files? This cannot be undone
+392	Posielať... %s KB zaslaný

@@ -1,389 +1,389 @@
-cancel	Peruuta
-ui_size_large	Suuri
-service_guard	Palvelun vahti
-all_deleted	Kaikki puhdistettu
-year_suffix	/
-cn_status_prepare_failed	Valmistaudu epäonnistuneeksi
-recv_request	Hyväksy pyyntö
-set_name	Laitteen nimi:
-shape_auto	Rundi Opt (Auto)
-shape_square	Voiman neliö
-record	Saakoon historian
-quick_save_off	Kysy aina
-silent_install_desc	Vaatii Root/Shizuku
-save_album_desc	Säilytä kuvia/videot galleriaan
-recv_done	Saatu!
-toast_input_pin	Kirjoita kuuden lukun PIN
-unzip_fail	Unzip epäonnistunut
-direct_send	Lähetä suoraan
-fingerprint_label	Vihreiden sormenjäljet
-folder_prefix	Kansio
-folder	Kansio
-stop	Pysäytä
-size	Koko:
-selected_files_fmt	Valinnut %d-tiedostot (%s)
-connect_recv_btn	Liittyä ja vastaanottaa
-lang_title	Kieliasetukset
-sending_title	Lähetystiedosto
-delete_all	Poista kaikki
-filter_dialog_title	Block Exts
-fingerprint_phrase	Tarkista ilmaisu
-export_log	Vientipäiväkirja
-pin_code	PIN-koodi
-send_done	Lähetetty!
-service_running	Katso Lähetä juokseminen
-filter_updated	Filteri päivitetty
-auto_start	Automaattinen käynnistys käynnistys
-removed_from_list	Luettelosta poistettu
-input_direct_ip	Yhtye IP:Port
-size_label	Koko:
-select_file_gen_pin	Valitse File & Gen PIN
-https_enable_desc	Voisi vaikuttaa vanhoihin laitteisiin
-close	Sulje
-low_perf_desc	Alentakaa käyttöliittymäanimatioita
-resume	Resume
-transfer_success	Menestys
-swipe_back	Ota sovelluksen sisäinen paluu käyttöön
-copy_fingerprint	Kopiointiosoite
-about_title	- Näistä
-battery_stop_desc	Keskeyttää alle 15 %:ssa ilman latausta
-share_failed	Osake epäonnistunut
-about_desc_watchsend	Kirjailija: styisme \\n AI-avustettu \\n MIT-lisenssi \\n \\n LocalSend v2.2 kanssa yhteensopivana
-resend_queue	Odottaa uudelleenlähetystä
-cn_status_upnp_req	Pyydän UPnP-portin kartoitusta...
-remove_favorite	Poista suosikkeista
-input_pin_hint	Kirjoita kuusi lukuinen PIN-numero
-language	Kieli
-quick_save_on	Automaattinen hyväksyminen
-cn_read_failed	Lukea tiedostoja epäonnistunut
-quick_save_paired	Automaattisesti hyväksytään suosikkeja
-settings_title	Asetukset
-log_empty	Loki on tyhjä
-unzip_ok	Unzip menestys
-quick_save	Pikatallennus
-recv_loc_album	Save to album
-theme_dark	Pimeä tilaa
-stun_fail	STUN epäonnistunut (symmetriset NAT)
-favorite_removed	-Pohjoista poistettu
-add	Lisää
-port_dialog_title	Portti:
-auto_wifi	Automaattinen käynnistys Wi-Fi:n mukaan
-cn_upnp_rejected_fmt	Epäonnistunut: reitiri hylkäsi karttauksen (%d).
-modify_pin	Muutetaan PIN-tiedot
-low_perf_mode	Alhainen suorituskyky
-recv_failed	Saamiset epäonnistuivat:
-stun_probe_btn	STUN-tutkimus
-port	Portti:
-recv_file_title	Saada tiedosto
-day_yesterday	Eilen .
-receiving_prefix	- Saamme...
-share_file	Jaa tiedosto
-cn_direct_invalid	Kirjoita julkinen IP ja portti
-total_size_fmt	Yhteinen %s
-cn_status_direct_read	Lue tiedostoja lähettämään suoraan...
-device_server	Palvelin
-cn_status_recv_done	Saatu!
-geek_mode	Geek-tilassa
-chin_padding_desc	Kylmällä kelloilla (esim. Moto 360)
-packing	Pakkausasiakirjat...
-timeout	Laitteiden etsintäaika
-getting	-Tässä on...
-transferring	Siirrettäessä...
-ipv6_none	Paikallinen IPv6: Ei löytynyt. Vain LAN tai tunneli
-send_success	Lähetetty
-received_empty	No received files yet
-sending_percent	Lähetys
-clear_all	- Puhdista kaikki.
-label	Merkintä
-ip_address	IP-osoite
-silent_install	Älkää asettako
-backup_import	Kuljetuslaatikosta
-low_space_refused	Tallennustila ei riitä, vastaanotto hylättiin
-contributors	Avustajat
-save_dir_label	Säästä:
-backup	Varmuuskopiointi / palautus
-unknown_file	Tiedot
-auto_save	Automaattinen tallennus
-remove_device_fmt	Napsauta poistamaan (%d)
-clipboard	Pöytälauta
-day_suffix	
-select_app	Valitsemaan App (APK)
-send_n_files	Lähetä %1 tiedosto
-nat_addr	NAT-päällikkö
-back_prev	Palaa takaisin.
-action	Toiminta
-text	Teksti
-files_suffix	Tiedostot
-battery_opt	Battery optimization whitelist
-transfer_settings	Siirtäminen
-recv_loc_received	Unified inbox
-clipboard_empty	-Klippi on tyhjä .
-add_whitelist	Lisää valkoista listaa
-edit_btn	Muokkaa
-swipe_back_toast	Siirtä takaisin
-quiet_end	Hiljaista asti
-backup_export	Vientiä videopöydälle
-ip_prefix	IP-osoite:
-sending_prefix	Lähetän...
-about_desc	WatchSend on geek-tason tiedostojen siirto työkalu, joka rikkoo yleissopimuksia. \\n 1. Täysin yhteensopiva LocalSend LAN-protokollan kanssa, tukee Android 2.3+. \\n 2. Alkuperäinen 6 lukumäärän salasanan verkko-siirtäminen, rikkoo LAN-rajoituksia. \\n 3. tukee julkista P2P-suoretta yhteyttä, nopeutta ja turvallisuutta käsiin. \\n Ei tarvitse palvelimia, monialennon. \\n \\n AI-avustettu sukupolvi, avoin lähdekohtainen: MIT-lisenssi.
-dynamic_color_desc	Seuraa järjestelmä taustatilaa värit
-other	Muut
-auto_save_desc	Automaattisesti hyväksytty tiedosto
-manage_acl_desc	Hallitse luotettavia laitteita
-selected_files	Valituat tiedostot
-theme_light	Valonlaatu
-cn_status_packing	Pakkausasiakirjat...
-no_record	Ei tietoja
-file	Tiedosto
-dark_mode	Pimeä tilaa
-start_service	Aloita
-wants_to_send_you	Hän haluaa lähettää sinulle tiedostoja .
-sending	Lähetän...
-backup_title	Varmuuskopiointi ja palautus
-timeout_dialog_title	Aika-aika (ms)
-removed	Poistettu
-voice_unsupported	Äänestä ei ole tuettu
-device_mobile	Liikkuva
-filter_ext_title	Pysäytä vaaralliset ex-tyypit
-restart_tip	Kieli muuttui
-send_all_devices	Lähetä kaikille laitteille
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Säästä:
-ui_scale_dialog_title	Skalauskäyttöön
-battery_opt_off	Tap to open system settings
-device_headless	Palvelu
-failed_prefix	Epäonnistui
-web_enable	Käytännössä verkkosivujen jakaminen
-cn_status_send_done	Odottaen vertaiseni.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Saamisessa epäonnistunut: %s
-direct_send_done	Suora lähetys valmis!
-pair_qr	Pairing QR
-compress_image	Pakkaa kuvat ennen lähetystä
-cn_upnp_exception_fmt	Virhe: %s
-settings	Asetukset
-ui_size_small	Pieniä
-round_screen_opt_desc	Varoitetaan reunan katkaisemista
-author	Tekijä
-interrupted	Välittäminen
-auto_wifi_list	Muistetut Wi-Fi-verkot
-input_ip	Käsitteellinen IP
-cn_status_send_failed_fmt	Lähetys epäonnistunut: %s
-timeout_settings	Etsintäaika
-not_selected	Ei tiedostoa valittu
-ipv6_local	Paikallinen IPv6: [%s]:53317 (suora yhteys)
-gen_pin_send	Teki PIN ja lähetä
-files_count_fmt	%d-tiedostot
-remove_whitelist	Poista valkoinen lista
-prepare_failed	Valmistaudu epäonnistuneeksi
-saved_to_dir_toast	Säilytetty albumiin/lähtöihin
-media	Tiedotusvälineet
-send_completed	Lähetetty
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Hän haluaa lähettää sinulle tiedostoja .
-battery_stop	Keskeytä akun ollessa vähissä
-running	Käynnissä
-pin_on	Nykyinen PIN:
-empty_scanning	- Skannaus...
-month_suffix	/
-protocol_label	pöytäkirja
-probing	- Tutkimus...
-pin_off	PIN: pois käytöstä
-use_pin	Käyttöoikeus
-use_pin_desc	Lisää turvatarkastusta
-quiet_start	Hiljaista alkaen
-device_desktop	PC
-receiving_title	Saavutusta
-manage_acl	Valmista valkoista/musta luetteloa
-web_enable_desc	Selaimen siirto
-blacklist_title	Estettyjen lista
-recv_completed	Saatu
-about	Tietoja
-swipe_back_desc	Päällä: järjestelmän takaisin estetään ja paluu tehdään pyyhkäisemällä. Pois: järjestelmän takaisin palaa
-view_blacklist	Näytä musta lista
-not_set	Ei asetettu
-cn_upnp_api_err	Virhe: reititin UPnP API-virhe.
-unzipping	- Se on...
-direct_mode	Suora P2P-tilanne
-slow_mode_desc	Rajoita siirto 1,5 MB/s, vähemmän lämpöä ja akunkulutusta
-save_album	Tallenna albumiin
-acl_dialog_title	Valkoinen/mustainen lista
-app	Sovellus
-web_qr	Verkkosivuston osoite
-input_text	Lähetä tekstiviesti
-cross_net_desc	Ei tarvitse sama Wi-Fi-yhteys.
-edit	Muokkaa
-auto_start_desc	Käynnistä taustalla
-voice_input	Ääni
-received	Saatu
-completed	Valmis
-remaining	ETA
-accept	Hyväksy
-add_btn	+ Lisää
-direct_failed	Suora epäonnistuminen:
-remark_label	- Lämpönimi
-preparing_direct	Valmistelen suoraan...
-anim	Käyttöön käyttävien animaatio
-device	Laite
-nearby_devices	Lähellä olevat laitteet
-send_file	Lähetä tiedosto
-ipv6_not_found	Julkinen IPv6 ei löytynyt
-scan	Skannaus
-share_log_missing	Loki- tiedosto ei löytynyt
-cross_net	Verkko
-filter_ext_hint	Blokkien laajennukset (komma erillään, tyhjä ja poisto)
-devices_nearby	Lähellä olevat laitteet
-save_fail	Pelastaminen epäonnistunut
-screen_shape	Näyttömuoto
-manual_device	Käsikirja
-no_device_scan	Ei laitteita, napsauta skannaa varten.
-recv_unzipping	Saimme, saimme...
-file_count	Tiedostoja: %d
-receive	Ota vastaan
-stopped	Pysäytetty
-cn_direct_send	Suora lähetys Valitsemattu
-https_enable	HTTPS: n käyttöä
-added_to_list	Lisätään luetteloon
-manage_list	Luettelojen hallinnoija
-confirm	Vahvista
-stop_service	Pysäytä
-open_file	Avaa tiedosto
-pin_title_dialog	Muutetaan PIN-tiedot
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Paikallinen IPv6: [%s]:53317 (suora yhteys)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Lähetä tiedosto
-selected_prefix	Valitsemat
-round_screen_opt	Pyöreä näytö
-clear_all_files	Poista kaikki
-cn_upnp_notfound	- Ei löytynyt UPnP-reitintä.
-input_address	Sisäsyosoite
-select_folder_send	>> [Lähdi tämä kansi] <<
-service_ready	LAN-tiedostojen siirto valmis, napsauta palauttamaan
-about_credits	Kirjailija \\n styisme \\n \\n Osaltajia \\n AI-avustaja (LLM)
-clear_all_files_btn	Poista kaikki tiedostot
-install_apk	Asennus
-from_device	Laitteesta
-add_ip	Lisää IP:tä
-auto_whitelist_desc	Vain valkoisen luettelon laitteet
-remove_blacklist	Poista mustat luetteloit
-nat_public_untested	NAT:n julkinen puheenjohtaja: Kokeita ei ole tehty
-direct_sending	Suora lähetys...
-stun_probe	STUN-tutkimus
-read_failed	Lukeminen epäonnistunut
-file_not_found	Tiedosto ei löytynyt
-favorite_added	Lisätään suosikkeihin
-send_failed	Lähetä epäonnistunut
-speed	Nopeus
-cn_status_packaged	Pakkaattu, kanavan perustaminen...
-cn_gen_pin_send	Tekiä PIN ja lähetä
-theme_auto	Seuraa järjestelmää
-cn_status_direct_send	Lähetys julkisen suoran...
-device_security	Laite & Turvallisuus
-theme_mode	Teema-tilan käyttötapa
-recv_by_date	Split by date
-add_files	Liittää tiedostoja
-start	Aloita
-dynamic_color	Dynamic Color
-calculating	Laskenut...
-manage	Hallitse
-cn_status_direct_done	Suora lähetys valmis!
-compress_image_desc	Pienennä yli 720 px kuvat
-auto_whitelist	Autovapaus suosikkeja
-stun_wait	- Tutkimus.
-shape_round	Voima- kierros
-select_title_desc	Valitse sisältö
-save_history_desc	Rekisteröintien siirto-päiväkirjat
-packed_connecting	Pakkaattu, yhteys...
-cn_selected_fmt	Valitut %d-tiedostot, yhteensä %s
-current_file	Nykyinen tiedosto
-list_empty	Luettelo on tyhjä .
-pin_incorrect	Väärä PIN, yritä uudestaan.
-ui_size	Käyttöön käyttötarkoitus
-cn_status_connecting	- Liittyminen...
-import_ok	Tuotettu
-delete_confirm	Delete this file?
-view_whitelist	Katso valkoista
-add_favorite	Lisää suosikkeihin
-received_files	Received files
-delete_record	Poista rekisteri
-ip_format_error	Epävirallinen IP-muoto
-slow_mode	Hidas tila
-cn_upnp_off	Virhe: reititin voi olla poistunut UPnP: n avulla.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Opianto
-resend_queue_fmt	%d tiedostoa epäonnistui viime kerralla. Lähetetäänkö uudelleen?
-port_settings	Porttiasetukset
-service_guard_desc	Käynnistää palvelun uudelleen, jos järjestelmä sulkee sen (tarkistus noin 15 min välein)
-log	Loki
-unzip	Säästää virran
-enter_pin	Valitse vastaanottajan PIN
-receive_request	Saatujen tiedostojen pyyntö
-select_title	Valitse
-cn_status_direct_pct_fmt	Suora lähetys... %d%% (%s/%s KB)
-receive_history	Vastaanottohistoria
-copied_hint	Kopioitu leikepöydälle
-no_app	Ei sovelluksia
-export_ok	Vientiä
-no_device	Ei laitteita — napauta skannataksesi
-receive_notif_desc	Tarvitsee järjestelmän lupaa
-download_share_desc	Anna LAN-laitteiden vetää tiedostoja OldSend - kansioista LocalSend -laitteella
-upnp_punch	Autotutkimus
-empty_folder	Tyhjä kansi
-cn_status_self	En voi olla yhteydessä itseeni, käytä toista laitetta.
-connecting	- Liittyminen...
-cn_status_direct_failed_fmt	Suora lähetys epäonnistunut: %s
-device_web	Vihreä
-select_lang	Valitse kieli
-stun_ok	NAT:n julkinen puheenjohtaja:
-files_count_prefix	Tiedostot
-cn_pin_invalid	Kirjoita kuusi lukuinen PIN-numero
-return_to_devices	Takaisin laitteisiin
-device_details	Laitteen tiedot
-unknown_size	Tietyt mitat
-local_ipv6	Paikallinen IPv6
-quiet_hours	Hiljaiset tunnit
-cross_net_title	Verkon ylittävä siirto
-dark_mode_desc	Mustana/valkoinen teema
-unknown_device	Tutkimattomat laitteet
-web_qr_desc	Kirjoita tämä URL tietokoneesi selaimessa
-favorites_empty	Ei vielä suosikkeja, painata laitteen lisäämiseksi
-cannot_open	- En voi avata .
-whitelist_title	Sallittujen lista
-device_name_title	Laitteen nimi:
-failed	Epäonnistui
-pause	Pause
-preparing	Valmistelen...
-lang_switched	Kieli muuttui
-auto_wifi_desc	Aloittaa muistetussa verkossa, pysähtyy lähtiessä
-cn_status_receiving_fmt	Saadaan... %s KB
-send	Lähetä
-download_share	Ladata jaetaan
-chin_padding	Kovainen lauta
-favorites	Suosikkilaitteet
-advanced_tip	Pro-vihje: Yhdistä FRP/Ngrok tai ZeroTier ja täytä generatitu julkinen osoite Direct Connectissa.
-toast_input_ip	Valitse IP- ja portti
-cn_upnp_ok_fmt	Se on julkinen osoite: %s \\n.
-update_success	Päivitetty
-cn_status_recv_unzip	Saimme, saimme...
-saved_to_local	Paikallisesti tallennettu
-stun_tip	NAT Addr: Klikkaa sondia oikealla
-save_history	Tallenna historiaan
-ui_size_medium	Keskimääräinen
-network	Verkko
-general	Yleinen
-select_mode	Valitse siirtymätiedotus
-direct_self	En voi liittää itseäni.
-gen_pin_btn	Valitse File & Gen PIN
-reject	Vastusta
-total_progress	Edistystä
-send_folder	>> [Lähdi tämä kansi] <<
-quiet_hours_desc	Keskeyttää vastaanoton aikavälillä ja jatkaa automaattisesti
-clear	Selvä
-add_blacklist	Lisää mustan luettelon
-follow_system	Seuraa järjestelmää
-not_probed	Ei tutkittu
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Lähetys... %s KB lähetetty
+0	Peruuta
+1	Suuri
+2	Palvelun vahti
+3	Kaikki puhdistettu
+4	/
+5	Valmistaudu epäonnistuneeksi
+6	Hyväksy pyyntö
+7	Laitteen nimi:
+8	Rundi Opt (Auto)
+9	Voiman neliö
+10	Saakoon historian
+11	Kysy aina
+12	Vaatii Root/Shizuku
+13	Säilytä kuvia/videot galleriaan
+14	Saatu!
+15	Kirjoita kuuden lukun PIN
+16	Unzip epäonnistunut
+17	Lähetä suoraan
+18	Vihreiden sormenjäljet
+19	Kansio
+20	Kansio
+21	Pysäytä
+22	Koko:
+23	Valinnut %d-tiedostot (%s)
+24	Liittyä ja vastaanottaa
+25	Kieliasetukset
+26	Lähetystiedosto
+27	Poista kaikki
+28	Block Exts
+29	Tarkista ilmaisu
+30	Vientipäiväkirja
+31	PIN-koodi
+32	Lähetetty!
+33	Katso Lähetä juokseminen
+34	Filteri päivitetty
+35	Automaattinen käynnistys käynnistys
+36	Luettelosta poistettu
+37	Yhtye IP:Port
+38	Koko:
+39	Valitse File & Gen PIN
+40	Voisi vaikuttaa vanhoihin laitteisiin
+41	Sulje
+42	Alentakaa käyttöliittymäanimatioita
+43	Resume
+44	Menestys
+45	Ota sovelluksen sisäinen paluu käyttöön
+46	Kopiointiosoite
+48	- Näistä
+49	Keskeyttää alle 15 %:ssa ilman latausta
+50	Osake epäonnistunut
+52	Kirjailija: styisme \\n AI-avustettu \\n MIT-lisenssi \\n \\n LocalSend v2.2 kanssa yhteensopivana
+53	Odottaa uudelleenlähetystä
+54	Pyydän UPnP-portin kartoitusta...
+55	Poista suosikkeista
+56	Kirjoita kuusi lukuinen PIN-numero
+57	Kieli
+58	Automaattinen hyväksyminen
+59	Lukea tiedostoja epäonnistunut
+60	Automaattisesti hyväksytään suosikkeja
+61	Asetukset
+62	Loki on tyhjä
+63	Unzip menestys
+64	Pikatallennus
+65	Save to album
+66	Pimeä tilaa
+67	STUN epäonnistunut (symmetriset NAT)
+68	-Pohjoista poistettu
+69	Lisää
+70	Portti:
+71	Automaattinen käynnistys Wi-Fi:n mukaan
+72	Epäonnistunut: reitiri hylkäsi karttauksen (%d).
+73	Muutetaan PIN-tiedot
+74	Alhainen suorituskyky
+75	Saamiset epäonnistuivat:
+76	STUN-tutkimus
+77	Portti:
+78	Saada tiedosto
+79	Eilen .
+80	- Saamme...
+81	Jaa tiedosto
+82	Kirjoita julkinen IP ja portti
+83	Yhteinen %s
+84	Lue tiedostoja lähettämään suoraan...
+85	Palvelin
+86	Saatu!
+87	Geek-tilassa
+88	Kylmällä kelloilla (esim. Moto 360)
+89	Pakkausasiakirjat...
+90	Laitteiden etsintäaika
+91	-Tässä on...
+92	Siirrettäessä...
+93	Paikallinen IPv6: Ei löytynyt. Vain LAN tai tunneli
+94	Lähetetty
+95	No received files yet
+96	Lähetys
+97	- Puhdista kaikki.
+98	Merkintä
+99	IP-osoite
+100	Älkää asettako
+101	Kuljetuslaatikosta
+102	Tallennustila ei riitä, vastaanotto hylättiin
+103	Avustajat
+104	Säästä:
+105	Varmuuskopiointi / palautus
+106	Tiedot
+107	Automaattinen tallennus
+108	Napsauta poistamaan (%d)
+109	Pöytälauta
+110	
+111	Valitsemaan App (APK)
+112	Lähetä %1 tiedosto
+113	NAT-päällikkö
+114	Palaa takaisin.
+115	Toiminta
+116	Teksti
+117	Tiedostot
+118	Battery optimization whitelist
+119	Siirtäminen
+120	Unified inbox
+121	-Klippi on tyhjä .
+122	Lisää valkoista listaa
+123	Muokkaa
+124	Siirtä takaisin
+125	Hiljaista asti
+126	Vientiä videopöydälle
+127	IP-osoite:
+128	Lähetän...
+129	WatchSend on geek-tason tiedostojen siirto työkalu, joka rikkoo yleissopimuksia. \\n 1. Täysin yhteensopiva LocalSend LAN-protokollan kanssa, tukee Android 2.3+. \\n 2. Alkuperäinen 6 lukumäärän salasanan verkko-siirtäminen, rikkoo LAN-rajoituksia. \\n 3. tukee julkista P2P-suoretta yhteyttä, nopeutta ja turvallisuutta käsiin. \\n Ei tarvitse palvelimia, monialennon. \\n \\n AI-avustettu sukupolvi, avoin lähdekohtainen: MIT-lisenssi.
+130	Seuraa järjestelmä taustatilaa värit
+131	Muut
+132	Automaattisesti hyväksytty tiedosto
+133	Hallitse luotettavia laitteita
+134	Valituat tiedostot
+135	Valonlaatu
+136	Pakkausasiakirjat...
+137	Ei tietoja
+138	Tiedosto
+139	Pimeä tilaa
+140	Aloita
+141	Hän haluaa lähettää sinulle tiedostoja .
+142	Lähetän...
+143	Varmuuskopiointi ja palautus
+144	Aika-aika (ms)
+145	Poistettu
+146	Äänestä ei ole tuettu
+147	Liikkuva
+148	Pysäytä vaaralliset ex-tyypit
+149	Kieli muuttui
+150	Lähetä kaikille laitteille
+151	Receive location
+152	PIN:
+153	Säästä:
+154	Skalauskäyttöön
+155	Tap to open system settings
+156	Palvelu
+157	Epäonnistui
+158	Käytännössä verkkosivujen jakaminen
+159	Odottaen vertaiseni.
+160	Already whitelisted
+161	Saamisessa epäonnistunut: %s
+162	Suora lähetys valmis!
+163	Pairing QR
+164	Pakkaa kuvat ennen lähetystä
+165	Virhe: %s
+166	Asetukset
+167	Pieniä
+168	Varoitetaan reunan katkaisemista
+169	Tekijä
+170	Välittäminen
+171	Muistetut Wi-Fi-verkot
+172	Käsitteellinen IP
+173	Lähetys epäonnistunut: %s
+174	Etsintäaika
+175	Ei tiedostoa valittu
+176	Paikallinen IPv6: [%s]:53317 (suora yhteys)
+177	Teki PIN ja lähetä
+178	%d-tiedostot
+179	Poista valkoinen lista
+180	Valmistaudu epäonnistuneeksi
+181	Säilytetty albumiin/lähtöihin
+182	Tiedotusvälineet
+183	Lähetetty
+184	Automatic
+185	Delete
+186	Hän haluaa lähettää sinulle tiedostoja .
+187	Keskeytä akun ollessa vähissä
+188	Käynnissä
+189	Nykyinen PIN:
+190	- Skannaus...
+191	/
+192	pöytäkirja
+193	- Tutkimus...
+194	PIN: pois käytöstä
+195	Käyttöoikeus
+196	Lisää turvatarkastusta
+197	Hiljaista alkaen
+198	PC
+199	Saavutusta
+200	Valmista valkoista/musta luetteloa
+201	Selaimen siirto
+202	Estettyjen lista
+203	Saatu
+204	Tietoja
+205	Päällä: järjestelmän takaisin estetään ja paluu tehdään pyyhkäisemällä. Pois: järjestelmän takaisin palaa
+206	Näytä musta lista
+207	Ei asetettu
+208	Virhe: reititin UPnP API-virhe.
+209	- Se on...
+210	Suora P2P-tilanne
+211	Rajoita siirto 1,5 MB/s, vähemmän lämpöä ja akunkulutusta
+212	Tallenna albumiin
+213	Valkoinen/mustainen lista
+214	Sovellus
+215	Verkkosivuston osoite
+216	Lähetä tekstiviesti
+217	Ei tarvitse sama Wi-Fi-yhteys.
+218	Muokkaa
+219	Käynnistä taustalla
+220	Ääni
+221	Saatu
+222	Valmis
+223	ETA
+224	Hyväksy
+225	+ Lisää
+226	Suora epäonnistuminen:
+227	- Lämpönimi
+228	Valmistelen suoraan...
+229	Käyttöön käyttävien animaatio
+230	Laite
+231	Lähellä olevat laitteet
+232	Lähetä tiedosto
+233	Julkinen IPv6 ei löytynyt
+234	Skannaus
+235	Loki- tiedosto ei löytynyt
+236	Verkko
+237	Blokkien laajennukset (komma erillään, tyhjä ja poisto)
+238	Lähellä olevat laitteet
+239	Pelastaminen epäonnistunut
+240	Näyttömuoto
+241	Käsikirja
+242	Ei laitteita, napsauta skannaa varten.
+243	Saimme, saimme...
+244	Tiedostoja: %d
+245	Ota vastaan
+246	Pysäytetty
+247	Suora lähetys Valitsemattu
+248	HTTPS: n käyttöä
+250	Lisätään luetteloon
+251	Luettelojen hallinnoija
+252	Vahvista
+253	Pysäytä
+254	Avaa tiedosto
+255	Muutetaan PIN-tiedot
+256	PIN: %s
+257	Paikallinen IPv6: [%s]:53317 (suora yhteys)
+258	Scan to pair: address, port and PIN in one code
+259	Lähetä tiedosto
+260	Valitsemat
+261	Pyöreä näytö
+262	Poista kaikki
+263	- Ei löytynyt UPnP-reitintä.
+264	Sisäsyosoite
+265	>> [Lähdi tämä kansi] <<
+266	LAN-tiedostojen siirto valmis, napsauta palauttamaan
+267	Kirjailija \\n styisme \\n \\n Osaltajia \\n AI-avustaja (LLM)
+268	Poista kaikki tiedostot
+269	Asennus
+270	Laitteesta
+271	Lisää IP:tä
+272	Vain valkoisen luettelon laitteet
+273	Poista mustat luetteloit
+274	NAT:n julkinen puheenjohtaja: Kokeita ei ole tehty
+275	Suora lähetys...
+276	STUN-tutkimus
+277	Lukeminen epäonnistunut
+278	Tiedosto ei löytynyt
+279	Lisätään suosikkeihin
+280	Lähetä epäonnistunut
+281	Nopeus
+282	Pakkaattu, kanavan perustaminen...
+283	Tekiä PIN ja lähetä
+285	Seuraa järjestelmää
+286	Lähetys julkisen suoran...
+287	Laite & Turvallisuus
+288	Teema-tilan käyttötapa
+289	Split by date
+290	Liittää tiedostoja
+291	Aloita
+292	Dynamic Color
+293	Laskenut...
+294	Hallitse
+295	Suora lähetys valmis!
+296	Pienennä yli 720 px kuvat
+297	Autovapaus suosikkeja
+298	- Tutkimus.
+299	Voima- kierros
+300	Valitse sisältö
+301	Rekisteröintien siirto-päiväkirjat
+302	Pakkaattu, yhteys...
+303	Valitut %d-tiedostot, yhteensä %s
+304	Nykyinen tiedosto
+305	Luettelo on tyhjä .
+306	Väärä PIN, yritä uudestaan.
+307	Käyttöön käyttötarkoitus
+308	- Liittyminen...
+309	Tuotettu
+310	Delete this file?
+311	Katso valkoista
+312	Lisää suosikkeihin
+313	Received files
+314	Poista rekisteri
+315	Epävirallinen IP-muoto
+316	Hidas tila
+317	Virhe: reititin voi olla poistunut UPnP: n avulla.
+318	Put received files into date subfolders
+319	Opianto
+320	%d tiedostoa epäonnistui viime kerralla. Lähetetäänkö uudelleen?
+321	Porttiasetukset
+322	Käynnistää palvelun uudelleen, jos järjestelmä sulkee sen (tarkistus noin 15 min välein)
+323	Loki
+324	Säästää virran
+325	Valitse vastaanottajan PIN
+326	Saatujen tiedostojen pyyntö
+327	Valitse
+328	Suora lähetys... %d%% (%s/%s KB)
+329	Vastaanottohistoria
+330	Kopioitu leikepöydälle
+331	Ei sovelluksia
+332	Vientiä
+333	Ei laitteita — napauta skannataksesi
+334	Tarvitsee järjestelmän lupaa
+335	Anna LAN-laitteiden vetää tiedostoja OldSend - kansioista LocalSend -laitteella
+336	Autotutkimus
+337	Tyhjä kansi
+338	En voi olla yhteydessä itseeni, käytä toista laitetta.
+339	- Liittyminen...
+340	Suora lähetys epäonnistunut: %s
+341	Vihreä
+342	Valitse kieli
+343	NAT:n julkinen puheenjohtaja:
+344	Tiedostot
+345	Kirjoita kuusi lukuinen PIN-numero
+346	Takaisin laitteisiin
+347	Laitteen tiedot
+348	Tietyt mitat
+349	Paikallinen IPv6
+350	Hiljaiset tunnit
+351	Verkon ylittävä siirto
+352	Mustana/valkoinen teema
+353	Tutkimattomat laitteet
+354	Kirjoita tämä URL tietokoneesi selaimessa
+355	Ei vielä suosikkeja, painata laitteen lisäämiseksi
+356	- En voi avata .
+357	Sallittujen lista
+358	Laitteen nimi:
+359	Epäonnistui
+360	Pause
+361	Valmistelen...
+362	Kieli muuttui
+363	Aloittaa muistetussa verkossa, pysähtyy lähtiessä
+364	Saadaan... %s KB
+365	Lähetä
+366	Ladata jaetaan
+367	Kovainen lauta
+368	Suosikkilaitteet
+369	Pro-vihje: Yhdistä FRP/Ngrok tai ZeroTier ja täytä generatitu julkinen osoite Direct Connectissa.
+370	Valitse IP- ja portti
+371	Se on julkinen osoite: %s \\n.
+372	Päivitetty
+373	Saimme, saimme...
+374	Paikallisesti tallennettu
+375	NAT Addr: Klikkaa sondia oikealla
+376	Tallenna historiaan
+377	Keskimääräinen
+378	Verkko
+379	Yleinen
+380	Valitse siirtymätiedotus
+381	En voi liittää itseäni.
+382	Valitse File & Gen PIN
+383	Vastusta
+384	Edistystä
+385	>> [Lähdi tämä kansi] <<
+386	Keskeyttää vastaanoton aikavälillä ja jatkaa automaattisesti
+387	Selvä
+388	Lisää mustan luettelon
+389	Seuraa järjestelmää
+390	Ei tutkittu
+391	Clear all received files? This cannot be undone
+392	Lähetys... %s KB lähetetty

@@ -1,389 +1,389 @@
-cancel	Bekor qilish
-ui_size_large	Katta
-service_guard	Xizmat qo'riqchisi
-all_deleted	Hamma yoʻq
-year_suffix	/
-cn_status_prepare_failed	Ishlab chiqish muvaffaqiyatsiz tugadi
-recv_request	Iltimosni qabul qiling
-set_name	Qurilma nomi:
-shape_auto	Opt-round (Auto)
-shape_square	Kuch maydoni
-record	Tarixni qabul qiling
-quick_save_off	Har safar soʻrab turing
-silent_install_desc	Root/Shizuku talab etiladi
-save_album_desc	Rasm/vidéolarni galereyaga saqlash
-recv_done	Qutqarilgan!
-toast_input_pin	Iltimos , 6 raqamli PIN kodini kiriting .
-unzip_fail	Oʻchirib tashlash muvaffaqiyatsiz tugadi
-direct_send	Toʻgʻridan-toʻgʻri joʻnatish
-fingerprint_label	Barmoq izlari
-folder_prefix	Papka
-folder	Papka
-stop	Toʻxtatish
-size	Hajmi:
-selected_files_fmt	Tanlangan %d fayllar (%s)
-connect_recv_btn	Aloqa va qabul qilish
-lang_title	Til moslamalari
-sending_title	Joʻnatish fayli
-delete_all	Barchasini oʻchirish
-filter_dialog_title	Blocklar
-fingerprint_phrase	Ibodatni tekshirish
-export_log	Eksport log
-pin_code	PIN kod
-send_done	Yo'q!
-service_running	Qarang , koʻrish
-filter_updated	Filter yangilangan
-auto_start	Avtomatik ishga tushirish
-removed_from_list	Ro'yxatdan olib tashlandi
-input_direct_ip	Tugmalar birikmasi IP:Port
-size_label	Hajmi:
-select_file_gen_pin	Fayl & Gen PIN-ni tanlash
-https_enable_desc	Eski qurilmalarga ta'sir qilishi mumkin
-close	Yopish
-low_perf_desc	UI animatsiyalarini kamaytirish
-resume	Resume
-transfer_success	Muvaffaqiyat
-swipe_back	Ilova ichida qaytishni yoqish
-copy_fingerprint	Nishoncha manzili
-about_title	haqida
-battery_stop_desc	Quvvatlanmasa 15% dan pastda to'xtaydi
-share_failed	Ish haqi muvaffaqiyatsiz tugadi
-about_desc_watchsend	Muallif: styisme \\n AI yordamida \\n MIT litsenziyasi \\n \\n LocalSend v2.2 bilan mos keladi
-resend_queue	Qayta yuborishni kutmoqda
-cn_status_upnp_req	UPnP portlarini xaritalashni so'raymiz...
-remove_favorite	Tanlanganlardan olib tashlash
-input_pin_hint	6 raqamli PIN-kodini kiriting
-language	Til
-quick_save_on	Avtomatik qabul qilish
-cn_read_failed	Fayllarni oʻqish muvaffaqiyatsiz tugadi
-quick_save_paired	Avtomatik ravishda sevimlilarni qabul qilish
-settings_title	Sozlamalar
-log_empty	Jurnal boʻsh
-unzip_ok	Oʻchirib tashlash muvaffaqiyati
-quick_save	Tez saqlash
-recv_loc_album	Save to album
-theme_dark	Quruq rejim
-stun_fail	STUN muvaffaqiyatsiz tugadi (Simetrik NAT)
-favorite_removed	Tanlanganlardan olib tashlangan
-add	Qoʻshish
-port_dialog_title	Port
-auto_wifi	Wi-Fi bo'yicha avtomatik ishga tushish
-cn_upnp_rejected_fmt	Muvaffaqiyatsiz: router xaritani rad etdi (%d).
-modify_pin	PIN-ni oʻzgartirish
-low_perf_mode	Kam ishlash
-recv_failed	Qolaversa:
-stun_probe_btn	STUN tekshiruv
-port	Port
-recv_file_title	Faylni qabul qilish
-day_yesterday	Kecha
-receiving_prefix	Qayta qabul qilmoq...
-share_file	Fayllarni almashish
-cn_direct_invalid	Oʻrtacha ommaviy IP va portni kiriting
-total_size_fmt	Umumiy %s
-cn_status_direct_read	To'g'ridan-to'g'ri jo'natish uchun fayllarni o'qish...
-device_server	Server
-cn_status_recv_done	Yozib olish uchun olib tashlangan
-geek_mode	Geek rejimi
-chin_padding_desc	Tirikli to'g'ri soatlar uchun (masalan, Moto 360)
-packing	Fayllarni to'plash...
-timeout	Aniqlash vaqti tugashi
-getting	O'zimni...
-transferring	O'tkazish...
-ipv6_none	Mahalliy IPv6: topilmadi. Faqat LAN yoki tunnel
-send_success	Joʻnatilgan
-received_empty	No received files yet
-sending_percent	Joʻnatish
-clear_all	Hamma narsani tozalash
-label	Etiketa
-ip_address	IP manzil
-silent_install	Sohitsiz oʻrnatish
-backup_import	Klipboarddan import qilish
-low_space_refused	Joy yetarli emas, qabul rad etildi
-contributors	Hissa qoʻshuvchilar
-save_dir_label	Quyidagilar uchun saqlang:
-backup	Nishoncha / tiklash
-unknown_file	Tanilmagan fayl
-auto_save	Avtomatik saqlash
-remove_device_fmt	Oʻchirish uchun bosing (%d)
-clipboard	Qopish usuli
-day_suffix	
-select_app	Dasturni tanlash (APK)
-send_n_files	%1 faylini yuborish
-nat_addr	NAT Addr
-back_prev	Qaytib boring
-action	Harakat
-text	Matn
-files_suffix	Fayllar
-battery_opt	Battery optimization whitelist
-transfer_settings	Oʻtkazish
-recv_loc_received	Unified inbox
-clipboard_empty	Videoklip boʻsh
-add_whitelist	Oq roʻyxatni qoʻshish
-edit_btn	Tahrirlash
-swipe_back_toast	Orqaga qaytish uchun swipe
-quiet_end	Sokin tugash
-backup_export	Klipboardga eksport qilish
-ip_prefix	IP
-sending_prefix	Yozish...
-about_desc	WatchSend - bu konvensiyalarni buzadigan geek darajadagi fayllarni o'tkazish vositasi. \\n 1. LokalSend LAN protokolini to'liq qo'llab-quvvatlaydi, Android 2.3 + \\n 2. Asl 6 raqamli parol tarmoqlararo uzatish, LAN chegaralarini buzish. \\n 3. Umumiy P2P to'g'ridan-to'g'ri ulanishni, tezlikni va xavfsizlikni qo'llab-quvvatlaydi. \\n Server kerak emas, ko'p platforma. \\n \\n AI yordamida avlod, ochiq manba: MIT litsenziyasi.
-dynamic_color_desc	Tizimning tavirlar ranglarini kuzatib boring
-other	Boshqa
-auto_save_desc	Fayllarni avtomatik qabul qilish
-manage_acl_desc	Ishonchli qurilmalarni boshqarish
-selected_files	Tanlangan fayllar
-theme_light	Yorug'lik rejasi
-cn_status_packing	Fayllarni to'plash...
-no_record	Hisobot yo'q
-file	Fayl
-dark_mode	Quruq rejim
-start_service	Boshlash
-wants_to_send_you	Sizga fayllarni yuborishni xohlaydi
-sending	Yozish...
-backup_title	Nishonchalar & tiklash
-timeout_dialog_title	Vaqtni to'xtatish
-removed	Oʻchirish
-voice_unsupported	Ovoz kirish qoʻllanilmagan
-device_mobile	Mobil
-filter_ext_title	Xavfli ex-lar blokirovka
-restart_tip	Til oʻzgardi
-send_all_devices	Barcha qurilmalarga yuborish
-recv_location	Receive location
-pin_prefix	PIN:
-save_dir_prefix	Quyidagilar uchun saqlang:
-ui_scale_dialog_title	Oʻlchami UI
-battery_opt_off	Tap to open system settings
-device_headless	Xizmat
-failed_prefix	Muvaffaqiyatsiz
-web_enable	Veb-ishlab chiqarishni qoʻllash
-cn_status_send_done	Yo'q, o'z tengdoshi uchun kutmoqda.
-battery_opt_on	Already whitelisted
-cn_status_recv_failed_fmt	Qabul etish muvaffaqiyatsiz tugadi: %s
-direct_send_done	To'g'ridan-to'g'ri jo'natish to'liq!
-pair_qr	Pairing QR
-compress_image	Yuborishdan oldin rasmlarni siqish
-cn_upnp_exception_fmt	Xato: %s
-settings	Sozlamalar
-ui_size_small	Kichik
-round_screen_opt_desc	O'tkirlik o'chirilishini oldini olish
-author	Muallif
-interrupted	Toʻxtatilgan
-auto_wifi_list	Saqlangan Wi-Fi tarmoqlari
-input_ip	Qo'llanma IP
-cn_status_send_failed_fmt	Yozib boʻlmadi: %s
-timeout_settings	Qidirish muddati
-not_selected	Tanlangan fayl yoʻq
-ipv6_local	Mahalliy IPv6: [%s]:53317 (Tuzak aloqa)
-gen_pin_send	PIN & joʻnatish
-files_count_fmt	%d fayllari
-remove_whitelist	Oq roʻyxatni olib tashlash
-prepare_failed	Ishlab chiqish muvaffaqiyatsiz tugadi
-saved_to_dir_toast	Albumaga / yuklab olishlarga saqlangan
-media	O'yinchilar
-send_completed	Joʻnatilgan
-recv_loc_auto	Automatic
-delete	Delete
-wants_to_send	Sizga fayllarni yuborishni xohlaydi
-battery_stop	Batareya kam bo'lsa to'xtatish
-running	Ishlamoqda
-pin_on	Joriy PIN:
-empty_scanning	Tarqatish...
-month_suffix	/
-protocol_label	Protokol
-probing	Sozlash...
-pin_off	PIN: oʻchirilgan
-use_pin	PIN-kodini yoqish
-use_pin_desc	Xavfsizlikni oshirish
-quiet_start	Sokin boshlanish
-device_desktop	PC
-receiving_title	Faylni qabul qilish
-manage_acl	Oq/qora ro'yxatni boshqarish
-web_enable_desc	Browserni oʻtkazish
-blacklist_title	Taqiqlanganlar roʻyxati
-recv_completed	Qutqarilgan
-about	Haqida
-swipe_back_desc	Yoniq: tizim qaytishi bloklanadi, ekranda surish bilan qaytiladi. O‘chiq: tizim qaytishi tiklanadi
-view_blacklist	Qora roʻyxatni koʻrish
-not_set	Oʻrnatilmagan
-cn_upnp_api_err	Muvaffaqiyatsiz: routerning UPnP API xatosi.
-unzipping	O'z-o'zidan...
-direct_mode	Toʻgʻridan-toʻgʻri P2P rejimi
-slow_mode_desc	Isitish va quvvatni kamaytirish uchun uzatishni 1,5 MB/s bilan cheklash
-save_album	Albomga saqlash
-acl_dialog_title	Oq ro'yxat/qora ro'yxat
-app	Ilova
-web_qr	Veb-uylar URL
-input_text	Matn yuborish
-cross_net_desc	Bir xil Wi-Fi, geek kanallari to'g'ridan-to'g'ri ulanishiga ehtiyoj yo'q.
-edit	Tahrirlash
-auto_start_desc	Orqa fonda yurish
-voice_input	Ovoz
-received	Qutqarilgan
-completed	Tugallandi
-remaining	ETA
-accept	Qabul qilish
-add_btn	+ Qoʻshish
-direct_failed	Toʻgʻridan-toʻgʻri muvaffaqiyatsiz tugadi:
-remark_label	Nom
-preparing_direct	To'g'ridan-to'g'ri tayyorlanmoqda...
-anim	UI animatsiyasi
-device	Qurilma
-nearby_devices	Yaqin atrofdagi qurilmalar
-send_file	Faylni joʻnatish
-ipv6_not_found	Umumiy IPv6 topilmadi
-scan	Tarqatish
-share_log_missing	Log fayli topilmadi
-cross_net	Tarmoqli tarmoq
-filter_ext_hint	Blok kengaytmalari (komma ajratilgan, bo'sh va o'chirilgan)
-devices_nearby	Yaqin atrofdagi qurilmalar
-save_fail	Xizmat muvaffaqiyatsiz tugadi
-screen_shape	Ekran shakli
-manual_device	Qo'llanma qurilma
-no_device_scan	Asboblar yo'q, skanerlash uchun bosing
-recv_unzipping	Qutqarilgan, chiqarib olingan...
-file_count	Fayllar: %d
-receive	Qabul qilish
-stopped	Toʻxtatilgan
-cn_direct_send	Toʻgʻridan-toʻgʻri joʻnatish tanlangan
-https_enable	HTTPSni yoqish
-added_to_list	Roʻyxatga qoʻshildi
-manage_list	Roʻyxat boshqaruvchisi
-confirm	Tasdiqlash
-stop_service	Toʻxtatish
-open_file	Faylni ochish
-pin_title_dialog	PIN-ni oʻzgartirish
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Mahalliy IPv6: [%s]:53317 (Tuzak aloqa)
-pair_qr_desc	Scan to pair: address, port and PIN in one code
-send_file_title	Faylni joʻnatish
-selected_prefix	Tanlangan
-round_screen_opt	Toʻgʻri ekranni tanlash
-clear_all_files	Barchasini oʻchirish
-cn_upnp_notfound	Muvaffaqiyatsiz: UPnP yo'riqchisi topilmadi.
-input_address	Kiritish manzili
-select_folder_send	>> [Bu jildni yuboring] <<
-service_ready	LAN fayl transferi tayyor, qaytish uchun bosing
-about_credits	Muallif \\n styisme \\n \\n ishtirokchilari \\n AI yordamchisi (LLM)
-clear_all_files_btn	Barcha fayllarni oʻchirib tashlash
-install_apk	Oʻrnatish
-from_device	Qurilma
-add_ip	IP-ni qoʻshish
-auto_whitelist_desc	Faqat oq ro'yxatga olingan qurilmalar
-remove_blacklist	Qora roʻyxatni olib tashlash
-nat_public_untested	NAT ommaviy ma'ruzachisi: sinovdan o'tmagan
-direct_sending	To'g'ridan-to'g'ri jo'natish...
-stun_probe	STUN tekshiruv
-read_failed	Oʻqish muvaffaqiyatsiz tugadi
-file_not_found	Fayl topilmadi
-favorite_added	Favoritlarga qoʻshildi
-send_failed	Ishlamay yuborish
-speed	Tezlik
-cn_status_packaged	To'plandi, kanalni o'rnatish...
-cn_gen_pin_send	PIN-ni yaratish va joʻnatish
-theme_auto	Tizimni kuzatib boring
-cn_status_direct_send	Umumiy to'g'ridan-to'g'ri jo'natish orqali...
-device_security	Qurilma va xavfsizlik
-theme_mode	Mavzu rejimi
-recv_by_date	Split by date
-add_files	Fayllarni qoʻshish
-start	Boshlash
-dynamic_color	Dinamik rang
-calculating	Hisoblash...
-manage	Boshqaruv
-cn_status_direct_done	To'g'ridan-to'g'ri jo'natish to'liq!
-compress_image_desc	720 px dan katta rasmlarni kichraytirish
-auto_whitelist	Avtomatik saqlash sevimli
-stun_wait	STUN-ning tekshiruv...
-shape_round	Kuchli to'plam
-select_title_desc	Maʼlumotni tanlash
-save_history_desc	Yozuvlarni oʻtkazish loglari
-packed_connecting	To'plandi, ulanish...
-cn_selected_fmt	%d fayllar tanlangan, jami %s
-current_file	Joriy fayl
-list_empty	Ro'yxat bo'sh
-pin_incorrect	To'g'ri PIN, yana urinib ko'ring
-ui_size	UI oʻlchami
-cn_status_connecting	Ulanish...
-import_ok	Import qilingan
-delete_confirm	Delete this file?
-view_whitelist	Oq roʻyxatni koʻrish
-add_favorite	Sevimlilarga qoʻshish
-received_files	Received files
-delete_record	Yozuvlarni oʻchirish
-ip_format_error	Amalsiz IP format
-slow_mode	Sekin rejim
-cn_upnp_off	Muvaffaqiyatsiz: routerda UPnP o'chirilgan bo'lishi mumkin.
-recv_by_date_desc	Put received files into date subfolders
-receive_notif	Xabar orqali qabul qilish
-resend_queue_fmt	O'tgan safar %d fayl yuborilmadi. Hozir qayta yuborilsinmi?
-port_settings	Portlar moslamalari
-service_guard_desc	Tizim xizmatni yopsa qayta ishga tushiradi (har ~15 daqiqada tekshiradi)
-log	Jurnal
-unzip	Joriy dirga oʻchirib tashlash
-enter_pin	Qabul qiluvchi PIN- raqami kiriting
-receive_request	Fayllarni olishni soʻrash
-select_title	Tanlash
-cn_status_direct_pct_fmt	To'g'ridan-to'g'ri jo'natish... %d%% (%s/%s KB)
-receive_history	Qabul tarixi
-copied_hint	Vaqtinchalik xotiraga nusxalandi
-no_app	Ilovalar yo'q
-export_ok	Eksport qilingan
-no_device	Qurilma yoʻq — skanerlash uchun bosing
-receive_notif_desc	Tizim ruxsatnomasi talab etiladi
-download_share_desc	LAN qurilmalari OldSend jildlaridan LocalSend orqali fayllarni olib tashlashlariga ruxsat bering
-upnp_punch	Avto-UPNP
-empty_folder	Boʻsh jild
-cn_status_self	O'zim bilan to'g'ridan-to'g'ri bog'lanolmayman, boshqa qurilmadan foydalanaman.
-connecting	Ulanish...
-cn_status_direct_failed_fmt	Toʻgʻridan-toʻgʻri joʻnatilmadi: %s
-device_web	Internet
-select_lang	Tilni tanlang
-stun_ok	NAT Xalq vakillari:
-files_count_prefix	Fayllar
-cn_pin_invalid	6 raqamli PIN-kodini kiriting
-return_to_devices	Qurilmalarga qaytish
-device_details	Qurilma tafsilotlari
-unknown_size	Koʻpligi nomaʼlum
-local_ipv6	Mahalliy IPv6
-quiet_hours	Sokin soatlar
-cross_net_title	Tarmoqdan o'tish
-dark_mode_desc	Qora va oq mavzu
-unknown_device	Tanilmagan qurilma
-web_qr_desc	Ushbu URL- manzilni kompyuter brauzeringizda kiriting
-favorites_empty	Hozircha yoqtirmagan, qo'shish uchun qurilmani bosing
-cannot_open	O'chira olmaydi
-whitelist_title	Ruxsat etilganlar roʻyxati
-device_name_title	Qurilma nomi:
-failed	Muvaffaqiyatsiz
-pause	Pause
-preparing	Tayyorlanayotgan...
-lang_switched	Til oʻzgardi
-auto_wifi_desc	Saqlangan tarmoqqa ulanganda tinglashni boshlaydi, chiqqanda to'xtaydi
-cn_status_receiving_fmt	Qolaversa... %s KB
-send	Yuborish
-download_share	Yozib olish uchun ulush
-chin_padding	Cheng padding
-favorites	Tanlangan qurilmalar
-advanced_tip	Pro-shubha: FRP/Ngrok yoki ZeroTier bilan birlashtiring va yaratilgan ommaviy manzilni to'g'ridan-to'g'ri ulanishga to'ldiring.
-toast_input_ip	Iltimos , tengdosh IP va portni kiriting
-cn_upnp_ok_fmt	Sizning ommaviy adresingiz: %s \\n Keling, tengdoshlar buni to'ldirishsin.
-update_success	Yangiliklar
-cn_status_recv_unzip	Qutqarilgan, chiqarib olingan...
-saved_to_local	Mahalliy ravishda saqlanadi
-stun_tip	NAT Addr: sondani oʻng tomonda bosing
-save_history	Tarixga saqlash
-ui_size_medium	Oʻrtacha
-network	Tarmoq
-general	Umumiy
-select_mode	Oʻtkazish usuli tanlang
-direct_self	O'zim bilan bog'lanolmayman.
-gen_pin_btn	Fayl & Gen PIN-ni tanlash
-reject	rad etish
-total_progress	O'sish
-send_folder	>> [Bu jildni yuboring] <<
-quiet_hours_desc	Bu vaqt oralig'ida qabul to'xtaydi, keyin o'zi davom etadi
-clear	Ochiq
-add_blacklist	Qora roʻyxatni qoʻshish
-follow_system	Tizimga ergashish
-not_probed	Sinovga chiqmagan
-clear_all_confirm	Clear all received files? This cannot be undone
-cn_status_sending_fmt	Joʻnatish... %s KB joʻnatilgan
+0	Bekor qilish
+1	Katta
+2	Xizmat qo'riqchisi
+3	Hamma yoʻq
+4	/
+5	Ishlab chiqish muvaffaqiyatsiz tugadi
+6	Iltimosni qabul qiling
+7	Qurilma nomi:
+8	Opt-round (Auto)
+9	Kuch maydoni
+10	Tarixni qabul qiling
+11	Har safar soʻrab turing
+12	Root/Shizuku talab etiladi
+13	Rasm/vidéolarni galereyaga saqlash
+14	Qutqarilgan!
+15	Iltimos , 6 raqamli PIN kodini kiriting .
+16	Oʻchirib tashlash muvaffaqiyatsiz tugadi
+17	Toʻgʻridan-toʻgʻri joʻnatish
+18	Barmoq izlari
+19	Papka
+20	Papka
+21	Toʻxtatish
+22	Hajmi:
+23	Tanlangan %d fayllar (%s)
+24	Aloqa va qabul qilish
+25	Til moslamalari
+26	Joʻnatish fayli
+27	Barchasini oʻchirish
+28	Blocklar
+29	Ibodatni tekshirish
+30	Eksport log
+31	PIN kod
+32	Yo'q!
+33	Qarang , koʻrish
+34	Filter yangilangan
+35	Avtomatik ishga tushirish
+36	Ro'yxatdan olib tashlandi
+37	Tugmalar birikmasi IP:Port
+38	Hajmi:
+39	Fayl & Gen PIN-ni tanlash
+40	Eski qurilmalarga ta'sir qilishi mumkin
+41	Yopish
+42	UI animatsiyalarini kamaytirish
+43	Resume
+44	Muvaffaqiyat
+45	Ilova ichida qaytishni yoqish
+46	Nishoncha manzili
+48	haqida
+49	Quvvatlanmasa 15% dan pastda to'xtaydi
+50	Ish haqi muvaffaqiyatsiz tugadi
+52	Muallif: styisme \\n AI yordamida \\n MIT litsenziyasi \\n \\n LocalSend v2.2 bilan mos keladi
+53	Qayta yuborishni kutmoqda
+54	UPnP portlarini xaritalashni so'raymiz...
+55	Tanlanganlardan olib tashlash
+56	6 raqamli PIN-kodini kiriting
+57	Til
+58	Avtomatik qabul qilish
+59	Fayllarni oʻqish muvaffaqiyatsiz tugadi
+60	Avtomatik ravishda sevimlilarni qabul qilish
+61	Sozlamalar
+62	Jurnal boʻsh
+63	Oʻchirib tashlash muvaffaqiyati
+64	Tez saqlash
+65	Save to album
+66	Quruq rejim
+67	STUN muvaffaqiyatsiz tugadi (Simetrik NAT)
+68	Tanlanganlardan olib tashlangan
+69	Qoʻshish
+70	Port
+71	Wi-Fi bo'yicha avtomatik ishga tushish
+72	Muvaffaqiyatsiz: router xaritani rad etdi (%d).
+73	PIN-ni oʻzgartirish
+74	Kam ishlash
+75	Qolaversa:
+76	STUN tekshiruv
+77	Port
+78	Faylni qabul qilish
+79	Kecha
+80	Qayta qabul qilmoq...
+81	Fayllarni almashish
+82	Oʻrtacha ommaviy IP va portni kiriting
+83	Umumiy %s
+84	To'g'ridan-to'g'ri jo'natish uchun fayllarni o'qish...
+85	Server
+86	Yozib olish uchun olib tashlangan
+87	Geek rejimi
+88	Tirikli to'g'ri soatlar uchun (masalan, Moto 360)
+89	Fayllarni to'plash...
+90	Aniqlash vaqti tugashi
+91	O'zimni...
+92	O'tkazish...
+93	Mahalliy IPv6: topilmadi. Faqat LAN yoki tunnel
+94	Joʻnatilgan
+95	No received files yet
+96	Joʻnatish
+97	Hamma narsani tozalash
+98	Etiketa
+99	IP manzil
+100	Sohitsiz oʻrnatish
+101	Klipboarddan import qilish
+102	Joy yetarli emas, qabul rad etildi
+103	Hissa qoʻshuvchilar
+104	Quyidagilar uchun saqlang:
+105	Nishoncha / tiklash
+106	Tanilmagan fayl
+107	Avtomatik saqlash
+108	Oʻchirish uchun bosing (%d)
+109	Qopish usuli
+110	
+111	Dasturni tanlash (APK)
+112	%1 faylini yuborish
+113	NAT Addr
+114	Qaytib boring
+115	Harakat
+116	Matn
+117	Fayllar
+118	Battery optimization whitelist
+119	Oʻtkazish
+120	Unified inbox
+121	Videoklip boʻsh
+122	Oq roʻyxatni qoʻshish
+123	Tahrirlash
+124	Orqaga qaytish uchun swipe
+125	Sokin tugash
+126	Klipboardga eksport qilish
+127	IP
+128	Yozish...
+129	WatchSend - bu konvensiyalarni buzadigan geek darajadagi fayllarni o'tkazish vositasi. \\n 1. LokalSend LAN protokolini to'liq qo'llab-quvvatlaydi, Android 2.3 + \\n 2. Asl 6 raqamli parol tarmoqlararo uzatish, LAN chegaralarini buzish. \\n 3. Umumiy P2P to'g'ridan-to'g'ri ulanishni, tezlikni va xavfsizlikni qo'llab-quvvatlaydi. \\n Server kerak emas, ko'p platforma. \\n \\n AI yordamida avlod, ochiq manba: MIT litsenziyasi.
+130	Tizimning tavirlar ranglarini kuzatib boring
+131	Boshqa
+132	Fayllarni avtomatik qabul qilish
+133	Ishonchli qurilmalarni boshqarish
+134	Tanlangan fayllar
+135	Yorug'lik rejasi
+136	Fayllarni to'plash...
+137	Hisobot yo'q
+138	Fayl
+139	Quruq rejim
+140	Boshlash
+141	Sizga fayllarni yuborishni xohlaydi
+142	Yozish...
+143	Nishonchalar & tiklash
+144	Vaqtni to'xtatish
+145	Oʻchirish
+146	Ovoz kirish qoʻllanilmagan
+147	Mobil
+148	Xavfli ex-lar blokirovka
+149	Til oʻzgardi
+150	Barcha qurilmalarga yuborish
+151	Receive location
+152	PIN:
+153	Quyidagilar uchun saqlang:
+154	Oʻlchami UI
+155	Tap to open system settings
+156	Xizmat
+157	Muvaffaqiyatsiz
+158	Veb-ishlab chiqarishni qoʻllash
+159	Yo'q, o'z tengdoshi uchun kutmoqda.
+160	Already whitelisted
+161	Qabul etish muvaffaqiyatsiz tugadi: %s
+162	To'g'ridan-to'g'ri jo'natish to'liq!
+163	Pairing QR
+164	Yuborishdan oldin rasmlarni siqish
+165	Xato: %s
+166	Sozlamalar
+167	Kichik
+168	O'tkirlik o'chirilishini oldini olish
+169	Muallif
+170	Toʻxtatilgan
+171	Saqlangan Wi-Fi tarmoqlari
+172	Qo'llanma IP
+173	Yozib boʻlmadi: %s
+174	Qidirish muddati
+175	Tanlangan fayl yoʻq
+176	Mahalliy IPv6: [%s]:53317 (Tuzak aloqa)
+177	PIN & joʻnatish
+178	%d fayllari
+179	Oq roʻyxatni olib tashlash
+180	Ishlab chiqish muvaffaqiyatsiz tugadi
+181	Albumaga / yuklab olishlarga saqlangan
+182	O'yinchilar
+183	Joʻnatilgan
+184	Automatic
+185	Delete
+186	Sizga fayllarni yuborishni xohlaydi
+187	Batareya kam bo'lsa to'xtatish
+188	Ishlamoqda
+189	Joriy PIN:
+190	Tarqatish...
+191	/
+192	Protokol
+193	Sozlash...
+194	PIN: oʻchirilgan
+195	PIN-kodini yoqish
+196	Xavfsizlikni oshirish
+197	Sokin boshlanish
+198	PC
+199	Faylni qabul qilish
+200	Oq/qora ro'yxatni boshqarish
+201	Browserni oʻtkazish
+202	Taqiqlanganlar roʻyxati
+203	Qutqarilgan
+204	Haqida
+205	Yoniq: tizim qaytishi bloklanadi, ekranda surish bilan qaytiladi. O‘chiq: tizim qaytishi tiklanadi
+206	Qora roʻyxatni koʻrish
+207	Oʻrnatilmagan
+208	Muvaffaqiyatsiz: routerning UPnP API xatosi.
+209	O'z-o'zidan...
+210	Toʻgʻridan-toʻgʻri P2P rejimi
+211	Isitish va quvvatni kamaytirish uchun uzatishni 1,5 MB/s bilan cheklash
+212	Albomga saqlash
+213	Oq ro'yxat/qora ro'yxat
+214	Ilova
+215	Veb-uylar URL
+216	Matn yuborish
+217	Bir xil Wi-Fi, geek kanallari to'g'ridan-to'g'ri ulanishiga ehtiyoj yo'q.
+218	Tahrirlash
+219	Orqa fonda yurish
+220	Ovoz
+221	Qutqarilgan
+222	Tugallandi
+223	ETA
+224	Qabul qilish
+225	+ Qoʻshish
+226	Toʻgʻridan-toʻgʻri muvaffaqiyatsiz tugadi:
+227	Nom
+228	To'g'ridan-to'g'ri tayyorlanmoqda...
+229	UI animatsiyasi
+230	Qurilma
+231	Yaqin atrofdagi qurilmalar
+232	Faylni joʻnatish
+233	Umumiy IPv6 topilmadi
+234	Tarqatish
+235	Log fayli topilmadi
+236	Tarmoqli tarmoq
+237	Blok kengaytmalari (komma ajratilgan, bo'sh va o'chirilgan)
+238	Yaqin atrofdagi qurilmalar
+239	Xizmat muvaffaqiyatsiz tugadi
+240	Ekran shakli
+241	Qo'llanma qurilma
+242	Asboblar yo'q, skanerlash uchun bosing
+243	Qutqarilgan, chiqarib olingan...
+244	Fayllar: %d
+245	Qabul qilish
+246	Toʻxtatilgan
+247	Toʻgʻridan-toʻgʻri joʻnatish tanlangan
+248	HTTPSni yoqish
+250	Roʻyxatga qoʻshildi
+251	Roʻyxat boshqaruvchisi
+252	Tasdiqlash
+253	Toʻxtatish
+254	Faylni ochish
+255	PIN-ni oʻzgartirish
+256	PIN: %s
+257	Mahalliy IPv6: [%s]:53317 (Tuzak aloqa)
+258	Scan to pair: address, port and PIN in one code
+259	Faylni joʻnatish
+260	Tanlangan
+261	Toʻgʻri ekranni tanlash
+262	Barchasini oʻchirish
+263	Muvaffaqiyatsiz: UPnP yo'riqchisi topilmadi.
+264	Kiritish manzili
+265	>> [Bu jildni yuboring] <<
+266	LAN fayl transferi tayyor, qaytish uchun bosing
+267	Muallif \\n styisme \\n \\n ishtirokchilari \\n AI yordamchisi (LLM)
+268	Barcha fayllarni oʻchirib tashlash
+269	Oʻrnatish
+270	Qurilma
+271	IP-ni qoʻshish
+272	Faqat oq ro'yxatga olingan qurilmalar
+273	Qora roʻyxatni olib tashlash
+274	NAT ommaviy ma'ruzachisi: sinovdan o'tmagan
+275	To'g'ridan-to'g'ri jo'natish...
+276	STUN tekshiruv
+277	Oʻqish muvaffaqiyatsiz tugadi
+278	Fayl topilmadi
+279	Favoritlarga qoʻshildi
+280	Ishlamay yuborish
+281	Tezlik
+282	To'plandi, kanalni o'rnatish...
+283	PIN-ni yaratish va joʻnatish
+285	Tizimni kuzatib boring
+286	Umumiy to'g'ridan-to'g'ri jo'natish orqali...
+287	Qurilma va xavfsizlik
+288	Mavzu rejimi
+289	Split by date
+290	Fayllarni qoʻshish
+291	Boshlash
+292	Dinamik rang
+293	Hisoblash...
+294	Boshqaruv
+295	To'g'ridan-to'g'ri jo'natish to'liq!
+296	720 px dan katta rasmlarni kichraytirish
+297	Avtomatik saqlash sevimli
+298	STUN-ning tekshiruv...
+299	Kuchli to'plam
+300	Maʼlumotni tanlash
+301	Yozuvlarni oʻtkazish loglari
+302	To'plandi, ulanish...
+303	%d fayllar tanlangan, jami %s
+304	Joriy fayl
+305	Ro'yxat bo'sh
+306	To'g'ri PIN, yana urinib ko'ring
+307	UI oʻlchami
+308	Ulanish...
+309	Import qilingan
+310	Delete this file?
+311	Oq roʻyxatni koʻrish
+312	Sevimlilarga qoʻshish
+313	Received files
+314	Yozuvlarni oʻchirish
+315	Amalsiz IP format
+316	Sekin rejim
+317	Muvaffaqiyatsiz: routerda UPnP o'chirilgan bo'lishi mumkin.
+318	Put received files into date subfolders
+319	Xabar orqali qabul qilish
+320	O'tgan safar %d fayl yuborilmadi. Hozir qayta yuborilsinmi?
+321	Portlar moslamalari
+322	Tizim xizmatni yopsa qayta ishga tushiradi (har ~15 daqiqada tekshiradi)
+323	Jurnal
+324	Joriy dirga oʻchirib tashlash
+325	Qabul qiluvchi PIN- raqami kiriting
+326	Fayllarni olishni soʻrash
+327	Tanlash
+328	To'g'ridan-to'g'ri jo'natish... %d%% (%s/%s KB)
+329	Qabul tarixi
+330	Vaqtinchalik xotiraga nusxalandi
+331	Ilovalar yo'q
+332	Eksport qilingan
+333	Qurilma yoʻq — skanerlash uchun bosing
+334	Tizim ruxsatnomasi talab etiladi
+335	LAN qurilmalari OldSend jildlaridan LocalSend orqali fayllarni olib tashlashlariga ruxsat bering
+336	Avto-UPNP
+337	Boʻsh jild
+338	O'zim bilan to'g'ridan-to'g'ri bog'lanolmayman, boshqa qurilmadan foydalanaman.
+339	Ulanish...
+340	Toʻgʻridan-toʻgʻri joʻnatilmadi: %s
+341	Internet
+342	Tilni tanlang
+343	NAT Xalq vakillari:
+344	Fayllar
+345	6 raqamli PIN-kodini kiriting
+346	Qurilmalarga qaytish
+347	Qurilma tafsilotlari
+348	Koʻpligi nomaʼlum
+349	Mahalliy IPv6
+350	Sokin soatlar
+351	Tarmoqdan o'tish
+352	Qora va oq mavzu
+353	Tanilmagan qurilma
+354	Ushbu URL- manzilni kompyuter brauzeringizda kiriting
+355	Hozircha yoqtirmagan, qo'shish uchun qurilmani bosing
+356	O'chira olmaydi
+357	Ruxsat etilganlar roʻyxati
+358	Qurilma nomi:
+359	Muvaffaqiyatsiz
+360	Pause
+361	Tayyorlanayotgan...
+362	Til oʻzgardi
+363	Saqlangan tarmoqqa ulanganda tinglashni boshlaydi, chiqqanda to'xtaydi
+364	Qolaversa... %s KB
+365	Yuborish
+366	Yozib olish uchun ulush
+367	Cheng padding
+368	Tanlangan qurilmalar
+369	Pro-shubha: FRP/Ngrok yoki ZeroTier bilan birlashtiring va yaratilgan ommaviy manzilni to'g'ridan-to'g'ri ulanishga to'ldiring.
+370	Iltimos , tengdosh IP va portni kiriting
+371	Sizning ommaviy adresingiz: %s \\n Keling, tengdoshlar buni to'ldirishsin.
+372	Yangiliklar
+373	Qutqarilgan, chiqarib olingan...
+374	Mahalliy ravishda saqlanadi
+375	NAT Addr: sondani oʻng tomonda bosing
+376	Tarixga saqlash
+377	Oʻrtacha
+378	Tarmoq
+379	Umumiy
+380	Oʻtkazish usuli tanlang
+381	O'zim bilan bog'lanolmayman.
+382	Fayl & Gen PIN-ni tanlash
+383	rad etish
+384	O'sish
+385	>> [Bu jildni yuboring] <<
+386	Bu vaqt oralig'ida qabul to'xtaydi, keyin o'zi davom etadi
+387	Ochiq
+388	Qora roʻyxatni qoʻshish
+389	Tizimga ergashish
+390	Sinovga chiqmagan
+391	Clear all received files? This cannot be undone
+392	Joʻnatish... %s KB joʻnatilgan

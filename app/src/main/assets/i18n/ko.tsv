@@ -1,394 +1,394 @@
-cancel	취소
-ui_size_large	크게
-service_guard	서비스 자동 복구
-all_deleted	모두 지워짐
-year_suffix	년
-cn_status_prepare_failed	Prepare failed
-recv_request	수신 요청
-set_name	기기 이름
-shape_auto	자동 감지
-shape_square	사각형 강제
-record	수신 기록
-quick_save_off	매번 확인
-silent_install_desc	Root 또는 Shizuku 필요
-save_album_desc	갤러리에 저장
-recv_done	수신 완료! 다운로드에 저장됨.
-toast_input_pin	6자리 숫자 PIN을 입력하세요
-unzip_fail	압축 해제 실패
-direct_send	직접 전송
-fingerprint_label	지문
-folder_prefix	[폴더] 
-folder	폴더
-stop	중지
-size	Size
-selected_files_fmt	%d개 파일 선택됨 (%s)
-connect_recv_btn	연결 및 받기
-lang_title	언어 설정
-sending_title	파일 보내는 중
-delete_all	전체 삭제
-filter_dialog_title	확장자 차단
-fingerprint_phrase	확인 문구
-export_log	로그 내보내기
-pin_code	PIN Code
-send_done	전송 완료!
-service_running	WatchSend 실행 중
-filter_updated	Filter updated
-auto_start	부팅 시 자동 시작
-removed_from_list	Removed from list
-input_direct_ip	상대 IP:포트
-size_label	크기: 
-select_file_gen_pin	파일 선택 및 PIN 생성
-https_enable_desc	구형 기기에 영향 줄 수 있음
-close	닫기
-low_perf_desc	UI 애니메이션 감소
-resume	계속
-transfer_success	전송 성공
-swipe_back	앱 내 뒤로 사용
-copy_fingerprint	주소 복사
-resend	다시 보내기
-about_title	정보
-battery_stop_desc	충전 중이 아닐 때 15% 이하이면 중지합니다
-share_failed	Share failed
-choose_device_to_send	기기를 탭하면 전송됩니다
-about_desc_watchsend	제작: styisme\nAI 지원\nMIT License\n\nLocalSend v2.2 호환
-resend_queue	재전송 대기
-cn_status_upnp_req	Requesting UPnP port mapping...
-remove_favorite	즐겨찾기 해제
-input_pin_hint	6자리 PIN 입력
-language	언어
-quick_save_on	모두 자동 수락
-cn_read_failed	Read files failed
-quick_save_paired	즐겨찾기만 자동 수락
-settings_title	설정
-log_empty	로그가 없습니다
-unzip_ok	압축 해제 완료
-quick_save	빠른 저장
-recv_loc_album	앨범에 저장
-theme_dark	다크 모드
-stun_fail	STUN 실패 (대칭형 NAT)
-favorite_removed	즐겨찾기에서 삭제됨
-add	추가
-port_dialog_title	포트
-auto_wifi	Wi-Fi에 따라 자동 시작
-cn_upnp_rejected_fmt	Failed: router rejected mapping (%d).
-modify_pin	PIN 변경
-low_perf_mode	저성능 모드
-recv_failed	수신 실패: 
-stun_probe_btn	STUN Probe
-port	포트
-recv_file_title	파일 받기
-day_yesterday	어제
-receiving_prefix	수신 중... 
-share_file	파일 공유
-cn_direct_invalid	상대방 공인 IP와 포트를 입력하세요
-total_size_fmt	총 %s
-cn_status_direct_read	Reading files for direct send...
-device_server	서버
-cn_status_recv_done	수신 완료! Download에 압축 해제됨
-geek_mode	긱 모드
-chin_padding_desc	Moto 360과 같이 화면 하단에 검은색 테두리가 있는 원형 시계용
-packing	파일 패킹 중...
-timeout	검색 시간 초과
-getting	가져오는 중...
-transferring	전송 중...
-ipv6_none	로컬 IPv6: 찾을 수 없음. LAN 또는 터널만 가능
-send_success	Sent
-received_empty	아직 받은 파일이 없습니다
-sending_percent	전송 중 
-clear_all	모든 목록 지우기
-label	라벨
-ip_address	IP 주소
-silent_install	자동 설치
-backup_import	클립보드에서 가져오기
-low_space_refused	저장 공간이 부족해 수신을 거부했습니다
-contributors	기여자
-save_dir_label	저장 위치: 
-backup	백업 / 복원
-unknown_file	알 수 없는 파일
-auto_save	자동 저장
-remove_device_fmt	Tap to remove (%d)
-clipboard	클립보드
-day_suffix	일
-select_app	앱 선택 (APK)
-send_n_files	파일 %1개 전송
-nat_addr	NAT 공인 주소
-back_prev	뒤로 가기
-action	작업
-text	텍스트
-files_suffix	개 파일\n
-battery_opt	배터리 최적화 예외
-transfer_settings	전송
-recv_loc_received	통합 받은 편지함
-clipboard_empty	클립보드가 비어 있습니다
-add_whitelist	화이트리스트 추가
-edit_btn	편집
-swipe_back_toast	스와이프하여 돌아가기
-quiet_end	종료 시각
-backup_export	클립보드로 내보내기
-ip_prefix	IP 
-sending_prefix	전송 중... 
-about_desc	WatchSend는 상식을 넘어선 파일 전송 도구입니다.\n1. LocalSend LAN 프로토콜 완전 호환(Android 2.3+).\n2. 자체 6자리 비밀번호로 네트워크 간 전송.\n3. 공용 P2P 직접 연결 지원.\n서버 불필요, 크로스 플랫폼.\n\nAI 지원 생성, 오픈소스: MIT License.
-dynamic_color_desc	시스템 배경 화면 색상 따르기
-other	기타
-auto_save_desc	자동으로 받기
-manage_acl_desc	신뢰할 수 있는 기기 관리
-selected_files	보낼 파일
-theme_light	라이트 모드
-cn_status_packing	파일 패킹 중...
-no_record	기록 없음
-file	파일
-dark_mode	다크 모드
-start_service	시작
-wants_to_send_you	파일을 보내려 합니다
-sending	Sending...
-backup_title	백업 및 복원
-timeout_dialog_title	시간 초과(ms)
-removed	삭제됨
-voice_unsupported	음성 입력을 지원하지 않습니다
-device_mobile	휴대폰
-filter_ext_title	위험한 확장자 차단
-restart_tip	언어가 변경되었습니다
-send_all_devices	모든 기기에 보내기
-recv_location	저장 위치
-pin_prefix	PIN: 
-save_dir_prefix	저장 위치: 
-ui_scale_dialog_title	UI 크기 조절
-battery_opt_off	시스템 설정에서 추가
-device_headless	서비스
-failed_prefix	실패: 
-web_enable	웹 공유 활성화
-cn_status_send_done	전송 완료! 상대방 수신 대기 중.
-battery_opt_on	예외 목록에 있음
-cn_status_recv_failed_fmt	Receive failed: %s
-direct_send_done	직접 전송 완료!
-pair_qr	페어링 QR
-compress_image	보내기 전 이미지 압축
-cn_upnp_exception_fmt	Error: %s
-settings	설정
-ui_size_small	작게
-round_screen_opt_desc	가장자리 잘림 방지
-author	작성자
-interrupted	중단됨
-auto_wifi_list	저장된 Wi-Fi
-input_ip	수동 IP 입력
-cn_status_send_failed_fmt	Send failed: %s
-timeout_settings	검색 시간 초과
-not_selected	파일 선택 안 됨
-ipv6_local	로컬 IPv6: [%s]:53317 (직접 연결 가능)
-gen_pin_send	PIN 생성 후 전송
-files_count_fmt	%d개 파일
-remove_whitelist	화이트리스트 제거
-prepare_failed	준비 실패
-saved_to_dir_toast	앨범/다운로드에 저장됨
-media	미디어
-send_completed	전송 완료
-recv_loc_auto	자동 분류
-delete	삭제
-wants_to_send	파일을 보내려 합니다
-battery_stop	배터리 부족 시 일시 중지
-running	실행 중
-pin_on	현재 PIN: 
-empty_scanning	스캔 중...
-month_suffix	월
-protocol_label	프로토콜
-probing	프로브 중...
-pin_off	PIN: 비활성화
-use_pin	PIN 활성화
-use_pin_desc	보안 강화
-quiet_start	시작 시각
-device_desktop	PC
-receiving_title	파일 받는 중
-manage_acl	화이트/블랙리스트 관리
-web_enable_desc	브라우저 전송
-blacklist_title	블랙리스트
-recv_completed	수신 완료
-about	WatchSend 정보
-swipe_back_desc	켜면 시스템 뒤로 가기를 막고 화면 스와이프로 돌아갑니다. 끄면 시스템 뒤로 가기를 복원하고 스와이프를 가로채지 않습니다
-view_blacklist	블랙리스트 보기/제거
-not_set	설정 안 됨
-cn_upnp_api_err	Failed: router UPnP API error.
-unzipping	압축 해제 중...
-direct_mode	직접 P2P 모드
-slow_mode_desc	1.5 MB/s로 제한해 발열과 소모를 줄입니다
-save_album	앨범에 저장
-acl_dialog_title	화이트/블랙리스트
-app	앱
-web_qr	웹 주소
-input_text	텍스트 보내기
-cross_net_desc	동일한 Wi-Fi에 연결할 필요 없습니다. 긱 채널 직접 연결.
-edit	편집
-auto_start_desc	백그라운드 실행
-voice_input	🎤 음성
-received	Received
-completed	완료
-remaining	남은 시간
-accept	수락
-add_btn	+ 추가
-direct_failed	직접 전송 실패: 
-remark_label	별명
-preparing_direct	직접 연결 준비 중...
-anim	UI 애니메이션
-device	기기
-nearby_devices	주변 기기
-send_file	파일 보내기
-ipv6_not_found	공인 IPv6를 찾을 수 없음
-scan	검색
-share_log_missing	Log file not found
-cross_net	크로스넷
-filter_ext_hint	Block extensions (comma separated, empty to disable)
-devices_nearby	주변 기기
-save_fail	저장 실패
-screen_shape	화면 모양
-save_to_dir	저장 위치: 
-manual_device	수동 기기
-no_device_scan	기기가 없습니다. 스캔하세요
-recv_unzipping	수신 완료, 압축 해제 중...
-file_count	파일: %d
-receive	받기
-stopped	중지됨
-cn_direct_send	선택 항목 직접 전송
-https_enable	HTTPS 활성화
-idle_stop_server	화면 꺼짐 시 서비스 일시 중지
-added_to_list	목록에 추가됨
-manage_list	목록 관리
-confirm	확인
-stop_service	중지
-open_file	파일 열기
-pin_title_dialog	PIN 변경
-cn_pin_prefix_fmt	PIN: %s
-ipv6_format_direct	Local IPv6: [%s]:53317 (Direct connect)
-pair_qr_desc	주소·포트·PIN을 하나의 코드로
-send_file_title	파일 보내기
-selected_prefix	선택됨 
-round_screen_opt	원형 화면 최적화
-clear_all_files	전체 삭제
-cn_upnp_notfound	Failed: no UPnP router found.
-input_address	주소 입력
-select_folder_send	>> [이 폴더 보내기] <<
-service_ready	LAN 전송 준비 완료, 눌러서 돌아가기
-about_credits	Author\nstyisme\n\nContributors\nAI Assistant (LLM)
-clear_all_files_btn	모든 파일 삭제
-install_apk	설치
-from_device	보낸 기기
-add_ip	IP 추가
-auto_whitelist_desc	화이트리스트만
-remove_blacklist	블랙리스트 제거
-nat_public_untested	NAT Public Addr: Untested
-direct_sending	직접 전송 중...
-stun_probe	STUN 프로브
-read_failed	읽기 실패
-file_not_found	파일을 찾을 수 없음
-favorite_added	즐겨찾기에 추가됨
-send_failed	전송 실패
-speed	속도
-cn_status_packaged	Packed, establishing channel...
-cn_gen_pin_send	비밀번호 생성 후 전송
-idle_stop_server_desc	화면이 꺼진 뒤 3분이 지나면 수신을 중지해 전력을 아낍니다. 화면을 켜면 자동 재개됩니다. 상대방 전송을 놓칠 수 있습니다
-theme_auto	시스템 설정 따름
-cn_status_direct_send	Sending via public direct...
-device_security	기기 및 보안
-theme_mode	테마 모드
-recv_by_date	날짜별 폴더
-add_files	파일 추가
-start	시작
-dynamic_color	다이내믹 컬러
-calculating	계산 중...
-manage	관리
-cn_status_direct_done	Direct send complete!
-compress_image_desc	긴 변이 720px를 넘는 이미지를 축소합니다
-auto_whitelist	즐겨찾기에서 자동 저장
-stun_wait	STUN 프로빙 중...
-shape_round	원형 강제
-select_title_desc	콘텐츠 선택
-save_history_desc	기록 저장
-packed_connecting	패킹 완료, 연결 중...
-cn_selected_fmt	%d files selected, total %s
-current_file	현재 파일
-list_empty	목록이 비어 있습니다
-pin_incorrect	PIN이 잘못되었습니다
-ui_size	UI 크기
-cn_status_connecting	연결 중...
-import_ok	가져왔습니다
-delete_confirm	이 파일을 삭제할까요?
-view_whitelist	화이트리스트 보기/제거
-add_favorite	즐겨찾기에 추가
-received_files	받은 파일
-delete_record	기록 삭제
-ip_format_error	IP 형식이 올바르지 않습니다
-slow_mode	저속 모드
-cn_upnp_off	Failed: router may have UPnP disabled.
-recv_by_date_desc	받은 파일을 날짜별 하위 폴더에 저장
-receive_notif	알림으로 받기
-resend_queue_fmt	지난번에 실패한 파일이 %d개 있습니다. 지금 재전송할까요?
-port_settings	포트 설정
-service_guard_desc	시스템이 종료해도 자동으로 다시 실행합니다(약 15분마다 확인)
-log	로그
-unzip	압축 해제
-enter_pin	수신자 PIN 입력
-receive_request	파일 수신 요청
-select_title	선택
-cn_status_direct_pct_fmt	Direct sending... %d%% (%s/%s KB)
-receive_history	수신 기록
-copied_hint	클립보드에 복사됨
-no_app	앱 없음
-export_ok	내보냈습니다
-no_device	기기가 없습니다. 스캔하세요
-receive_notif_desc	시스템 권한 필요
-download_share_desc	LAN 기기가 LocalSend로 OldSend 폴더를 가져갈 수 있습니다
-upnp_punch	자동 UPnP
-empty_folder	빈 폴더
-cn_status_self	Cannot direct-connect to self, use another device.
-connecting	연결 중...
-cn_status_direct_failed_fmt	Direct send failed: %s
-device_web	웹
-select_lang	언어 선택
-stun_ok	NAT 공인 주소: 
-files_count_prefix	파일: 
-cn_pin_invalid	6자리 숫자 비밀번호를 입력하세요
-return_to_devices	↩ 기기로 돌아가기
-device_details	기기 정보
-unknown_size	알 수 없는 크기
-local_ipv6	로컬 IPv6
-quiet_hours	야간 무음
-cross_net_title	크로스넷 전송
-dark_mode_desc	흑백 테마 전환
-unknown_device	알 수 없는 기기
-web_qr_desc	PC 브라우저에 이 주소를 입력하세요
-favorites_empty	즐겨찾기가 없습니다. 기기를 길게 눌러 추가
-cannot_open	열 수 없음
-whitelist_title	화이트리스트
-device_name_title	기기 이름
-failed	Failed
-pause	일시정지
-preparing	준비 중...
-lang_switched	언어가 변경되었습니다
-auto_wifi_desc	저장된 네트워크에 연결되면 수신을 시작하고, 벗어나면 일시 중지합니다
-cn_status_receiving_fmt	Receiving... %s KB
-send	보내기
-download_share	다운로드 공유
-chin_padding	하단 여백
-favorites	즐겨찾기 기기
-advanced_tip	고급 팁: FRP/Ngrok 또는 ZeroTier와 결합하고 생성된 공인 주소를 직접 연결에 입력하세요.
-toast_input_ip	상대 IP와 포트를 입력하세요
-cn_upnp_ok_fmt	Punched! Your public addr: %s\nLet peer fill this in.
-update_success	Updated
-cn_status_recv_unzip	Received, extracting...
-saved_to_local	로컬에 저장됨
-stun_tip	NAT 주소: 오른쪽 프로브 클릭
-save_history	기록에 저장
-ui_size_medium	보통
-network	네트워크 및 자동화
-general	일반
-select_mode	Select Transfer Mode
-direct_self	직접 연결 실패: 자신에게 연결할 수 없습니다.
-gen_pin_btn	파일 선택 및 6자리 PIN 생성
-reject	거절
-total_progress	진행
-send_folder	>> [Send this folder] <<
-quiet_hours_desc	설정한 시간에는 수신을 멈추고, 시간이 되면 자동으로 다시 시작합니다
-clear	지우기
-add_blacklist	블랙리스트 추가
-follow_system	시스템 설정 따름
-not_probed	프로브 안 됨
-clear_all_confirm	받은 파일을 모두 지울까요? 되돌릴 수 없습니다
-cn_status_sending_fmt	Sending... %s KB sent
+0	취소
+1	크게
+2	서비스 자동 복구
+3	모두 지워짐
+4	년
+5	Prepare failed
+6	수신 요청
+7	기기 이름
+8	자동 감지
+9	사각형 강제
+10	수신 기록
+11	매번 확인
+12	Root 또는 Shizuku 필요
+13	갤러리에 저장
+14	수신 완료! 다운로드에 저장됨.
+15	6자리 숫자 PIN을 입력하세요
+16	압축 해제 실패
+17	직접 전송
+18	지문
+19	[폴더] 
+20	폴더
+21	중지
+22	Size
+23	%d개 파일 선택됨 (%s)
+24	연결 및 받기
+25	언어 설정
+26	파일 보내는 중
+27	전체 삭제
+28	확장자 차단
+29	확인 문구
+30	로그 내보내기
+31	PIN Code
+32	전송 완료!
+33	WatchSend 실행 중
+34	Filter updated
+35	부팅 시 자동 시작
+36	Removed from list
+37	상대 IP:포트
+38	크기: 
+39	파일 선택 및 PIN 생성
+40	구형 기기에 영향 줄 수 있음
+41	닫기
+42	UI 애니메이션 감소
+43	계속
+44	전송 성공
+45	앱 내 뒤로 사용
+46	주소 복사
+47	다시 보내기
+48	정보
+49	충전 중이 아닐 때 15% 이하이면 중지합니다
+50	Share failed
+51	기기를 탭하면 전송됩니다
+52	제작: styisme\nAI 지원\nMIT License\n\nLocalSend v2.2 호환
+53	재전송 대기
+54	Requesting UPnP port mapping...
+55	즐겨찾기 해제
+56	6자리 PIN 입력
+57	언어
+58	모두 자동 수락
+59	Read files failed
+60	즐겨찾기만 자동 수락
+61	설정
+62	로그가 없습니다
+63	압축 해제 완료
+64	빠른 저장
+65	앨범에 저장
+66	다크 모드
+67	STUN 실패 (대칭형 NAT)
+68	즐겨찾기에서 삭제됨
+69	추가
+70	포트
+71	Wi-Fi에 따라 자동 시작
+72	Failed: router rejected mapping (%d).
+73	PIN 변경
+74	저성능 모드
+75	수신 실패: 
+76	STUN Probe
+77	포트
+78	파일 받기
+79	어제
+80	수신 중... 
+81	파일 공유
+82	상대방 공인 IP와 포트를 입력하세요
+83	총 %s
+84	Reading files for direct send...
+85	서버
+86	수신 완료! Download에 압축 해제됨
+87	긱 모드
+88	Moto 360과 같이 화면 하단에 검은색 테두리가 있는 원형 시계용
+89	파일 패킹 중...
+90	검색 시간 초과
+91	가져오는 중...
+92	전송 중...
+93	로컬 IPv6: 찾을 수 없음. LAN 또는 터널만 가능
+94	Sent
+95	아직 받은 파일이 없습니다
+96	전송 중 
+97	모든 목록 지우기
+98	라벨
+99	IP 주소
+100	자동 설치
+101	클립보드에서 가져오기
+102	저장 공간이 부족해 수신을 거부했습니다
+103	기여자
+104	저장 위치: 
+105	백업 / 복원
+106	알 수 없는 파일
+107	자동 저장
+108	Tap to remove (%d)
+109	클립보드
+110	일
+111	앱 선택 (APK)
+112	파일 %1개 전송
+113	NAT 공인 주소
+114	뒤로 가기
+115	작업
+116	텍스트
+117	개 파일\n
+118	배터리 최적화 예외
+119	전송
+120	통합 받은 편지함
+121	클립보드가 비어 있습니다
+122	화이트리스트 추가
+123	편집
+124	스와이프하여 돌아가기
+125	종료 시각
+126	클립보드로 내보내기
+127	IP 
+128	전송 중... 
+129	WatchSend는 상식을 넘어선 파일 전송 도구입니다.\n1. LocalSend LAN 프로토콜 완전 호환(Android 2.3+).\n2. 자체 6자리 비밀번호로 네트워크 간 전송.\n3. 공용 P2P 직접 연결 지원.\n서버 불필요, 크로스 플랫폼.\n\nAI 지원 생성, 오픈소스: MIT License.
+130	시스템 배경 화면 색상 따르기
+131	기타
+132	자동으로 받기
+133	신뢰할 수 있는 기기 관리
+134	보낼 파일
+135	라이트 모드
+136	파일 패킹 중...
+137	기록 없음
+138	파일
+139	다크 모드
+140	시작
+141	파일을 보내려 합니다
+142	Sending...
+143	백업 및 복원
+144	시간 초과(ms)
+145	삭제됨
+146	음성 입력을 지원하지 않습니다
+147	휴대폰
+148	위험한 확장자 차단
+149	언어가 변경되었습니다
+150	모든 기기에 보내기
+151	저장 위치
+152	PIN: 
+153	저장 위치: 
+154	UI 크기 조절
+155	시스템 설정에서 추가
+156	서비스
+157	실패: 
+158	웹 공유 활성화
+159	전송 완료! 상대방 수신 대기 중.
+160	예외 목록에 있음
+161	Receive failed: %s
+162	직접 전송 완료!
+163	페어링 QR
+164	보내기 전 이미지 압축
+165	Error: %s
+166	설정
+167	작게
+168	가장자리 잘림 방지
+169	작성자
+170	중단됨
+171	저장된 Wi-Fi
+172	수동 IP 입력
+173	Send failed: %s
+174	검색 시간 초과
+175	파일 선택 안 됨
+176	로컬 IPv6: [%s]:53317 (직접 연결 가능)
+177	PIN 생성 후 전송
+178	%d개 파일
+179	화이트리스트 제거
+180	준비 실패
+181	앨범/다운로드에 저장됨
+182	미디어
+183	전송 완료
+184	자동 분류
+185	삭제
+186	파일을 보내려 합니다
+187	배터리 부족 시 일시 중지
+188	실행 중
+189	현재 PIN: 
+190	스캔 중...
+191	월
+192	프로토콜
+193	프로브 중...
+194	PIN: 비활성화
+195	PIN 활성화
+196	보안 강화
+197	시작 시각
+198	PC
+199	파일 받는 중
+200	화이트/블랙리스트 관리
+201	브라우저 전송
+202	블랙리스트
+203	수신 완료
+204	WatchSend 정보
+205	켜면 시스템 뒤로 가기를 막고 화면 스와이프로 돌아갑니다. 끄면 시스템 뒤로 가기를 복원하고 스와이프를 가로채지 않습니다
+206	블랙리스트 보기/제거
+207	설정 안 됨
+208	Failed: router UPnP API error.
+209	압축 해제 중...
+210	직접 P2P 모드
+211	1.5 MB/s로 제한해 발열과 소모를 줄입니다
+212	앨범에 저장
+213	화이트/블랙리스트
+214	앱
+215	웹 주소
+216	텍스트 보내기
+217	동일한 Wi-Fi에 연결할 필요 없습니다. 긱 채널 직접 연결.
+218	편집
+219	백그라운드 실행
+220	🎤 음성
+221	Received
+222	완료
+223	남은 시간
+224	수락
+225	+ 추가
+226	직접 전송 실패: 
+227	별명
+228	직접 연결 준비 중...
+229	UI 애니메이션
+230	기기
+231	주변 기기
+232	파일 보내기
+233	공인 IPv6를 찾을 수 없음
+234	검색
+235	Log file not found
+236	크로스넷
+237	Block extensions (comma separated, empty to disable)
+238	주변 기기
+239	저장 실패
+240	화면 모양
+393	저장 위치: 
+241	수동 기기
+242	기기가 없습니다. 스캔하세요
+243	수신 완료, 압축 해제 중...
+244	파일: %d
+245	받기
+246	중지됨
+247	선택 항목 직접 전송
+248	HTTPS 활성화
+249	화면 꺼짐 시 서비스 일시 중지
+250	목록에 추가됨
+251	목록 관리
+252	확인
+253	중지
+254	파일 열기
+255	PIN 변경
+256	PIN: %s
+257	Local IPv6: [%s]:53317 (Direct connect)
+258	주소·포트·PIN을 하나의 코드로
+259	파일 보내기
+260	선택됨 
+261	원형 화면 최적화
+262	전체 삭제
+263	Failed: no UPnP router found.
+264	주소 입력
+265	>> [이 폴더 보내기] <<
+266	LAN 전송 준비 완료, 눌러서 돌아가기
+267	Author\nstyisme\n\nContributors\nAI Assistant (LLM)
+268	모든 파일 삭제
+269	설치
+270	보낸 기기
+271	IP 추가
+272	화이트리스트만
+273	블랙리스트 제거
+274	NAT Public Addr: Untested
+275	직접 전송 중...
+276	STUN 프로브
+277	읽기 실패
+278	파일을 찾을 수 없음
+279	즐겨찾기에 추가됨
+280	전송 실패
+281	속도
+282	Packed, establishing channel...
+283	비밀번호 생성 후 전송
+284	화면이 꺼진 뒤 3분이 지나면 수신을 중지해 전력을 아낍니다. 화면을 켜면 자동 재개됩니다. 상대방 전송을 놓칠 수 있습니다
+285	시스템 설정 따름
+286	Sending via public direct...
+287	기기 및 보안
+288	테마 모드
+289	날짜별 폴더
+290	파일 추가
+291	시작
+292	다이내믹 컬러
+293	계산 중...
+294	관리
+295	Direct send complete!
+296	긴 변이 720px를 넘는 이미지를 축소합니다
+297	즐겨찾기에서 자동 저장
+298	STUN 프로빙 중...
+299	원형 강제
+300	콘텐츠 선택
+301	기록 저장
+302	패킹 완료, 연결 중...
+303	%d files selected, total %s
+304	현재 파일
+305	목록이 비어 있습니다
+306	PIN이 잘못되었습니다
+307	UI 크기
+308	연결 중...
+309	가져왔습니다
+310	이 파일을 삭제할까요?
+311	화이트리스트 보기/제거
+312	즐겨찾기에 추가
+313	받은 파일
+314	기록 삭제
+315	IP 형식이 올바르지 않습니다
+316	저속 모드
+317	Failed: router may have UPnP disabled.
+318	받은 파일을 날짜별 하위 폴더에 저장
+319	알림으로 받기
+320	지난번에 실패한 파일이 %d개 있습니다. 지금 재전송할까요?
+321	포트 설정
+322	시스템이 종료해도 자동으로 다시 실행합니다(약 15분마다 확인)
+323	로그
+324	압축 해제
+325	수신자 PIN 입력
+326	파일 수신 요청
+327	선택
+328	Direct sending... %d%% (%s/%s KB)
+329	수신 기록
+330	클립보드에 복사됨
+331	앱 없음
+332	내보냈습니다
+333	기기가 없습니다. 스캔하세요
+334	시스템 권한 필요
+335	LAN 기기가 LocalSend로 OldSend 폴더를 가져갈 수 있습니다
+336	자동 UPnP
+337	빈 폴더
+338	Cannot direct-connect to self, use another device.
+339	연결 중...
+340	Direct send failed: %s
+341	웹
+342	언어 선택
+343	NAT 공인 주소: 
+344	파일: 
+345	6자리 숫자 비밀번호를 입력하세요
+346	↩ 기기로 돌아가기
+347	기기 정보
+348	알 수 없는 크기
+349	로컬 IPv6
+350	야간 무음
+351	크로스넷 전송
+352	흑백 테마 전환
+353	알 수 없는 기기
+354	PC 브라우저에 이 주소를 입력하세요
+355	즐겨찾기가 없습니다. 기기를 길게 눌러 추가
+356	열 수 없음
+357	화이트리스트
+358	기기 이름
+359	Failed
+360	일시정지
+361	준비 중...
+362	언어가 변경되었습니다
+363	저장된 네트워크에 연결되면 수신을 시작하고, 벗어나면 일시 중지합니다
+364	Receiving... %s KB
+365	보내기
+366	다운로드 공유
+367	하단 여백
+368	즐겨찾기 기기
+369	고급 팁: FRP/Ngrok 또는 ZeroTier와 결합하고 생성된 공인 주소를 직접 연결에 입력하세요.
+370	상대 IP와 포트를 입력하세요
+371	Punched! Your public addr: %s\nLet peer fill this in.
+372	Updated
+373	Received, extracting...
+374	로컬에 저장됨
+375	NAT 주소: 오른쪽 프로브 클릭
+376	기록에 저장
+377	보통
+378	네트워크 및 자동화
+379	일반
+380	Select Transfer Mode
+381	직접 연결 실패: 자신에게 연결할 수 없습니다.
+382	파일 선택 및 6자리 PIN 생성
+383	거절
+384	진행
+385	>> [Send this folder] <<
+386	설정한 시간에는 수신을 멈추고, 시간이 되면 자동으로 다시 시작합니다
+387	지우기
+388	블랙리스트 추가
+389	시스템 설정 따름
+390	프로브 안 됨
+391	받은 파일을 모두 지울까요? 되돌릴 수 없습니다
+392	Sending... %s KB sent
