@@ -492,6 +492,14 @@ public class TransferActivity extends Activity {
 
     private void startUpload() {
         if (filePaths == null || filePaths.isEmpty()) return;
+
+        // 1.14.0 低电量保护（开关 battery_pause，默认关）：发送前拦一次并说明原因
+        if (org.watchsend.util.PowerGuard.shouldPauseSend(this)) {
+            int pct = org.watchsend.util.PowerGuard.batteryPercent(this);
+            android.widget.Toast.makeText(this, String.format(I18nManager.get("battery_pause_msg"), pct),
+                    android.widget.Toast.LENGTH_SHORT).show();
+            return;
+        }
         
         final List<File> files = new ArrayList<File>();
         for (String path : filePaths) {

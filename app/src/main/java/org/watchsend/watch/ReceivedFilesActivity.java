@@ -2,6 +2,8 @@ package org.watchsend.watch;
 
 import android.app.Activity;
 import android.content.Intent;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import android.graphics.Typeface;
 import android.net.Uri;
 import android.os.Bundle;
@@ -9,6 +11,7 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.Window;
 import android.widget.Button;
+import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ScrollView;
 import android.widget.TextView;
@@ -34,6 +37,16 @@ public class ReceivedFilesActivity extends Activity {
 
     private static final int RC_DELETE = 6050;
     private static final int RC_CLEAR = 6051;
+
+    /** 缩略图解码线程与缓存（1.14.0）：最多 2 线程、缓存 64 张，避免手表上滚动列表时反复解码大图。 */
+    private static final java.util.concurrent.ExecutorService THUMBS =
+            java.util.concurrent.Executors.newFixedThreadPool(2);
+    private static final java.util.LinkedHashMap<String, Bitmap> CACHE =
+            new java.util.LinkedHashMap<String, Bitmap>(64, 0.75f, true) {
+                protected boolean removeEldestEntry(java.util.Map.Entry<String, Bitmap> eldest) {
+                    return size() > 64;
+                }
+            };
 
     private LinearLayout container;
     private File pendingDelete;
@@ -134,13 +147,29 @@ public class ReceivedFilesActivity extends Activity {
 
     private View buildRow(final File f, boolean isDark) {
         LinearLayout row = new LinearLayout(this);
-        row.setOrientation(LinearLayout.VERTICAL);
+        row.setOrientation(LinearLayout.HORIZONTAL);
+        row.setGravity(Gravity.CENTER_VERTICAL);
         row.setPadding(dp(14), dp(10), dp(14), dp(10));
         row.setBackground(WatchUiUtils.getPillBackground(this));
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         lp.bottomMargin = dp(8);
         row.setLayoutParams(lp);
+
+        // 缩略图（1.14.0，开关 thumb_enable 默认开）：只有图片才占位，其他类型保持原来的两行布局
+        if (isThumbEnabled() && isImage(f.getName())) {
+            ImageView thumb = new ImageView(this);
+            thumb.setScaleType(ImageView.ScaleType.CENTER_CROP);
+            LinearLayout.LayoutParams tlp = new LinearLayout.LayoutParams(dp(52), dp(52));
+            tlp.rightMargin = dp(10);
+            thumb.setLayoutParams(tlp);
+            row.addView(thumb);
+            bindThumb(thumb, f);
+        }
+
+        LinearLayout textCol = new LinearLayout(this);
+        textCol.setOrientation(LinearLayout.VERTICAL);
+        textCol.setLayoutParams(new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1));
 
         TextView name = new TextView(this);
         name.setText(f.getName());
@@ -149,7 +178,7 @@ public class ReceivedFilesActivity extends Activity {
         name.setTextColor(isDark ? 0xFFE0E0E0 : 0xFF1C1B1F);
         org.watchsend.uikit.TextFit.wrap(name, 2);
         name.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
-        row.addView(name);
+        textCol.addView(name);
 
         TextView meta = new TextView(this);
         meta.setText(formatSize(f.length()) + " · " + org.watchsend.util.DateFmt.shortDateTime(f.lastModified()));
@@ -157,7 +186,9 @@ public class ReceivedFilesActivity extends Activity {
         meta.setTextColor(isDark ? 0xFFAAAAAA : 0xFF666666);
         meta.setPadding(0, dp(2), 0, 0);
         meta.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
-        row.addView(meta);
+        textCol.addView(meta);
+
+        row.addView(textCol);
 
         row.setOnClickListener(new View.OnClickListener() {
             public void onClick(View v) { open(f); }
@@ -174,6 +205,51 @@ public class ReceivedFilesActivity extends Activity {
             }
         });
         return row;
+    }
+
+    private boolean isThumbEnabled() {
+        return getSharedPreferences("oldsend", MODE_PRIVATE).getBoolean("thumb_enable", true);
+    }
+
+    private boolean isImage(String fileName) {
+        String n = fileName.toLowerCase();
+        return n.endsWith(".jpg") || n.endsWith(".jpeg") || n.endsWith(".png")
+                || n.endsWith(".webp") || n.endsWith(".bmp") || n.endsWith(".gif");
+    }
+
+    /** 异步解码 + 内存缓存：目标 96px，原图多大都不会把堆撑爆。 */
+    private void bindThumb(final ImageView iv, final File f) {
+        final String key = f.getAbsolutePath() + ":" + f.lastModified();
+        synchronized (CACHE) {
+            Bitmap b = CACHE.get(key);
+            if (b != null) { iv.setImageBitmap(b); return; }
+        }
+        THUMBS.execute(new Runnable() {
+            public void run() {
+                final Bitmap bmp = decodeThumb(f, 96);
+                if (bmp == null) return;
+                synchronized (CACHE) { CACHE.put(key, bmp); }
+                runOnUiThread(new Runnable() {
+                    public void run() { iv.setImageBitmap(bmp); }
+                });
+            }
+        });
+    }
+
+    private Bitmap decodeThumb(File f, int target) {
+        try {
+            BitmapFactory.Options bounds = new BitmapFactory.Options();
+            bounds.inJustDecodeBounds = true;
+            BitmapFactory.decodeFile(f.getAbsolutePath(), bounds);
+            if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null;
+            int sample = 1;
+            while (Math.max(bounds.outWidth, bounds.outHeight) / sample > target * 2) sample *= 2;
+            BitmapFactory.Options opts = new BitmapFactory.Options();
+            opts.inSampleSize = sample;
+            return BitmapFactory.decodeFile(f.getAbsolutePath(), opts);
+        } catch (Throwable t) {
+            return null;
+        }
     }
 
     /** 用系统查看器打开；没有能处理的应用时给一句人话，而不是静默失败。 */

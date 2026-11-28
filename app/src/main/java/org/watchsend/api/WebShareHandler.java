@@ -144,32 +144,76 @@ public class WebShareHandler implements Router.Handler {
         if (req.path.equals("/web/files") && req.method.equalsIgnoreCase("GET")) {
             JSONArray arr = new JSONArray();
             try {
-                // 用实际落盘目录（Android 10+ 在应用私有目录，写死公共目录会永远列空）
-                java.util.List<File> dirs = FileSaver.receivedDirs();
-                for (File dir : dirs) {
-                    if (dir != null && dir.exists() && dir.isDirectory()) {
-                        File[] list = dir.listFiles();
-                        if (list != null) {
-                            for (File f : list) {
-                                if (f != null && f.isFile()) {
-                                    JSONObject obj = new JSONObject();
-                                    obj.put("name", f.getName()); 
-                                    obj.put("size", f.length()); 
-                                    arr.put(obj);
-                                }
-                            }
-                        }
-                    }
+                // 1.14.0：改用 DownloadShare.listFiles() 递归取（原来只扫一层，开了"按日期分目录"后网页端就永远空）
+                java.util.List<File> files = org.watchsend.transfer.DownloadShare.listFiles();
+                for (File f : files) {
+                    if (f == null || !f.isFile()) continue;
+                    String name = f.getName();
+                    JSONObject obj = new JSONObject();
+                    obj.put("name", name);
+                    obj.put("rel", org.watchsend.transfer.DownloadShare.relPath(f));
+                    obj.put("id", org.watchsend.transfer.DownloadShare.idFor(f));
+                    obj.put("size", f.length());
+                    obj.put("img", isImageName(name));
+                    obj.put("thumb", isImageName(name)
+                            && OldSendService.getPrefBooleanGlobal("thumb_enable", true));
+                    arr.put(obj);
                 }
             } catch (Throwable t) {
                 OldSendService.log("Web files error: " + t.getMessage());
             }
             return HttpResponse.json(arr.toString());
         }
+
+        // 缩略图（1.14.0）：?id= 定位文件，最长边缩到 160px 输出 JPEG。
+        // 只在缩略图开关打开时提供；非图片、过大文件一律 404，前端 onerror 会退回文件图标。
+        if (req.path.equals("/web/thumb") && req.method.equalsIgnoreCase("GET")) {
+            if (!OldSendService.getPrefBooleanGlobal("thumb_enable", true)) return HttpResponse.status(404);
+            Map<String, String> q = req.getQueryParams();
+            File f = org.watchsend.transfer.DownloadShare.findById(q.get("id"));
+            if (f == null || !isImageName(f.getName()) || f.length() > 24L * 1024 * 1024) {
+                return HttpResponse.status(404);
+            }
+            try {
+                android.graphics.BitmapFactory.Options bounds = new android.graphics.BitmapFactory.Options();
+                bounds.inJustDecodeBounds = true;
+                android.graphics.BitmapFactory.decodeFile(f.getAbsolutePath(), bounds);
+                if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return HttpResponse.status(404);
+                int sample = 1;
+                while (Math.max(bounds.outWidth, bounds.outHeight) / sample > 320) sample *= 2;
+                android.graphics.BitmapFactory.Options opts = new android.graphics.BitmapFactory.Options();
+                opts.inSampleSize = sample;
+                android.graphics.Bitmap bmp = android.graphics.BitmapFactory.decodeFile(f.getAbsolutePath(), opts);
+                if (bmp == null) return HttpResponse.status(404);
+                java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+                bmp.compress(android.graphics.Bitmap.CompressFormat.JPEG, 72, bo);
+                byte[] bytes = bo.toByteArray();
+                bmp.recycle();
+                HttpResponse resp = new HttpResponse();
+                resp.contentType = "image/jpeg";
+                resp.headers.put("Cache-Control", "max-age=600");
+                resp.stream = new java.io.ByteArrayInputStream(bytes);
+                resp.contentLength = bytes.length;
+                return resp;
+            } catch (Throwable t) {
+                OldSendService.log("Web thumb error: " + t.getMessage());
+                return HttpResponse.status(404);
+            }
+        }
         
         // 下载文件接口
         if (req.path.equals("/web/download") && req.method.equalsIgnoreCase("GET")) {
             Map<String, String> q = req.getQueryParams();
+            // 1.14.0：优先用 id（不传路径，天然免疫穿越）；旧 ?name= 走递归查找保持兼容
+            File byId = org.watchsend.transfer.DownloadShare.findById(q.get("id"));
+            if (byId != null && byId.isFile()) {
+                HttpResponse resp = new HttpResponse();
+                resp.contentType = "application/octet-stream";
+                resp.headers.put("Content-Disposition", "attachment; filename=\"" + byId.getName() + "\"");
+                resp.stream = new FileInputStream(byId);
+                resp.contentLength = byId.length();
+                return resp;
+            }
             String name = q.get("name");
             if (name != null) {
                 // 关键：先净化文件名。否则 ?name=../../../../data/data/... 可穿越目录读任意文件，
@@ -194,6 +238,13 @@ public class WebShareHandler implements Router.Handler {
             }
         }
         return HttpResponse.status(404);
+    }
+
+    private static boolean isImageName(String n) {
+        if (n == null) return false;
+        String s2 = n.toLowerCase();
+        return s2.endsWith(".jpg") || s2.endsWith(".jpeg") || s2.endsWith(".png")
+                || s2.endsWith(".webp") || s2.endsWith(".bmp") || s2.endsWith(".gif");
     }
 
     /** 网页端 PIN 校验：?pin= 或 X-LocalSend-Pin 头，二者任一正确即放行。 */

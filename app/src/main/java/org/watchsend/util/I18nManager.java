@@ -238,6 +238,46 @@ en.put("save_dir_label", "Save to: ");
         // 1.13.0 配对二维码
         en.put("pair_qr", "Pairing QR");
         en.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+        // 1.14.0 传输行为开关 / 统计 / 自检（长尾语言走英文回退）
+        en.put("notif_progress", "Progress in notification");
+        en.put("notif_progress_desc", "Show file name and percentage during transfers");
+        en.put("thumb_enable", "Thumbnails");
+        en.put("thumb_enable_desc", "Show small previews for images in lists");
+        en.put("wifi_only_recv", "Wi-Fi only");
+        en.put("wifi_only_recv_desc", "Reject large files when not on Wi-Fi");
+        en.put("wifi_only_limit", "Size limit");
+        en.put("wifi_only_limit_all", "Reject all");
+        en.put("auto_clean", "Auto clean");
+        en.put("auto_clean_desc", "Delete old received files periodically");
+        en.put("clean_days", "Keep days");
+        en.put("clean_max", "Size cap");
+        en.put("clean_unlimited", "No limit");
+        en.put("days_fmt", "Keep %d days");
+        en.put("mb_fmt", "%d MB");
+        en.put("battery_pause", "Pause on low battery");
+        en.put("battery_pause_desc", "Block a send when battery is low");
+        en.put("battery_pause_th", "Battery threshold");
+        en.put("pct_fmt", "Below %d%%");
+        en.put("battery_pause_msg", "Battery %d%% is below the send threshold");
+        en.put("resend_empty", "Queue is empty");
+        en.put("stat_title", "Transfer stats");
+        en.put("stat_sent", "Sent");
+        en.put("stat_recv", "Received");
+        en.put("stat_recent7", "Last 7 days");
+        en.put("stat_reset", "Reset stats");
+        en.put("stat_reset_confirm", "This cannot be undone");
+        en.put("diag_title", "Network check");
+        en.put("diag_service", "Service");
+        en.put("diag_protocol", "Protocol");
+        en.put("diag_local_ip", "Local address");
+        en.put("diag_pin", "PIN");
+        en.put("diag_on", "On");
+        en.put("diag_off", "Off");
+        en.put("diag_checking", "Checking…");
+        en.put("diag_retest", "Run again");
+        en.put("diag_tip", "If only others fail, suspect a different subnet or AP isolation");
+        en.put("diag_ok_fmt", "Port reachable (%d ms)");
+        en.put("diag_fail", "Port unreachable");
 dict.put("en", en);
         // 1.13.1：其余 51 种语言不再硬编码，统一从 assets/i18n/pack.bin 按语言段懒加载；
         // en 留作最终兜底（assets 读取失败时界面至少是英文而不是裸 key）。

@@ -130,6 +130,15 @@ public final class ResendQueue {
         save(ctx, keep);
     }
 
+    /** 队列可视化页用：删掉第 index 条（连同它复制的临时文件）。1.14.0 */
+    public static void removeAt(Context ctx, int index) {
+        if (ctx == null) return;
+        List<Entry> all = list(ctx);
+        if (index < 0 || index >= all.size()) return;
+        deleteFiles(all.remove(index));
+        save(ctx, all);
+    }
+
     public static void clear(Context ctx) {
         if (ctx == null) return;
         for (Entry e : list(ctx)) deleteFiles(e);

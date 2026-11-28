@@ -239,6 +239,12 @@ public class Uploader {
                                     if (cb != null && shown > lastProgress.get()) {
                                         lastProgress.set(shown);
                                         cb.onProgress("发送中", shown, finalTotalSize);
+                                        // 1.14.0 通知栏进度（开关 notif_progress）
+                                        android.content.Context nctx = OldSendService.getContext();
+                                        int pct = finalTotalSize > 0 ? (int) (shown * 100L / finalTotalSize) : -1;
+                                        org.watchsend.util.TransferNotify.progress(nctx,
+                                                org.watchsend.util.I18nManager.get("sending_title"),
+                                                f.getName(), pct, true);
                                     }
                                 }
                             });
@@ -269,6 +275,12 @@ public class Uploader {
         pool.shutdown();
         pool.awaitTermination(1, TimeUnit.HOURS);
 
+        org.watchsend.util.TransferNotify.clear();
+        android.content.Context statCtx = OldSendService.getContext();
+        if (!hasError[0]) {
+            org.watchsend.util.TransferStats.addSent(statCtx, totalSent.get());
+            org.watchsend.util.AutoCleaner.runIfDue(statCtx);
+        }
         if (hasError[0]) {
             cb.onDone(false, "部分文件上传失败");
         } else {

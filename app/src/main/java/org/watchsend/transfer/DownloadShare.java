@@ -85,6 +85,38 @@ public class DownloadShare {
         return null;
     }
 
+    /** 递归按 id 找文件（网页端缩略图/下载用，避免把真实路径暴露成 URL 参数）。1.14.0 */
+    public static File findById(String id) {
+        if (id == null || id.length() == 0) return null;
+        for (File f : listFiles()) {
+            if (id.equals(idFor(f))) return f;
+        }
+        return null;
+    }
+
+    /** 递归按文件名找（同名文件取路径最短的一个，保持旧 ?name= 接口兼容）。1.14.0 */
+    public static File findRecursive(String fileName) {
+        if (fileName == null || fileName.length() == 0) return null;
+        File best = null;
+        for (File f : listFiles()) {
+            if (!f.getName().equals(fileName)) continue;
+            if (best == null || f.getAbsolutePath().length() < best.getAbsolutePath().length()) best = f;
+        }
+        return best;
+    }
+
+    /** 相对某个接收目录的路径（形如 2026-11-28/a.jpg），网页端展示与下载定位用。 */
+    public static String relPath(File f) {
+        for (File dir : dirs()) {
+            try {
+                String d = dir.getCanonicalPath();
+                String p = f.getCanonicalPath();
+                if (p.startsWith(d + File.separator)) return p.substring(d.length() + 1);
+            } catch (Throwable ignored) {}
+        }
+        return f.getName();
+    }
+
     /** 稳定的 fileId：文件名 + 长度的 SHA-256 前 16 位，避免路径泄露。 */
     public static String idFor(File f) {
         String digest = org.watchsend.util.CryptoUtils.sha256Hex(

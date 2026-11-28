@@ -72,6 +72,12 @@ public class UploadHandler implements Router.Handler {
         UploadSession.FileEntry entry = session.getFile(fileId);
         if (entry == null || !entry.token.equals(token)) return HttpResponse.status(403);
 
+        // 1.14.0 仅 Wi-Fi 接收（开关 wifi_only_recv，默认关）：蜂窝下超阈值直接拒收
+        if (org.watchsend.util.NetGuard.shouldReject(OldSendService.getContext(), entry.size)) {
+            OldSendService.log("拒收: 非 Wi-Fi 且超过阈值 " + entry.fileName + " (" + entry.size + " 字节)");
+            return HttpResponse.status(403);
+        }
+
         boolean saveAlbum = OldSendService.getPrefBooleanGlobal("save_album", true);
         // 用支持续传的目标：上次没传完的同名文件会被复用而不是另存 "(1)"
         File target = FileSaver.createResumeTarget(entry.fileName, saveAlbum, entry.size);
@@ -178,6 +184,12 @@ public class UploadHandler implements Router.Handler {
                 intent.putExtra("total", entry.size > 0 ? entry.size : req.contentLength);
                 intent.putExtra("fileName", entry.fileName);
                 OldSendService.getContext().sendBroadcast(intent);
+                // 1.14.0 通知栏进度（接收侧不给取消按钮，节奏由发送方控制）
+                long totalForNotify = entry.size > 0 ? entry.size : req.contentLength;
+                int pctForNotify = totalForNotify > 0 ? (int) (written * 100L / totalForNotify) : -1;
+                org.watchsend.util.TransferNotify.progress(OldSendService.getContext(),
+                        org.watchsend.util.I18nManager.get("receiving_title"),
+                        entry.fileName, pctForNotify, false);
                 remaining -= n;
             }
             }
@@ -208,6 +220,9 @@ public class UploadHandler implements Router.Handler {
         }
 
         OldSendService.log("接收完成: " + entry.fileName + " (" + written + " 字节)");
+        org.watchsend.util.TransferNotify.clear();
+        org.watchsend.util.TransferStats.addRecv(OldSendService.getContext(), written);
+        org.watchsend.util.AutoCleaner.runIfDue(OldSendService.getContext());
         // Android 10+ 落在应用私有目录时，通知媒体库索引，相册/文件管理器才看得见
         FileSaver.publish(target);
         // 完成通知带“打开/分享”，手表上不必再翻相册找文件（1.12.0）

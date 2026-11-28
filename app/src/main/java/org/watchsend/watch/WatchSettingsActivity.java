@@ -193,6 +193,67 @@ public class WatchSettingsActivity extends Activity {
         addSwitch(I18nManager.get("compress_image"), I18nManager.get("compress_image_desc"),
                 OldSendService.getPrefBooleanGlobal("compress_image", false), saveTo("compress_image"));
 
+        // ── 1.14.0：传输行为开关。默认值都取"不改变现有体验"的一侧，只有通知进度和缩略图默认开
+        //（它们只是显示增强，不会多花流量或删文件）
+        addSwitch(I18nManager.get("notif_progress"), I18nManager.get("notif_progress_desc"),
+                prefs().getBoolean("notif_progress", true), saveTo("notif_progress"));
+        addSwitch(I18nManager.get("thumb_enable"), I18nManager.get("thumb_enable_desc"),
+                prefs().getBoolean("thumb_enable", true), saveTo("thumb_enable"));
+
+        // 仅 Wi-Fi 接收：蜂窝下超过阈值的文件直接拒收（默认关，否则会突然收不了大文件）
+        addSwitch(I18nManager.get("wifi_only_recv"), I18nManager.get("wifi_only_recv_desc"),
+                prefs().getBoolean("wifi_only_recv", false), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("wifi_only_recv", v).commit();
+                        recreate();
+                    }
+                });
+        if (prefs().getBoolean("wifi_only_recv", false)) {
+            addItem("    " + I18nManager.get("wifi_only_limit"), wifiLimitLabel(), new View.OnClickListener() {
+                public void onClick(View v) { pickWifiLimit(); }
+            });
+        }
+
+        // 自动清理：先按天数删过期，再按总容量从最旧的删（默认关，删用户文件必须显式打开）
+        addSwitch(I18nManager.get("auto_clean"), I18nManager.get("auto_clean_desc"),
+                prefs().getBoolean("auto_clean", false), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("auto_clean", v).commit();
+                        recreate();
+                    }
+                });
+        if (prefs().getBoolean("auto_clean", false)) {
+            addItem("    " + I18nManager.get("clean_days"), cleanDaysLabel(), new View.OnClickListener() {
+                public void onClick(View v) { pickCleanDays(); }
+            });
+            addItem("    " + I18nManager.get("clean_max"), cleanMaxLabel(), new View.OnClickListener() {
+                public void onClick(View v) { pickCleanMax(); }
+            });
+        }
+
+        // 低电量暂停发送：和"低电量限速"互补，这个是硬拦（默认关）
+        addSwitch(I18nManager.get("battery_pause"), I18nManager.get("battery_pause_desc"),
+                prefs().getBoolean("battery_pause", false), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("battery_pause", v).commit();
+                        recreate();
+                    }
+                });
+        if (prefs().getBoolean("battery_pause", false)) {
+            addItem("    " + I18nManager.get("battery_pause_th"), pctLabel(org.watchsend.util.PowerGuard.batteryPausePct(this)), new View.OnClickListener() {
+                public void onClick(View v) { pickBatteryPct(); }
+            });
+        }
+
+        // 待重发队列：以前只有进主页时提示一条，现在能逐条看、逐条删、点进去重发
+        addItem(I18nManager.get("resend_queue"), String.valueOf(org.watchsend.transfer.ResendQueue.count(this)), new View.OnClickListener() {
+            public void onClick(View v) { org.watchsend.watch.ResendQueueActivity.show(WatchSettingsActivity.this); }
+        });
+        // 传输统计：累计收发条数/体积 + 最近 7 天
+        addItem(I18nManager.get("stat_title"), org.watchsend.util.TransferStats.summary(this), new View.OnClickListener() {
+            public void onClick(View v) { org.watchsend.watch.TransferStatsActivity.show(WatchSettingsActivity.this); }
+        });
+
         // ── 网络与自动化：先协议与端口，再网页端（入口紧跟二维码），最后自启 ──
         addSection(I18nManager.get("network"));
         addSwitch(I18nManager.get("https_enable"), I18nManager.get("https_enable_desc"), prefs().getBoolean("use_https", false), new SwitchHandler() {
@@ -233,6 +294,11 @@ public class WatchSettingsActivity extends Activity {
                 prefs().getBoolean("auto_wifi", false), saveTo("auto_wifi"));
         addItem(I18nManager.get("auto_wifi_list"), autoWifiSummary(), new View.OnClickListener() {
             public void onClick(View v) { pickAutoWifi(); }
+        });
+
+        // 网络自检（1.14.0）：服务在跑、端口能连通、地址与 PIN 一眼可见，省掉"到底是谁的问题"
+        addItem(I18nManager.get("diag_title"), diagSummary(), new View.OnClickListener() {
+            public void onClick(View v) { org.watchsend.watch.NetworkDiagnoseActivity.show(WatchSettingsActivity.this); }
         });
 
         // ── 设备与安全：身份 → 口令（开关与取值相邻）→ 拦截规则 ──
@@ -524,6 +590,57 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
         container.addView(row);
     }
 
+    private String wifiLimitLabel() {
+        int mb = wifiLimitMb();
+        return mb <= 0 ? I18nManager.get("wifi_only_limit_all") : String.format(I18nManager.get("mb_fmt"), mb);
+    }
+
+    private int wifiLimitMb() {
+        return prefs().getInt("wifi_only_limit_mb", 10);
+    }
+
+    private void pickWifiLimit() {
+        // 0 = 全部拒收（只在 Wi-Fi 下接收）
+        final String[] items = {
+                "1 MB", "5 MB", "10 MB", "50 MB", "100 MB", I18nManager.get("wifi_only_limit_all")
+        };
+        UikitFullListActivity.show(this, I18nManager.get("wifi_only_limit"), items, 6080);
+    }
+
+    private String cleanDaysLabel() {
+        return String.format(I18nManager.get("days_fmt"), org.watchsend.util.AutoCleaner.days(this));
+    }
+
+    private void pickCleanDays() {
+        final String[] items = {"1", "3", "7", "14", "30"};
+        UikitFullListActivity.show(this, I18nManager.get("clean_days"), items, 6081);
+    }
+
+    private String cleanMaxLabel() {
+        int mb = org.watchsend.util.AutoCleaner.maxMb(this);
+        return mb <= 0 ? I18nManager.get("clean_unlimited") : String.format(I18nManager.get("mb_fmt"), mb);
+    }
+
+    private void pickCleanMax() {
+        final String[] items = {"100 MB", "300 MB", "500 MB", "1000 MB", I18nManager.get("clean_unlimited")};
+        UikitFullListActivity.show(this, I18nManager.get("clean_max"), items, 6082);
+    }
+
+    private String pctLabel(int pct) {
+        return String.format(I18nManager.get("pct_fmt"), pct);
+    }
+
+    private void pickBatteryPct() {
+        final String[] items = {"10%", "15%", "20%", "30%", "50%"};
+        UikitFullListActivity.show(this, I18nManager.get("battery_pause_th"), items, 6083);
+    }
+
+    /** 自检入口右侧的状态摘要：服务在跑就显示地址，没跑就明说。 */
+    private String diagSummary() {
+        if (!OldSendService.isServiceRunning) return I18nManager.get("diag_off");
+        return OldSendService.getLocalIp() + ":" + prefs().getInt("port", 53317);
+    }
+
     private void pickShape() {
         final String[] items = {I18nManager.get("shape_auto"), I18nManager.get("shape_round"), I18nManager.get("shape_square")};
         UikitFullListActivity.show(this, I18nManager.get("screen_shape"), items, 6011);
@@ -617,6 +734,27 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if (resultCode != RESULT_OK || data == null) return;
+
+        // 6080-6083 1.14.0 的数值选择项（仅 Wi-Fi 阈值 / 清理天数 / 清理上限 / 电量阈值）
+        if (requestCode >= 6080 && requestCode <= 6083) {
+            int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
+            if (pos < 0) return;
+            if (requestCode == 6080) {
+                int[] mb = {1, 5, 10, 50, 100, 0};
+                if (pos < mb.length) prefs().edit().putInt("wifi_only_limit_mb", mb[pos]).commit();
+            } else if (requestCode == 6081) {
+                int[] d = {1, 3, 7, 14, 30};
+                if (pos < d.length) org.watchsend.util.AutoCleaner.setDays(this, d[pos]);
+            } else if (requestCode == 6082) {
+                int[] mb = {100, 300, 500, 1000, 0};
+                if (pos < mb.length) org.watchsend.util.AutoCleaner.setMaxMb(this, mb[pos]);
+            } else {
+                int[] p = {10, 15, 20, 30, 50};
+                if (pos < p.length) prefs().edit().putInt("battery_pause_pct", p[pos]).commit();
+            }
+            recreate();
+            return;
+        }
 
         // 6030 快速保存三态
         if (requestCode == 6030) {

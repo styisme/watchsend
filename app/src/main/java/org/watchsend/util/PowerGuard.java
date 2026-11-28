@@ -52,6 +52,25 @@ public final class PowerGuard {
         return bps;
     }
 
+    /**
+     * 低电量暂停发送（1.14.0，开关 battery_pause 默认关）。
+     * 和已有的"低电量自动限速"分工不同：限速是照常传但慢一点，这个开关是电量真撑不住时先拦一次，
+     * 让用户插上电再发，避免传到一半关机留下半截文件。
+     * 充电中永不拦；电量读不到（-1）按放行处理，不误伤。
+     */
+    public static boolean shouldPauseSend(Context ctx) {
+        if (!ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE).getBoolean("battery_pause", false)) return false;
+        if (isCharging(ctx)) return false;
+        int pct = batteryPercent(ctx);
+        if (pct < 0) return false;
+        int threshold = ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE).getInt("battery_pause_pct", 20);
+        return pct < threshold;
+    }
+
+    public static int batteryPausePct(Context ctx) {
+        return ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE).getInt("battery_pause_pct", 20);
+    }
+
     /** 当前电量百分比，取不到时返回 -1（不传 receiver 读 sticky 广播，无需权限）。 */
     public static int batteryPercent(Context ctx) {
         try {

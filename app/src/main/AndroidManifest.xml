@@ -82,6 +82,14 @@
         <!-- 1.13.0 已接收文件管理器 -->
         <activity android:name=".watch.ReceivedFilesActivity"
             android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
+        <!-- 1.14.0 网络自检 / 传输统计 / 待重发队列 -->
+        <activity android:name=".watch.NetworkDiagnoseActivity"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+        <activity android:name=".watch.TransferStatsActivity"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+        <activity android:name=".watch.ResendQueueActivity"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
     
         <!-- 仅针对 Android 7.0+ 的磁贴服务，老设备自动忽略 -->
         <service

@@ -320,13 +320,29 @@
                 if(data.length===0) { list.innerHTML = '<p style="text-align:center; color:var(--text-sec); font-size:14px;">' + t('msg_no_files') + '</p>'; return; }
                 list.innerHTML = '';
                 data.forEach(f => {
+                    // 1.14.0：改成 DOM 构建 —— 文件名不再拼进 innerHTML（原来文件名里带标签能直接注入脚本），
+                    // 同时给图片挂真实缩略图，加载失败或开关关闭时自动退回原图标。
                     const div = document.createElement('div'); div.className = 'file-item';
-                    div.innerHTML = '<div class="file-icon">' + getIcon(f.name) + '</div>' +
-                        '<div class="file-info">' +
-                            '<div class="file-name">' + f.name + '</div>' +
-                            '<div class="file-size">' + formatSize(f.size) + '</div>' +
-                        '</div>' +
-                        '<a href="' + withPin('/web/download?name=' + encodeURIComponent(f.name)) + '" class="btn" style="width:auto; padding:6px 12px; text-decoration:none; flex-shrink:0;">' + t('btn_download') + '</a>';
+                    const icon = document.createElement('div'); icon.className = 'file-icon';
+                    if (f.thumb && f.id) {
+                        const img = new Image();
+                        img.style.cssText = 'width:100%;height:100%;object-fit:cover;border-radius:8px;display:block;';
+                        img.onerror = function(){ icon.innerHTML = getIcon(f.name); };
+                        img.src = withPin('/web/thumb?id=' + encodeURIComponent(f.id));
+                        icon.appendChild(img);
+                    } else {
+                        icon.innerHTML = getIcon(f.name);
+                    }
+                    const info = document.createElement('div'); info.className = 'file-info';
+                    const nm = document.createElement('div'); nm.className = 'file-name'; nm.textContent = f.name;
+                    const sz = document.createElement('div'); sz.className = 'file-size';
+                    sz.textContent = formatSize(f.size) + (f.rel && f.rel.indexOf('/') >= 0 ? ' · ' + f.rel.split('/').slice(0, -1).join('/') : '');
+                    info.appendChild(nm); info.appendChild(sz);
+                    const dl = document.createElement('a'); dl.className = 'btn';
+                    dl.style.cssText = 'width:auto; padding:6px 12px; text-decoration:none; flex-shrink:0;';
+                    dl.href = withPin('/web/download?' + (f.id ? 'id=' + encodeURIComponent(f.id) : 'name=' + encodeURIComponent(f.name)));
+                    dl.textContent = t('btn_download');
+                    div.appendChild(icon); div.appendChild(info); div.appendChild(dl);
                     list.appendChild(div);
                 });
             }).catch(()=>{ list.innerHTML = '<p style="text-align:center; color:red;">' + t('msg_load_fail') + '</p>'; });

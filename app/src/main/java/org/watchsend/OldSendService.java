@@ -94,6 +94,24 @@ public class OldSendService extends Service {
 
     private static Context appContext;
     public static Context getContext() { return appContext; }
+
+    /** 1.14.0 通知栏进度条上的"取消"走这里（只对发送有效，接收由对端控制）。 */
+    public static final String ACTION_CANCEL_TRANSFER = "org.watchsend.service.CANCEL_TRANSFER";
+
+    /** 传输结束后把 id=1 的通知还给常驻内容；服务已经没了就直接撤掉，避免留一条假进度。 */
+    public static void refreshForeground() {
+        OldSendService inst = sInstance;
+        Context ctx = appContext;
+        if (inst != null) {
+            try { inst.startForegroundNotification(); return; } catch (Throwable ignored) {}
+        }
+        if (ctx != null) {
+            try {
+                NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
+                if (nm != null) nm.cancel(1);
+            } catch (Throwable ignored) {}
+        }
+    }
     @Override public void onCreate() {
         super.onCreate();
         sInstance = this;
@@ -107,6 +125,8 @@ public class OldSendService extends Service {
         setupQuietWatcher();
         // 清一次缓存：压缩图与原图同名、拷进 cache 的待发文件都只增不减（1.12.0）
         try { org.watchsend.util.CacheCleaner.clean(this); } catch (Throwable ignored) {}
+        // 接收目录自动清理（1.14.0，开关 auto_clean，默认关）：每天最多跑一次
+        try { org.watchsend.util.AutoCleaner.runIfDue(this); } catch (Throwable ignored) {}
         // 自愈闹钟是"服务死了才用得上"的东西，必须在服务活着时排上
         org.watchsend.util.ServiceGuard.schedule(this);
     }
@@ -507,6 +527,12 @@ public class OldSendService extends Service {
 
     @Override
     public int onStartCommand(Intent intent, int flags, int startId) {
+        if (intent != null && ACTION_CANCEL_TRANSFER.equals(intent.getAction())) {
+            log("通知栏取消传输");
+            org.watchsend.transfer.Uploader.cancelCurrent();
+            org.watchsend.util.TransferNotify.clear();
+            return START_NOT_STICKY;
+        }
         if (intent != null && ACTION_STOP.equals(intent.getAction())) {
             log("收到停止指令，结束服务");
             stopSelf();
