@@ -4,6 +4,18 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.13.1] - 2026-11-29
+
+### Changed
+- **安装包体优化（功能一行未删）**：开启 R8 代码裁剪与 `shrinkResources` 未引用资源删除；52 个语言包与键表合并成单个 `assets/i18n/pack.bin`，跨语言共享压缩上下文。CI 正式签名包从 795 KB 降到约 640 KB（-19%），本地 release 788,715 B → 631,814 B。资源侧删掉的是代码里从未引用的 layout/drawable（94 个 XML 由 82KB 降到 16KB），语言、功能、权限全部不变。
+- **语言包读取改为段偏移解析**：`I18nManager.loadAsset` 从「打开 52 个 tsv」改为「读一次 pack.bin，按头部索引切段」，键表也从包内 `keys` 段取，不再有 `_keys.tsv` 单独文件。切换语言的堆占用与耗时略降。
+- **构建保留 `mapping.txt` 与行号信息**：混淆只影响内部类名，崩溃栈仍可按 mapping 还原，发布时保留 mapping 便于排查。
+
+### Notes
+- 混淆边界已静态核对：Manifest 里 16 个组件/类引用（含 `QuickScanTileService`、`WebShareQrActivity`、`ReceivedFilesActivity`、各 Receiver 与 Provider）在 dex 中全部保留原名；项目无第三方依赖、无按类名反射（仅反射系统 `android.os.ServiceManager`），`getIdentifier` 只查 `android:color` 系统资源，不受资源裁剪影响。
+- 52 个语言段已与 1.13.0 的原 tsv 逐字节比对，52/52 一致，键表 394 行不变。
+- 本轮为构建与读取路径优化，行为零改动；真机运行仍需安装后回归一次（云主机无真机）。
+
 ## [1.13.0] - 2026-11-28
 
 ### Added

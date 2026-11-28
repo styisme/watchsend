@@ -2321,18 +2321,66 @@ dict.put("pt", pt);
         }
     }
 
-    /** assets 里的 TSV：每行「键序号\t值」，序号对应 assets/i18n/_keys.tsv 的行号，值内的 \\ \n \t 需要还原。
-     *  用序号而不是键名，是因为同一批键名在 52 个文件里各存一遍会白占包体（键名统一放 _keys.tsv 一份）。 */
-    private static java.util.Map<String, String> loadAsset(String code) {
-        android.content.Context ctx = sCtx;
+    /** 1.13.1：52 个语言的 TSV 与键表合并成单个 assets/i18n/pack.bin。
+     *  分开存时每个文件各自 deflate，跨语言重复内容压不到一起；合并后压缩后再省约 37KB。
+     *  格式（小端）：uint32 段数；每段 uint8 codeLen + code + uint32 offset + uint32 length（offset 相对文件头）。
+     *  每段正文仍是「键序号\t值」的 TSV，序号对应 "keys" 段的行号，值内的 \\ \n \t 由 unescape 还原。 */
+    private static final String PACK = "i18n/pack.bin";
+
+    /** 整包读进内存（约 620KB），只在首次/切换语言时读一次，解析完即丢弃。 */
+    private static byte[] readPack(android.content.Context ctx) {
         if (ctx == null) return null;
         java.io.InputStream is = null;
         try {
-            String[] keys = keyOrder(ctx);
+            is = ctx.getAssets().open(PACK);
+            java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream(640 * 1024);
+            byte[] buf = new byte[16384];
+            int n;
+            while ((n = is.read(buf)) > 0) bo.write(buf, 0, n);
+            return bo.toByteArray();
+        } catch (Throwable t) {
+            return null;
+        } finally {
+            if (is != null) try { is.close(); } catch (Throwable ignored) {}
+        }
+    }
+
+    private static int readInt(byte[] b, int off) {
+        return (b[off] & 0xFF) | ((b[off + 1] & 0xFF) << 8) | ((b[off + 2] & 0xFF) << 16) | ((b[off + 3] & 0xFF) << 24);
+    }
+
+    /** 在包头索引里找 code 对应的段，返回 {offset, length}；找不到返回 null。 */
+    private static int[] segOf(byte[] p, String code) {
+        if (p == null || p.length < 4 || code == null) return null;
+        int count = readInt(p, 0);
+        int pos = 4;
+        for (int i = 0; i < count; i++) {
+            if (pos + 1 > p.length) return null;
+            int cl = p[pos] & 0xFF;
+            if (pos + 1 + cl + 8 > p.length) return null;
+            if (cl == code.length() && p.length >= pos + 1 + cl) {
+                String c = new String(p, pos + 1, cl, java.nio.charset.Charset.forName("UTF-8"));
+                int off = readInt(p, pos + 1 + cl);
+                int len = readInt(p, pos + 1 + cl + 4);
+                if (off < 0 || len < 0 || off + len > p.length) return null;
+                if (c.equals(code)) return new int[]{off, len};
+            }
+            pos += 1 + cl + 8;
+        }
+        return null;
+    }
+
+    private static java.util.Map<String, String> loadAsset(String code) {
+        java.io.BufferedReader r = null;
+        try {
+            byte[] pack = readPack(sCtx);
+            if (pack == null) return null;
+            String[] keys = keyOrderFrom(pack);
             if (keys == null) return null;
-            is = ctx.getAssets().open("i18n/" + code + ".tsv");
-            java.io.BufferedReader r = new java.io.BufferedReader(
-                    new java.io.InputStreamReader(is, "UTF-8"), 8192);
+            int[] seg = segOf(pack, code);
+            if (seg == null) return null;
+            r = new java.io.BufferedReader(
+                    new java.io.InputStreamReader(new java.io.ByteArrayInputStream(pack, seg[0], seg[1]), "UTF-8"), 8192);
             java.util.Map<String, String> m = new java.util.HashMap<String, String>();
             String line;
             while ((line = r.readLine()) != null) {
@@ -2351,20 +2399,25 @@ dict.put("pt", pt);
         } catch (Throwable t) {
             return null;
         } finally {
-            if (is != null) try { is.close(); } catch (Throwable ignored) {}
+            if (r != null) try { r.close(); } catch (Throwable ignored) {}
         }
     }
 
-    /** 键序表只读一次（394 行，几 KB）。 */
+    /** 键序表只读一次（394 行，几 KB），从包内的 "keys" 段取。 */
     private static String[] KEY_ORDER;
 
-    private static synchronized String[] keyOrder(android.content.Context ctx) {
+    private static synchronized String[] keyOrderFrom(byte[] pack) {
         if (KEY_ORDER != null) return KEY_ORDER;
-        java.io.InputStream is = null;
+        java.io.BufferedReader r = null;
         try {
-            is = ctx.getAssets().open("i18n/_keys.tsv");
-            java.io.BufferedReader r = new java.io.BufferedReader(
-                    new java.io.InputStreamReader(is, "UTF-8"), 4096);
+            if (pack == null) pack = readPack(sCtx);
+            int[] seg = segOf(pack, "keys");
+            if (seg == null) {
+                KEY_ORDER = null;
+                return null;
+            }
+            r = new java.io.BufferedReader(
+                    new java.io.InputStreamReader(new java.io.ByteArrayInputStream(pack, seg[0], seg[1]), "UTF-8"), 4096);
             java.util.ArrayList<String> list = new java.util.ArrayList<String>();
             String line;
             while ((line = r.readLine()) != null) {
@@ -2374,7 +2427,7 @@ dict.put("pt", pt);
         } catch (Throwable t) {
             KEY_ORDER = null;
         } finally {
-            if (is != null) try { is.close(); } catch (Throwable ignored) {}
+            if (r != null) try { r.close(); } catch (Throwable ignored) {}
         }
         return KEY_ORDER;
     }
