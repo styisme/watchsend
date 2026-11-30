@@ -33,6 +33,8 @@ public class Uploader {
     /** 当前正在进行的会话（用于"本地取消时通知对端"，官方 cancelSession 语义）。 */
     private static volatile Device activeTarget;
     private static volatile String activeSessionId;
+    /** 1.15.0：本次发送算出的第一个 sha256，完成页拿它显示短校验码。 */
+    private static volatile String lastSha256;
     private static volatile boolean cancelRequested;
     /**
      * 暂停标记（1.13.0）。暂停时写线程原地等待，已发字节不回退、连接不断开；
@@ -48,6 +50,9 @@ public class Uploader {
 
     public static boolean isPaused() { return pauseRequested; }
 
+    /** 最近一次发送的 sha256（没有或超限未算时为 null）。 */
+    public static String getLastSha256() { return lastSha256; }
+
     /** 暂停当前发送：写线程在下一个 64KB 块前停住，不关闭连接。 */
     public static void pauseCurrent() { pauseRequested = true; }
 
@@ -55,6 +60,7 @@ public class Uploader {
     public static void resumeCurrent() { pauseRequested = false; }
 
     public static void cancelCurrent() {
+        lastSha256 = null;
         cancelRequested = true;
         pauseRequested = false;
         final Device t = activeTarget;
@@ -153,7 +159,10 @@ public class Uploader {
             // 大文件不预算摘要：双方按官方语义把它当可选字段
             if (f.length() <= SHA_MAX_BYTES) {
                 String sha = CryptoUtils.sha256File(f);
-                if (sha != null) fileDto.put("sha256", sha);
+                if (sha != null) {
+                    fileDto.put("sha256", sha);
+                    if (lastSha256 == null) lastSha256 = sha;
+                }
             }
             JSONObject meta = new JSONObject();
             meta.put("modified", CryptoUtils.iso8601(f.lastModified()));

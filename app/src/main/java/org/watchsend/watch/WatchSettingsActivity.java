@@ -3,6 +3,7 @@ package org.watchsend.watch;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
+import java.io.File;
 import android.graphics.Typeface;
 import android.os.Bundle;
 import android.os.Handler;
@@ -150,7 +151,25 @@ public class WatchSettingsActivity extends Activity {
 
         // 低速模式：只给传输限速（1.5 MB/s），不动界面，避免手表传大文件时烫手（1.12.0）
         addSwitch(I18nManager.get("slow_mode"), I18nManager.get("slow_mode_desc"),
-                prefs().getBoolean("slow_mode", false), saveTo("slow_mode"));
+                prefs().getBoolean("slow_mode", false), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("slow_mode", v).commit();
+                        // 阈值项只在开启时出现，关掉就收起来，设置页别太长
+                        recreate();
+                    }
+                });
+        // 1.15.0：限速阈值可调（0.1~5.0 MB/s，默认 1.5 = 旧版固定值）
+        if (prefs().getBoolean("slow_mode", false)) {
+            addItem("    " + I18nManager.get("rate_limit"), rateLimitLabel(), new View.OnClickListener() {
+                public void onClick(View v) {
+                    float mbps = org.watchsend.util.PowerGuard.clampMbps(
+                            prefs().getFloat("rate_limit_mbps", org.watchsend.util.PowerGuard.RATE_DEFAULT_MBPS));
+                    UikitFullSliderActivity.show(WatchSettingsActivity.this, I18nManager.get("rate_limit"),
+                            mbps, org.watchsend.util.PowerGuard.RATE_MIN_MBPS,
+                            org.watchsend.util.PowerGuard.RATE_MAX_MBPS, 6095);
+                }
+            });
+        }
 
         // 夜间静默：到点停监听、到点自动恢复；起止时间只在开启时显示，避免设置页过长
         addSwitch(I18nManager.get("quiet_hours"), I18nManager.get("quiet_hours_desc"),
@@ -192,6 +211,21 @@ public class WatchSettingsActivity extends Activity {
         // 发送前压缩图片：手表屏幕就 320px，原图传上去纯属浪费带宽
         addSwitch(I18nManager.get("compress_image"), I18nManager.get("compress_image_desc"),
                 OldSendService.getPrefBooleanGlobal("compress_image", false), saveTo("compress_image"));
+
+        // ── 1.15.0：图片预览 / 按类型分目录 / 校验码 / 文本发送历史
+        // 默认值原则：纯显示增强默认开，会改落盘结构或留痕的默认关/按用户显式打开
+        addSwitch(I18nManager.get("img_preview"), I18nManager.get("img_preview_desc"),
+                prefs().getBoolean("img_preview", true), saveTo("img_preview"));
+        addSwitch(I18nManager.get("recv_by_type"), I18nManager.get("recv_by_type_desc"),
+                prefs().getBoolean("recv_by_type", false), saveTo("recv_by_type"));
+        addSwitch(I18nManager.get("show_checksum"), I18nManager.get("show_checksum_desc"),
+                prefs().getBoolean("show_checksum", true), saveTo("show_checksum"));
+        addSwitch(I18nManager.get("text_history"), I18nManager.get("text_history_desc"),
+                prefs().getBoolean("text_history", true), saveTo("text_history"));
+        addItem(I18nManager.get("text_history_open"),
+                String.valueOf(org.watchsend.util.TextHistory.count(this)), new View.OnClickListener() {
+                    public void onClick(View v) { org.watchsend.watch.TextHistoryActivity.show(WatchSettingsActivity.this); }
+                });
 
         // ── 1.14.0：传输行为开关。默认值都取"不改变现有体验"的一侧，只有通知进度和缩略图默认开
         //（它们只是显示增强，不会多花流量或删文件）
@@ -326,6 +360,20 @@ public class WatchSettingsActivity extends Activity {
         if (org.watchsend.util.ShellUtils.isRootAvailable() || org.watchsend.util.ShellUtils.isShizukuAvailable()) {
             addSection(I18nManager.get("geek_mode"));
             addSwitch(I18nManager.get("silent_install") + " (Beta)", I18nManager.get("silent_install_desc"), prefs().getBoolean("silent_install", false), saveTo("silent_install"));
+            // 1.15.0：日志环形缓冲（内存 2000 行 + 文件 ≤256KB），这里只给"导出/清空"两个动作
+            addSwitch(I18nManager.get("log_file"), I18nManager.get("log_file_desc"),
+                    prefs().getBoolean("log_file", true), saveTo("log_file"));
+            addItem(I18nManager.get("export_log"), logSummary(), new View.OnClickListener() {
+                public void onClick(View v) { exportLog(); }
+            });
+            addItem(I18nManager.get("clear_logs"), new View.OnClickListener() {
+                public void onClick(View v) {
+                    org.watchsend.util.LogRing.clear(WatchSettingsActivity.this);
+                    android.widget.Toast.makeText(WatchSettingsActivity.this,
+                            I18nManager.get("logs_cleared"), android.widget.Toast.LENGTH_SHORT).show();
+                    recreate();
+                }
+            });
         }
 
         // ── 其他：不可逆操作与信息页 ──
@@ -624,6 +672,47 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
     private void pickCleanMax() {
         final String[] items = {"100 MB", "300 MB", "500 MB", "1000 MB", I18nManager.get("clean_unlimited")};
         UikitFullListActivity.show(this, I18nManager.get("clean_max"), items, 6082);
+    }
+
+    /** 限速阈值摘要：显示一位小数，1.5 MB/s 这类值读起来直观。 */
+    private String rateLimitLabel() {
+        float mbps = org.watchsend.util.PowerGuard.clampMbps(
+                prefs().getFloat("rate_limit_mbps", org.watchsend.util.PowerGuard.RATE_DEFAULT_MBPS));
+        return String.format(java.util.Locale.US, "%.1f MB/s", mbps);
+    }
+
+    /** 日志摘要：有文件就显示体积，否则显示内存行数，让用户知道点开有东西可导。 */
+    private String logSummary() {
+        File lf = org.watchsend.util.LogRing.file(this);
+        if (lf != null && lf.exists()) return formatSizeShort(lf.length());
+        return I18nManager.get("log_memory_only");
+    }
+
+    private String formatSizeShort(long bytes) {
+        if (bytes < 1024) return bytes + " B";
+        if (bytes < 1024 * 1024) return String.format(java.util.Locale.US, "%.0f KB", bytes / 1024.0);
+        return String.format(java.util.Locale.US, "%.1f MB", bytes / (1024.0 * 1024));
+    }
+
+    /** 导出日志：走系统分享，手表上一般分享给手机/邮件；没有可用目标时提示而不是崩。 */
+    private void exportLog() {
+        File lf = org.watchsend.util.LogRing.file(this);
+        if (lf == null || !lf.exists() || lf.length() == 0) {
+            android.widget.Toast.makeText(this, I18nManager.get("log_empty"), android.widget.Toast.LENGTH_SHORT).show();
+            return;
+        }
+        try {
+            android.net.Uri uri = org.watchsend.util.FileProviderEx.uriFor(this, lf);
+            Intent i = new Intent(Intent.ACTION_SEND);
+            i.setType("text/plain");
+            i.putExtra(Intent.EXTRA_STREAM, uri);
+            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
+            startActivity(Intent.createChooser(i, I18nManager.get("export_log")));
+        } catch (Throwable t) {
+            // 手表没有可分享的 App：退到网页端下载（/web/log/export）
+            android.widget.Toast.makeText(this, I18nManager.get("log_export_hint"),
+                    android.widget.Toast.LENGTH_LONG).show();
+        }
     }
 
     private String pctLabel(int pct) {
@@ -930,6 +1019,17 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
             if (text != null && text.length() > 0) { OldSendService.setAlias(this, text); recreate(); }
             return;
         }
+        // 6095 限速阈值滑块（1.15.0），单位 MB/s，直接存浮点
+        if (requestCode == 6095) {
+            Float mbps = (Float) data.getSerializableExtra(UikitFullSliderActivity.EXTRA_RESULT_SCALE);
+            if (mbps != null) {
+                prefs().edit().putFloat("rate_limit_mbps",
+                        org.watchsend.util.PowerGuard.clampMbps(mbps)).commit();
+                recreate();
+            }
+            return;
+        }
+
         // 6020 字号滑块
         if (requestCode == 6020) {
             Float scale = (Float) data.getSerializableExtra(UikitFullSliderActivity.EXTRA_RESULT_SCALE);

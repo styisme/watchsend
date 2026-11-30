@@ -34,7 +34,12 @@ public class OldSendService extends Service {
     public interface LogSink { void log(String msg); }
     private static LogSink sink;
     public static void setSink(LogSink s) { sink = s; }
-    public static void log(String msg) { LogSink s = sink; if (s != null) s.log(msg); }
+    public static void log(String msg) {
+        LogSink s = sink;
+        if (s != null) s.log(msg);
+        // 1.15.0：同时进环形缓冲/文件，锁屏或重启后还能导出排查
+        try { org.watchsend.util.LogRing.append(appContext, msg); } catch (Throwable ignored) {}
+    }
 
     private HttpServer httpServer;
     private MulticastListener multicastListener;
@@ -97,6 +102,9 @@ public class OldSendService extends Service {
 
     /** 1.14.0 通知栏进度条上的"取消"走这里（只对发送有效，接收由对端控制）。 */
     public static final String ACTION_CANCEL_TRANSFER = "org.watchsend.service.CANCEL_TRANSFER";
+    /** 1.15.0 通知栏上的暂停/继续（发送侧才有意义，接收节奏在对端手里）。 */
+    public static final String ACTION_PAUSE_TRANSFER = "org.watchsend.service.PAUSE_TRANSFER";
+    public static final String ACTION_RESUME_TRANSFER = "org.watchsend.service.RESUME_TRANSFER";
 
     /** 传输结束后把 id=1 的通知还给常驻内容；服务已经没了就直接撤掉，避免留一条假进度。 */
     public static void refreshForeground() {
@@ -531,6 +539,18 @@ public class OldSendService extends Service {
             log("通知栏取消传输");
             org.watchsend.transfer.Uploader.cancelCurrent();
             org.watchsend.util.TransferNotify.clear();
+            return START_NOT_STICKY;
+        }
+        if (intent != null && ACTION_PAUSE_TRANSFER.equals(intent.getAction())) {
+            log("通知栏暂停传输");
+            org.watchsend.transfer.Uploader.pauseCurrent();
+            org.watchsend.util.TransferNotify.markPaused(true);
+            return START_NOT_STICKY;
+        }
+        if (intent != null && ACTION_RESUME_TRANSFER.equals(intent.getAction())) {
+            log("通知栏继续传输");
+            org.watchsend.transfer.Uploader.resumeCurrent();
+            org.watchsend.util.TransferNotify.markPaused(false);
             return START_NOT_STICKY;
         }
         if (intent != null && ACTION_STOP.equals(intent.getAction())) {

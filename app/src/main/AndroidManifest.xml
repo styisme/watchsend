@@ -90,6 +90,15 @@
             android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
         <activity android:name=".watch.ResendQueueActivity"
             android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
+
+        <!-- 1.15.0：内置图片大图预览（定制 ROM 大多没有看图 Activity） -->
+        <activity android:name=".watch.ImagePreviewActivity"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+
+        <!-- 1.15.0：文本发送历史 -->
+        <activity android:name=".watch.TextHistoryActivity"
+            android:theme="@android:style/Theme.DeviceDefault.NoActionBar" />
     
         <!-- 仅针对 Android 7.0+ 的磁贴服务，老设备自动忽略 -->
         <service

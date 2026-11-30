@@ -495,6 +495,8 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
                     File f = new File(getCacheDir(), "clip_" + System.currentTimeMillis() + ".txt");
                     FileOutputStream fos = new FileOutputStream(f);
                     fos.write(text.toString().getBytes("UTF-8")); fos.close();
+                    // 1.15.0：文本发送历史（开关 text_history），最多 20 条，去重后置顶
+                    try { org.watchsend.util.TextHistory.add(this, text.toString()); } catch (Throwable ignored) {}
                     if (!append) pendingUris.clear();
                     pendingUris.add(Uri.fromFile(f));
                     onFilesPicked();
@@ -760,6 +762,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
             FileOutputStream fos = new FileOutputStream(f);
             fos.write(text.getBytes("UTF-8"));
             fos.close();
+            try { org.watchsend.util.TextHistory.add(this, text); } catch (Throwable ignored) {}
             Intent i = new Intent(this, TransferActivity.class);
             i.putExtra("mode", 0);
             i.putExtra("device", last);

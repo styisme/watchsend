@@ -31,6 +31,9 @@ public class FileSaver {
      */
     public static File createResumeTarget(String fileName, boolean saveAlbum, long expectedSize) {
         File dir = getTargetDir(fileName, saveAlbum);
+        // 1.15.0：按类型分子目录（recv_by_type，默认关）。目录名用英文，
+        // 换语言后路径不变，导出到电脑上也不会看到乱码目录。
+        if (isByTypeEnabled()) dir = new File(dir, typeDirName(fileName));
         // 1.13.0：按日期分子目录（默认关）。放在按类型/相册分的目录之下，
         // 例如 Pictures/WatchSend/2026-11-28/，便于按天清理，也不会打乱相册结构。
         if (isByDateEnabled()) {
@@ -102,6 +105,30 @@ public class FileSaver {
         android.content.Context ctx = org.watchsend.OldSendService.getContext();
         if (ctx == null) return null;
         return ctx.getSharedPreferences("oldsend", android.content.Context.MODE_PRIVATE);
+    }
+
+    /** 按类型分子目录（recv_by_type，默认关）。 */
+    public static boolean isByTypeEnabled() {
+        android.content.SharedPreferences p = prefs();
+        return p != null && p.getBoolean("recv_by_type", false);
+    }
+
+    /**
+     * 类型目录名（英文常量）：Images / Documents / Apps / Archives / Others。
+     * 判据只看扩展名，不看 MIME —— 接收侧拿到的 MIME 常是对方随手填的，不可靠。
+     */
+    public static String typeDirName(String fileName) {
+        String n = fileName == null ? "" : fileName.toLowerCase();
+        if (n.endsWith(".jpg") || n.endsWith(".jpeg") || n.endsWith(".png") || n.endsWith(".webp")
+                || n.endsWith(".bmp") || n.endsWith(".gif") || n.endsWith(".heic")) return "Images";
+        if (n.endsWith(".txt") || n.endsWith(".md") || n.endsWith(".pdf") || n.endsWith(".doc")
+                || n.endsWith(".docx") || n.endsWith(".xls") || n.endsWith(".xlsx")
+                || n.endsWith(".ppt") || n.endsWith(".pptx") || n.endsWith(".csv")
+                || n.endsWith(".epub") || n.endsWith(".json") || n.endsWith(".xml")) return "Documents";
+        if (n.endsWith(".apk") || n.endsWith(".apks") || n.endsWith(".xapk")) return "Apps";
+        if (n.endsWith(".zip") || n.endsWith(".rar") || n.endsWith(".7z") || n.endsWith(".tar")
+                || n.endsWith(".gz") || n.endsWith(".zst")) return "Archives";
+        return "Others";
     }
 
     /** 按日期分子目录（recv_by_date，默认关）。 */

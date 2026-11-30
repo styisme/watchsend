@@ -90,11 +90,46 @@ public class WebShareHandler implements Router.Handler {
                 if (!text.isEmpty()) {
                     ClipboardManager cm = (ClipboardManager) OldSendService.getContext().getSystemService(android.content.Context.CLIPBOARD_SERVICE);
                     cm.setPrimaryClip(android.content.ClipData.newPlainText("OldSend", text));
+                    // 1.15.0：网页端发来的文本同样进历史，省得手机上复制一遍
+                    try { org.watchsend.util.TextHistory.add(OldSendService.getContext(), text); } catch (Throwable ignored) {}
                 }
             } catch (Exception e) {}
             return HttpResponse.json("{\"status\":\"ok\"}");
         }
         
+        // 1.15.0 文本历史（只读）：网页端把这 20 条列出来，点一下就能重发
+        if (req.path.equals("/web/text/history") && req.method.equalsIgnoreCase("GET")) {
+            org.json.JSONArray arr = org.watchsend.util.TextHistory.list(OldSendService.getContext());
+            org.json.JSONObject o = new org.json.JSONObject();
+            try { o.put("items", arr); } catch (Exception e) {}
+            return HttpResponse.json(o.toString());
+        }
+
+        // 1.15.0 日志：在线看一遍（纯文本，浏览器直接显示），导出走下载
+        if (req.path.equals("/web/log") && req.method.equalsIgnoreCase("GET")) {
+            HttpResponse resp = new HttpResponse();
+            resp.contentType = "text/plain; charset=utf-8";
+            String dump = org.watchsend.util.LogRing.dump(OldSendService.getContext());
+            if (dump == null) dump = "";
+            byte[] bytes;
+            try { bytes = dump.getBytes("UTF-8"); } catch (Exception e) { bytes = new byte[0]; }
+            resp.body = bytes;
+            resp.contentLength = bytes.length;
+            return resp;
+        }
+        if (req.path.equals("/web/log/export") && req.method.equalsIgnoreCase("GET")) {
+            File lf = org.watchsend.util.LogRing.file(OldSendService.getContext());
+            if (lf == null || !lf.exists() || !lf.isFile()) return HttpResponse.status(404);
+            HttpResponse resp = new HttpResponse();
+            resp.contentType = "text/plain; charset=utf-8";
+            resp.headers.put("Content-Disposition",
+                    "attachment; filename=\"watchsend-log-" + new java.text.SimpleDateFormat(
+                            "yyyyMMdd-HHmm", java.util.Locale.US).format(new java.util.Date()) + ".txt\"");
+            resp.stream = new FileInputStream(lf);
+            resp.contentLength = lf.length();
+            return resp;
+        }
+
         // 文件上传接口
         if (req.path.equals("/web/upload") && req.method.equalsIgnoreCase("POST")) {
             Map<String, String> q = req.getQueryParams();

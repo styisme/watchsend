@@ -28,6 +28,18 @@ public final class PowerGuard {
      */
     public static final int SLOW_MODE_BPS = 1536 * 1024;
 
+    /** 限速滑块的范围与默认值（MB/s），设置页与这里共用，避免两边写死不同数值。 */
+    public static final float RATE_MIN_MBPS = 0.1f;
+    public static final float RATE_MAX_MBPS = 5.0f;
+    public static final float RATE_DEFAULT_MBPS = 1.5f;
+
+    /** 把任意输入夹到合法区间，滑块/旧偏好/异常值都走这里。 */
+    public static float clampMbps(float v) {
+        if (v < RATE_MIN_MBPS) return RATE_MIN_MBPS;
+        if (v > RATE_MAX_MBPS) return RATE_MAX_MBPS;
+        return v;
+    }
+
     private PowerGuard() {}
 
     /**
@@ -41,8 +53,11 @@ public final class PowerGuard {
         if (UikitConfig.isLowPerf(ctx)) bps = LOW_PERF_BPS;
 
         // 低速模式：只限速、不动 UI，独立于低性能模式
-        if (ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE).getBoolean("slow_mode", false)) {
-            bps = (bps == 0 || SLOW_MODE_BPS < bps) ? SLOW_MODE_BPS : bps;
+        android.content.SharedPreferences sp = ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE);
+        if (sp.getBoolean("slow_mode", false)) {
+            // 1.15.0：阈值可调（rate_limit_mbps，0.1~5.0 MB/s，默认 1.5 = 旧版固定值）
+            int custom = (int) (clampMbps(sp.getFloat("rate_limit_mbps", 1.5f)) * 1024 * 1024);
+            bps = (bps == 0 || custom < bps) ? custom : bps;
         }
 
         int pct = batteryPercent(ctx);

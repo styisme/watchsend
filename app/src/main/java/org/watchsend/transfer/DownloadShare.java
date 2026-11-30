@@ -50,7 +50,8 @@ public class DownloadShare {
     public static List<File> listFiles() {
         List<File> out = new ArrayList<File>();
         for (File dir : dirs()) {
-            collect(dir, out, 2);
+            // 1.15.0：多了「按类型」一层，顶层→类型→日期最多三层，depth 必须够
+            collect(dir, out, 3);
         }
         return out;
     }

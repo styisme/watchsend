@@ -734,6 +734,16 @@ public class TransferActivity extends Activity {
                 } else {
                     tvSpeedSize.setText(I18nManager.get("size_label") + formatSize(totalSize) + " / " + formatSize(totalSize) + "\n" + I18nManager.get("speed") + ": --");
                 }
+                // 1.15.0 校验码（开关 show_checksum 默认开）：只显示发送侧前 8 位，
+                // 大文件（>32MB）按协议不预算摘要，此时干脆不显示，不显示假数据
+                if (mode == 0 && getSharedPreferences("oldsend", MODE_PRIVATE)
+                        .getBoolean("show_checksum", true)) {
+                    String sha = Uploader.getLastSha256();
+                    if (sha != null && sha.length() >= 8) {
+                        tvSpeedSize.setText(tvSpeedSize.getText() + "\n"
+                                + I18nManager.get("checksum_label") + ": " + sha.substring(0, 8));
+                    }
+                }
             }
 
             // 获取当前完成的文件路径 (接收端用 receivedFilePath，发送端用 filePaths.get(0))
