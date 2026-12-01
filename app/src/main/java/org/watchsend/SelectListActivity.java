@@ -179,7 +179,7 @@ public class SelectListActivity extends Activity {
             textContainer.addView(itemName);
 
             TextView itemSize = new TextView(this);
-            String sizeStr = size > 1024*1024 ? String.format(Locale.US, "%.1f MB", size/1024.0/1024.0) : String.format(Locale.US, "%.1f KB", size/1024.0);
+            String sizeStr = org.watchsend.util.SizeFmt.size(size);
             itemSize.setText(size > 0 ? sizeStr : I18nManager.get("unknown_size"));
             itemSize.setTextSize(12);
             itemSize.setTextColor(colorSec);
@@ -203,7 +203,7 @@ public class SelectListActivity extends Activity {
         }
 
         // 填完总大小后，更新顶部卡片
-        String totalSizeStr = totalSize > 1024*1024 ? String.format(Locale.US, "%.1f MB", totalSize/1024.0/1024.0) : String.format(Locale.US, "%.1f KB", totalSize/1024.0);
+        String totalSizeStr = org.watchsend.util.SizeFmt.size(totalSize);
         TextView tvTotal = new TextView(this);
         tvTotal.setText(String.format(java.util.Locale.US, I18nManager.get("total_size_fmt"), (totalSize > 0 ? totalSizeStr : I18nManager.get("unknown_size"))));
         tvTotal.setTextSize(14);

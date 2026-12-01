@@ -4,6 +4,24 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.19.0] - 2026-12-01
+
+### Added
+- **设备详情页的连通性检测**（对齐 LocalSend 1.19.0 `show inbound/outbound reachability per device`，手表形态变形）：点一下先告诉你本机服务在不在听（服务没跑的话对方怎么都连不进来），再去取一次对方的 `/v2/info`，给出"对端可达 / 不可达"以及异常类型。上游是把可达性铺在设备列表上，手表屏幕放不下，改成"点这台现测"。
+- **网卡选择**（对齐 LocalSend 1.17.0 的高级设置里 `filter network interfaces`）：设置 → 网络 里新增一项，可选 `自动` 或指定 `wlan0` / `rmnet_data0` 等具体网卡。手表常同时挂着 WiFi、蜂窝和热点，原来取"第一个非回环地址"很容易选到蜂窝，同一局域网里的对方就永远连不上。换网卡会重建监听，改完立即生效。
+- **失败原因带下一步**：待重发提示原来只有"有 N 个文件失败了"，现在把 `Uploader.classify()` 的归类翻译成一句能照做的建议——超时说"先唤醒对方或确认在同一 WiFi"，507 说"接收方空间不足"，PIN 错说"输对方当前的 PIN"，被拒说"先在对方设备上点接受"。
+
+### Changed
+- **体积单位改为十进制**（对齐 LocalSend 1.18.0 `use decimal units for file sizes`）：所有体积与速度统一走 `SizeFmt`，1 KB = 1000 B。之前按 1024 换算，安装包显示 621.6 KB，和手机文件管理器里的 636.8 KB 对不上，用户会以为装错了包。
+- **时间戳跟随系统制式**（对齐 LocalSend 1.19.0 `format timestamps using system date and time settings`）：时分交给系统的 `DateFormat.getTimeFormat()`，12 小时制地区显示"上午 9:05"，24 小时制仍是"09:05"；接收历史里原来硬编码 `HH:mm`。
+
+### Verified
+- 剪贴板双向同步（`/web/clipboard` GET、`/web/text` POST + 文本历史）已在 1.15.0 落地，本轮只做了核对，没有重复实现。
+
+### Notes
+- MINOR，`versionCode` 11900；新增 12 条词条，`pack.bin` 491 → 503 键（634,686 → 635,621 B）。
+- 云主机无真机：网卡切换后的实际监听地址、圆屏上新增两行的排版、12 小时制下的文本宽度都需要安装后回归。
+
 ## [1.18.0] - 2026-12-01
 
 ### Added

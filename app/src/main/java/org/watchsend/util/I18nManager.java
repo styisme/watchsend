@@ -461,6 +461,8 @@ dict.put("en", en);
 
     public static void init(Context ctx) {
         sCtx = ctx != null && ctx.getApplicationContext() != null ? ctx.getApplicationContext() : ctx;
+        // 时间显示同时要跟随系统 12/24 小时制，这里顺带把 Context 交过去（1.19.0 对齐项）
+        DateFmt.setContext(sCtx);
         String lang = ctx.getSharedPreferences("oldsend", Context.MODE_PRIVATE).getString("app_lang", "system");
         if ("system".equals(lang)) {
             String sysLang = Locale.getDefault().getLanguage();
