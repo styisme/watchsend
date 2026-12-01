@@ -4,6 +4,25 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.21.0] - 2026-12-01
+
+### Added
+- **跨网直连**：中转通道只用来传几百字节的握手信息，文件改走两台设备之间的 TCP 直连。同一个 6 位码不变，双方各自把「我外面能被连到的地址」发到自己的信令 topic，发送方读对方的地址逐个探活，连上就直接走 LocalSend 的 `prepare-upload` + `upload`，满带宽，不再受公共通道 30–70 KB/s 的限速。直连不通时自动退回中转，并说明卡在哪一步。
+- **`util/UpnpClient`**：自写 UPnP IGD 客户端，SSDP 组播找网关 + SOAP `AddPortMapping` 把 53317/TCP 映射到本机，再读 `GetExternalIPAddress` 拿公网地址。Android 上必须持有 `MulticastLock`，否则 WiFi 芯片会过滤组播回包——这是这类实现最常见的失败点，代码里已处理。用于删除映射的 `DeletePortMapping` 一并实现，租期 1 小时到期自动回收。
+- **`util/NatPmpClient`**：NAT-PMP 备选通路，覆盖「关掉 UPnP 但开着 NAT-PMP」的路由器（OpenWrt 默认配置、部分 Mesh 子路由、部分运营商定制网关）。网关地址先取 `DhcpInfo`，拿不到再读 `/proc/net/route`。
+- **`util/DirectLink`**：候选地址收集（UPnP / NAT-PMP / 公网 IPv6）、信令发布与轮询、TCP 探活。信令与文件中转分用 `wsx2d_` / `wsx2_` 两套前缀，互不干扰。
+- **开洞失败的原因分档**：不再只说「无法开洞」，会区分运营商大内网（CGNAT，100.64/10）、路由器未开启 UPnP、53317 已被占用、没找到公网地址。CGNAT 是「怎么折腾都直连不了」，明确告诉用户别再试。
+
+### Changed
+- 生成 6 位码后不再直接进中转，而是先走直连协商（最多 15 秒）；拿不到对方地址、或地址全部探活失败，自动回落原来的分片中转，用户不需要重来。
+- 接收方进入「输码接收」时先开洞并公布地址，再并行轮询中转；开洞失败只提示，不中断，保证中转这条退路始终可用。
+
+### Notes
+- 信令通道已实测：POST 200，对方 topic 为空、自己 topic 能读回 `message` 里的 JSON，`since=60s` 生效。
+- 真机仍无法验证 UPnP/NAT-PMP 的实际成功率（云主机无路由器、无真机）：预计 UPnP 覆盖多数家宽，CGNAT 与对称 NAT 直连必失败并回落中转。
+- MINOR，`versionCode` 12100，`pack.bin` 510 → 523 键。
+- 待回归：路由开启/关闭 UPnP 两种情况下，「直连」与「中转」的状态文案、IPv6 候选在双栈设备上的实际可用性。
+
 ## [1.20.0] - 2026-12-01
 
 ### Changed
