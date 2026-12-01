@@ -62,6 +62,9 @@ public class TransferActivity extends Activity {
     private int colorMain, colorSec, colorAccent;
     private LinearLayout container;
 
+    /** 本页创建时的外观版本号（见 AppearanceEpoch）：只在传输结束后重建，传输途中不动界面。 */
+    private int appearanceEpoch;
+
     private TextView tvFileName, tvFileIcon, tvFileStatus, tvPercent, tvSpeedSize;
     private ProgressBar pbFile, pbTotal;
     private Button btnAccept, btnReject, btnCancel, btnDone, btnPause;
@@ -114,6 +117,7 @@ public class TransferActivity extends Activity {
         
         super.onCreate(savedInstanceState);
         I18nManager.init(this);
+        appearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         setContentView(R.layout.activity_transfer);
         org.watchsend.uikit.RtlSupport.apply(this);
@@ -871,6 +875,12 @@ public class TransferActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        // 外观被改过就重建；但传输进行中（进度靠广播推）重建会丢当前会话，只在已结束时做
+        if (isDone && org.watchsend.util.AppearanceEpoch.changed(this, appearanceEpoch)) {
+            appearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
+            recreate();
+            return;
+        }
         IntentFilter filter = new IntentFilter();
         filter.addAction(ACTION_UPDATE_PROGRESS);
         filter.addAction(ACTION_TRANSFER_DONE);

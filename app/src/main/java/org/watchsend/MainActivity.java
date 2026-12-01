@@ -88,6 +88,8 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
     private boolean lastDark;
     private boolean lastDynamic;
     private float lastScale;
+    /** 外观版本号（见 AppearanceEpoch）：形状/下巴/低性能这类项改了 prefs 不会自己重绘。 */
+    private int lastAppearanceEpoch;
 
     @Override
     public void onCreate(Bundle savedInstanceState) {
@@ -294,6 +296,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         lastDark = ThemeUtils.isDarkMode(this);
         lastDynamic = org.watchsend.uikit.UikitConfig.isDynamicColorEnabled(this);
         lastScale = sp.getFloat("ui_scale", 1.0f);
+        lastAppearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
     }
 
     private void applyI18n() {
@@ -1118,6 +1121,20 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         boolean curDark = ThemeUtils.isDarkMode(this);
         boolean curDynamic = org.watchsend.uikit.UikitConfig.isDynamicColorEnabled(this);
         float curScale = sp.getFloat("ui_scale", 1.0f);
+
+        // 形状 / 下巴避让 / 低性能模式这类项用版本号统一判断：
+        // 以前主界面只比对语言、深浅色、动态取色、字号，改完屏幕形状回来仍是旧布局，
+        // 用户只能杀掉进程重开才看到效果（1.21.1 修正）
+        if (org.watchsend.util.AppearanceEpoch.changed(this, lastAppearanceEpoch)) {
+            lastAppearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
+            // 与下面语言/主题分支一致，等这一帧绘制完再重建，避免窗口还没稳定就自我重建
+            new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(new Runnable() {
+                public void run() {
+                    recreate();
+                }
+            }, 100);
+            return;
+        }
 
         if (!curLang.equals(lastLang) || curDark != lastDark
                 || curDynamic != lastDynamic || curScale != lastScale) {

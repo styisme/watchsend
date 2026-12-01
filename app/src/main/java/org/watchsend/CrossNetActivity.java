@@ -63,11 +63,15 @@ public class CrossNetActivity extends Activity {
     private boolean isDark;
     private int colorMain, colorSec, colorAccent, bgSec;
 
+    /** 本页创建时的外观版本号（见 AppearanceEpoch），仅在空闲时自我重建，避免打断正在跑的传输。 */
+    private int appearanceEpoch;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         
         super.onCreate(savedInstanceState);
         I18nManager.init(this);
+        appearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
         requestWindowFeature(Window.FEATURE_NO_TITLE);
         setContentView(R.layout.activity_cross_net);
         org.watchsend.uikit.RtlSupport.apply(this);
@@ -435,6 +439,13 @@ public class CrossNetActivity extends Activity {
         super.onResume();
         if (MainActivity.pendingUris != null && MainActivity.pendingUris != pendingUris) {
             pendingUris = new ArrayList<Uri>(MainActivity.pendingUris);
+        }
+        // 外观在别处被改过（例如从设置回来）就重建一次；
+        // 传输途中不重建，否则界面状态会和后台任务对不上
+        if (!isTransferring && org.watchsend.util.AppearanceEpoch.changed(this, appearanceEpoch)) {
+            appearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
+            recreate();
+            return;
         }
         updateUI();
     }
