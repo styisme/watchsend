@@ -25,6 +25,9 @@ public class PrepareUploadHandler implements Router.Handler {
         if (usePin) {
             Map<String, String> q = req.getQueryParams();
             String clientPin = q.get("pin");
+            // 1.17.0：部分实现把 PIN 放 header（X-LocalSend-Pin）而不是 query，v1 老客户端也有这种写法。
+            // 两种都认，但校验强度不变——仍然必须完全等于本机 PIN。
+            if (clientPin == null) clientPin = req.headers.get("x-localsend-pin");
             if (clientPin == null || !clientPin.equals(expectedPin)) {
                 HttpResponse res = HttpResponse.status(401);
                 res.headers.put("X-LocalSend-Pin", "true");

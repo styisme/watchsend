@@ -601,12 +601,23 @@ public class OldSendService extends Service {
             router.register(Protocol.V2_PREFIX + "/download", new DownloadHandler(downloadStore));
             
             // 兼容老设备 V1
-            String V1_PREFIX = "/api/localsend/v1";
+            // 对齐 LocalSend 上游 packages/localsend_isolates/lib/api_route_builder.dart
+            // commit 44f48f1 —— v1 的 prepare-upload/upload 在协议里叫 send-request / send。
+            // 之前这里注册的是 prepare-upload、upload，等于 v1 老客户端打 send-request 会 404，
+            // 1.17.0 起两个名字都注册：legacy 名为准，v2 名保留作别名（部分第三方客户端会直打）。
+            String V1_PREFIX = Protocol.V1_PREFIX;
             router.register(V1_PREFIX + "/info", new InfoHandler(alias));
             router.register(V1_PREFIX + "/register", new RegisterHandler(alias));
+            router.register(V1_PREFIX + "/send-request", new PrepareUploadHandler(store));
             router.register(V1_PREFIX + "/prepare-upload", new PrepareUploadHandler(store));
+            router.register(V1_PREFIX + "/send", new UploadHandler(store));
             router.register(V1_PREFIX + "/upload", new UploadHandler(store));
             router.register(V1_PREFIX + "/cancel", new CancelHandler(store));
+            // v1 的 show：官方服务端未实现（404），这里回自身 info 并放行，不阻塞老客户端
+            router.register(V1_PREFIX + "/show", new ShowHandler(alias));
+            // v1 的下载两段与 v2 同构（sessionId + fileId→token），直接复用同一批 handler
+            router.register(V1_PREFIX + "/prepare-download", new PrepareDownloadHandler(downloadStore));
+            router.register(V1_PREFIX + "/download", new DownloadHandler(downloadStore));
 
             // 1.16.0：v3 发现接口提前占位（只开放无副作用的 info/register）。
             // 上游 v3 路由尚未启用，这里不映射上传/下载，避免 v3 客户端跳过 v3 的 nonce 校验走上 v2 逻辑。

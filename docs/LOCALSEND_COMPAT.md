@@ -15,13 +15,14 @@
 | prepare-upload | `/api/localsend/v1/send-request` | `/api/localsend/v2/prepare-upload` | 已实现 | 已实现 | 404 |
 | upload | `/api/localsend/v1/send` | `/api/localsend/v2/upload` | 已实现 | 已实现 | 404 |
 | cancel | `/api/localsend/v1/cancel` | `/api/localsend/v2/cancel` | 已实现 | 已实现 | 404 |
-| show | `/api/localsend/v1/show` | `/api/localsend/v2/show` | 404 | 404 | 404 |
-| prepare-download | `/api/localsend/v1/prepare-download` | `/api/localsend/v2/prepare-download` | 404 | 已实现 | 404 |
-| download | `/api/localsend/v1/download` | `/api/localsend/v2/download` | 404 | 已实现 | 404 |
+| show | `/api/localsend/v1/show` | `/api/localsend/v2/show` | 已实现 | 404 | 404 |
+| prepare-download | `/api/localsend/v1/prepare-download` | `/api/localsend/v2/prepare-download` | 已实现 | 已实现 | 404 |
+| download | `/api/localsend/v1/download` | `/api/localsend/v2/download` | 已实现 | 已实现 | 404 |
 
 说明：
-- v1 侧只实现了"能收能发"的必需路径（info / register / send-request / send / cancel），v1 的下载与 show 未实现。老客户端以 v1 发送文件不受影响；v1 客户端反向拉取文件会拿到 404。
-- show 在上游 `v2.rs` 中同样没有服务端实现（只在路由表里保留声明），因此手表端不实现不会影响与官方客户端的互通。
+- **v1 自 1.17.0 起为全端点实现**。历史问题：1.16.0 及之前 v1 侧注册的是 `/v1/prepare-upload` 与 `/v1/upload`，而上游 v1 的 legacy 名是 `send-request` / `send`，老客户端（LocalSend ≤1.x）打过来实际 404，v1 兼容名存实亡。现在两个名字都注册，legacy 名为准、v2 名保留作别名（部分第三方客户端会直打）。
+- v1 的 `show` 官方服务端从未实现（一直 404）。WatchSend 实现为「接受并回自身 info」：v1 时代它用于提示接收方"有设备要发文件"，这里不弹全屏确认、不阻塞对端，真正的接收确认仍由 `prepare-upload` 的 PIN + 接收策略把关，鉴权强度不变。
+- v1 的 `prepare-download` / `download` 与 v2 同构（sessionId + fileId→token），直接复用同一批 handler。
 - prepare-download / download 是 WatchSend 主动提供的能力（官方 2.x 客户端作为接收方时的取件接口），上游 v2 服务端未实现该分支，属单向扩展。
 
 ## 二、v3 现状（重要）
@@ -43,7 +44,7 @@
 | `InfoResponseDtoV2` | 同上（不含 port/protocol） | 全部输出 |
 | `PrepareUploadRequestDtoV2` | info + files（fileId → FileDto） | 解析；files 为空时返回明确错误而非异常 |
 | `PrepareUploadResponseDtoV2` | sessionId + files（fileId → token） | 输出；拒绝时返回 401/403 语义 |
-| `PrepareDownloadResponseDtoV2` | info + sessionId + files | 输出（WatchSend 自有扩展） |
+| `PrepareDownloadResponseDtoV2` | info + sessionId + files | 输出（WatchSend 自有扩展；v1/v2 同构，共用 handler） |
 
 字段容错约定：可选字段缺失按空处理，类型不符不抛异常，未知字段忽略（不因新增字段崩溃）。
 
@@ -58,6 +59,15 @@
 | 未实现的 endpoint | 404 |
 | 请求体无法解析 | 400 |
 
-## 五、维护约定
+## 五、客户端侧（发送方向）
+
+| 场景 | 行为 |
+|---|---|
+| 目标 version 为 `1.x` | 打 `/api/localsend/v1/send-request`、`/v1/send`、`/v1/cancel`（`Protocol.routeFor()` 统一选择） |
+| 目标 version 为 `2.x` 或空 | 打 `/api/localsend/v2/prepare-upload` 等，行为与 1.16.0 一致 |
+| 子网扫描 | `/v2/info` 失败后回退 `/v1/info`（先 http 后 https），纯 v1 设备也能进入设备列表 |
+| PIN | query `?pin=` 与 header `X-LocalSend-Pin` 都接受，校验强度不变 |
+
+## 六、维护约定
 
 每次与上游同步（本文件所在 PR）必须同步更新本矩阵：新增路由、字段变化、协议版本接入状态都在同一 PR 内改。上游基线 commit sha 一并更新。
