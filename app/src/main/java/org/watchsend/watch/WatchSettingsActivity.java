@@ -42,11 +42,15 @@ public class WatchSettingsActivity extends Activity {
     /** 接收位置选择器的值（6040 回传下标 → 存值）。 */
     private String[] pendingRecvLoc;
 
+    /** 本页创建时的外观版本号，onResume 发现变了就重建（见 AppearanceEpoch）。 */
+    private int appearanceEpoch;
+
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         
         super.onCreate(savedInstanceState);
         I18nManager.init(this);
+        appearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
         // 设置页可能被直接打开（服务尚未启动），快速保存/收藏都要能读到配置
         org.watchsend.util.QuickSave.init(this);
         org.watchsend.model.FavoritesStore.init(this);
@@ -79,6 +83,31 @@ public class WatchSettingsActivity extends Activity {
             public void onClick(View v) { finish(); }
         });
         buildSettings();
+
+        // 设置项改成即时生效后会频繁 recreate，页面上有几十项，
+        // 不恢复滚动位置就会每次都跳回顶部，用户得重新滚到刚才那一项。
+        // recreate() 会走 onSaveInstanceState，这里把上次的滚动位置还原回去。
+        if (savedInstanceState != null && scrollView != null) {
+            final int y = savedInstanceState.getInt("settings_scroll_y", 0);
+            if (y > 0) {
+                final ScrollView target = scrollView;
+                target.post(new Runnable() {
+                    public void run() {
+                        target.scrollTo(0, y);
+                    }
+                });
+            }
+        }
+    }
+
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        // 记住滚动位置，recreate 后由 onCreate 还原
+        View sv = findViewById(R.id.settings_scroll);
+        if (sv instanceof ScrollView) {
+            outState.putInt("settings_scroll_y", ((ScrollView) sv).getScrollY());
+        }
     }
 
     private android.content.SharedPreferences prefs() {
@@ -120,12 +149,19 @@ public class WatchSettingsActivity extends Activity {
         });
 
         // 底部下巴避让 (针对 Moto 360 等有黑边的圆表)
-        addSwitch(I18nManager.get("chin_padding"), I18nManager.get("chin_padding_desc"), prefs().getBoolean("chin_padding", false), saveTo("chin_padding"));
+        // 下巴避让只影响布局，以前只存偏好不重绘，用户必须重开软件才看到变化（1.21.1 修正）
+        addSwitch(I18nManager.get("chin_padding"), I18nManager.get("chin_padding_desc"), prefs().getBoolean("chin_padding", false), new SwitchHandler() {
+            public void onChanged(boolean v) {
+                prefs().edit().putBoolean("chin_padding", v).commit();
+                org.watchsend.util.AppearanceEpoch.bump(WatchSettingsActivity.this);
+                recreate();
+            }
+        });
 
         // 动态取色 (仅在 Android 12+ 显示)
         if (android.os.Build.VERSION.SDK_INT >= 31) {
             addSwitch(I18nManager.get("dynamic_color"), I18nManager.get("dynamic_color_desc"), prefs().getBoolean("dynamic_color", true), new SwitchHandler() {
-                public void onChanged(boolean v) { prefs().edit().putBoolean("dynamic_color", v).commit(); recreate(); }
+                public void onChanged(boolean v) { prefs().edit().putBoolean("dynamic_color", v).commit(); org.watchsend.util.AppearanceEpoch.bump(WatchSettingsActivity.this); recreate(); }
             });
         }
 
@@ -139,7 +175,15 @@ public class WatchSettingsActivity extends Activity {
         // 开关要显示“实际生效值”：未手动设置过时由 UikitConfig 按设备能力自动判定，
         // 这里若仍读 prefs 默认 false，会出现“开关关着但动画已经关了”的割裂。
         addSwitch(I18nManager.get("low_perf_mode"), I18nManager.get("low_perf_desc"),
-                UikitConfig.isLowPerf(this), saveTo("low_perf_mode"));
+                UikitConfig.isLowPerf(this), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        // 走 UikitConfig 的 setter，保证"手动设置"与"自动判定"两条路径的判断一致
+                        UikitConfig.setLowPerf(WatchSettingsActivity.this, v);
+                        // 动画开关在界面创建时读取，不重建就要等下次开软件才生效（1.21.1 修正）
+                        org.watchsend.util.AppearanceEpoch.bump(WatchSettingsActivity.this);
+                        recreate();
+                    }
+                });
 
         // 熄屏空闲暂停服务（默认关闭：开启后会牺牲“对方随时推过来都能收到”的可靠性换续航）
         addSwitch(I18nManager.get("idle_stop_server"), I18nManager.get("idle_stop_server_desc"),
@@ -436,8 +480,10 @@ public class WatchSettingsActivity extends Activity {
             android.widget.Toast.makeText(this, I18nManager.get("ipv6_not_found"), android.widget.Toast.LENGTH_SHORT).show();
             return;
         }
-        // 网页端没开的话，扫出来是 404，比"协议不支持"更让人困惑，先提醒去开
-        if (!prefs().getBoolean("web_enable", false)) {
+        // 网页端没开的话，扫出来是 404，比"协议不支持"更让人困惑，先提醒去开。
+        // 默认值必须与服务端判断（WebShareHandler 里 getPrefBooleanGlobal 的 true）一致，
+        // 否则从没动过这个开关的用户会被误报"请先开启网页分享"（1.21.1 修正）
+        if (!OldSendService.getPrefBooleanGlobal("web_enable", true)) {
             android.widget.Toast.makeText(this, I18nManager.get("web_off_hint"), android.widget.Toast.LENGTH_SHORT).show();
             return;
         }
@@ -994,6 +1040,7 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
             if (pos >= 0) {
                 String[] modes = {"auto", "light", "dark"};
                 prefs().edit().putString("theme_mode", modes[pos]).commit();
+                org.watchsend.util.AppearanceEpoch.bump(this);
                 recreate();
             }
             return;
@@ -1003,20 +1050,22 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
             int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
             if (pos >= 0) {
                 prefs().edit().putInt("screen_shape", pos).commit();
+                org.watchsend.util.AppearanceEpoch.bump(this);
                 recreate();
             }
             return;
         }
-        // 6012 语言
+        // 6012 语言：以前是 finish + 重新拉起 MainActivity，栈里会叠出第二个主界面，
+        // 而栈内其它页面仍是旧语言。改为本页 recreate，其余页面靠外观纪元自检重建（1.21.1）
         if (requestCode == 6012) {
             int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
             if (pos >= 0) {
                 // pos 末位是开发者用的 "key"（直接显示词条 key），其余从 I18nManager 取
                 String chosen = (pos >= I18nManager.langCount()) ? "key" : I18nManager.codeAt(pos);
                 prefs().edit().putString("app_lang", chosen).commit();
+                org.watchsend.util.AppearanceEpoch.bump(this);
                 Toast.makeText(this, I18nManager.get("lang_switched"), Toast.LENGTH_SHORT).show();
-                finish();
-                startActivity(new Intent(this, MainActivity.class));
+                recreate();
             }
             return;
         }
@@ -1099,7 +1148,13 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
         // 6019 设备名称
         if (requestCode == 6019) {
             String text = data.getStringExtra(UikitFullInputActivity.EXTRA_RESULT_TEXT);
-            if (text != null && text.length() > 0) { OldSendService.setAlias(this, text); recreate(); }
+            if (text != null && text.length() > 0) {
+                OldSendService.setAlias(this, text);
+                // 服务启动时把 alias 传给 INFO/发现用的 handler，只存偏好对面看到的还是旧名字，
+                // 必须重建监听才对外生效（1.21.1）
+                org.watchsend.OldSendService.restartServer(this);
+                recreate();
+            }
             return;
         }
         // 6095 限速阈值滑块（1.15.0），单位 MB/s，直接存浮点
@@ -1118,10 +1173,9 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
             Float scale = (Float) data.getSerializableExtra(UikitFullSliderActivity.EXTRA_RESULT_SCALE);
             if (scale != null) {
                 prefs().edit().putFloat("ui_scale", scale).commit();
-                Intent intent = getIntent();
-                finish();
-                startActivity(intent);
-                overridePendingTransition(0, 0);
+                // 字号靠 attachBaseContext 里包一层缩放，只有重建界面才会重新计算（1.21.1）
+                org.watchsend.util.AppearanceEpoch.bump(this);
+                recreate();
             }
             return;
         }
@@ -1139,5 +1193,16 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
         // 开启“软件内返回”时吞掉返回键，交给界面内横滑退出；关闭时交回系统
         if (org.watchsend.uikit.BackGate.handleBack(this)) return;
         super.onBackPressed();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // 外观类设置（主题/语言/缩放/形状/下巴/低性能）如果没有在本页立刻重建，
+        // 回到本页时也要检查一次，避免停留在旧样式
+        if (org.watchsend.util.AppearanceEpoch.changed(this, appearanceEpoch)) {
+            appearanceEpoch = org.watchsend.util.AppearanceEpoch.current(this);
+            recreate();
+        }
     }
 }
