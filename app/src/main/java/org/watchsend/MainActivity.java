@@ -563,7 +563,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
                     }
                 } catch (Exception ignored) {}
             }
-            String sizeStr = totalSize > 1024*1024 ? String.format(java.util.Locale.US, "%.1f MB", totalSize/1024.0/1024.0) : String.format(java.util.Locale.US, "%.1f KB", totalSize/1024.0);
+            String sizeStr = org.watchsend.util.SizeFmt.size(totalSize);
             if (tvSelectedFile != null) {
                 tvSelectedFile.setText(String.format(java.util.Locale.US, I18nManager.get("selected_files_fmt"), pendingUris.size(), (totalSize > 0 ? sizeStr : I18nManager.get("unknown_size"))));
             }
@@ -811,15 +811,39 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         }
     }
 
-    /** 上次发送有失败文件时，进来问一句要不要重发（1.12.0 待重发队列的入口）。 */
+    /**
+     * 上次发送有失败文件时，进来问一句要不要重发（1.12.0 待重发队列的入口）。
+     *
+     * 1.19.0：不只报"失败了"，把上次的失败归类翻译成一句能照做的下一步。
+     * 手表屏幕就这么点，所以只给一条最相关的建议，不铺排查清单。
+     */
     private void maybePromptResend() {
         try {
-            int n = org.watchsend.transfer.ResendQueue.count(this);
+            java.util.List<org.watchsend.transfer.ResendQueue.Entry> entries =
+                    org.watchsend.transfer.ResendQueue.list(this);
+            if (entries.isEmpty()) return;
+            int n = 0;
+            for (org.watchsend.transfer.ResendQueue.Entry en : entries) n += en.size();
             if (n <= 0) return;
-            String msg = String.format(java.util.Locale.US, I18nManager.get("resend_queue_fmt"), n);
+            org.watchsend.transfer.ResendQueue.Entry e = entries.get(0);
+            String reason = (e.reason == null || e.reason.length() == 0)
+                    ? "" : I18nManager.get(e.reason);
+            String advice = adviceFor(e.reason);
+            String msg = String.format(java.util.Locale.US, I18nManager.get("resend_queue_fmt"), n)
+                    + (reason.length() > 0 ? "\n" + reason : "")
+                    + (advice.length() > 0 ? "\n" + advice : "");
             org.watchsend.uikit.UikitFullConfirmActivity.show(this,
                     I18nManager.get("resend_queue"), msg, 5041);
         } catch (Throwable ignored) {}
+    }
+
+    /** 失败归类 → 下一步动作。键名见 Uploader.classify()。 */
+    private String adviceFor(String reason) {
+        if ("reason_timeout".equals(reason)) return I18nManager.get("advice_timeout");
+        if ("reason_nospace".equals(reason)) return I18nManager.get("advice_nospace");
+        if ("reason_pin".equals(reason)) return I18nManager.get("advice_pin");
+        if ("reason_rejected".equals(reason)) return I18nManager.get("advice_rejected");
+        return I18nManager.get("advice_generic");
     }
 
     private void startResend() {
@@ -992,7 +1016,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         historyAdapter.clear(); historyPaths.clear();
         List<HistoryStore.Record> list = HistoryStore.get().snapshot();
         for (HistoryStore.Record r : list) {
-            String sizeStr = r.size > 1024*1024 ? (r.size/1024/1024)+"MB" : (r.size/1024)+"KB";
+            String sizeStr = org.watchsend.util.SizeFmt.size(r.size);
             String when = r.ts > 0 ? org.watchsend.util.DateFmt.shortDateTime(r.ts) : r.time;
             historyAdapter.add(when + " · " + r.fileName + "\n" + sizeStr);
             historyPaths.add(r.path);

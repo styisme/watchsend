@@ -43,6 +43,9 @@ public class DeviceDetailActivity extends Activity {
 
     private LinearLayout container;
     private Device device;
+    /** 可达性检测结果缓存：重建页面时不重复探测。 */
+    private String reachText;
+    private boolean probing;
 
     public static void show(Activity ctx, Device d, int requestCode) {
         Intent i = new Intent(ctx, DeviceDetailActivity.class);
@@ -136,6 +139,14 @@ public class DeviceDetailActivity extends Activity {
         String phrase = org.watchsend.util.FingerprintWords.phrase(identity);
         if (phrase.length() > 0) addRow(I18nManager.get("fingerprint_phrase"), phrase, null);
 
+        // 可达性检测（对齐 LocalSend 1.19.0「show inbound/outbound reachability per device」）：
+        // 上游是在列表里逐台展示，手表屏幕放不下，变形为"点这台设备现测一次"。
+        addRow(I18nManager.get("reach_check"),
+                reachText == null ? I18nManager.get("reach_tap") : reachText,
+                new View.OnClickListener() {
+                    public void onClick(View v) { probeReachability(); }
+                });
+
         addSection(I18nManager.get("favorites"));
         boolean fav = FavoritesStore.isFavorite(identity);
         addRow(fav ? "★ " + I18nManager.get("remove_favorite") : "☆ " + I18nManager.get("add_favorite"), null,
@@ -173,8 +184,51 @@ public class DeviceDetailActivity extends Activity {
                 });
     }
 
-    private boolean contains(String key, String fp) {
-        if (fp == null || fp.length() == 0) return false;
+    /**
+     * 连通性检测：分两段看，先看自己（服务在跑、端口在听，对方才有机会连进来），
+     * 再看对端（能不能取到对方的 /v2/info）。失败时给一句能照做的排查提示，
+     * 而不是只丢一个"失败"——传不过去时用户最想知道下一步干什么。
+     */
+    private void probeReachability() {
+        if (probing) return;
+        probing = true;
+        reachText = I18nManager.get("reach_probing");
+        build();
+
+        final String selfPart = OldSendService.isServiceRunning
+                ? I18nManager.get("diag_on") + " " + OldSendService.getLocalIp() + ":" + prefs().getInt("port", 53317)
+                : I18nManager.get("diag_off");
+
+        new Thread(new Runnable() {
+            public void run() {
+                boolean ok = false;
+                String why = "";
+                try {
+                    String scheme = device.https ? "https" : "http";
+                    String url = scheme + "://" + device.ip + ":" + device.port
+                            + org.watchsend.Protocol.V2_PREFIX + "/info";
+                    org.json.JSONObject j = org.watchsend.http.HttpClient.getJson(url, 3000);
+                    ok = j != null;
+                } catch (Throwable t) {
+                    why = t.getClass().getSimpleName();
+                }
+                final boolean okFinal = ok;
+                final String whyFinal = why;
+                runOnUiThread(new Runnable() {
+                    public void run() {
+                        probing = false;
+                        String out = selfPart + "\n" + (okFinal
+                                ? I18nManager.get("reach_ok")
+                                : I18nManager.get("reach_fail") + (whyFinal.length() > 0 ? " · " + whyFinal : ""));
+                        reachText = out;
+                        build();
+                    }
+                });
+            }
+        }).start();
+    }
+
+    private boolean contains(String key, String fp) {        if (fp == null || fp.length() == 0) return false;
         return OldSendService.getPrefStringGlobal(key, "").contains(fp);
     }
 

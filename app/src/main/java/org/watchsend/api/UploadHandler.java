@@ -232,8 +232,8 @@ public class UploadHandler implements Router.Handler {
                 entry.fileName, target.getAbsolutePath());
         OldSendService.getContext().sendBroadcast(new android.content.Intent("org.watchsend.TRANSFER_DONE").putExtra("ok", true).putExtra("savedFile", target.getAbsolutePath()));
 
-        // 记录到历史
-        String timeStr = new java.text.SimpleDateFormat("HH:mm").format(new java.util.Date());
+        // 记录到历史：时分跟随系统 12/24 小时制（对齐 LocalSend 1.19.0 的时间格式项）
+        String timeStr = org.watchsend.util.DateFmt.shortDateTime(System.currentTimeMillis());
         boolean saveHistory = OldSendService.getPrefBooleanGlobal("save_history", true);
         if (saveHistory) {
             HistoryStore.get().add(OldSendService.getContext(), new HistoryStore.Record(entry.fileName, target.getAbsolutePath(), written, timeStr, true, System.currentTimeMillis()));

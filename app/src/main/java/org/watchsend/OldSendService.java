@@ -450,15 +450,40 @@ public class OldSendService extends Service {
     }
 
     public static String getIpv4() {
+        // 1.19.0 对齐项（上游 1.17.0 的 filter network interfaces 的变形版）：
+        // 手表常同时挂着 WiFi、蜂窝和热点，默认取第一个非回环地址很容易选中 rmnet（蜂窝），
+        // 对方在同一局域网里就永远连不上。设置里选过网卡就优先用它，没选仍走原来的"第一个"。
+        String prefer = getPrefStringGlobal("iface_filter", "");
         try {
+            String fallback = null;
             for (NetworkInterface ni : Collections.list(NetworkInterface.getNetworkInterfaces())) {
                 if (ni.isLoopback() || !ni.isUp()) continue;
                 for (InetAddress a : Collections.list(ni.getInetAddresses())) {
-                    if (!a.isLoopbackAddress() && a.getHostAddress().indexOf(':') < 0) return a.getHostAddress();
+                    if (a.isLoopbackAddress() || a.getHostAddress().indexOf(':') >= 0) continue;
+                    String ip = a.getHostAddress();
+                    if (prefer.length() > 0 && prefer.equals(ni.getName())) return ip;
+                    if (fallback == null) fallback = ip;
                 }
             }
+            return fallback;
         } catch (Exception ignored) {}
         return null;
+    }
+
+    /** 可选网卡列表（只列有 IPv4 的），给设置页做选择器用。 */
+    public static java.util.List<String> listInterfaceNames() {
+        java.util.List<String> out = new java.util.ArrayList<String>();
+        try {
+            for (NetworkInterface ni : Collections.list(NetworkInterface.getNetworkInterfaces())) {
+                if (ni.isLoopback() || !ni.isUp()) continue;
+                boolean hasV4 = false;
+                for (InetAddress a : Collections.list(ni.getInetAddresses())) {
+                    if (!a.isLoopbackAddress() && a.getHostAddress().indexOf(':') < 0) { hasV4 = true; break; }
+                }
+                if (hasV4) out.add(ni.getName());
+            }
+        } catch (Exception ignored) {}
+        return out;
     }
 
     public static String getIpv6() {

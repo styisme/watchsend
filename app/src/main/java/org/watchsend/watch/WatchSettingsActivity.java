@@ -313,6 +313,11 @@ public class WatchSettingsActivity extends Activity {
         addItem(I18nManager.get("port"), String.valueOf(prefs().getInt("port", 53317)), new View.OnClickListener() {
             public void onClick(View v) { editPort(); }
         });
+        // 网卡过滤（对齐 LocalSend 1.17.0 的高级设置项）：手表常同时挂 WiFi/蜂窝/热点，
+        // 默认取的常常是蜂窝地址，同一局域网里的对方就永远连不上。这里允许指定走哪张网卡。
+        addItem(I18nManager.get("net_iface"), ifaceLabel(), new View.OnClickListener() {
+            public void onClick(View v) { pickIface(); }
+        });
         addSwitch(I18nManager.get("web_enable"), I18nManager.get("web_enable_desc"), OldSendService.getPrefBooleanGlobal("web_enable", true), saveTo("web_enable"));
         addItem("▦ " + I18nManager.get("web_qr"), new View.OnClickListener() {
             public void onClick(View v) {
@@ -708,9 +713,8 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
     }
 
     private String formatSizeShort(long bytes) {
-        if (bytes < 1024) return bytes + " B";
-        if (bytes < 1024 * 1024) return String.format(java.util.Locale.US, "%.0f KB", bytes / 1024.0);
-        return String.format(java.util.Locale.US, "%.1f MB", bytes / (1024.0 * 1024));
+        // 十进制单位（对齐 LocalSend 1.18.0）
+        return org.watchsend.util.SizeFmt.sizeShort(bytes);
     }
 
     /** 导出日志：走系统分享，手表上一般分享给手机/邮件；没有可用目标时提示而不是崩。 */
@@ -763,6 +767,20 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
             android.widget.Toast.makeText(this, I18nManager.get("log_export_hint"),
                     android.widget.Toast.LENGTH_LONG).show();
         }
+    }
+
+    /** 当前网卡过滤：没选时显示"自动"，选了就直接显示网卡名（wlan0 / rmnet_data0 这种技术名反而是用户要的）。 */
+    private String ifaceLabel() {
+        String f = org.watchsend.OldSendService.getPrefStringGlobal("iface_filter", "");
+        return f.length() > 0 ? f : I18nManager.get("net_iface_auto");
+    }
+
+    private void pickIface() {
+        java.util.List<String> names = org.watchsend.OldSendService.listInterfaceNames();
+        String[] items = new String[names.size() + 1];
+        items[0] = I18nManager.get("net_iface_auto");
+        for (int i = 0; i < names.size(); i++) items[i + 1] = names.get(i);
+        UikitFullListActivity.show(this, I18nManager.get("net_iface"), items, 6090);
     }
 
     private String pctLabel(int pct) {        return String.format(I18nManager.get("pct_fmt"), pct);
@@ -891,6 +909,19 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
                 if (pos < p.length) prefs().edit().putInt("battery_pause_pct", p[pos]).commit();
             }
             recreate();
+            return;
+        }
+
+        // 6090 网卡过滤：0 = 自动，其余对应 OldSendService.listInterfaceNames() 的顺序
+        if (requestCode == 6090) {
+            int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
+            if (pos >= 0) {
+                String name = pos == 0 ? "" : org.watchsend.OldSendService.listInterfaceNames().get(pos - 1);
+                prefs().edit().putString("iface_filter", name).commit();
+                // 换网卡会改监听/广播用的地址，必须重建服务才真的生效
+                org.watchsend.OldSendService.restartServer(this);
+                recreate();
+            }
             return;
         }
 

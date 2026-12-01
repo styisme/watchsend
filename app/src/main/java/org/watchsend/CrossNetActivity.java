@@ -434,7 +434,8 @@ public class CrossNetActivity extends Activity {
                     }
                 } catch (Exception ignored) {}
             }
-            String sizeStr = totalSize > 1024*1024 ? String.format("%.1f MB", totalSize/1024.0/1024.0) : String.format("%.1f KB", totalSize/1024.0);
+            // 十进制单位（对齐 LocalSend 1.18.0），和系统文件管理器显示一致
+            String sizeStr = org.watchsend.util.SizeFmt.size(totalSize);
             if (tvFileInfo != null) tvFileInfo.setText(I18nManager.get("selected_prefix") + pendingUris.size() + I18nManager.get("files_suffix") + sizeStr);
             if (btnGen != null) btnGen.setText(I18nManager.get("gen_pin_send"));
         }
@@ -495,7 +496,7 @@ public class CrossNetActivity extends Activity {
                         
                         totalSent += n;
                         final long finalSent = totalSent;
-                        handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("sending_prefix") + (finalSent/1024) + " KB"); } });
+                        handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("sending_prefix") + org.watchsend.util.SizeFmt.size(finalSent)); } });
                         Thread.sleep(100);
                     }
                     fis.close();
@@ -637,7 +638,7 @@ public class CrossNetActivity extends Activity {
                                         byte[] data = Base64.decode(msg, Base64.NO_WRAP);
                                         fos.write(data);
                                         final long size = fos.getChannel().size();
-                                        handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("receiving_prefix") + (size/1024) + " KB"); } });
+                                        handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("receiving_prefix") + org.watchsend.util.SizeFmt.size(size)); } });
                                     }
                                     lastTime = time;
                                 }

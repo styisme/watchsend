@@ -669,7 +669,7 @@ public class TransferActivity extends Activity {
         }
         long elapsed = System.currentTimeMillis() - startTime;
         double speed = current / (elapsed / 1000.0 + 0.1);
-        String speedStr = speed > 1024 * 1024 ? String.format(Locale.US, "%.1f MB/s", speed / 1024 / 1024) : String.format(Locale.US, "%.1f KB/s", speed / 1024);
+        String speedStr = org.watchsend.util.SizeFmt.speed((long) speed);
         
         tvFileIcon.setText(getIconForFile(fileName));
         tvFileName.setText(fileName);
@@ -857,8 +857,8 @@ public class TransferActivity extends Activity {
     }
 
     private String formatSize(long size) {
-        if (size > 1024 * 1024) return String.format(Locale.US, "%.1f MB", size / 1024.0 / 1024.0);
-        return String.format(Locale.US, "%.1f KB", size / 1024.0);
+        // 十进制单位（对齐 LocalSend 1.18.0）
+        return org.watchsend.util.SizeFmt.size(size);
     }
 
     @Override
