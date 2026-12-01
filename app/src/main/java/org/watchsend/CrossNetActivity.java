@@ -28,6 +28,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.InputStream;
+import java.io.IOException;
 import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.List;
@@ -45,7 +46,7 @@ public class CrossNetActivity extends Activity {
     }
 
 
-    private static final String NTFY_URL = "https://ntfy.sh/oldsend_cross_";
+    private static final String NTFY_URL = "https://ntfy.sh/wsx2_";
     
     private LinearLayout container;
     private TextView tvStatus, tvPinDisplay, tvFileInfo, tvIpv6Info, tvStunInfo;
@@ -118,6 +119,13 @@ public class CrossNetActivity extends Activity {
 
         // ====== 构建列表项 ======
 
+        // 高级项折叠：IPv6 / STUN / 直连以前占满首屏，普通用户只想知道"文件怎么过去"。
+        // 现在默认收起，主流程留在上面，需要折腾 NAT 的人才展开。
+        advancedBox = new LinearLayout(this);
+        advancedBox.setOrientation(LinearLayout.VERTICAL);
+        advancedBox.setVisibility(View.GONE);
+        cardHost = advancedBox;
+
         // 卡片1：本机 IPv6
         tvIpv6Info = new TextView(this);
         tvIpv6Info.setText("IPv6: 正在获取...");
@@ -184,7 +192,10 @@ public class CrossNetActivity extends Activity {
         etDirectIp.setBackground(null);
         etDirectIp.setPadding(0, dp(8), 0, dp(8));
         layoutDirectIp.addView(etDirectIp);
-        container.addView(layoutDirectIp);
+        advancedBox.addView(layoutDirectIp);
+
+        // 高级区结束，回到主容器：下面都是主流程
+        cardHost = container;
 
         // 卡片5：已选文件管理
         layoutSelectedFiles = new LinearLayout(this);
@@ -307,6 +318,35 @@ public class CrossNetActivity extends Activity {
         statusLp.bottomMargin = dp(16);
         tvStatus.setLayoutParams(statusLp);
         container.addView(tvStatus);
+
+        // 取消：跨网链路可能挂很久（对方没发、网络抖动），必须能就地中断，不用退出页面
+        btnCancel = new TextView(this);
+        btnCancel.setText(I18nManager.get("cancel_transfer"));
+        btnCancel.setTextSize(11);
+        btnCancel.setTextColor(colorAccent);
+        btnCancel.setGravity(Gravity.CENTER);
+        btnCancel.setPadding(dp(8), dp(6), dp(8), dp(6));
+        btnCancel.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                cancelFlag = true;
+                tvStatus.setText(I18nManager.get("cancelled"));
+            }
+        });
+        container.addView(btnCancel);
+
+        // 高级区（IPv6 / STUN / 直连）整块放在页面末尾，默认收起：
+        // 首屏只剩"选文件 → 出码"和"输码 → 接收"，这就是跨网需要的全部操作。
+        TextView btnAdv = createTextButton("⚙ " + I18nManager.get("advanced"));
+        btnAdv.setGravity(Gravity.CENTER);
+        btnAdv.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) {
+                boolean show = advancedBox.getVisibility() != View.VISIBLE;
+                advancedBox.setVisibility(show ? View.VISIBLE : View.GONE);
+                ((TextView) v).setText((show ? "▾ " : "⚙ ") + I18nManager.get("advanced"));
+            }
+        });
+        container.addView(btnAdv);
+        container.addView(advancedBox);
         
         // 初始化 IP 显示
         String ipv6 = OldSendService.getIpv6();
@@ -316,6 +356,10 @@ public class CrossNetActivity extends Activity {
 
     // ====== 辅助 UI 方法 ======
     
+    private TextView btnCancel;
+    private LinearLayout advancedBox;
+    /** addCardItem 的落点：默认主容器，构建高级区时临时指向 advancedBox。 */
+    private LinearLayout cardHost;
     private LinearLayout layoutDirectIp;
     private LinearLayout layoutSelectedFiles;
 
@@ -355,7 +399,7 @@ public class CrossNetActivity extends Activity {
         if (rightView != null) {
             row.addView(rightView);
         }
-        container.addView(row);
+        (cardHost != null ? cardHost : container).addView(row);
     }
 
     private Button createSmallButton(String text) {
@@ -449,18 +493,28 @@ public class CrossNetActivity extends Activity {
         startSend(currentPin);
     }
 
+    // ===== 跨网传输层（1.20.0 重写）=====
+    // 旧实现把 zip 按 3000 字节 base64 发到 ntfy：1 MB 文件要 340 多次请求，每片还 sleep 100ms，
+    // 实测既慢又容易撞免费额度。现在改成整体 AES-GCM 加密 → 按 2 MB 切片上传，
+    // 请求数少两个数量级，公共 topic 里也只剩密文。
+    private static final int PART_SIZE = 2 * 1024 * 1024;
+    /** 跨网走公共通道，明文超过这个体积就提示改走局域网/热点，避免手表内存被撑爆。 */
+    private static final int MAX_PLAIN = 8 * 1024 * 1024;
+    private volatile boolean cancelFlag = false;
+
     private void startSend(final String pin) {
         isTransferring = true;
+        cancelFlag = false;
         tvStatus.setText(I18nManager.get("packing"));
-        
+
         new Thread(new Runnable() {
             public void run() {
+                File tempZip = null;
                 try {
-                    File tempZip = new File(getCacheDir(), "crossnet_" + pin + ".zip");
+                    tempZip = new File(getCacheDir(), "crossnet_" + pin + ".zip");
                     FileOutputStream fos = new FileOutputStream(tempZip);
                     ZipOutputStream zos = new ZipOutputStream(fos);
                     byte[] buf = new byte[8192];
-                    
                     for (Uri uri : pendingUris) {
                         InputStream is = getContentResolver().openInputStream(uri);
                         String name = queryDisplayName(uri);
@@ -472,55 +526,75 @@ public class CrossNetActivity extends Activity {
                     }
                     zos.close();
                     fos.close();
-                    
-                    handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("packed_connecting")); } });
-                    
-                    FileInputStream fis = new FileInputStream(tempZip);
-                    byte[] chunk = new byte[3000];
-                    int n;
-                    long totalSent = 0;
-                    
-                    while ((n = fis.read(chunk)) > 0) {
-                        byte[] actualChunk = new byte[n];
-                        System.arraycopy(chunk, 0, actualChunk, 0, n);
-                        String b64 = Base64.encodeToString(actualChunk, Base64.NO_WRAP);
-                        
-                        java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(NTFY_URL + pin).openConnection();
-                        c.setRequestMethod("POST");
-                        c.setDoOutput(true);
-                        c.setRequestProperty("Content-Type", "text/plain");
-                        OutputStream os = c.getOutputStream();
-                        os.write(b64.getBytes("UTF-8"));
-                        os.flush();
-                        os.close();
-                        
-                        totalSent += n;
-                        final long finalSent = totalSent;
-                        handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("sending_prefix") + org.watchsend.util.SizeFmt.size(finalSent)); } });
-                        Thread.sleep(100);
+
+                    byte[] raw = readAllBytes(tempZip);
+                    if (raw.length > MAX_PLAIN) throw new IOException(I18nManager.get("cross_too_big"));
+
+                    post(I18nManager.get("encrypting"));
+                    byte[] enc = org.watchsend.util.AesUtil.encrypt(raw, pin);
+                    int parts = (enc.length + PART_SIZE - 1) / PART_SIZE;
+                    long sentTotal = 0;
+                    for (int i = 0; i < parts; i++) {
+                        if (cancelFlag) throw new InterruptedException("cancelled");
+                        int from = i * PART_SIZE;
+                        int len = Math.min(PART_SIZE, enc.length - from);
+                        byte[] part = new byte[len];
+                        System.arraycopy(enc, from, part, 0, len);
+                        uploadPartWithRetry(pin, i, parts, part);
+                        sentTotal += len;
+                        post(I18nManager.get("sending_prefix") + (sentTotal * 100 / enc.length) + "% · " + (i + 1) + "/" + parts);
                     }
-                    fis.close();
-                    
-                    java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(NTFY_URL + pin).openConnection();
-                    c.setRequestMethod("POST");
-                    c.setDoOutput(true);
-                    c.getOutputStream().write("__END__".getBytes("UTF-8"));
-                    
                     tempZip.delete();
-                    
-                    handler.post(new Runnable() {
-                        public void run() { 
-                            tvStatus.setText(I18nManager.get("send_done")); 
-                            isTransferring = false; 
-                        }
-                    });
-                } catch (final Exception e) {
-                    handler.post(new Runnable() {
-                        public void run() { tvStatus.setText(I18nManager.get("failed_prefix") + e.getMessage()); isTransferring = false; }
-                    });
+                    post(I18nManager.get("send_done"));
+                    isTransferring = false;
+                } catch (Throwable e) {
+                    if (tempZip != null) tempZip.delete();
+                    post(cancelFlag ? I18nManager.get("cancelled") : I18nManager.get("failed_prefix") + e.getClass().getSimpleName());
+                    isTransferring = false;
                 }
             }
         }).start();
+    }
+
+    /** 单片上传，失败退避重试 3 次：免费通道偶发 429/超时很常见，一次失败就整单作废太脆。 */
+    private void uploadPartWithRetry(String pin, int idx, int parts, byte[] data) throws Exception {
+        Throwable last = null;
+        for (int attempt = 0; attempt < 3; attempt++) {
+            if (cancelFlag) throw new InterruptedException("cancelled");
+            try {
+                java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(NTFY_URL + pin).openConnection();
+                c.setConnectTimeout(20000);
+                c.setReadTimeout(90000);
+                c.setRequestMethod("POST");
+                c.setDoOutput(true);
+                c.setRequestProperty("Filename", "p" + idx + "_" + parts);
+                OutputStream os = c.getOutputStream();
+                os.write(data);
+                os.flush();
+                os.close();
+                int code = c.getResponseCode();
+                if (code >= 300) throw new IOException("http " + code);
+                return;
+            } catch (Throwable e) {
+                last = e;
+                Thread.sleep(1500 * (attempt + 1));
+            }
+        }
+        throw (last instanceof Exception) ? (Exception) last : new IOException(String.valueOf(last));
+    }
+
+    private static byte[] readAllBytes(File f) throws Exception {
+        java.io.FileInputStream in = new java.io.FileInputStream(f);
+        java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+        byte[] buf = new byte[8192];
+        int n;
+        while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+        in.close();
+        return bo.toByteArray();
+    }
+
+    private void post(final String s) {
+        handler.post(new Runnable() { public void run() { tvStatus.setText(s); } });
     }
 
     private void startDirectSend(String ipStr) {
@@ -603,53 +677,76 @@ public class CrossNetActivity extends Activity {
         }).start();
     }
 
+    /**
+     * 接收（1.20.0 重写）：先轮询收集片元信息，再按片号下载拼接，最后解密解压。
+     * 片号写在 ntfy 的 Filename 头里（p<序号>_<总数>），不需要额外的控制消息。
+     */
     private void startReceive(final String pin) {
         isTransferring = true;
+        cancelFlag = false;
         tvStatus.setText(I18nManager.get("connecting"));
-        
+
         new Thread(new Runnable() {
             public void run() {
                 try {
-                    String pollUrl = NTFY_URL + pin + "/json?poll=1";
-                    File tempZip = new File(getCacheDir(), "recv_crossnet_" + pin + ".zip");
-                    FileOutputStream fos = new FileOutputStream(tempZip);
-                    
-                    boolean finished = false;
-                    long lastTime = 0;
-                    
-                    while (!finished) {
+                    String pollUrl = NTFY_URL + pin + "/json?poll=1&since=all";
+                    java.util.HashMap<Integer, String> urls = new java.util.HashMap<Integer, String>();
+                    int parts = 0;
+                    // 最多等 5 分钟（150 轮 × 2 秒）：再久就是对方根本没发
+                    for (int round = 0; round < 150 && !cancelFlag && (parts == 0 || urls.size() < parts); round++) {
                         java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(pollUrl).openConnection();
                         c.setConnectTimeout(15000);
-                        c.setReadTimeout(15000);
+                        c.setReadTimeout(20000);
                         InputStream is = c.getInputStream();
                         java.io.BufferedReader reader = new java.io.BufferedReader(new java.io.InputStreamReader(is, "UTF-8"));
                         String line;
                         while ((line = reader.readLine()) != null) {
-                            if (line.trim().length() > 0) {
+                            if (line.trim().length() == 0) continue;
+                            try {
                                 org.json.JSONObject o = new org.json.JSONObject(line);
-                                long time = o.optLong("time", 0);
-                                if (time > lastTime) {
-                                    String msg = o.optString("message", "");
-                                    if ("__END__".equals(msg)) {
-                                        finished = true;
-                                        break;
-                                    }
-                                    if (!msg.isEmpty()) {
-                                        byte[] data = Base64.decode(msg, Base64.NO_WRAP);
-                                        fos.write(data);
-                                        final long size = fos.getChannel().size();
-                                        handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("receiving_prefix") + org.watchsend.util.SizeFmt.size(size)); } });
-                                    }
-                                    lastTime = time;
-                                }
+                                org.json.JSONObject att = o.optJSONObject("attachment");
+                                if (att == null) continue;
+                                String fn = att.optString("name", "");
+                                if (!fn.startsWith("p")) continue;
+                                int us = fn.indexOf('_');
+                                if (us <= 0) continue;
+                                int idx = Integer.parseInt(fn.substring(1, us));
+                                int total = Integer.parseInt(fn.substring(us + 1));
+                                if (parts == 0) parts = total;
+                                urls.put(idx, att.optString("url", ""));
+                            } catch (Exception ignored) {
                             }
                         }
-                        reader.close(); is.close();
-                        if (!finished) Thread.sleep(1000);
+                        reader.close();
+                        is.close();
+                        if (parts > 0 && urls.size() < parts) {
+                            post(I18nManager.get("receiving_prefix") + urls.size() + "/" + parts);
+                        }
+                        if (parts == 0 || urls.size() < parts) Thread.sleep(2000);
                     }
+                    if (parts == 0) throw new IOException("no part found");
+                    if (urls.size() < parts) throw new IOException("missing parts " + urls.size() + "/" + parts);
+
+                    java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+                    for (int i = 0; i < parts; i++) {
+                        if (cancelFlag) throw new InterruptedException("cancelled");
+                        String u = urls.get(i);
+                        if (u == null || u.length() == 0) throw new IOException("part " + i + " empty");
+                        byte[] d = downloadBytes(u);
+                        bo.write(d, 0, d.length);
+                        post(I18nManager.get("receiving_prefix") + (i + 1) + "/" + parts);
+                    }
+                    byte[] enc = bo.toByteArray();
+
+                    post(I18nManager.get("decrypting"));
+                    byte[] raw = org.watchsend.util.AesUtil.decrypt(enc, pin);
+
+                    File tempZip = new File(getCacheDir(), "recv_crossnet_" + pin + ".zip");
+                    FileOutputStream fos = new FileOutputStream(tempZip);
+                    fos.write(raw);
                     fos.close();
-                    
-                    handler.post(new Runnable() { public void run() { tvStatus.setText(I18nManager.get("recv_unzipping")); } });
+
+                    post(I18nManager.get("recv_unzipping"));
                     File downloadDir = android.os.Environment.getExternalStoragePublicDirectory(android.os.Environment.DIRECTORY_DOWNLOADS);
                     ZipInputStream zis = new ZipInputStream(new FileInputStream(tempZip));
                     ZipEntry entry;
@@ -663,20 +760,29 @@ public class CrossNetActivity extends Activity {
                     }
                     zis.close();
                     tempZip.delete();
-                    
-                    handler.post(new Runnable() {
-                        public void run() { 
-                            tvStatus.setText(I18nManager.get("recv_done")); 
-                            isTransferring = false; 
-                        }
-                    });
-                } catch (final Exception e) {
-                    handler.post(new Runnable() {
-                        public void run() { tvStatus.setText(I18nManager.get("recv_failed") + e.getMessage()); isTransferring = false; }
-                    });
+
+                    post(I18nManager.get("recv_done"));
+                    isTransferring = false;
+                } catch (Throwable e) {
+                    post(cancelFlag ? I18nManager.get("cancelled")
+                            : I18nManager.get("recv_failed") + e.getClass().getSimpleName());
+                    isTransferring = false;
                 }
             }
         }).start();
+    }
+
+    private byte[] downloadBytes(String url) throws Exception {
+        java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(url).openConnection();
+        c.setConnectTimeout(20000);
+        c.setReadTimeout(120000);
+        InputStream in = c.getInputStream();
+        java.io.ByteArrayOutputStream bo = new java.io.ByteArrayOutputStream();
+        byte[] buf = new byte[8192];
+        int n;
+        while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+        in.close();
+        return bo.toByteArray();
     }
 
     private String queryDisplayName(Uri uri) {

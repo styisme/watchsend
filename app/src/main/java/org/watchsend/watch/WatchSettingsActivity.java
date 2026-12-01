@@ -368,8 +368,8 @@ public class WatchSettingsActivity extends Activity {
         addItem(I18nManager.get("manage_acl"), new View.OnClickListener() {
             public void onClick(View v) { manageAcl(); }
         });
-        // 配对二维码（1.13.0）：手表没有摄像头，只能"生成给别人扫"，
-        // 一屏里同时给出地址、端口、指纹和 PIN，比口头念参数靠谱。
+        // 网页地址二维码（1.20.0 改）：以前编码 watchsend://pair?...，除了自家 App 谁都打不开，
+        // 扫码到浏览器只会得到"不支持的协议"。改成 http://ip:port/，任何手机相机扫一下就能进网页端。
         addItem("▦ " + I18nManager.get("pair_qr"), new View.OnClickListener() {
             public void onClick(View v) { showPairQr(); }
         });
@@ -428,17 +428,20 @@ public class WatchSettingsActivity extends Activity {
 
     private String hourLabel(int h) { return (h < 10 ? "0" + h : String.valueOf(h)) + ":00"; }
 
-    /** 配对二维码：内容是可被 WatchSend 手机版/网页端解析的一行 URI，不编码多余隐私。 */
+    /** 网页地址二维码：内容就是本机网页端入口，手机相机扫码直接进页面，不需要装 App。 */
     private void showPairQr() {
         String ip = OldSendService.getLocalIp();
         int port = prefs().getInt("port", 53317);
-        String pin = OldSendService.getPrefBooleanGlobal("use_pin", false) ? prefs().getString("pin_code", "") : "";
-        StringBuilder sb = new StringBuilder("watchsend://pair?v=1");
-        sb.append("&ip=").append(ip);
-        sb.append("&port=").append(port);
-        sb.append("&alias=").append(android.net.Uri.encode(OldSendService.getAlias(this)));
-        if (pin != null && pin.length() > 0) sb.append("&pin=").append(pin);
-        org.watchsend.watch.WebShareQrActivity.show(this, sb.toString());
+        if (ip == null || ip.length() == 0) {
+            android.widget.Toast.makeText(this, I18nManager.get("ipv6_not_found"), android.widget.Toast.LENGTH_SHORT).show();
+            return;
+        }
+        // 网页端没开的话，扫出来是 404，比"协议不支持"更让人困惑，先提醒去开
+        if (!prefs().getBoolean("web_enable", false)) {
+            android.widget.Toast.makeText(this, I18nManager.get("web_off_hint"), android.widget.Toast.LENGTH_SHORT).show();
+            return;
+        }
+        org.watchsend.watch.WebShareQrActivity.show(this, "http://" + ip + ":" + port + "/");
     }
 
     /** 是否已被系统豁免电池优化：判断不了就当没加入，让用户自己去点，不会误报"已完成"。 */
