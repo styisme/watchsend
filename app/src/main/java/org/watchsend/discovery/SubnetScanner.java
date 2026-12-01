@@ -88,7 +88,7 @@ public class SubnetScanner {
     }
 
     private static void probe(String host, int port, int timeoutMs, Callback cb) {
-        // 1) 明文设备
+        // 1) 明文设备（v2 优先，v1 兜底）
         JSONObject info = null;
         String[] fp = new String[1];
         try {
@@ -101,6 +101,24 @@ public class SubnetScanner {
             fp[0] = null;
             try {
                 info = HttpClient.getJson("https://" + host + ":" + port + Protocol.V2_PREFIX + "/info",
+                        null, timeoutMs, fp);
+            } catch (Exception ignored) {
+            }
+        }
+        // 3) 1.17.0：只实现 v1 的老客户端（LocalSend ≤1.x）不认 /v2/info，回退一次 /v1/info。
+        // 这里拿到的 info.version 会是 1.x，后续发送会自动走 v1 的 send-request / send 路径。
+        if (info == null) {
+            fp[0] = null;
+            try {
+                info = HttpClient.getJson("http://" + host + ":" + port + Protocol.V1_PREFIX + "/info",
+                        null, timeoutMs, fp);
+            } catch (Exception ignored) {
+            }
+        }
+        if (info == null) {
+            fp[0] = null;
+            try {
+                info = HttpClient.getJson("https://" + host + ":" + port + Protocol.V1_PREFIX + "/info",
                         null, timeoutMs, fp);
             } catch (Exception ignored) {
             }

@@ -71,7 +71,7 @@ public class Uploader {
                 try {
                     JSONObject body = new JSONObject();
                     body.put("sessionId", sid);
-                    HttpClient.postJson(t.url(Protocol.V2_PREFIX + "/cancel"), body, t.https ? t.certFingerprint : null, 5000, null);
+                    HttpClient.postJson(t.url(Protocol.routeFor(t.version, "cancel")), body, t.https ? t.certFingerprint : null, 5000, null);
                     OldSendService.log("已通知对端取消会话: " + sid);
                 } catch (Exception e) {
                     OldSendService.log("通知取消失败: " + e.getMessage());
@@ -198,7 +198,7 @@ public class Uploader {
         prepareBody.put("info", info); prepareBody.put("files", filesJson);
 
         cb.onProgress("准备上传", 0, totalSize);
-        String prepareUrl = target.url(Protocol.V2_PREFIX + "/prepare-upload");
+        String prepareUrl = target.url(Protocol.routeFor(target.version, "prepare-upload"));
         if (pin != null && pin.length() > 0) prepareUrl += "?pin=" + pin;
 
         // HTTPS：优先用已记住的指纹做固定校验；首次（null）只读一次握手取指纹再落库（TOFU）
@@ -241,7 +241,7 @@ public class Uploader {
             final String fileId = fileIds[i];
             final String token = respFiles.optString(fileId, null);
             if (token == null) continue;
-            final String uploadUrl = target.url(Protocol.V2_PREFIX + "/upload")
+            final String uploadUrl = target.url(Protocol.routeFor(target.version, "upload"))
                     + "?sessionId=" + enc(sessionId) + "&fileId=" + enc(fileId) + "&token=" + enc(token);
 
             // 对端已经有完整同名文件：直接跳过，别为了一份早就收到的文件再占一轮带宽

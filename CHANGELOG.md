@@ -4,6 +4,22 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.17.0] - 2026-12-01
+
+### Added
+- **补齐 LocalSend v1 协议全端点**：以前只注册了 `/v1/info` `/v1/register` `/v1/prepare-upload` `/v1/upload` `/v1/cancel`，而上游 v1 的路径名是 legacy 写法 `send-request` / `send`——老客户端（LocalSend ≤1.x）打过来实际拿的是 404，v1 兼容名存实亡。这版按上游 `api_route_builder.dart` 补齐：v1 侧 `send-request`、`send`、`show`、`prepare-download`、`download` 全部可用，旧名字保留作别名，两条路径都能进。
+- **v1 `show` 端点**：官方服务端从未实现（一直 404），v1 客户端靠它做"有设备要发文件"的提示。这里实现为回自身 info 并放行，既不阻塞对端，也不额外放宽鉴权——真正的接收确认仍由 `prepare-upload` 的 PIN + 接收策略把关。
+- **v1 下载两段**：`/v1/prepare-download` 与 `/v1/download` 与 v2 同构（sessionId + fileId→token），直接复用同一批 handler，老客户端也能反向取件。
+- **发现端 v1 兜底**：子网扫描在 `/v2/info` 失败后回退试 `/v1/info`，纯 v1 设备也能被发现并出现在设备列表里（以前只能靠组播，跨网段就彻底看不到）。
+- **发送端按版本选前缀**：`prepare-upload` / `upload` / `cancel` 不再硬编码 v2 前缀，改为按目标设备 info 里的 version 选择 v1 或 v2 路径。对 1.x 设备现在真的能发出去，遇到 v2 设备行为不变。
+
+### Fixed
+- **PIN 读取兼容 header**：`prepare-upload` 原来只认 query 里的 `?pin=`，部分实现（含个别 v1 客户端）把 PIN 放在 `X-LocalSend-Pin` 头，会被误判成"未提供 PIN"而 401。现在两种都认，校验强度不变。
+
+### Notes
+- 本轮为 MINOR（新增协议版本支持 + 用户可见的兼容改善），`versionCode` 11700。
+- 云主机无 KVM/真机：以上为编译级 + 静态契约校验（路由字符串逐个断言已注册），v1 老客户端的实际互通仍需真机回归。
+
 ## [1.16.0] - 2026-12-01
 
 ### Added
