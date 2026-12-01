@@ -85,6 +85,42 @@ public class TransferStatsActivity extends Activity {
             addRow(rows[i][0], "↑ " + TransferStats.size(s) + "   ↓ " + TransferStats.size(r), isDark);
         }
 
+        // 1.16.0：按设备明细（谁发得最多、谁收得最多），按总流量降序
+        TextView devHead = new TextView(this);
+        devHead.setText(I18nManager.get("dev_stats"));
+        devHead.setTextSize(13);
+        devHead.setTextColor(isDark ? 0xFFAAAAAA : 0xFF666666);
+        devHead.setPadding(dp(12), dp(14), dp(12), dp(6));
+        devHead.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
+        container.addView(devHead);
+
+        String[][] devs = TransferStats.deviceList(this);
+        if (devs.length == 0) {
+            TextView empty = new TextView(this);
+            empty.setText(I18nManager.get("dev_empty"));
+            empty.setTextSize(12);
+            empty.setTextColor(isDark ? 0xFF777777 : 0xFF999999);
+            empty.setPadding(dp(14), dp(8), dp(14), dp(8));
+            empty.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
+            container.addView(empty);
+        }
+        for (int i = 0; i < devs.length && i < 10; i++) {
+            long sc = 0, sb = 0, rc = 0, rb = 0;
+            try {
+                sc = Long.parseLong(devs[i][1]);
+                sb = Long.parseLong(devs[i][2]);
+                rc = Long.parseLong(devs[i][3]);
+                rb = Long.parseLong(devs[i][4]);
+            } catch (Throwable ignored) {}
+            StringBuilder v = new StringBuilder();
+            if (sc > 0) v.append("↑ ").append(sc).append(" · ").append(TransferStats.size(sb));
+            if (rc > 0) {
+                if (v.length() > 0) v.append("   ");
+                v.append("↓ ").append(rc).append(" · ").append(TransferStats.size(rb));
+            }
+            addRow(devs[i][0], v.toString(), isDark);
+        }
+
         Button reset = new Button(this);
         reset.setText(I18nManager.get("stat_reset"));
         reset.setTextSize(15);

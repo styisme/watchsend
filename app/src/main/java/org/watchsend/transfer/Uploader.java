@@ -96,6 +96,29 @@ public class Uploader {
         return new java.util.ArrayList<String>(lastFailedPaths);
     }
 
+    /** 1.16.0：本次传输最后一次失败的归类结果（i18n 键），写进待重发队列。 */
+    private static volatile String lastFailReason = "reason_unknown";
+
+    public static String getLastFailReason() {
+        return lastFailReason;
+    }
+
+    /**
+     * 把异常归类成四类最常见原因。HTTP 状态码没有结构化暴露出来，
+     * 只能从消息文本里认（HttpClient 抛的异常会把状态码拼在 message 里）。
+     */
+    static String classify(Throwable e) {
+        if (e == null) return "reason_unknown";
+        String msg = e.getMessage() == null ? "" : e.getMessage().toLowerCase(java.util.Locale.US);
+        if (e instanceof java.net.SocketTimeoutException || msg.contains("timeout") || msg.contains("timed out")) {
+            return "reason_timeout";
+        }
+        if (msg.contains("507")) return "reason_nospace";
+        if (msg.contains("401") || msg.contains("pin")) return "reason_pin";
+        if (msg.contains("403") || msg.contains("reject")) return "reason_rejected";
+        return "reason_unknown";
+    }
+
     public static void uploadFiles(final Device target, final List<File> files, final ProgressCallback cb) {
         uploadFiles(target, files, null, cb);
     }
@@ -259,6 +282,9 @@ public class Uploader {
                             });
                         } catch (Exception e) {
                             ok = false;
+                            // 1.16.0：留下失败归类，待重发队列里能显示"为什么失败"，
+                            // 而不是只有一句"部分文件上传失败"
+                            lastFailReason = classify(e);
                             OldSendService.log("upload fail (try " + attempt + "): " + f.getName() + " " + e);
                         }
                         if (!ok) {
@@ -288,6 +314,8 @@ public class Uploader {
         android.content.Context statCtx = OldSendService.getContext();
         if (!hasError[0]) {
             org.watchsend.util.TransferStats.addSent(statCtx, totalSent.get());
+            // 1.16.0：按设备记账，方便回看「到底谁发得最多」
+            org.watchsend.util.TransferStats.addSentDev(statCtx, target.alias, totalSent.get());
             org.watchsend.util.AutoCleaner.runIfDue(statCtx);
         }
         if (hasError[0]) {

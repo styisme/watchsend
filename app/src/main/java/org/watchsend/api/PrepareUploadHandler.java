@@ -110,7 +110,7 @@ public class PrepareUploadHandler implements Router.Handler {
             return HttpResponse.status(507);
         }
 
-        UploadSession session = store.create(req.remoteAddress.getHostAddress());
+        UploadSession session = store.create(req.remoteAddress.getHostAddress(), senderAlias);
         JSONObject respFiles = new JSONObject();
         // 1.13.0 发送端断点续传：把"目标位置已存在多少字节"告诉发送方（WatchSend↔WatchSend 才认这个字段，
         // 官方客户端会忽略未知字段）。已有部分比声明大小还大时不复用，按 0 算（接收端会另起 "(1)" 文件）。

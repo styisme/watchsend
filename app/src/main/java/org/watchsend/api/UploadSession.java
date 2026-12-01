@@ -35,6 +35,8 @@ public class UploadSession {
 
     public final String sessionId;
     public final String peerIp;
+    /** 1.16.0：发送方设备名，用于按设备统计与通知文案；旧会话可能为 null。 */
+    public final String peerAlias;
     /** 创建时间，用于过期回收（手表内存有限，避免会话无限堆积）。 */
     public final long createdAt;
     public volatile long lastActiveAt;
@@ -43,8 +45,13 @@ public class UploadSession {
     private final Set<String> done = new HashSet<String>();
 
     public UploadSession(String id, String peer) {
+        this(id, peer, null);
+    }
+
+    public UploadSession(String id, String peer, String alias) {
         this.sessionId = id;
         this.peerIp = peer;
+        this.peerAlias = alias;
         this.createdAt = System.currentTimeMillis();
         this.lastActiveAt = this.createdAt;
     }

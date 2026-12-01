@@ -32,11 +32,24 @@ public class InfoHandler implements Router.Handler {
      * download 表示当前是否提供下载 API；写死 "http"/false 会让
      * 开了加密的设备被对端当成明文设备（官方 2.x 默认 https）。
      */
+    /** 1.16.0：真实安装包版本；取不到时退回 Protocol.VERSION，永远不抛异常。 */
+    private static String appVersion() {
+        try {
+            android.content.Context c = OldSendService.getContext();
+            if (c != null) {
+                return c.getPackageManager().getPackageInfo(c.getPackageName(), 0).versionName;
+            }
+        } catch (Throwable ignored) {}
+        return Protocol.VERSION;
+    }
+
     public static JSONObject selfInfo(String alias) {
         try {
             JSONObject o = new JSONObject();
             o.put("alias", alias == null || alias.length() == 0 ? android.os.Build.MODEL : alias);
-            o.put("version", Protocol.VERSION);
+            // 1.16.0：version 以前读 Protocol.VERSION（硬编码，和真实安装包版本对不上），
+            // 对端据此判断能力会误判，改成从 PackageManager 取实际 versionName。
+            o.put("version", appVersion());
             o.put("deviceModel", "Android " + android.os.Build.VERSION.RELEASE);
             o.put("deviceType", "mobile");
             o.put("fingerprint", Identity.getFingerprint());

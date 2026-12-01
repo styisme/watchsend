@@ -706,7 +706,8 @@ public class TransferActivity extends Activity {
                     java.util.List<String> failed = Uploader.getLastFailedPaths();
                     java.util.List<String> fallback = new java.util.ArrayList<String>();
                     if (failed.isEmpty() && filePaths != null) fallback.addAll(filePaths);
-                    org.watchsend.transfer.ResendQueue.add(this, dev, failed.isEmpty() ? fallback : failed);
+                    org.watchsend.transfer.ResendQueue.add(this, dev, failed.isEmpty() ? fallback : failed,
+                            org.watchsend.transfer.Uploader.getLastFailReason());
                 }
             } catch (Throwable t) {
                 OldSendService.log("待重发入队失败: " + t);

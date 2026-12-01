@@ -607,6 +607,11 @@ public class OldSendService extends Service {
             router.register(V1_PREFIX + "/prepare-upload", new PrepareUploadHandler(store));
             router.register(V1_PREFIX + "/upload", new UploadHandler(store));
             router.register(V1_PREFIX + "/cancel", new CancelHandler(store));
+
+            // 1.16.0：v3 发现接口提前占位（只开放无副作用的 info/register）。
+            // 上游 v3 路由尚未启用，这里不映射上传/下载，避免 v3 客户端跳过 v3 的 nonce 校验走上 v2 逻辑。
+            router.register(Protocol.V3_PREFIX + "/info", new InfoHandler(alias));
+            router.register(Protocol.V3_PREFIX + "/register", new RegisterHandler(alias));
             WebShareHandler webHandler = new WebShareHandler();
             router.register("/", webHandler);
             router.register("/index.html", webHandler);

@@ -222,9 +222,22 @@ public class WatchSettingsActivity extends Activity {
                 prefs().getBoolean("show_checksum", true), saveTo("show_checksum"));
         addSwitch(I18nManager.get("text_history"), I18nManager.get("text_history_desc"),
                 prefs().getBoolean("text_history", true), saveTo("text_history"));
+        // 1.16.0：充电自动接收。关掉时顺手清掉"本次是充电启动"的标记，避免下次拔电误关
+        addSwitch(I18nManager.get("charge_recv"), I18nManager.get("charge_recv_desc"),
+                prefs().getBoolean("charge_recv", false), new SwitchHandler() {
+                    public void onChanged(boolean v) {
+                        prefs().edit().putBoolean("charge_recv", v).commit();
+                        if (!v) org.watchsend.util.ChargeGuard.onSwitchOff(WatchSettingsActivity.this);
+                    }
+                });
         addItem(I18nManager.get("text_history_open"),
                 String.valueOf(org.watchsend.util.TextHistory.count(this)), new View.OnClickListener() {
                     public void onClick(View v) { org.watchsend.watch.TextHistoryActivity.show(WatchSettingsActivity.this); }
+                });
+        // 1.16.0：常用短语模板（发送页「常用短语」里可直接选用）
+        addItem(I18nManager.get("tpl_manage"),
+                String.valueOf(org.watchsend.util.TextTemplates.list(this).size()), new View.OnClickListener() {
+                    public void onClick(View v) { org.watchsend.watch.TextTemplatesActivity.show(WatchSettingsActivity.this); }
                 });
 
         // ── 1.14.0：传输行为开关。默认值都取"不改变现有体验"的一侧，只有通知进度和缩略图默认开

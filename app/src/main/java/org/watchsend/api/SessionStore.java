@@ -18,9 +18,13 @@ public class SessionStore {
     private final Map<String, UploadSession> sessions = new HashMap<String, UploadSession>();
 
     public UploadSession create(String peerIp) {
+        return create(peerIp, null);
+    }
+
+    public UploadSession create(String peerIp, String peerAlias) {
         String id = Long.toHexString(System.currentTimeMillis())
                 + Long.toHexString(Double.doubleToLongBits(Math.random()));
-        UploadSession s = new UploadSession(id, peerIp);
+        UploadSession s = new UploadSession(id, peerIp, peerAlias);
         synchronized (sessions) {
             sweepLocked();
             sessions.put(id, s);

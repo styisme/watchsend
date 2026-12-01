@@ -87,6 +87,13 @@
         </div>
 
         <div id="tab-download" class="card">
+            <!-- 1.16.0：多选打包下载。电脑端收十个文件时不必一个个点 -->
+            <div id="zip-bar" style="display:none; align-items:center; gap:10px; margin-bottom:10px; font-size:13px;">
+                <input type="checkbox" id="zip-all" onclick="toggleZipAll(this.checked)" style="width:18px;height:18px;">
+                <label for="zip-all" style="color:var(--text-sec); cursor:pointer;" data-i18n="web_select">选择</label>
+                <a href="#" class="btn" style="width:auto; margin-left:auto; padding:6px 12px; text-decoration:none; font-size:13px;"
+                   data-i18n="web_zip" onclick="downloadZip(); return false;">打包下载</a>
+            </div>
             <div id="download-list"><p style="text-align:center; color:var(--text-sec); font-size:14px;" data-i18n="loading_files">正在拉取文件列表...</p></div>
         </div>
 
@@ -110,9 +117,9 @@
     <script>
         // ==================== 全 10 语种字典 ====================
         const i18n = {
-            zh: { title: "WatchSend WebShare", sync_clip: "同步手机剪贴板", tab_send: "📤 发文件", tab_recv: "📥 收文件", tab_text: "📝 发文本", drop_title: "点击 / 拖拽 / 粘贴文件", drop_desc: "支持多文件并发、文本自动转 TXT", loading_files: "正在拉取文件列表...", text_placeholder: "在此输入文本，点击发送后，文本将同步到手表剪贴板...", btn_send_text: "发送到手表", phone_prefix: "手机: ", msg_copied: "已复制手机剪贴板内容", msg_clip_err: "浏览器拒绝访问剪贴板", msg_txt_to_file: "已自动将文本转为 TXT 发送", msg_pasted: "已粘贴图片", msg_all_done: "全部传输完成！", msg_no_files: "手表端暂无文件", msg_load_fail: "加载失败", msg_input_empty: "请输入文本", msg_sent_to_watch: "已发送到手表剪贴板", msg_send_fail: "发送失败", msg_net_err: "网络错误", btn_download: "下载", status_done: "✅ 完成", status_fail: "❌ 失败", status_err: "❌ 出错", text_history: "最近发送的文本", btn_refresh: "刷新", log_title: "📄 手表日志（下载）", msg_no_history: "暂无记录", msg_click_to_fill: "已填入输入框" },
+            zh: { title: "WatchSend WebShare", sync_clip: "同步手机剪贴板", tab_send: "📤 发文件", tab_recv: "📥 收文件", tab_text: "📝 发文本", drop_title: "点击 / 拖拽 / 粘贴文件", drop_desc: "支持多文件并发、文本自动转 TXT", loading_files: "正在拉取文件列表...", text_placeholder: "在此输入文本，点击发送后，文本将同步到手表剪贴板...", btn_send_text: "发送到手表", phone_prefix: "手机: ", msg_copied: "已复制手机剪贴板内容", msg_clip_err: "浏览器拒绝访问剪贴板", msg_txt_to_file: "已自动将文本转为 TXT 发送", msg_pasted: "已粘贴图片", msg_all_done: "全部传输完成！", msg_no_files: "手表端暂无文件", msg_load_fail: "加载失败", msg_input_empty: "请输入文本", msg_sent_to_watch: "已发送到手表剪贴板", msg_send_fail: "发送失败", msg_net_err: "网络错误", btn_download: "下载", web_zip: "打包下载", web_select: "选择", status_done: "✅ 完成", status_fail: "❌ 失败", status_err: "❌ 出错", text_history: "最近发送的文本", btn_refresh: "刷新", log_title: "📄 手表日志（下载）", msg_no_history: "暂无记录", msg_click_to_fill: "已填入输入框" },
             zh_TW: { title: "WatchSend WebShare", sync_clip: "同步手機剪貼簿", tab_send: "📤 發檔案", tab_recv: "📥 收檔案", tab_text: "📝 發文字", drop_title: "點擊 / 拖曳 / 貼上檔案", drop_desc: "支援多檔案並行、文字自動轉 TXT", loading_files: "正在拉取檔案列表...", text_placeholder: "在此輸入文字，點擊發送後，文字將同步到手機剪貼簿...", btn_send_text: "發送到手錶", phone_prefix: "手機: ", msg_copied: "已複製手機剪貼簿內容", msg_clip_err: "瀏覽器拒絕存取剪貼簿", msg_txt_to_file: "已自動將文字轉為 TXT 發送", msg_pasted: "已貼上圖片", msg_all_done: "全部傳輸完成！", msg_no_files: "手錶端暫無檔案", msg_load_fail: "載入失敗", msg_input_empty: "請輸入文字", msg_sent_to_watch: "已發送到手錶剪貼簿", msg_send_fail: "發送失敗", msg_net_err: "網路錯誤", btn_download: "下載", status_done: "✅ 完成", status_fail: "❌ 失敗", status_err: "❌ 出錯", text_history: "最近發送的文字", btn_refresh: "重新整理", log_title: "📄 手錶日誌（下載）", msg_no_history: "暫無紀錄", msg_click_to_fill: "已填入輸入框" },
-            en: { title: "WatchSend WebShare", sync_clip: "Sync Phone Clipboard", tab_send: "📤 Send Files", tab_recv: "📥 Receive Files", tab_text: "📝 Send Text", drop_title: "Click / Drag / Paste Files", drop_desc: "Supports multi-file, text auto-converts to TXT", loading_files: "Fetching file list...", text_placeholder: "Type text here, click send to sync to watch clipboard...", btn_send_text: "Send to Watch", phone_prefix: "Phone: ", msg_copied: "Copied phone clipboard", msg_clip_err: "Browser denied clipboard access", msg_txt_to_file: "Text auto-converted to TXT", msg_pasted: "Image pasted", msg_all_done: "All transfers complete!", msg_no_files: "No files on watch", msg_load_fail: "Load failed", msg_input_empty: "Please enter text", msg_sent_to_watch: "Sent to watch clipboard", msg_send_fail: "Send failed", msg_net_err: "Network error", btn_download: "Download", status_done: "✅ Done", status_fail: "❌ Failed", status_err: "❌ Error", text_history: "Recent texts", btn_refresh: "Refresh", log_title: "📄 Watch log (download)", msg_no_history: "Nothing yet", msg_click_to_fill: "Filled in the box" },
+            en: { title: "WatchSend WebShare", sync_clip: "Sync Phone Clipboard", tab_send: "📤 Send Files", tab_recv: "📥 Receive Files", tab_text: "📝 Send Text", drop_title: "Click / Drag / Paste Files", drop_desc: "Supports multi-file, text auto-converts to TXT", loading_files: "Fetching file list...", text_placeholder: "Type text here, click send to sync to watch clipboard...", btn_send_text: "Send to Watch", phone_prefix: "Phone: ", msg_copied: "Copied phone clipboard", msg_clip_err: "Browser denied clipboard access", msg_txt_to_file: "Text auto-converted to TXT", msg_pasted: "Image pasted", msg_all_done: "All transfers complete!", msg_no_files: "No files on watch", msg_load_fail: "Load failed", msg_input_empty: "Please enter text", msg_sent_to_watch: "Sent to watch clipboard", msg_send_fail: "Send failed", msg_net_err: "Network error", btn_download: "Download", web_zip: "Download as ZIP", web_select: "Select", status_done: "✅ Done", status_fail: "❌ Failed", status_err: "❌ Error", text_history: "Recent texts", btn_refresh: "Refresh", log_title: "📄 Watch log (download)", msg_no_history: "Nothing yet", msg_click_to_fill: "Filled in the box" },
             ja: { title: "WatchSend WebShare", sync_clip: "スマホのクリップボードを同期", tab_send: "📤 ファイル送信", tab_recv: "📥 ファイル受信", tab_text: "📝 テキスト送信", drop_title: "クリック / ドラッグ / 貼り付け", drop_desc: "複数ファイル対応、テキストはTXTに変換", loading_files: "ファイルリストを取得中...", text_placeholder: "ここにテキストを入力し、送信するとスマホのクリップボードに同期されます...", btn_send_text: "スマホに送信", phone_prefix: "スマホ: ", msg_copied: "スマホのクリップボードをコピーしました", msg_clip_err: "ブラウザがクリップボードへのアクセスを拒否しました", msg_txt_to_file: "テキストをTXTファイルとして送信します", msg_pasted: "画像を貼り付けました", msg_all_done: "すべての転送が完了しました！", msg_no_files: "スマホ側にファイルがありません", msg_load_fail: "読み込み失敗", msg_input_empty: "テキストを入力してください", msg_sent_to_watch: "スマホのクリップボードに送信しました", msg_send_fail: "送信失敗", msg_net_err: "ネットワークエラー", btn_download: "ダウンロード", status_done: "✅ 完了", status_fail: "❌ 失敗", status_err: "❌ エラー" },
             ko: { title: "WatchSend WebShare", sync_clip: "휴대폰 클립보드 동기화", tab_send: "📤 파일 보내기", tab_recv: "📥 파일 받기", tab_text: "📝 텍스트 보내기", drop_title: "클릭 / 드래그 / 붙여넣기", drop_desc: "다중 파일 지원, 텍스트는 TXT로 자동 변환", loading_files: "파일 목록을 가져오는 중...", text_placeholder: "여기에 텍스트를 입력하고 보내기를 클릭하면 워치 클립보드에 동기화됩니다...", btn_send_text: "워치로 보내기", phone_prefix: "휴대폰: ", msg_copied: "휴대폰 클립보드가 복사되었습니다", msg_clip_err: "브라우저가 클립보드 접근을 거부했습니다", msg_txt_to_file: "텍스트가 TXT로 변환되어 전송됩니다", msg_pasted: "이미지가 붙여넣기 되었습니다", msg_all_done: "모든 전송이 완료되었습니다!", msg_no_files: "워치에 파일이 없습니다", msg_load_fail: "로드 실패", msg_input_empty: "텍스트를 입력하세요", msg_sent_to_watch: "워치 클립보드로 전송되었습니다", msg_send_fail: "전송 실패", msg_net_err: "네트워크 오류", btn_download: "다운로드", status_done: "✅ 완료", status_fail: "❌ 실패", status_err: "❌ 오류" },
             de: { title: "WatchSend WebShare", sync_clip: "Handy-Zwischenablage synchronisieren", tab_send: "📤 Dateien senden", tab_recv: "📥 Dateien empfangen", tab_text: "📝 Text senden", drop_title: "Klicken / Ziehen / Einfügen", drop_desc: "Mehrere Dateien möglich, Text wird in TXT umgewandelt", loading_files: "Dateiliste wird abgerufen...", text_placeholder: "Text hier eingeben, klicken Sie auf Senden, um ihn in die Uhr-Zwischenablage zu kopieren...", btn_send_text: "An Uhr senden", phone_prefix: "Handy: ", msg_copied: "Handy-Zwischenablage kopiert", msg_clip_err: "Browser verweigert Zugriff auf Zwischenablage", msg_txt_to_file: "Text automatisch in TXT umgewandelt", msg_pasted: "Bild eingefügt", msg_all_done: "Alle Übertragungen abgeschlossen!", msg_no_files: "Keine Dateien auf der Uhr", msg_load_fail: "Laden fehlgeschlagen", msg_input_empty: "Bitte Text eingeben", msg_sent_to_watch: "An Uhr-Zwischenablage gesendet", msg_send_fail: "Senden fehlgeschlagen", msg_net_err: "Netzwerkfehler", btn_download: "Herunterladen", status_done: "✅ Fertig", status_fail: "❌ Fehler", status_err: "❌ Fehler" },
@@ -328,12 +335,20 @@
                 if (!r.ok) throw new Error("HTTP " + r.status);
                 return r.json();
             }).then(data => {
-                if(data.length===0) { list.innerHTML = '<p style="text-align:center; color:var(--text-sec); font-size:14px;">' + t('msg_no_files') + '</p>'; return; }
+                if(data.length===0) { document.getElementById('zip-bar').style.display = 'none'; list.innerHTML = '<p style="text-align:center; color:var(--text-sec); font-size:14px;">' + t('msg_no_files') + '</p>'; return; }
                 list.innerHTML = '';
+                document.getElementById('zip-bar').style.display = 'flex';
                 data.forEach(f => {
                     // 1.14.0：改成 DOM 构建 —— 文件名不再拼进 innerHTML（原来文件名里带标签能直接注入脚本），
                     // 同时给图片挂真实缩略图，加载失败或开关关闭时自动退回原图标。
                     const div = document.createElement('div'); div.className = 'file-item';
+                    // 1.16.0：每行一个勾选框；没有 id 的旧条目无法打包，只保留单独下载
+                    if (f.id) {
+                        const ck = document.createElement('input');
+                        ck.type = 'checkbox'; ck.className = 'zip-ck'; ck.value = f.id;
+                        ck.style.cssText = 'width:18px;height:18px;flex-shrink:0;margin-right:2px;';
+                        div.appendChild(ck);
+                    }
                     const icon = document.createElement('div'); icon.className = 'file-icon';
                     if (f.thumb && f.id) {
                         const img = new Image();
@@ -357,6 +372,18 @@
                     list.appendChild(div);
                 });
             }).catch(()=>{ list.innerHTML = '<p style="text-align:center; color:red;">' + t('msg_load_fail') + '</p>'; });
+        }
+
+        // 1.16.0：多选打包下载。只把 id 拼进 query，服务端按 id 找文件，不传路径
+        function toggleZipAll(on) {
+            document.querySelectorAll('.zip-ck').forEach(function (c) { c.checked = !!on; });
+        }
+
+        function downloadZip() {
+            const ids = Array.prototype.slice.call(document.querySelectorAll('.zip-ck:checked')).map(function (c) { return c.value; });
+            if (ids.length === 0) { showToast(t('web_select')); return; }
+            if (ids.length > 60) { showToast('max 60'); return; }
+            location.href = withPin('/web/download/zip?ids=' + encodeURIComponent(ids.join(','));
         }
 
         // 1.15.0：手表上的文本历史（最多 20 条），点一条填回输入框重发

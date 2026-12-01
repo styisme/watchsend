@@ -222,6 +222,8 @@ public class UploadHandler implements Router.Handler {
         OldSendService.log("接收完成: " + entry.fileName + " (" + written + " 字节)");
         org.watchsend.util.TransferNotify.clear();
         org.watchsend.util.TransferStats.addRecv(OldSendService.getContext(), written);
+        // 1.16.0：同步记一份「按设备」的接收账。会话里可能没带 alias（旧客户端/未知设备），兜底成未知设备
+        org.watchsend.util.TransferStats.addRecvDev(OldSendService.getContext(), session.peerAlias, written);
         org.watchsend.util.AutoCleaner.runIfDue(OldSendService.getContext());
         // Android 10+ 落在应用私有目录时，通知媒体库索引，相册/文件管理器才看得见
         FileSaver.publish(target);

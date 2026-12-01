@@ -236,6 +236,69 @@ public class WebShareHandler implements Router.Handler {
             }
         }
         
+        // 打包下载（1.16.0）：?ids=a,b,c 多选打成一个 zip，省得在电脑上一个个点。
+        // 先写进 cache 再以普通文件流返回：ZipOutputStream 不能直接往 HttpResponse 的 InputStream 里写，
+        // 而全量塞 ByteArrayOutputStream 在几十个大文件时会把进程内存打爆。
+        if (req.path.equals("/web/download/zip") && req.method.equalsIgnoreCase("GET")) {
+            Map<String, String> q = req.getQueryParams();
+            String ids = q.get("ids");
+            if (ids == null || ids.length() == 0) return HttpResponse.status(400);
+            java.util.List<File> picked = new java.util.ArrayList<File>();
+            for (String id : ids.split(",")) {
+                if (picked.size() >= 60) break;          // 单次封顶，防止有人拿它当打包机
+                File f = org.watchsend.transfer.DownloadShare.findById(id.trim());
+                if (f != null && f.isFile()) picked.add(f);
+            }
+            if (picked.isEmpty()) return HttpResponse.status(404);
+            File tmp = null;
+            try {
+                File cache = OldSendService.getContext().getCacheDir();
+                tmp = new File(cache, "webzip_" + System.currentTimeMillis() + ".zip");
+                java.util.zip.ZipOutputStream zos = new java.util.zip.ZipOutputStream(
+                        new java.io.BufferedOutputStream(new java.io.FileOutputStream(tmp)));
+                java.util.Set<String> used = new java.util.HashSet<String>();
+                try {
+                    for (File f : picked) {
+                        String rel = org.watchsend.transfer.DownloadShare.relPath(f);
+                        if (rel == null || rel.length() == 0) rel = f.getName();
+                        rel = rel.replace('\\', '/');
+                        while (rel.startsWith("/")) rel = rel.substring(1);
+                        if (rel.contains("..")) rel = f.getName();      // 双保险：绝不让 zip 内出现穿越路径
+                        String entry = rel;
+                        int n = 1;
+                        while (!used.add(entry)) {                      // 同名文件加序号，避免互相覆盖
+                            entry = rel + " (" + (n++) + ")";
+                        }
+                        zos.putNextEntry(new java.util.zip.ZipEntry(entry));
+                        java.io.FileInputStream in = new java.io.FileInputStream(f);
+                        try {
+                            byte[] buf = new byte[8192];
+                            int len;
+                            while ((len = in.read(buf)) > 0) zos.write(buf, 0, len);
+                        } finally {
+                            try { in.close(); } catch (Throwable ignored) {}
+                        }
+                        zos.closeEntry();
+                    }
+                } finally {
+                    try { zos.close(); } catch (Throwable ignored) {}
+                }
+                String stamp = new java.text.SimpleDateFormat("yyyyMMdd-HHmm", java.util.Locale.US)
+                        .format(new java.util.Date());
+                HttpResponse resp = new HttpResponse();
+                resp.contentType = "application/zip";
+                resp.headers.put("Content-Disposition",
+                        "attachment; filename=\"watchsend-" + stamp + ".zip\"");
+                resp.stream = new FileInputStream(tmp);
+                resp.contentLength = tmp.length();
+                return resp;
+            } catch (Throwable t) {
+                OldSendService.log("Web zip error: " + t.getMessage());
+                if (tmp != null) try { tmp.delete(); } catch (Throwable ignored) {}
+                return HttpResponse.status(500);
+            }
+        }
+
         // 下载文件接口
         if (req.path.equals("/web/download") && req.method.equalsIgnoreCase("GET")) {
             Map<String, String> q = req.getQueryParams();

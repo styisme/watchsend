@@ -119,6 +119,22 @@ public class NetworkDiagnoseActivity extends Activity {
         });
         container.addView(again);
 
+        // 1.16.0：诊断报告导出。排障时最烦的是"让对方描述一下"，这里把环境信息与最近日志
+        // 拼成一段现成文本：能分享就分享，没有可分享应用就复制到剪贴板（手表上更常见）。
+        Button export = new Button(this);
+        export.setText(I18nManager.get("diag_export"));
+        export.setTextSize(14);
+        export.setBackground(WatchUiUtils.getPillBackground(this));
+        LinearLayout.LayoutParams elp = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, dp(44));
+        elp.topMargin = dp(8);
+        elp.bottomMargin = dp(8);
+        export.setLayoutParams(elp);
+        export.setOnClickListener(new View.OnClickListener() {
+            public void onClick(View v) { shareReport(); }
+        });
+        container.addView(export);
+
         TextView tip = new TextView(this);
         tip.setText(I18nManager.get("diag_tip"));
         tip.setTextSize(12);
@@ -126,6 +142,55 @@ public class NetworkDiagnoseActivity extends Activity {
         tip.setPadding(dp(16), 0, dp(16), dp(14));
         tip.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
         container.addView(tip);
+    }
+
+    /** 拼诊断报告：环境信息 + 最近 60 行日志。日志取尾部，整包 2000 行发出去没人看。 */
+    private void shareReport() {
+        String report;
+        try {
+            StringBuilder sb = new StringBuilder();
+            sb.append("WatchSend diagnostic report\n");
+            try {
+                android.content.pm.PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
+                sb.append("Version: ").append(pi.versionName).append(" (").append(pi.versionCode).append(")\n");
+            } catch (Throwable ignored) {}
+            sb.append("Device: ").append(android.os.Build.MANUFACTURER).append(" ").append(android.os.Build.MODEL).append("\n");
+            sb.append("Android: ").append(android.os.Build.VERSION.RELEASE)
+                    .append(" (API ").append(android.os.Build.VERSION.SDK_INT).append(")\n");
+            sb.append("Alias: ").append(OldSendService.getAlias(this)).append("\n");
+            sb.append("Service: ").append(OldSendService.isServiceRunning ? "ON" : "OFF").append("\n");
+            sb.append("Port: ").append(prefs().getInt("port", 53317)).append("\n");
+            sb.append("Protocol: ").append(prefs().getBoolean("use_https", false) ? "HTTPS" : "HTTP").append("\n");
+            sb.append("IP: ").append(OldSendService.isServiceRunning ? OldSendService.getLocalIp() : "-").append("\n");
+            sb.append("PIN: ").append(OldSendService.getPrefBooleanGlobal("use_pin", false) ? "on" : "off").append("\n");
+            sb.append("WebShare: ").append(OldSendService.getPrefBooleanGlobal("web_enable", true) ? "on" : "off").append("\n");
+            sb.append("\n--- log (tail) ---\n");
+            String dump = org.watchsend.util.LogRing.dump(this);
+            if (dump != null) {
+                String[] lines = dump.split("\n");
+                int from = Math.max(0, lines.length - 60);
+                for (int i = from; i < lines.length; i++) sb.append(lines[i]).append("\n");
+            }
+            report = sb.toString();
+        } catch (Throwable t) {
+            report = "WatchSend diagnostic report (build failed: " + t.getMessage() + ")";
+        }
+        // 先尝试系统分享；手表上可能没有可分享应用，失败就退回复制剪贴板
+        try {
+            android.content.Intent send = new android.content.Intent(android.content.Intent.ACTION_SEND);
+            send.setType("text/plain");
+            send.putExtra(android.content.Intent.EXTRA_SUBJECT, "WatchSend diagnostic report");
+            send.putExtra(android.content.Intent.EXTRA_TEXT, report);
+            startActivity(android.content.Intent.createChooser(send, I18nManager.get("diag_export")));
+            return;
+        } catch (Throwable ignored) {}
+        try {
+            android.content.ClipboardManager cm =
+                    (android.content.ClipboardManager) getSystemService(android.content.Context.CLIPBOARD_SERVICE);
+            cm.setPrimaryClip(android.content.ClipData.newPlainText("WatchSend diag", report));
+            android.widget.Toast.makeText(this, I18nManager.get("diag_copied"),
+                    android.widget.Toast.LENGTH_SHORT).show();
+        } catch (Throwable ignored) {}
     }
 
     /** 只测本机回环端口：TCP 能连上说明监听是活的，与其他设备/防火墙无关。 */

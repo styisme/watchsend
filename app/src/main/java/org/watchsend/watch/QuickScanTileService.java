@@ -47,7 +47,14 @@ public class QuickScanTileService extends TileService {
                 && !OldSendService.isListeningStopped();
         try {
             tile.setState(running ? Tile.STATE_ACTIVE : Tile.STATE_INACTIVE);
-            tile.setLabel(running ? "WatchSend · ON" : "WatchSend · OFF");
+            // 1.16.0：磁贴兼作状态摘要——有流量时显示今日收发量，没流量时退回 ON/OFF。
+            // 手表上想看一眼「今天到底传了多少」不必解锁进 App。
+            String flow = running ? org.watchsend.util.TransferStats.todayFlow(this) : "";
+            if (flow.length() > 0) {
+                tile.setLabel("WatchSend · " + flow);
+            } else {
+                tile.setLabel(running ? "WatchSend · ON" : "WatchSend · OFF");
+            }
         } catch (Throwable ignored) {}
         try { tile.updateTile(); } catch (Throwable ignored) {}
     }

@@ -145,7 +145,10 @@ public class ResendQueueActivity extends Activity {
         long total = 0;
         for (String p : e.paths) total += new File(p).length();
         TextView meta = new TextView(this);
-        meta.setText(e.paths.size() + " · " + formatSize(total));
+        // 1.16.0：带上失败归类，一眼看出是网络超时还是对端拒绝/空间不足
+        String reason = e.reason == null || e.reason.length() == 0
+                ? "" : " · " + I18nManager.get(e.reason);
+        meta.setText(e.paths.size() + " · " + formatSize(total) + reason);
         meta.setTextSize(12);
         meta.setTextColor(isDark ? 0xFFAAAAAA : 0xFF666666);
         meta.setPadding(0, dp(2), 0, 0);

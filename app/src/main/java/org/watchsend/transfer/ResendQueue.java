@@ -39,6 +39,8 @@ public final class ResendQueue {
     public static final class Entry {
         public Device device;
         public final List<String> paths = new ArrayList<String>();
+        /** 1.16.0：失败归类（i18n 键），老数据/未知时为空串。 */
+        public String reason = "";
 
         public int size() { return paths.size(); }
     }
@@ -48,6 +50,10 @@ public final class ResendQueue {
     }
 
     public static void add(Context ctx, Device device, List<String> failedPaths) {
+        add(ctx, device, failedPaths, null);
+    }
+
+    public static void add(Context ctx, Device device, List<String> failedPaths, String reason) {
         if (ctx == null || device == null || failedPaths == null) return;
         List<String> copied = new ArrayList<String>();
         File dir = new File(ctx.getFilesDir(), DIR);
@@ -75,6 +81,8 @@ public final class ResendQueue {
             if (target.paths.size() >= MAX_FILES) break;
             target.paths.add(p);
         }
+        // 1.16.0：记下这次的失败归类；同设备再次失败会覆盖成最新原因
+        if (reason != null && reason.length() > 0) target.reason = reason;
         save(ctx, all);
         OldSendService.log("已加入待重发: " + copied.size() + " 个文件 → "
                 + (device.alias == null ? device.ip : device.alias));
@@ -100,6 +108,7 @@ public final class ResendQueue {
                 JSONObject d = o.optJSONObject("device");
                 if (d == null) continue;
                 e.device = deviceFromJson(d);
+                e.reason = o.optString("reason", "");
                 JSONArray ps = o.optJSONArray("paths");
                 if (ps != null) {
                     for (int j = 0; j < ps.length(); j++) {
@@ -183,6 +192,7 @@ public final class ResendQueue {
                 JSONArray ps = new JSONArray();
                 for (String p : e.paths) ps.put(p);
                 o.put("paths", ps);
+                if (e.reason != null && e.reason.length() > 0) o.put("reason", e.reason);
                 arr.put(o);
             } catch (Throwable ignored) {}
         }

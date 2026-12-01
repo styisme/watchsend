@@ -422,7 +422,9 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         currentAppendState = isAppend;
         final String[] items = {
             I18nManager.get("file"), I18nManager.get("media"), I18nManager.get("app"),
-            I18nManager.get("folder"), I18nManager.get("text"), I18nManager.get("clipboard")
+            I18nManager.get("folder"), I18nManager.get("text"), I18nManager.get("clipboard"),
+            // 1.16.0：常用短语——常发的 Wi-Fi 密码/地址不用每次在小键盘上重敲
+            I18nManager.get("text_tpl")
         };
         UikitFullListActivity.show(this, I18nManager.get("send_file_title"), items, 5001);
     }
@@ -483,6 +485,38 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
     private void showSendTextDialog(final boolean append) {
         pendingAppend = append;
         UikitFullInputActivity.show(this, I18nManager.get("input_text"), "", null, 5015);
+    }
+
+    /**
+     * 1.16.0：常用短语选择。
+     * 没有短语时直接提示，不弹一个空列表——手表上点来点去很费劲。
+     */
+    private void showTemplatePicker() {
+        java.util.List<String> tpls = org.watchsend.util.TextTemplates.list(this);
+        if (tpls.isEmpty()) {
+            toast(I18nManager.get("tpl_empty"));
+            return;
+        }
+        UikitFullListActivity.show(this, I18nManager.get("text_tpl"),
+                tpls.toArray(new String[tpls.size()]), 5002);
+    }
+
+    /** 把一段文本写成临时 txt 进待发列表，文本输入与短语选择共用这一条路径。 */
+    private void sendTextAsFile(String text) {
+        if (text == null || text.length() == 0) return;
+        try {
+            File f = new File(getCacheDir(), "text_" + System.currentTimeMillis() + ".txt");
+            FileOutputStream fos = new FileOutputStream(f);
+            fos.write(text.getBytes("UTF-8"));
+            fos.close();
+            // 1.15.0 的历史只记用户手打的文本；1.16.0 短语发送也记一条，方便回看
+            try { org.watchsend.util.TextHistory.add(this, text); } catch (Throwable ignored) {}
+            if (!pendingAppend) pendingUris.clear();
+            pendingUris.add(Uri.fromFile(f));
+            onFilesPicked();
+        } catch (Exception e) {
+            toast(I18nManager.get("save_fail"));
+        }
     }
 
     private void sendClipboard(final boolean append) {
@@ -582,7 +616,16 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
                 else if (pos == 3) pickFolder(currentAppendState);
                 else if (pos == 4) showSendTextDialog(currentAppendState);
                 else if (pos == 5) sendClipboard(currentAppendState);
+                else if (pos == 6) showTemplatePicker();
             }
+            return;
+        }
+
+        // 5002 常用短语选择（1.16.0）
+        if (requestCode == 5002 && resultCode == RESULT_OK) {
+            int pos = data.getIntExtra(UikitFullListActivity.EXTRA_RESULT_INDEX, -1);
+            java.util.List<String> tpls = org.watchsend.util.TextTemplates.list(this);
+            if (pos >= 0 && pos < tpls.size()) sendTextAsFile(tpls.get(pos));
             return;
         }
 
@@ -702,14 +745,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         if (requestCode == 5015 && resultCode == RESULT_OK) {
             String text = data.getStringExtra(UikitFullInputActivity.EXTRA_RESULT_TEXT);
             if (text == null || text.length() == 0) return;
-            try {
-                File f = new File(getCacheDir(), "text_" + System.currentTimeMillis() + ".txt");
-                FileOutputStream fos = new FileOutputStream(f);
-                fos.write(text.getBytes("UTF-8")); fos.close();
-                if (!pendingAppend) pendingUris.clear();
-                pendingUris.add(Uri.fromFile(f));
-                onFilesPicked();
-            } catch (Exception e) { toast(I18nManager.get("save_fail")); }
+            sendTextAsFile(text);
             return;
         }
 
