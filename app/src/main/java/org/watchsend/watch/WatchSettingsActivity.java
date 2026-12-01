@@ -379,6 +379,12 @@ public class WatchSettingsActivity extends Activity {
             addItem(I18nManager.get("export_log"), logSummary(), new View.OnClickListener() {
                 public void onClick(View v) { exportLog(); }
             });
+            // 1.18.0：对齐 LocalSend 上游 CHANGELOG 1.19.0「feat: add a copy button to the log screens」
+            // commit 44f48f18 —— 手表上系统分享常常没有可用目标（exportLog 会退到提示），
+            // 复制到剪贴板是最省事的一条路：复制完可以直接在聊天框粘贴发给对方。
+            addItem(I18nManager.get("log_copy"), new View.OnClickListener() {
+                public void onClick(View v) { copyLog(); }
+            });
             addItem(I18nManager.get("clear_logs"), new View.OnClickListener() {
                 public void onClick(View v) {
                     org.watchsend.util.LogRing.clear(WatchSettingsActivity.this);
@@ -728,8 +734,38 @@ private void addSwitch(String label, String subLabel, boolean value, final Switc
         }
     }
 
-    private String pctLabel(int pct) {
-        return String.format(I18nManager.get("pct_fmt"), pct);
+    /**
+     * 复制日志到剪贴板（1.18.0，对齐 LocalSend 上游 1.19.0 的日志页复制按钮）。
+     *
+     * 只放最近 200 行：整份日志可达 256 KB，塞进剪贴板后粘到聊天框会被大部分输入法截断，
+     * 甚至让输入法卡住；200 行足够覆盖一次失败传输的完整上下文。
+     */
+    private void copyLog() {
+        try {
+            String all = org.watchsend.util.LogRing.dump(this);
+            if (all == null || all.length() == 0) {
+                android.widget.Toast.makeText(this, I18nManager.get("log_empty"),
+                        android.widget.Toast.LENGTH_SHORT).show();
+                return;
+            }
+            String[] lines = all.split("\n");
+            int from = lines.length > 200 ? lines.length - 200 : 0;
+            StringBuilder sb = new StringBuilder();
+            for (int i = from; i < lines.length; i++) sb.append(lines[i]).append('\n');
+            android.content.ClipboardManager cm =
+                    (android.content.ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+            if (cm == null) throw new IllegalStateException("no clipboard");
+            cm.setPrimaryClip(android.content.ClipData.newPlainText("WatchSend log", sb.toString()));
+            android.widget.Toast.makeText(this, I18nManager.get("log_copied"),
+                    android.widget.Toast.LENGTH_SHORT).show();
+        } catch (Throwable t) {
+            // 部分 ROM 会限制后台应用写剪贴板，失败时给出明确提示而不是静默
+            android.widget.Toast.makeText(this, I18nManager.get("log_export_hint"),
+                    android.widget.Toast.LENGTH_LONG).show();
+        }
+    }
+
+    private String pctLabel(int pct) {        return String.format(I18nManager.get("pct_fmt"), pct);
     }
 
     private void pickBatteryPct() {

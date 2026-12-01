@@ -65,9 +65,13 @@ public class DeviceAdapter extends BaseAdapter {
         h.info.setText(d.ip + ":" + d.port + " · " + type + (d.https ? " · TLS" : ""));
         h.info.setTextColor(isDark ? 0xFFAAAAAA : 0xFF666666);
 
+        // 1.18.0：对齐 LocalSend 上游 CHANGELOG 1.19.0「feat: show an HTTPS badge in the device
+        // list tile when encryption is enabled」commit 44f48f18 —— 上游的锁标识与收藏星标是
+        // 两个独立标记，可以同时出现；原来这里是 if/else，收藏的加密设备会看不到锁，
+        // 用户会误以为这台设备是明文直连。
         String badge = "";
         if (FavoritesStore.isFavorite(d.identity())) badge = "★";
-        else if (d.https) badge = "🔒";
+        if (d.https) badge += "🔒";
         h.badge.setText(badge);
         h.badge.setTextColor(0xFFF9A825);
         return cv;
