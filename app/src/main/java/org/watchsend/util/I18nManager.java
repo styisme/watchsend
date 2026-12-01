@@ -50,7 +50,8 @@ en.put("dark_mode", "Dark Mode"); en.put("dynamic_color", "Dynamic Color"); en.p
         en.put("interrupted", "Interrupted"); en.put("unknown_device", "Unknown Device");
         en.put("receive_request", "Incoming File Request"); en.put("reject", "Reject");
         en.put("filter_ext_title", "Block dangerous exts"); en.put("manage_acl", "Manage White/Blacklist");
-        en.put("cross_net_title", "Cross-net Transfer"); en.put("cross_net_desc", "No need for same Wi-Fi, geek channel direct connect.");
+        en.put("cross_net_title", "Cross-net Transfer"); en.put("cross_net_desc", "Works on different networks: pick files, share a 6-digit code, peer enters it to receive.");
+        en.put("advanced", "Advanced (IPv6 / NAT / Direct)");
         en.put("upnp_punch", "Auto UPnP"); en.put("direct_mode", "Direct P2P Mode");
         en.put("send_file_title", "Send File"); en.put("recv_file_title", "Receive File");
         en.put("gen_pin_btn", "Select File & Gen PIN"); en.put("input_pin_hint", "Enter 6-digit PIN");
@@ -142,6 +143,9 @@ en.put("dark_mode", "Dark Mode"); en.put("dynamic_color", "Dynamic Color"); en.p
         en.put("sending_percent", "Sending "); en.put("direct_send_done", "Direct send complete!"); en.put("direct_failed", "Direct failed: ");
         en.put("connecting", "Connecting..."); en.put("receiving_prefix", "Receiving... "); en.put("recv_unzipping", "Received, extracting...");
         en.put("recv_done", "Received! Saved to Downloads."); en.put("recv_failed", "Receive failed: ");
+        en.put("encrypting", "Encrypting..."); en.put("decrypting", "Decrypting...");
+        en.put("cancel_transfer", "Cancel"); en.put("cancelled", "Cancelled");
+        en.put("cross_too_big", "Over 8 MB, use LAN/Hotspot instead");
 
 
         en.put("round_screen_opt", "Round Screen Opt"); en.put("round_screen_opt_desc", "Prevent edge cutoff");
@@ -236,8 +240,9 @@ en.put("save_dir_label", "Save to: ");
         en.put("battery_opt_on", "Already whitelisted");
         en.put("battery_opt_off", "Tap to open system settings");
         // 1.13.0 配对二维码
-        en.put("pair_qr", "Pairing QR");
-        en.put("pair_qr_desc", "Scan to pair: address, port and PIN in one code");
+        en.put("pair_qr", "Web Address QR");
+        en.put("pair_qr_desc", "Phone camera scan opens the page");
+        en.put("web_off_hint", "Turn on Web Share first");
         // 1.14.0 传输行为开关 / 统计 / 自检（长尾语言走英文回退）
         en.put("notif_progress", "Progress in notification");
         en.put("notif_progress_desc", "Show file name and percentage during transfers");
