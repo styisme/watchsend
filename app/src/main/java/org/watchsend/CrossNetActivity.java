@@ -490,7 +490,7 @@ public class CrossNetActivity extends Activity {
         currentPin = String.valueOf(pin);
         tvPinDisplay.setText(I18nManager.get("pin_prefix") + currentPin);
         tvPinDisplay.setVisibility(View.VISIBLE);
-        startSend(currentPin);
+        startSendSmart(currentPin);
     }
 
     // ===== 跨网传输层（1.20.0 重写）=====
@@ -502,7 +502,117 @@ public class CrossNetActivity extends Activity {
     private static final int MAX_PLAIN = 8 * 1024 * 1024;
     private volatile boolean cancelFlag = false;
 
-    private void startSend(final String pin) {
+    /**
+     * 跨网发送总入口（1.21.0）：同一个 6 位码，先试直连，直连不通再走中转。
+     * 顺序很重要——直连是满带宽，中转受公共通道限速（实测 30–70 KB/s）；
+     * 但直连依赖 NAT 开洞成功，所以必须有一条一定通的退路，否则用户会以为功能坏了。
+     */
+    private void startSendSmart(final String pin) {
+        isTransferring = true;
+        cancelFlag = false;
+        tvStatus.setText(I18nManager.get("direct_trying"));
+
+        new Thread(new Runnable() {
+            public void run() {
+                try {
+                    // 1) 先公布自己的地址（发送方是主动连出去的一方，本身不需要开洞）
+                    org.watchsend.util.DirectLink.Setup self =
+                            org.watchsend.util.DirectLink.prepareOutbound(53317);
+                    org.watchsend.util.DirectLink.publish(pin, "s", self.cands);
+
+                    // 2) 等对方公布它的地址，最多 20 秒（对方还要开洞，短了会误判）
+                    java.util.List<org.watchsend.util.DirectLink.Cand> peer =
+                            org.watchsend.util.DirectLink.fetch(pin, "r", 15, new org.watchsend.util.DirectLink.CancelFlag() {
+                                public boolean isCancelled() { return cancelFlag; }
+                            });
+                    if (peer.isEmpty()) {
+                        post(I18nManager.get("direct_fallback"));
+                        relaySend(pin);
+                        return;
+                    }
+
+                    // 3) 逐个探活，第一个连得上的就是它
+                    org.watchsend.util.DirectLink.Cand best =
+                            org.watchsend.util.DirectLink.probeFirstReachable(peer, new org.watchsend.util.DirectLink.CancelFlag() {
+                                public boolean isCancelled() { return cancelFlag; }
+                            });
+                    if (best == null) {
+                        post(I18nManager.get("direct_unreachable"));
+                        relaySend(pin);
+                        return;
+                    }
+
+                    // 4) 直连上传：走 LocalSend 的 prepare-upload + upload，对端就是正常的接收流程
+                    post(I18nManager.get("direct_linked"));
+                    java.util.List<File> files = collectPendingFiles();
+                    org.watchsend.model.Device target = new org.watchsend.model.Device();
+                    target.alias = I18nManager.get("direct_peer");
+                    target.ip = org.watchsend.util.DirectLink.stripBrackets(best.host);
+                    target.port = best.port;
+                    target.https = false;
+
+                    org.watchsend.transfer.Uploader.uploadFiles(target, files, new org.watchsend.transfer.Uploader.ProgressCallback() {
+                        public void onProgress(final String stage, final long sent, final long total) {
+                            handler.post(new Runnable() {
+                                public void run() {
+                                    if (total > 0) {
+                                        tvStatus.setText(I18nManager.get("direct_speed_prefix")
+                                                + (sent * 100 / total) + "%");
+                                    }
+                                }
+                            });
+                        }
+                        public void onDone(final boolean ok, final String msg) {
+                            if (ok) {
+                                handler.post(new Runnable() {
+                                    public void run() {
+                                        isTransferring = false;
+                                        tvStatus.setText(I18nManager.get("send_done"));
+                                    }
+                                });
+                            } else {
+                                // 连上了却传失败（比如对端开了 PIN、中途断网）：退回中转，别让用户重来
+                                post(I18nManager.get("direct_failed_fallback"));
+                                relaySend(pin);
+                            }
+                        }
+                    });
+                } catch (Throwable t) {
+                    post(I18nManager.get("direct_fallback"));
+                    relaySend(pin);
+                }
+            }
+        }).start();
+    }
+
+    /** 把已选的 Uri 落到缓存目录，直连上传要求真实文件路径。 */
+    private java.util.List<File> collectPendingFiles() throws Exception {
+        java.util.List<File> files = new java.util.ArrayList<File>();
+        for (Uri uri : pendingUris) {
+            File out = new File(getCacheDir(), queryDisplayName(uri));
+            InputStream is = getContentResolver().openInputStream(uri);
+            FileOutputStream fos = new FileOutputStream(out);
+            byte[] buf = new byte[8192];
+            int n;
+            while ((n = is.read(buf)) > 0) fos.write(buf, 0, n);
+            is.close();
+            fos.close();
+            files.add(out);
+        }
+        return files;
+    }
+
+    /** 把开洞失败的技术原因翻译成用户能照做的一句话（直连失败最怕只说"失败"）。 */
+    private String natReason(String message) {
+        String m = message == null ? "" : message.toLowerCase();
+        if (m.contains("cgnat")) return I18nManager.get("nat_cgnat");
+        if (m.contains("no_upnp_router") || m.contains("no_response")) return I18nManager.get("nat_no_router");
+        if (m.contains("conflict")) return I18nManager.get("nat_conflict");
+        return I18nManager.get("nat_none");
+    }
+
+    /** 中转发送（原来的分片上传），直连失败时兜底。 */
+    private void relaySend(final String pin) {
         isTransferring = true;
         cancelFlag = false;
         tvStatus.setText(I18nManager.get("packing"));
@@ -689,6 +799,14 @@ public class CrossNetActivity extends Activity {
         new Thread(new Runnable() {
             public void run() {
                 try {
+                    // 先开洞并公布地址（1.21.0）：这一步决定对方能不能直连进来。
+                    // 开洞失败不算错误——对方仍可走中转，只是慢；所以只提示，不中断。
+                    org.watchsend.util.DirectLink.Setup self =
+                            org.watchsend.util.DirectLink.prepareInbound(CrossNetActivity.this, 53317, 3600);
+                    org.watchsend.util.DirectLink.publish(pin, "r", self.cands);
+                    post(self.inboundReady ? I18nManager.get("direct_published")
+                            : I18nManager.get("direct_no_hole") + " · " + natReason(self.message));
+
                     String pollUrl = NTFY_URL + pin + "/json?poll=1&since=all";
                     java.util.HashMap<Integer, String> urls = new java.util.HashMap<Integer, String>();
                     int parts = 0;

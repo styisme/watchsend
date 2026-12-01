@@ -146,6 +146,13 @@ en.put("dark_mode", "Dark Mode"); en.put("dynamic_color", "Dynamic Color"); en.p
         en.put("encrypting", "Encrypting..."); en.put("decrypting", "Decrypting...");
         en.put("cancel_transfer", "Cancel"); en.put("cancelled", "Cancelled");
         en.put("cross_too_big", "Over 8 MB, use LAN/Hotspot instead");
+        en.put("direct_trying", "Setting up direct link..."); en.put("direct_fallback", "No peer address, using relay");
+        en.put("direct_unreachable", "Direct link blocked, using relay"); en.put("direct_linked", "Direct link up, sending...");
+        en.put("direct_speed_prefix", "Direct "); en.put("direct_failed_fallback", "Direct failed, using relay");
+        en.put("direct_peer", "Peer (direct)"); en.put("direct_published", "Address published, waiting for peer");
+        en.put("direct_no_hole", "Cannot open port, relay only");
+        en.put("nat_cgnat", "Carrier-grade NAT (100.64/10)"); en.put("nat_no_router", "Router UPnP disabled");
+        en.put("nat_conflict", "Port 53317 already mapped"); en.put("nat_none", "No public address found");
 
 
         en.put("round_screen_opt", "Round Screen Opt"); en.put("round_screen_opt_desc", "Prevent edge cutoff");
