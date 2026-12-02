@@ -57,6 +57,13 @@ public class PrepareUploadHandler implements Router.Handler {
             }
         }
         senderFingerprint = org.watchsend.util.CryptoUtils.normalizeFingerprint(senderFingerprint);
+
+        // 1.22.0 会话核对码（对齐 LocalSend 上游 server/v2.rs 的 prepare-upload 响应，
+        // 我们多一个未声明字段 verify，官方客户端与任何旧版本都会忽略它，兼容性不受影响）。
+        // 值由「本机指纹 + 发送方指纹」算出，发送端用同一算法能算出同样的值：
+        // 发送端一旦发现响应里的 verify 与本地算的不一致，就会中止上传（说明响应被改过）。
+        String sessionCode = org.watchsend.util.SessionCode.of(
+                org.watchsend.protocol.Identity.getFingerprint(), senderFingerprint);
         
         String blacklist = OldSendService.getPrefStringGlobal("blacklist", "");
         if (blacklist.contains(senderFingerprint)) {
@@ -83,7 +90,8 @@ public class PrepareUploadHandler implements Router.Handler {
         boolean autoSave = org.watchsend.util.QuickSave.shouldAutoAccept(senderFingerprint);
         boolean accepted = true;
         if (!autoSave) {
-            accepted = ReceiveManager.askUser(senderAlias, fileCount, previewForAsk);
+            // 1.22.0：把核对码一起交给确认界面，让用户在点头之前就能对一眼
+            accepted = ReceiveManager.askUser(senderAlias, fileCount, previewForAsk, sessionCode);
         } else {
             OldSendService.log("快速保存放行: " + senderAlias + " (mode=" + org.watchsend.util.QuickSave.getMode() + ")");
         }
@@ -159,6 +167,8 @@ public class PrepareUploadHandler implements Router.Handler {
         resp.put("sessionId", session.sessionId);
         resp.put("files", respFiles);
         resp.put("existing", existingObj);
+        // 1.22.0：核对码只在两端都拿得到指纹时才有值；null 就不写，避免出现空字符串被误判
+        if (sessionCode != null && sessionCode.length() > 0) resp.put("verify", sessionCode);
         return HttpResponse.json(resp.toString());
     }
 }

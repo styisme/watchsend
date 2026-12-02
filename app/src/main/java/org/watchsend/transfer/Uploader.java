@@ -35,6 +35,8 @@ public class Uploader {
     private static volatile String activeSessionId;
     /** 1.15.0：本次发送算出的第一个 sha256，完成页拿它显示短校验码。 */
     private static volatile String lastSha256;
+    /** 1.22.0：本次握手算出的会话核对码（两端应显示同一个值）。 */
+    private static volatile String lastSessionCode;
     private static volatile boolean cancelRequested;
     /**
      * 暂停标记（1.13.0）。暂停时写线程原地等待，已发字节不回退、连接不断开；
@@ -52,6 +54,9 @@ public class Uploader {
 
     /** 最近一次发送的 sha256（没有或超限未算时为 null）。 */
     public static String getLastSha256() { return lastSha256; }
+
+    /** 1.22.0：最近一次握手算出的会话核对码；为 null 表示两端指纹不全，无法比对。 */
+    public static String getLastSessionCode() { return lastSessionCode; }
 
     /** 暂停当前发送：写线程在下一个 64KB 块前停住，不关闭连接。 */
     public static void pauseCurrent() { pauseRequested = true; }
@@ -222,6 +227,21 @@ public class Uploader {
             target.certFingerprint = fpOut[0];
         }
         if (resp == null) { cb.onDone(false, "对方拒绝接收"); return; }
+
+        // 1.22.0 核对码校验：对端用「它的指纹 + 我们的指纹」算，我们用「我们的 + 它的」算，
+        // SessionCode 内部按字典序排序，所以两端结果必然相同。
+        // 响应里的 verify 与本地算的不一致，说明这份响应在链路上被改写（或者对方并不是它自称的身份）——
+        // 此时直接中止，不进入上传阶段，避免把文件交给冒名者。
+        String expectCode = org.watchsend.util.SessionCode.of(
+                org.watchsend.protocol.Identity.getFingerprint(), target.identity());
+        String remoteCode = resp.optString("verify", "");
+        if (expectCode != null && remoteCode.length() > 0 && !expectCode.equals(remoteCode)) {
+            OldSendService.log("核对码不一致，中止上传: 本地 " + expectCode + " / 对端 " + remoteCode);
+            cb.onDone(false, "CODE_MISMATCH");
+            return;
+        }
+        lastSessionCode = expectCode != null ? expectCode : remoteCode;
+        if (lastSessionCode != null) OldSendService.log("会话核对码: " + lastSessionCode);
         String sessionId = resp.optString("sessionId", null);
         activeSessionId = sessionId;
         JSONObject respFiles = resp.optJSONObject("files");

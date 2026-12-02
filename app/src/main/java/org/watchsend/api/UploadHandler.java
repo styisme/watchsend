@@ -228,8 +228,13 @@ public class UploadHandler implements Router.Handler {
         // Android 10+ 落在应用私有目录时，通知媒体库索引，相册/文件管理器才看得见
         FileSaver.publish(target);
         // 完成通知带“打开/分享”，手表上不必再翻相册找文件（1.12.0）
+        // 1.22.0：安装包单独走一套文案。手表屏幕小，一条"已收到"很容易让人顺手点开安装，
+        // 这里把"这是安装包、先确认来源"直接写进通知正文，比事后解释有用。
+        String lowerName = entry.fileName == null ? "" : entry.fileName.toLowerCase();
+        boolean isPackage = lowerName.endsWith(".apk") || lowerName.endsWith(".apks")
+                || lowerName.endsWith(".xapk");
         org.watchsend.util.ReceiveNotifier.notifyDone(OldSendService.getContext(),
-                entry.fileName, target.getAbsolutePath());
+                entry.fileName, target.getAbsolutePath(), isPackage);
         OldSendService.getContext().sendBroadcast(new android.content.Intent("org.watchsend.TRANSFER_DONE").putExtra("ok", true).putExtra("savedFile", target.getAbsolutePath()));
 
         // 记录到历史：时分跟随系统 12/24 小时制（对齐 LocalSend 1.19.0 的时间格式项）

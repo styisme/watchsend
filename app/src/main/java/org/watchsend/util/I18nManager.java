@@ -50,6 +50,12 @@ en.put("dark_mode", "Dark Mode"); en.put("dynamic_color", "Dynamic Color"); en.p
         en.put("interrupted", "Interrupted"); en.put("unknown_device", "Unknown Device");
         en.put("receive_request", "Incoming File Request"); en.put("reject", "Reject");
         en.put("filter_ext_title", "Block dangerous exts"); en.put("manage_acl", "Manage White/Blacklist");
+        // 1.22.0：会话核对码 / 安装包提醒 / 移动网络提醒。dex 里的英文是最终兜底，
+        // 其余语言在 assets/i18n/pack.bin 里（tools/pack_i18n.py 追加）。
+        en.put("session_code_title", "Verify code"); en.put("session_code_hint", "Must match the 4 digits on the other screen");
+        en.put("session_code_mismatch", "Verify code mismatch, stopped — possible impersonation");
+        en.put("recv_package_title", "Install package received"); en.put("recv_package_hint", "Confirm the source before installing");
+        en.put("mobile_data_warn", "Sending %s over mobile data");
         en.put("cross_net_title", "Cross-net Transfer"); en.put("cross_net_desc", "Works on different networks: pick files, share a 6-digit code, peer enters it to receive.");
         en.put("advanced", "Advanced (IPv6 / NAT / Direct)");
         en.put("upnp_punch", "Auto UPnP"); en.put("direct_mode", "Direct P2P Mode");

@@ -42,6 +42,9 @@ public class TransferActivity extends Activity {
     public static final String ACTION_UPDATE_PROGRESS = "org.watchsend.UPDATE_PROGRESS";
     public static final String ACTION_TRANSFER_DONE = "org.watchsend.TRANSFER_DONE";
 
+    /** 1.22.0：非 Wi-Fi 下发送超过这个量就提醒一次流量（不拦截，只提示）。 */
+    private static final long MOBILE_WARN_BYTES = 20L * 1024L * 1024L;
+
     private int mode;
     private Device targetDevice;
     /** 一对多广播时的目标设备（长度 > 1 才走广播分支）。 */
@@ -209,6 +212,29 @@ public class TransferActivity extends Activity {
         }
         desc.setPadding(0, dp(8), 0, 0);
         card.addView(desc);
+
+        // 1.22.0：会话核对码。发送端屏幕上会显示同一串 4 位数字，
+        // 两张屏幕对着看一眼就知道这次连接有没有被人插在中间。
+        // 拿不到码（对端没提供指纹）时这一行不显示，绝不显示"看起来已校验"的假码。
+        String sessionCode = intent.getStringExtra("sessionCode");
+        if (sessionCode != null && sessionCode.length() > 0) {
+            TextView tvCode = new TextView(this);
+            tvCode.setText(I18nManager.get("session_code_title") + "  " + sessionCode);
+            tvCode.setTextColor(colorAccent);
+            tvCode.setTextSize(13);
+            tvCode.setTypeface(null, Typeface.BOLD);
+            tvCode.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
+            tvCode.setPadding(0, dp(6), 0, 0);
+            card.addView(tvCode);
+
+            TextView tvCodeHint = new TextView(this);
+            tvCodeHint.setText(I18nManager.get("session_code_hint"));
+            tvCodeHint.setTextColor(colorSec);
+            tvCodeHint.setTextSize(9);
+            tvCodeHint.setGravity(org.watchsend.uikit.RtlSupport.startGravity());
+            card.addView(tvCodeHint);
+        }
+
         container.addView(card);
 
         addSection(I18nManager.get("action"));
@@ -257,6 +283,22 @@ public class TransferActivity extends Activity {
             broadcastDevices = (java.util.ArrayList<Device>) extraDevices;
         }
         filePaths = intent.getStringArrayListExtra("files");
+
+        // 1.22.0 发送端核对码：用「本机指纹 + 对端身份」本地先算一遍，
+        // 与接收端确认页显示的是同一串数字。Uploader 在握手时会用同一算法核对响应里的 verify，
+        // 不一致就中止上传——这里显示的码本身就是那次核对的预期值。
+        String selfCode = org.watchsend.util.SessionCode.of(
+                org.watchsend.protocol.Identity.getFingerprint(),
+                targetDevice == null ? null : targetDevice.identity());
+        if (selfCode != null) {
+            TextView tvCode = new TextView(this);
+            tvCode.setText(I18nManager.get("session_code_title") + "  " + selfCode);
+            tvCode.setTextColor(colorAccent);
+            tvCode.setTextSize(11);
+            tvCode.setGravity(Gravity.CENTER_HORIZONTAL);
+            tvCode.setPadding(0, dp(4), 0, dp(2));
+            container.addView(tvCode);
+        }
 
         addSection(I18nManager.get("current_file"));
         
@@ -511,6 +553,15 @@ public class TransferActivity extends Activity {
             totalSize += new File(path).length();
         }
 
+        // 1.22.0 移动网络提醒：接收侧早就有「仅 Wi-Fi」闸门（NetGuard），发送侧却什么都不说。
+        // 手表常常挂在手机热点以外的蜂窝网上，几百兆发出去用户当月才看到账单。
+        // 这里只在「当前不在 Wi-Fi 且总量超过 20 MB」时提示一次，不拦截——
+        // 用户既然点了发送，多半就是知道自己在干什么，提醒到位即可。
+        if (!org.watchsend.util.NetGuard.isOnWifi(this) && totalSize >= MOBILE_WARN_BYTES) {
+            Toast.makeText(this, String.format(I18nManager.get("mobile_data_warn"), formatSize(totalSize)),
+                    Toast.LENGTH_LONG).show();
+        }
+
         if (broadcastDevices != null && broadcastDevices.size() > 1) {
             showTransferNotification();
             startBroadcastUpload(files);
@@ -527,14 +578,17 @@ public class TransferActivity extends Activity {
                                 if (!isDone) {
                                     long accumulated = 0;
                                     String currentName = files.get(0).getName();
-                                    for (File f : files) {
-                                        accumulated += f.length();
+                                    int idx = 0;
+                                    // 1.22.0：顺便算出这是第几个文件，交给 updateProgress 拼序号
+                                    for (int i = 0; i < files.size(); i++) {
+                                        accumulated += files.get(i).length();
                                         if (sent <= accumulated) {
-                                            currentName = f.getName();
+                                            currentName = files.get(i).getName();
+                                            idx = i + 1;
                                             break;
                                         }
                                     }
-                                    updateProgress(sent, total, currentName);
+                                    updateProgress(sent, total, currentName, idx, files.size());
                                 }
                             }});
                         }
@@ -543,6 +597,12 @@ public class TransferActivity extends Activity {
                                 if (!ok && msg != null && msg.contains("PIN_REQUIRED") && devicePin == null) {
                                     requestPin();
                                     return;
+                                }
+                                // 1.22.0：核对码对不上不是网络问题，必须说清楚是安全拦截，
+                                // 否则用户会以为是信号差，反复重试
+                                if (!ok && msg != null && msg.contains("CODE_MISMATCH")) {
+                                    Toast.makeText(TransferActivity.this,
+                                            I18nManager.get("session_code_mismatch"), Toast.LENGTH_LONG).show();
                                 }
                                 if (!isDone) transferDone(ok); 
                             }});
@@ -661,6 +721,16 @@ public class TransferActivity extends Activity {
     }
 
     private void updateProgress(long current, long total, String fileName) {
+        updateProgress(current, total, fileName, 0, 0);
+    }
+
+    /**
+     * @param index      当前发的是第几个文件（从 0 开始），批量发送时显示成 "2/5 · name"
+     * @param totalCount 本次一共几个文件；0 表示不显示序号
+     * 1.22.0：多文件发送原来只显示文件名，一屏看不出"还剩几个"，
+     * 文件名前缀带上序号后不用再滑到队列页去数。
+     */
+    private void updateProgress(long current, long total, String fileName, int index, int totalCount) {
         if (isDone) return;
         if (UikitConfig.isLowPerf(this) && total > 0) {
             // 低性能设备上进度回调可能每几十毫秒一次，全量重绘会让传输页自己拖慢传输；
@@ -676,7 +746,9 @@ public class TransferActivity extends Activity {
         String speedStr = org.watchsend.util.SizeFmt.speed((long) speed);
         
         tvFileIcon.setText(getIconForFile(fileName));
-        tvFileName.setText(fileName);
+        tvFileName.setText((index > 0 && totalCount > 1)
+                ? (index + "/" + totalCount + " · " + fileName)
+                : fileName);
         
         if (total > 0) {
             int pct = (int) (current * 100 / total);

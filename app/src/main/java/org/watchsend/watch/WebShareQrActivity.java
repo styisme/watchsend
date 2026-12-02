@@ -69,6 +69,15 @@ public class WebShareQrActivity extends Activity {
         url = getIntent().getStringExtra(EXTRA_URL);
         if (url == null) url = "http://" + org.watchsend.OldSendService.getLocalIp() + ":53317";
 
+        // 1.22.0：这一页就是为了让对方扫码，屏幕一灭二维码就白给了。
+        // 常亮 + 只在窗口内提亮（不写系统亮度设置），观察者视角也是"屏幕亮着才好扫"。
+        WatchHardwareUtils.keepScreenOn(this, true);
+        try {
+            android.view.WindowManager.LayoutParams lp = getWindow().getAttributes();
+            lp.screenBrightness = 0.9f;
+            getWindow().setAttributes(lp);
+        } catch (Throwable ignored) {}
+
         LinearLayout container = (LinearLayout) findViewById(R.id.settings_container);
         ScrollView scroll = (ScrollView) findViewById(R.id.settings_scroll);
         if (scroll != null) {
@@ -190,5 +199,17 @@ public class WebShareQrActivity extends Activity {
         // 开启“软件内返回”时吞掉返回键，交给界面内横滑退出；关闭时交回系统
         if (org.watchsend.uikit.BackGate.handleBack(this)) return;
         super.onBackPressed();
+    }
+
+    @Override
+    protected void onDestroy() {
+        // 窗口亮度改回 -1 交还系统：这一页提亮是临时的，离开就该恢复用户自己的设置
+        try {
+            android.view.WindowManager.LayoutParams lp = getWindow().getAttributes();
+            lp.screenBrightness = -1f;
+            getWindow().setAttributes(lp);
+        } catch (Throwable ignored) {}
+        WatchHardwareUtils.keepScreenOn(this, false);
+        super.onDestroy();
     }
 }
