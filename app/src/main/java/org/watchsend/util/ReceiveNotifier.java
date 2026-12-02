@@ -25,6 +25,14 @@ public final class ReceiveNotifier {
     private ReceiveNotifier() {}
 
     public static void notifyDone(Context ctx, String fileName, String path) {
+        notifyDone(ctx, fileName, path, false);
+    }
+
+    /**
+     * @param isPackage 1.22.0：收到的是 apk/apks/xapk 时单独走一套文案。
+     *                  手表上一条"已收到"很容易被顺手点开，安装包必须在通知里就说清是什么、要不要装。
+     */
+    public static void notifyDone(Context ctx, String fileName, String path, boolean isPackage) {
         if (ctx == null || path == null) return;
         try {
             NotificationManager nm = (NotificationManager) ctx.getSystemService(Context.NOTIFICATION_SERVICE);
@@ -54,10 +62,16 @@ public final class ReceiveNotifier {
                     ? new Notification.Builder(ctx, channelId)
                     : new Notification.Builder(ctx);
             b.setSmallIcon(android.R.drawable.stat_sys_download_done)
-                    .setContentTitle(org.watchsend.util.I18nManager.get("recv_completed"))
+                    .setContentTitle(I18nManager.get(isPackage ? "recv_package_title" : "recv_completed"))
                     .setContentText(fileName == null ? "" : fileName)
                     .setAutoCancel(true)
                     .setContentIntent(openPi);
+            if (isPackage) {
+                // 长文本放不下就折行：手表通知可展开，展开后能看到这句提醒
+                Notification.BigTextStyle big = new Notification.BigTextStyle();
+                big.bigText((fileName == null ? "" : fileName) + "\n" + I18nManager.get("recv_package_hint"));
+                if (Build.VERSION.SDK_INT >= 16) b.setStyle(big);
+            }
             if (Build.VERSION.SDK_INT >= 16) {
                 b.addAction(android.R.drawable.ic_menu_view, I18nManager.get("open_file"), openPi);
                 b.addAction(android.R.drawable.ic_menu_share, I18nManager.get("share_file"), sharePi);

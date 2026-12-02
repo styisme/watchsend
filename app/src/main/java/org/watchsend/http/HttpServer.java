@@ -36,27 +36,109 @@ public class HttpServer {
     private final AtomicInteger total = new AtomicInteger(0);
     private final Map<String, Integer> perIp = new HashMap<String, Integer>();
 
+    /** 1.22.0：本次监听是否拿到了 IPv6 双栈（false 表示只有 IPv4）。 */
+    private volatile boolean dualStack;
+    /** 双栈自检期间的时间窗：这个窗口内的本机回环探测连接直接丢弃，避免在日志里刷错误。 */
+    private volatile long probeUntil;
+
     public HttpServer(int port, Router router, SSLContext sslContext) {
         this.port = port;
         this.router = router;
         this.sslContext = sslContext;
     }
 
+    private ServerSocket createServerSocket() throws IOException {
+        if (sslContext != null) return sslContext.getServerSocketFactory().createServerSocket();
+        return new ServerSocket();
+    }
+
+    /** 设置项 ipv6_dual（默认开）：关掉就回到纯 IPv4 监听，给个别机型留后路。 */
+    public static boolean isDualStackEnabled() {
+        return org.watchsend.OldSendService.getPrefBooleanGlobal("ipv6_dual", true);
+    }
+
     public void start() throws IOException {
         running = true;
-        if (sslContext != null) {
-            server = sslContext.getServerSocketFactory().createServerSocket();
-        } else {
-            server = new ServerSocket();
-        }
+        // 1.22.0：先试 IPv6 双栈，失败或被自检证明丢了 IPv4 才回退，回退路径与 1.21.1 完全一致
+        if (isDualStackEnabled() && startDualStack()) return;
+        startV4Only();
+    }
+
+    private void startV4Only() throws IOException {
+        running = true;
+        server = createServerSocket();
         server.setReuseAddress(true);
         server.bind(new InetSocketAddress(port));
+        dualStack = false;
+        acceptLoop();
+        OldSendService.log("监听: IPv4 端口 " + port);
+    }
 
+    /**
+     * IPv6 双栈监听。
+     *
+     * 为什么不是"两个 socket 各绑一栈"：Linux 默认 bindv6only=0，只绑 0.0.0.0 的那个 socket
+     * 不接受 IPv6 连接，而再绑一个 "::" 又会和已有的 0.0.0.0 冲突（EADDRINUSE）。
+     * 所以只能反过来：直接绑 "::"，让内核把 IPv4-mapped 连接一起交上来。
+     *
+     * 但个别内核是 bindv6only=1，那样绑 "::" 会悄悄丢掉 IPv4——局域网的主要玩法就没了。
+     * 因此绑完必须自检：真去连一次 127.0.0.1，连不通就立刻 close 并回退。
+     * 自检走的是本机回环，不影响外部设备。
+     */
+    private boolean startDualStack() {
+        ServerSocket s6 = null;
+        try {
+            s6 = createServerSocket();
+            s6.setReuseAddress(true);
+            s6.bind(new InetSocketAddress(java.net.InetAddress.getByName("::"), port));
+        } catch (Throwable t) {
+            if (s6 != null) {
+                try { s6.close(); } catch (Throwable ignored) {}
+            }
+            OldSendService.log("IPv6 绑定失败，改用 IPv4: " + t.getMessage());
+            return false;
+        }
+        server = s6;
+        dualStack = true;
+        acceptLoop();
+
+        probeUntil = System.currentTimeMillis() + 3000L;
+        boolean v4ok = probeLoopbackV4(port);
+        if (v4ok) {
+            OldSendService.log("监听: IPv6 双栈 :: 端口 " + port);
+            return true;
+        }
+        OldSendService.log("双栈绑定后 IPv4 不可达，回退为仅 IPv4");
+        stop();
+        return false;
+    }
+
+    /** 本机 IPv4 回环连接探测：只证明"127.0.0.1 能不能连到这个端口"。 */
+    private boolean probeLoopbackV4(int port) {
+        Socket s = null;
+        try {
+            s = new Socket();
+            s.connect(new InetSocketAddress(java.net.InetAddress.getByName("127.0.0.1"), port), 800);
+            return true;
+        } catch (Throwable t) {
+            return false;
+        } finally {
+            try { if (s != null) s.close(); } catch (Throwable ignored) {}
+        }
+    }
+
+    private void acceptLoop() {
         Thread t = new Thread(new Runnable() {
             public void run() {
                 while (running) {
                     try {
                         final Socket s = server.accept();
+                        // 双栈自检的那一次回环连接：静默丢弃，别在日志里留一条假的连接错误
+                        if (s.getInetAddress() != null && s.getInetAddress().isLoopbackAddress()
+                                && System.currentTimeMillis() < probeUntil) {
+                            try { s.close(); } catch (Throwable ignored) {}
+                            continue;
+                        }
                         final String ip = s.getInetAddress() == null ? "" : s.getInetAddress().getHostAddress();
                         if (!acquire(ip)) {
                             reject(s);
