@@ -109,10 +109,50 @@ def add_words(segs, words):
     return added
 
 
+def set_words(segs, words):
+    """给（可能已存在的）键在指定语言段写入译文。
+
+    words: [{"key": "...", "values": {"de": "...", "fr": "..."}}]
+    与 add_words 的区别：add_words 只处理新键，且只认 en/zh；本函数可改任意语言段，
+    已存在的键会被就地覆盖，用来补齐某一种语言的缺失词条。
+    返回 [(语言代码, 键), ...]
+    """
+    kl = key_lines(segs)
+    idx_of = {k: i for i, k in enumerate(kl)}
+    changed = []
+    for w in words:
+        k = w["key"]
+        if k not in idx_of:
+            idx = len(kl)
+            kl.append(k)
+            idx_of[k] = idx
+            seg(segs, "keys")[1] = ("\n".join(kl) + "\n").encode("utf-8")
+            print("新增键:", k)
+        idx = idx_of[k]
+        for code, text in (w.get("values") or {}).items():
+            s = seg(segs, code)
+            if s is None:
+                print("跳过（无此语言段）:", code)
+                continue
+            lines = [ln for ln in s[1].decode("utf-8").rstrip("\n").split("\n") if ln]
+            hit = False
+            for j, ln in enumerate(lines):
+                if "\t" in ln and ln.split("\t", 1)[0] == str(idx):
+                    lines[j] = "%d\t%s" % (idx, text)
+                    hit = True
+                    break
+            if not hit:
+                lines.append("%d\t%s" % (idx, text))
+            s[1] = ("\n".join(lines) + "\n").encode("utf-8")
+            changed.append((code, k))
+    return changed
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dump", action="store_true")
     ap.add_argument("--add-json")
+    ap.add_argument("--set-json")
     ap.add_argument("--add-key")
     ap.add_argument("--en", default="")
     ap.add_argument("--zh", default="")
@@ -127,6 +167,15 @@ def main():
         print("键数:", len(key_lines(segs)))
         for code, data in segs:
             print("  %-8s %7d B" % (code, len(data)))
+        return
+
+    if a.set_json:
+        words = json.load(open(a.set_json, encoding="utf-8"))
+        changed = set_words(segs, words)
+        save(path, segs)
+        langs = sorted({c for c, _ in changed})
+        print("已写入 %d 条，涉及语言: %s" % (len(changed), ", ".join(langs)))
+        print("新文件大小:", os.path.getsize(path), "B")
         return
 
     if a.add_json:
