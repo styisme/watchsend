@@ -4,6 +4,23 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.22.4] - 2026-12-06
+
+### Fixed
+- **未知扩展名的文件点「打开」必然失败**（对齐 LocalSend 上游 `app/android/app/src/main/kotlin/org/localsend/localsend_app/FileOpener.kt` commit `033d975`）：过去接收页对非 APK 一律用 `*/*` 交给系统，历史记录页硬写 `application/*`（这甚至不是合法 MIME），两者都等于放弃类型，很多查看器因此不匹配。现在统一走「扩展名表 → provider 上报类型（排除 `application/octet-stream`）→ `*/*`」三级推断，并在第一个类型无人处理时自动用 `*/*` 再试一次。
+- **发送侧 `fileType` 只认 5 种扩展名**：`.zip`、`.pdf`、`.docx`、`.conf`、`.log` 等一律上送 `application/octet-stream`，对方（桌面端 LocalSend）只能显示通用图标。现改用与打开逻辑同一张表（上游 `FileOpener.kt` 的 when 分支逐条照抄），收发两侧对同一文件名的类型判断终于一致；表里没有的仍回 `application/octet-stream`，不编造对方不认的类型。
+
+### Changed
+- `FileProviderEx.getType()` 也改走这张表（表优先、系统 `MimeTypeMap` 次之、最后 `octet-stream`），避免通过 `content://` 取类型时又退回「谁也打不开」的结果。
+- 四处打开入口（接收完成页、历史记录、通知「打开」、已收文件列表）收敛到新增的 `util/MimeOpen`，行为一致、`file://`→`content://` 的 Android 7+ 约束不变。
+
+### Notes
+- 新增两个类：`util/MimeTypes.java`（扩展名表）、`util/MimeOpen.java`（推断 + 兜底打开），不引依赖、不加权限、不起服务。
+- 键数仍为 529，未新增 i18n 词条（提示复用既有 `cannot_open` / `open_file`）。
+- 静态自检：`MimeTypes.byExtension` 12 组用例（含大写扩展名、多级路径、目录名带点、无扩展名、`null`）全部通过；`gradle assembleRelease --no-daemon` 通过。
+- 无真机验证：仅编译级与静态级验证，实际「某类文件有没有对应查看器」需在手表上确认。
+- PATCH，`versionCode` 12204。
+
 ## [1.22.3] - 2026-12-05
 
 ### Changed

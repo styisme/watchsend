@@ -905,19 +905,11 @@ public class TransferActivity extends Activity {
                                 }
                             }
 
-                            try {
-                                Intent i = new Intent(Intent.ACTION_VIEW);
-                                // Android 7+ 传 file:// 会抛 FileUriExposedException，必须走 content://
-                                android.net.Uri uri = org.watchsend.util.SafeFileUri.uriFor(TransferActivity.this, recvFile);
-                                if (isApk) {
-                                    i.setDataAndType(uri, "application/vnd.android.package-archive");
-                                } else {
-                                    i.setDataAndType(uri, "*/*");
-                                }
-                                i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
-                                startActivity(i);
-                            } catch (Exception ignored) {
-                                Toast.makeText(TransferActivity.this, "Cannot open", Toast.LENGTH_SHORT).show();
+                            // 打开文件：类型推断与兜底统一走 util/MimeOpen
+                            // （对齐 LocalSend 上游 FileOpener.kt commit 033d975：扩展名表 → provider → "*\/*"）。
+                            // 之前这里对所有非 APK 一律 "*\/*"，等于放弃了类型，很多查看器因此不认这个 Intent。
+                            if (!org.watchsend.util.MimeOpen.view(TransferActivity.this, recvFile)) {
+                                Toast.makeText(TransferActivity.this, I18nManager.get("cannot_open"), Toast.LENGTH_SHORT).show();
                             }
                         }
                     });

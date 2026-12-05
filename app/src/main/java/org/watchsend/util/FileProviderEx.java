@@ -107,16 +107,19 @@ public class FileProviderEx extends ContentProvider {
     public String getType(Uri uri) {
         String path = decode(uri);
         if (path == null) return null;
+        // 先查本地扩展名表（对齐 LocalSend 上游 FileOpener.kt commit 033d975：
+        // 表优先，因为系统 MimeTypeMap 对 .conf/.md 之类常常给不出类型），
+        // 表里没有再用系统 MimeTypeMap，最后才给 octet-stream。
+        String byTable = MimeTypes.byExtension(path);
+        if (byTable != null) return byTable;
         String lower = path.toLowerCase();
-        if (lower.endsWith(".apk")) return "application/vnd.android.package-archive";
-        if (lower.endsWith(".jpg") || lower.endsWith(".jpeg")) return "image/jpeg";
-        if (lower.endsWith(".png")) return "image/png";
-        if (lower.endsWith(".pdf")) return "application/pdf";
-        if (lower.endsWith(".txt")) return "text/plain";
-        if (lower.endsWith(".mp4")) return "video/mp4";
-        String ext = lower.substring(lower.lastIndexOf('.') + 1);
-        String mime = android.webkit.MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext);
-        return mime == null ? "application/octet-stream" : mime;
+        int slash = lower.lastIndexOf('/');
+        String name = slash >= 0 ? lower.substring(slash + 1) : lower;
+        int dot = name.lastIndexOf('.');
+        String ext = dot >= 0 ? name.substring(dot + 1) : "";
+        String mime = ext.length() == 0 ? null
+                : android.webkit.MimeTypeMap.getSingleton().getMimeTypeFromExtension(ext);
+        return mime == null ? MimeTypes.OCTET : mime;
     }
 
     @Override
