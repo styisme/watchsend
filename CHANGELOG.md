@@ -4,6 +4,19 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.22.6] - 2026-12-06
+
+### Changed
+- **1.22.5 新增的两条文案补齐到 52 种语言**。上一版为了尽快修闪退，`home_hint`（首页「同一 Wi-Fi 用浏览器打开，与 ADB 无关」）与 `start_failed`（「启动失败，请查看日志」）只写了中英文，其余语言回落英文——界面不会出现裸键，但非英文用户会看到一段英文小字。本次按键逐语言补齐 51 份译文，`I18nManager` 的回落链路仍是兜底而非补偿。
+- **首页提示再压缩一截**：原文 `Open this address in a browser on the same Wi-Fi. Not ADB.` 在 9sp 上会折成两三行、把状态卡撑高；改为 `Open in browser, same Wi-Fi. Not ADB`，中文同步改为「同一 Wi-Fi 下用浏览器打开，与 ADB 无关」。圆屏手表的横向空间比字数更紧张，短句比完整句更实用。
+
+### Notes
+- 键数不变（531），无新增键、无删键；`pack.bin` 719,011 → 723,664 B（+4,653 B，+0.65%），全部来自 51 种语言各两条译文。
+- 只改 `assets/i18n/pack.bin` 与 `docs` 里的文案来源，不动 Java 逻辑、不改权限、不加依赖。
+- 译文为按各语言既有词条风格手写，长尾语种（az/bs/eu/ne/sw 等）质量有限，若发现不通顺欢迎在 Issue 指出具体语言与字符串。
+- 编译：`gradle assembleRelease --no-daemon` 通过；静态校验 52 语言 × 2 键 = 102 条全部命中，无回落。
+- PATCH，`versionCode` 12206。
+
 ## [1.22.5] - 2026-12-06
 
 ### Fixed
