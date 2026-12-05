@@ -326,9 +326,20 @@ dict.put("en", en);
 
     /** 1.13.1：52 个语言的 TSV 与键表合并成单个 assets/i18n/pack.bin。
      *  分开存时每个文件各自 deflate，跨语言重复内容压不到一起；合并后压缩后再省约 37KB。
-     *  格式（小端）：uint32 段数；每段 uint8 codeLen + code + uint32 offset + uint32 length（offset 相对文件头）。
-     *  每段正文仍是「键序号\t值」的 TSV，序号对应 "keys" 段的行号，值内的 \\ \n \t 由 unescape 还原。 */
+     *  格式（小端）：
+     *   v1：uint32 段数；每段 uint8 codeLen + code + uint32 offset + uint32 length（offset 相对文件头）；
+     *       每段正文是「键序号\t值」的 TSV，序号对应 "keys" 段的行号，值内 \\ \n \t 由 unescape 还原。
+     *   v2（1.22.3 体积瘦身）：头部多 4 字节魔数 "WSI2"，语言段正文改成「按行序隐含索引」——
+     *       第 i 行就是 keys 段第 i 行的键，不再写序号（52 份序号前缀共 104KB）；
+     *       与英文相同、无需独立译文的行写一个 U+0001 占位，运行时按 get() 的 en 兜底返回，
+     *       界面结果与 v1 完全一致。老档仍按 v1 解析，两种格式都认。 */
     private static final String PACK = "i18n/pack.bin";
+    /** v2 魔数：v1 头是 uint32 段数，首字节不可能为 'W'，因此四字节比对即可区分。 */
+    private static final byte[] PACK_MAGIC = {'W', 'S', 'I', '2'};
+    /** v2 语言段里「本条语言无独立译文、请回落 en」的占位行（单字节 U+0001）。 */
+    private static final String SEG_DEFAULT = "\u0001";
+
+    /** 整包读进内存（约 620KB），只在首次/切换语言时读一次，解析完即丢弃。 */
 
     /** 整包读进内存（约 620KB），只在首次/切换语言时读一次，解析完即丢弃。 */
     private static byte[] readPack(android.content.Context ctx) {
@@ -352,11 +363,19 @@ dict.put("en", en);
         return (b[off] & 0xFF) | ((b[off + 1] & 0xFF) << 8) | ((b[off + 2] & 0xFF) << 16) | ((b[off + 3] & 0xFF) << 24);
     }
 
+    /** v2 档（魔数 "WSI2"）：其余内容与 v1 同构，只是头部多 4 字节、语言段正文改按行序解析。 */
+    private static boolean isPackV2(byte[] p) {
+        if (p == null || p.length < 8) return false;
+        for (int i = 0; i < 4; i++) if (p[i] != PACK_MAGIC[i]) return false;
+        return true;
+    }
+
     /** 在包头索引里找 code 对应的段，返回 {offset, length}；找不到返回 null。 */
     private static int[] segOf(byte[] p, String code) {
         if (p == null || p.length < 4 || code == null) return null;
-        int count = readInt(p, 0);
-        int pos = 4;
+        boolean v2 = isPackV2(p);
+        int count = readInt(p, v2 ? 4 : 0);
+        int pos = v2 ? 8 : 4;
         for (int i = 0; i < count; i++) {
             if (pos + 1 > p.length) return null;
             int cl = p[pos] & 0xFF;
@@ -382,21 +401,37 @@ dict.put("en", en);
             if (keys == null) return null;
             int[] seg = segOf(pack, code);
             if (seg == null) return null;
+            boolean v2 = isPackV2(pack);
             r = new java.io.BufferedReader(
                     new java.io.InputStreamReader(new java.io.ByteArrayInputStream(pack, seg[0], seg[1]), "UTF-8"), 8192);
             java.util.Map<String, String> m = new java.util.HashMap<String, String>();
-            String line;
-            while ((line = r.readLine()) != null) {
-                int tab = line.indexOf('\t');
-                if (tab <= 0) continue;
-                int i;
-                try {
-                    i = Integer.parseInt(line.substring(0, tab));
-                } catch (Throwable t) {
-                    continue;
+            if (v2) {
+                // v2：第 i 行即 keys[i]，不再带序号。占位行 \u0001 表示「本语言无独立译文」，
+                // 直接跳过——get() 会回落 en，与 v1 写全量译文时界面完全一致。
+                int i = 0;
+                String line;
+                while ((line = r.readLine()) != null && i < keys.length) {
+                    if (SEG_DEFAULT.equals(line)) {
+                        i++;
+                        continue;
+                    }
+                    m.put(keys[i], unescape(line));
+                    i++;
                 }
-                if (i < 0 || i >= keys.length) continue;
-                m.put(keys[i], unescape(line.substring(tab + 1)));
+            } else {
+                String line;
+                while ((line = r.readLine()) != null) {
+                    int tab = line.indexOf('\t');
+                    if (tab <= 0) continue;
+                    int i;
+                    try {
+                        i = Integer.parseInt(line.substring(0, tab));
+                    } catch (Throwable t) {
+                        continue;
+                    }
+                    if (i < 0 || i >= keys.length) continue;
+                    m.put(keys[i], unescape(line.substring(tab + 1)));
+                }
             }
             return m.isEmpty() ? null : m;
         } catch (Throwable t) {
