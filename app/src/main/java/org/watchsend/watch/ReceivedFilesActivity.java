@@ -334,13 +334,9 @@ public class ReceivedFilesActivity extends Activity {
             ImagePreviewActivity.show(this, f);
             return;
         }
-        try {
-            Uri uri = org.watchsend.util.FileProviderEx.uriFor(this, f);
-            Intent i = new Intent(Intent.ACTION_VIEW);
-            i.setDataAndType(uri, org.watchsend.transfer.Uploader.guessMime(f.getName()));
-            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_CLEAR_TOP);
-            startActivity(i);
-        } catch (Throwable t) {
+        // 类型推断与兜底统一走 util/MimeOpen（对齐 LocalSend 上游 FileOpener.kt commit 033d975）：
+        // 原来是 guessMime 给所有未知扩展名回 octet-stream，而系统里几乎没人注册处理它。
+        if (!org.watchsend.util.MimeOpen.view(this, f)) {
             Toast.makeText(this, I18nManager.get("open_file") + " ✕", Toast.LENGTH_SHORT).show();
         }
     }

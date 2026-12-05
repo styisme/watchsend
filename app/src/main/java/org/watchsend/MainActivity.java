@@ -1032,12 +1032,11 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
     private void openHistoryFile(int pos) {
         File f = new File(historyPaths.get(pos));
         if (!f.exists()) { toast(I18nManager.get("file_not_found")); return; }
-        try {
-            Intent i = new Intent(Intent.ACTION_VIEW);
-            i.setDataAndType(org.watchsend.util.SafeFileUri.uriFor(MainActivity.this, f), "application/*");
-            i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
-            startActivity(i);
-        } catch (Exception e) { toast(I18nManager.get("cannot_open")); }
+        // 类型推断走 util/MimeOpen（对齐 LocalSend 上游 FileOpener.kt commit 033d975）。
+        // 原来这里硬写 "application/*"——它不是合法 MIME，系统只按前缀匹配，等于让查看器瞎猜。
+        if (!org.watchsend.util.MimeOpen.view(this, f)) {
+            toast(I18nManager.get("cannot_open"));
+        }
     }
 
 

@@ -428,13 +428,17 @@ public class Uploader {
         return o;
     }
 
+    /**
+     * 协议里的 fileType（发送侧上送、prepare-download 也用它）。
+     *
+     * 对齐 LocalSend 上游 FileOpener.kt commit 033d975 的扩展名表：原来这里只认 5 种扩展名，
+     * 其余一律 application/octet-stream，对方（桌面端 LocalSend）拿到 octet-stream 只能显示通用图标；
+     * 换成与打开逻辑同一张表后，收发两侧对同一文件名的类型判断终于一致。
+     * 表里没有的仍是 octet-stream——协议字段宁可保守，也不能编一个对方不认的类型。
+     */
     public static String guessMime(String name) {
-        String lower = name.toLowerCase();
-        if (lower.endsWith(".jpg") || lower.endsWith(".jpeg")) return "image/jpeg";
-        if (lower.endsWith(".png")) return "image/png";
-        if (lower.endsWith(".txt")) return "text/plain";
-        if (lower.endsWith(".mp4")) return "video/mp4";
-        return "application/octet-stream";
+        String mime = org.watchsend.util.MimeTypes.byExtension(name);
+        return mime != null ? mime : org.watchsend.util.MimeTypes.OCTET;
     }
 
     static String enc(String s) { try { return java.net.URLEncoder.encode(s, "UTF-8"); } catch (Exception e) { return s; } }

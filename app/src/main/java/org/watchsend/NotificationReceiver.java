@@ -56,22 +56,24 @@ public class NotificationReceiver extends BroadcastReceiver {
         if (!f.isFile()) return;
         Uri uri = org.watchsend.util.FileProviderEx.uriFor(ctx, f);
         String mime = org.watchsend.transfer.Uploader.guessMime(f.getName());
-        try {
-            Intent i;
-            if (share) {
-                i = new Intent(Intent.ACTION_SEND);
-                i.setType(mime);
-                i.putExtra(Intent.EXTRA_STREAM, uri);
-            } else {
-                i = new Intent(Intent.ACTION_VIEW);
-                i.setDataAndType(uri, mime);
+        if (!share) {
+            // 打开走 util/MimeOpen：类型推断与「打不开就退通配」的兜底都在那一处
+            // （对齐 LocalSend 上游 FileOpener.kt commit 033d975）
+            if (!org.watchsend.util.MimeOpen.view(ctx, f)) {
+                OldSendService.log("打开失败（可能没装能处理 " + mime + " 的应用）");
             }
+            return;
+        }
+        try {
+            Intent i = new Intent(Intent.ACTION_SEND);
+            i.setType(mime);
+            i.putExtra(Intent.EXTRA_STREAM, uri);
             i.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION
                     | Intent.FLAG_ACTIVITY_NEW_TASK
                     | Intent.FLAG_ACTIVITY_CLEAR_TOP);
             ctx.startActivity(i);
         } catch (Throwable t) {
-            OldSendService.log("打开/分享失败（可能没装能处理 " + mime + " 的应用）: " + t);
+            OldSendService.log("分享失败（可能没装能处理 " + mime + " 的应用）: " + t);
         }
     }
 }
