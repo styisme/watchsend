@@ -41,6 +41,26 @@ public class OldSendService extends Service {
         try { org.watchsend.util.LogRing.append(appContext, msg); } catch (Throwable ignored) {}
     }
 
+    /**
+     * 记录一次被兜住的异常（1.22.5）。
+     *
+     * 不是崩溃、但同样会让功能失灵的那类失败（前台通知被 ROM 拒绝、启动某一步初始化失败），
+     * 以前只有一句「启动失败: java.lang.XxxException」不带堆栈，看不出是哪一行。
+     * 这里把完整堆栈塞进环形日志，用户导出后可以直接定位。
+     */
+    public static void logThrow(String where, Throwable t) {
+        if (t == null) { log(where + " 失败: (null)"); return; }
+        try {
+            java.io.StringWriter sw = new java.io.StringWriter();
+            java.io.PrintWriter pw = new java.io.PrintWriter(sw);
+            t.printStackTrace(pw);
+            pw.flush();
+            log(where + " 失败: " + sw.toString());
+        } catch (Throwable ignored) {
+            log(where + " 失败: " + t);
+        }
+    }
+
     private HttpServer httpServer;
     private MulticastListener multicastListener;
 
@@ -124,9 +144,14 @@ public class OldSendService extends Service {
         super.onCreate();
         sInstance = this;
         appContext = this;
-        Identity.init(getApplicationContext());
-        HistoryStore.get().init(this);
-        startForegroundNotification();
+        // 1.22.5：三步初始化各自兜底。
+        // 起因：小天才等定制 ROM 在「前台服务 + 常驻通知」上比 AOSP 更严格（限制通知渠道、
+        // 或直接拒绝 startForeground），原来任何一步抛异常都会让用户点了「启动」后
+        // 应用当场停止运行，界面连一句失败提示都留不下。现在单步失败只记日志并继续，
+        // 由 catch 里的 logThrow 把堆栈写进环形日志与 crash.log，便于用户回传。
+        try { Identity.init(getApplicationContext()); } catch (Throwable t) { logThrow("Identity.init", t); }
+        try { HistoryStore.get().init(this); } catch (Throwable t) { logThrow("HistoryStore.init", t); }
+        try { startForegroundNotification(); } catch (Throwable t) { logThrow("startForeground", t); }
         setupIdleStopWatcher();
         setupNetworkWatcher();
         setupBatteryWatcher();
@@ -504,6 +529,39 @@ public class OldSendService extends Service {
     @Override public IBinder onBind(Intent intent) { return null; }
     
     private void startForegroundNotification() {
+        try {
+            startForegroundNotificationFull();
+        } catch (Throwable t) {
+            // 1.22.5 兜底：定制 ROM（小天才等）可能拒绝带渠道/带按钮的通知，
+            // 前台服务又必须有通知，否则服务刚起就被系统收走。这里退到最朴素的样式再试一次，
+            // 两种都失败也只记日志，不再让整个进程跟着挂掉。
+            logThrow("startForeground(带按钮)", t);
+            // Notification.Builder.build() 要到 API 16；更老的设备没有前台服务这套限制，
+            // 直接跳过兜底。这个版本闸门同时也是 lint 能识别的最小版本判断，避免新增 NewApi 报警。
+            if (Build.VERSION.SDK_INT >= 16) {
+                try {
+                    String ch = "oldsend_fallback";
+                    if (Build.VERSION.SDK_INT >= 26) {
+                        NotificationManager nm2 = (NotificationManager) getSystemService(Context.NOTIFICATION_SERVICE);
+                        if (nm2 != null) nm2.createNotificationChannel(
+                                new NotificationChannel(ch, "OldSend", NotificationManager.IMPORTANCE_MIN));
+                    }
+                    Notification.Builder b = Build.VERSION.SDK_INT >= 26
+                            ? new Notification.Builder(this, ch)
+                            : new Notification.Builder(this);
+                    b.setContentTitle(I18nManager.get("service_running"))
+                     .setSmallIcon(android.R.drawable.stat_sys_download_done);
+                    startForeground(1, b.build());
+                    log("前台通知已用最简样式启动");
+                } catch (Throwable t2) {
+                    logThrow("startForeground(最简)", t2);
+                }
+            }
+        }
+    }
+
+    /** 正常路径：渠道 + 标题 + 「停止服务」按钮。抛出交给 startForegroundNotification 兜底。 */
+    private void startForegroundNotificationFull() {
         String channelId = "oldsend_channel";
         if (Build.VERSION.SDK_INT >= 26) {
             NotificationChannel channel = new NotificationChannel(channelId, "OldSend后台服务", NotificationManager.IMPORTANCE_LOW);
@@ -595,8 +653,10 @@ public class OldSendService extends Service {
             log("配置变更，重建监听");
         }
         if (getContext() != null) {
-            QuickWidgetProvider.sendUpdateBroadcast(getContext());
-            org.watchsend.watch.QuickScanTileService.requestRefresh(getContext());
+            // 1.22.5：磁贴/小部件广播在一些 ROM 上会抛（组件被裁剪、TileService 不可用），
+            // 它们只是「顺手刷新图标状态」，绝不能因此把服务启动整体带崩。
+            try { QuickWidgetProvider.sendUpdateBroadcast(getContext()); } catch (Throwable t) { logThrow("小部件刷新", t); }
+            try { org.watchsend.watch.QuickScanTileService.requestRefresh(getContext()); } catch (Throwable t) { logThrow("磁贴刷新", t); }
         }
         if (httpServer != null && multicastListener != null) {
             log("服务已在运行中");
@@ -671,7 +731,12 @@ public class OldSendService extends Service {
             multicastListener.start();
             log("组播服务已启动: " + Protocol.MULTICAST_GROUP + ":" + Protocol.DEFAULT_PORT);
             log("本机IP: " + getLocalIp());
-        } catch (Exception e) { log("启动失败: " + e); }
+        } catch (Throwable t) {
+            // 1.22.5：原来只 catch Exception，OutOfMemoryError / NoClassDefFoundError 这类
+            // 会直接穿透成「应用已停止运行」。现在一并记下堆栈并按「服务未就绪」处理，
+            // 让界面能显示失败原因而不是整个进程消失。
+            logThrow("启动监听", t);
+        }
         // 启动完成后立刻对一次静默时段：凌晨被自愈/自启拉起来时不该开监听
         applyQuiet();
         org.watchsend.util.ServiceGuard.schedule(this);

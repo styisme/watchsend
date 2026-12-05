@@ -66,7 +66,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
 
     public static List<Uri> pendingUris = new ArrayList<Uri>();
 
-    private TextView status, statusIp, emptyHint;
+    private TextView status, statusIp, statusHint, emptyHint;
     private LinearLayout layoutSelectedFiles;
     private TextView tvSelectedFile;
     private Button toggleBtn, btnSend, btnHistory, btnCrossNet, btnSettings, btnLog, scanBtn, manualIpBtn, btnAddFilesMore, btnEditFiles;
@@ -126,6 +126,10 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
 
         status = (TextView) findViewById(R.id.status);
         statusIp = (TextView) findViewById(R.id.status_ip);
+        // 1.22.5：一句话说明「上方地址是什么」。有用户看到 IP 就以为是 WiFi ADB，
+        // 点「启动」后误判成调试开关，这里把用途写在界面上，省一轮解释。
+        statusHint = (TextView) findViewById(R.id.status_hint);
+        if (statusHint != null) statusHint.setTextColor(isDark ? 0xFF8A8A8A : 0xFF8C8C8C);
         
         // 强制动态颜色，防止被 ThemeUtils 的白底白字逻辑误伤
         if (status != null) status.setTextColor(isDark ? 0xFFE0E0E0 : 0xFF1C1B1F);
@@ -401,6 +405,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         if (ip != null && ip.length() > 15) ip = ip.substring(0, 12) + "...";
         status.setText(running ? I18nManager.get("running") : I18nManager.get("stopped"));
         statusIp.setText(I18nManager.get("ip_prefix") + ip + ":53317");
+        if (statusHint != null) statusHint.setText(I18nManager.get("home_hint"));
     }
 
     private void checkAndRequestPermission() {
@@ -410,8 +415,16 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
     }
 
     private void toggleService() {
-        if (running) { stopService(new Intent(this, OldSendService.class)); running = false; }
-        else { startService(new Intent(this, OldSendService.class)); running = true; }
+        // 1.22.5：startService/stopService 在定制 ROM 上会抛（后台启动被限制、组件被裁剪）。
+        // 原来没有兜底，用户点了「启动」看到的就是一次「应用已停止运行」，且没有任何原因提示。
+        try {
+            if (running) { stopService(new Intent(this, OldSendService.class)); running = false; }
+            else { startService(new Intent(this, OldSendService.class)); running = true; }
+        } catch (Throwable t) {
+            running = false;
+            OldSendService.logThrow("启动/停止服务", t);
+            toast(I18nManager.get("start_failed"));
+        }
 
         // 应用 MD3 动态主色到主操作按钮（不再用"是否等于默认绿"判断，
         // 壁纸取色落在绿色系时旧写法会把动态色整块跳过）
@@ -1061,7 +1074,13 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
     }
 
     private void showLogDialog() {
-        UikitFullTextActivity.show(this, I18nManager.get("log"), logCache.toString(), I18nManager.get("confirm"), false, true, 5002);
+        // 1.22.5：上次若崩过，把崩溃报告顶在业务日志前面。
+        // 用户反馈闪退时往往只会说「点了就没了」，这段堆栈才是能定位的东西。
+        StringBuilder sb = new StringBuilder();
+        String crash = org.watchsend.util.CrashLog.read(this);
+        if (crash.length() > 0) sb.append(crash).append("\n");
+        sb.append(logCache.toString());
+        UikitFullTextActivity.show(this, I18nManager.get("log"), sb.toString(), I18nManager.get("confirm"), false, true, 5002);
     }
 
     public void onChanged() { if (!historyMode) refreshDevices(); }
