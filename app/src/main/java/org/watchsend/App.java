@@ -10,6 +10,9 @@ import org.watchsend.util.I18nManager;
 public class App extends Application {
     @Override public void onCreate() {
         super.onCreate();
+        // 1.22.5：崩溃落盘必须最先装——i18n 初始化失败、服务在通知阶段抛异常这类问题
+        // 都发生在业务代码跑起来之前，晚装一步就抓不到。装完再初始化 i18n。
+        org.watchsend.util.CrashLog.install(this);
         I18nManager.init(this);
     }
 }

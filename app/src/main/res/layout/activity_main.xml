@@ -34,6 +34,12 @@
                     android:layout_width="wrap_content" android:layout_height="wrap_content"
                     android:text="IP 0.0.0.0:53317" android:textColor="#666"
                     android:textSize="10sp" android:singleLine="true" android:ellipsize="middle" />
+                <!-- 1.22.5：说明上方地址的用途。有用户把「启动」当成 WiFi ADB 开关，
+                     这里直接写明是「同一 Wi-Fi 下用浏览器打开」，无需点进去试。 -->
+                <TextView android:id="@+id/status_hint"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="浏览器打开上方地址即可互传，不是 ADB" android:textColor="#8C8C8C"
+                    android:textSize="9sp" android:gravity="center" android:layout_marginTop="2dp" />
             </LinearLayout>
 
             <Button android:id="@+id/toggle"

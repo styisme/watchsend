@@ -4,6 +4,25 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.22.5] - 2026-12-06
+
+### Fixed
+- **定制手表 ROM 上「点启动就闪退」**（用户反馈：小天才 D3 开启低性能模式后点「启动」应用直接停止运行）：`OldSendService.onCreate()` 里 `Identity.init` / `HistoryStore.init` / `startForegroundNotification` 三步裸调，任何一步抛异常都会让整个进程挂掉——小天才这类 ROM 对前台服务与通知渠道比 AOSP 严格，正好踩在这里。现在三步各自兜底，前台通知再加一层「最简样式」重试，失败只记日志、服务不崩。
+- **启动监听只 catch Exception**：`OutOfMemoryError`、`NoClassDefFoundError` 会直接穿透成「应用已停止运行」。改为 catch `Throwable` 并记录完整堆栈。
+- **主界面 `startService` 无兜底**：后台启动被限制或组件被裁剪时同样是一次闪退。现在失败会留在界面上提示「启动失败，请查看日志」，不再带走进程。
+- 小部件刷新、磁贴刷新两处广播包裹 try/catch：它们只是顺手更新图标状态，不该拖垮服务启动。
+
+### Added
+- **崩溃日志本地落盘**（`util/CrashLog`）：接管默认 `UncaughtExceptionHandler`，把堆栈 + 机型 + 系统版本 + 应用版本 + 是否低性能模式 + 崩溃前 40 行日志写进 `files/crash.log`（覆盖式、截断 32KB），随后把异常交回原 handler——**只记录不吞**，系统「已停止运行」弹窗与 OEM 崩溃统计保持原行为。应用内「日志」页会把这页顶在业务日志前面，用户可直接复制回传。
+- 首页状态卡新增一行说明：「同一 Wi-Fi 下用浏览器打开上方地址即可互传，与 ADB 无关」——此前有用户把 `IP:53317` 那行误认成 WiFi ADB 开关。
+
+### Notes
+- `LogRing` 与 `CrashLog` 都只写应用私有目录，不新增权限、不引依赖、不出网。
+- i18n 键数 529 → 531（新增 `home_hint`、`start_failed`），`pack.bin` 718,597 → 719,011 B（+414 B）；其余 51 种语言暂回落英文，缺口清单见 PR。
+- 编译：`gradle assembleRelease --no-daemon` 通过；静态断言覆盖 4 处兜底点与 2 个新词条。
+- 无真机验证：仅编译级与静态级验证，闪退是否根除需用户在新版上复测。
+- PATCH，`versionCode` 12205。
+
 ## [1.22.4] - 2026-12-06
 
 ### Fixed
