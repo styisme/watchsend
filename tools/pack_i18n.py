@@ -12,9 +12,11 @@ pack.bin 词条追加工具（1.16.0）
   未追加的语言段不需要管：I18nManager.get() 会按 当前语言 → en → zh → key 逐级兜底。
 
 格式（小端，见 I18nManager 注释）：
-  uint32 段数
-  每段：uint8 codeLen + code + uint32 offset + uint32 length   （offset 相对文件头）
-  段正文：同语言词条按 "键序号\t转义后的值" 逐行
+  v1：uint32 段数；每段 uint8 codeLen + code + uint32 offset + uint32 length（offset 相对文件头）；
+      段正文是「键序号\t转义后的值」逐行
+  v2（1.22.3 起）：魔数 "WSI2" + uint32 段数；段索引同上；语言段正文改为「按行序隐含索引」，
+      第 i 行即 keys 段第 i 行的键，与英文相同的译文行写一个 \x01 缺省标记（运行时回落 en）。
+      v1 换 v2 省掉 52 份「序号+tab」前缀，并省掉重复英文译文。
 
 用法：
   python3 tools/pack_i18n.py --dump
@@ -31,30 +33,94 @@ PACK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..",
                     "app", "src", "main", "assets", "i18n", "pack.bin")
 
 
+# ---------- v2 格式（1.22.3 体积瘦身） ----------
+# v1 每个语言段每行都是「键序号\t值」，序号前缀在 52 种语言上共占 104 KB（12.4%）。
+# v2 把段内改写成「按行序隐含索引」：第 i 行就是 keys 段第 i 行的键，不再写序号；
+# 与英文（兜底语言）完全相同的译文行写一个 SEG_DEFAULT 标记，运行时回落到 en，行为等价。
+# 头部多 4 字节魔数 "WSI2" 便于 I18nManager 与旧档区分（v1 头是 uint32 段数，首字节不会是 'W'）。
+MAGIC = b"WSI2"
+SEG_DEFAULT = "\x01"     # 该键本条语言无独立译文，回落 en
+FMT = {"cur": 1}         # 最近一次 load 读到的格式；save 默认按它原样写回
+
+
+def _v2_to_tsv(data):
+    """v2 段正文 → 内存里的 v1 行格式（缺省行直接丢弃，缺条目由 get() 回落 en）。"""
+    lines = data.decode("utf-8").split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    out = []
+    for i, ln in enumerate(lines):
+        if ln == SEG_DEFAULT:
+            continue
+        out.append("%d\t%s" % (i, ln))
+    return ("\n".join(out) + "\n").encode("utf-8") if out else b""
+
+
+def _tsv_to_v2(data, nkeys):
+    """内存里的 v1 行格式 → v2 段正文（严格 nkeys 行，缺的写缺省标记）。"""
+    m = {}
+    for ln in data.decode("utf-8").split("\n"):
+        if not ln:
+            continue
+        t = ln.find("\t")
+        if t <= 0:
+            continue
+        try:
+            m[int(ln[:t])] = ln[t + 1:]
+        except ValueError:
+            continue
+    return ("\n".join(m.get(i, SEG_DEFAULT) for i in range(nkeys)) + "\n").encode("utf-8")
+
+
 def load(path):
-    """解析 pack.bin，返回 (段列表[(code, bytes)], 段数)。"""
+    """解析 pack.bin（v1/v2 自动识别），返回段列表 [[code, bytes], ...]。
+
+    语言段在内存里统一还原成 v1 行格式，这样 add_words / set_words 不必感知格式；
+    save() 再按 FMT["cur"] 决定写回哪种格式。
+    """
     raw = open(path, "rb").read()
-    count = struct.unpack_from("<I", raw, 0)[0]
-    pos = 4
+    is_v2 = raw[:4] == MAGIC
+    if is_v2:
+        count = struct.unpack_from("<I", raw, 4)[0]
+        pos = 8
+    else:
+        count = struct.unpack_from("<I", raw, 0)[0]
+        pos = 4
+    FMT["cur"] = 2 if is_v2 else 1
     segs = []
     for _ in range(count):
         clen = raw[pos]
         code = raw[pos + 1:pos + 1 + clen].decode("utf-8")
         off, ln = struct.unpack_from("<II", raw, pos + 1 + clen)
-        segs.append([code, raw[off:off + ln]])
+        body = raw[off:off + ln]
+        if is_v2 and code != "keys":
+            body = _v2_to_tsv(body)
+        segs.append([code, body])
         pos += 1 + clen + 8
     return segs
 
 
-def save(path, segs):
-    """按原段顺序重建文件，重算每段 offset。"""
-    header_len = 4 + sum(1 + len(s[0].encode("utf-8")) + 8 for s in segs)
-    body = b"".join(s[1] for s in segs)
-    out = bytearray(header_len)
-    struct.pack_into("<I", out, 0, len(segs))
-    pos = 4
-    off = header_len
+def save(path, segs, fmt=None):
+    """按段顺序重建文件并重算 offset；fmt=2 时语言段写成按行序隐含索引的紧凑格式。"""
+    fmt = fmt or FMT["cur"]
+    nkeys = len(key_lines(segs)) if fmt == 2 else 0
+    bodies = []
     for code, data in segs:
+        if fmt == 2 and code != "keys":
+            bodies.append(_tsv_to_v2(data, nkeys))
+        else:
+            bodies.append(data)
+    header_len = (8 if fmt == 2 else 4) + sum(1 + len(s[0].encode("utf-8")) + 8 for s in segs)
+    body = b"".join(bodies)
+    out = bytearray(header_len)
+    if fmt == 2:
+        out[0:4] = MAGIC
+        struct.pack_into("<I", out, 4, len(segs))
+    else:
+        struct.pack_into("<I", out, 0, len(segs))
+    pos = 8 if fmt == 2 else 4
+    off = header_len
+    for (code, _), data in zip(segs, bodies):
         cb = code.encode("utf-8")
         out[pos] = len(cb)
         out[pos + 1:pos + 1 + len(cb)] = cb
@@ -154,6 +220,8 @@ def main():
     ap.add_argument("--add-json")
     ap.add_argument("--set-json")
     ap.add_argument("--add-key")
+    ap.add_argument("--migrate-v2", action="store_true",
+                    help="把 v1 档转换成 v2（去序号前缀 + 与英文相同的译文行写缺省标记）")
     ap.add_argument("--en", default="")
     ap.add_argument("--zh", default="")
     ap.add_argument("--pack", default=PACK)
@@ -163,10 +231,47 @@ def main():
     segs = load(path)
 
     if a.dump:
-        print("段数:", len(segs), "文件:", len(open(path, "rb").read()), "B")
-        print("键数:", len(key_lines(segs)))
+        totals = sum(len(d) for _, d in segs)
+        print("格式: v%d 段数: %d 文件: %d B" % (FMT["cur"], len(segs), os.path.getsize(path)))
+        print("键数:", len(key_lines(segs)), "段合计:", totals, "B")
         for code, data in segs:
             print("  %-8s %7d B" % (code, len(data)))
+        return
+
+    if a.migrate_v2:
+        before = os.path.getsize(path)
+        en_map = {}
+        for code, data in segs:
+            if code == "en":
+                for ln in data.decode("utf-8").split("\n"):
+                    t = ln.find("\t")
+                    if t > 0:
+                        try:
+                            en_map[int(ln[:t])] = ln[t + 1:]
+                        except ValueError:
+                            pass
+        dropped = 0
+        for s in segs:
+            if s[0] in ("keys", "en"):
+                continue          # en 是兜底语言，必须保持全量
+            keep = []
+            for ln in s[1].decode("utf-8").split("\n"):
+                if not ln:
+                    continue
+                t = ln.find("\t")
+                if t > 0:
+                    try:
+                        i = int(ln[:t])
+                    except ValueError:
+                        continue
+                    if en_map.get(i) == ln[t + 1:]:
+                        dropped += 1
+                        continue
+                keep.append(ln)
+            s[1] = ("\n".join(keep) + "\n").encode("utf-8")
+        save(path, segs, fmt=2)
+        print("迁移完成: %d B → %d B（-%.1f%%），与英文相同而省略 %d 条"
+              % (before, os.path.getsize(path), (before - os.path.getsize(path)) / before * 100, dropped))
         return
 
     if a.set_json:

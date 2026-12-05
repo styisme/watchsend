@@ -8,8 +8,8 @@ android {
         applicationId "org.watchsend"
         minSdkVersion 10
         targetSdkVersion 30
-        versionCode 12202
-        versionName "1.22.2"
+        versionCode 12203
+        versionName "1.22.3"
         resValue "string", "app_name", "WatchSend"
     }
 
