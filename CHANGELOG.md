@@ -4,6 +4,24 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.22.7] - 2026-12-07
+
+### Fixed
+- **网页端整页按钮失效（「发文件 / 收文件」点不动、选文件无反应、日志导不出）**：`assets/index.html` 的 `downloadZip()` 少一个右括号（1.16.0 引入），整段 `<script>` 语法错误，浏览器直接放弃执行，所有内联 `onclick` 都成了未定义函数。页面看着正常，点哪儿都没反应，也不报错。已修正并用 `node --check` 逐块校验。
+- **关闭服务直接闪退**：`OldSendService.onDestroy()` 里刷新小部件/磁贴、注销网络回调、写日志原本是裸调用，定制 ROM 裁掉 AppWidget/TileService 时抛异常就在主线程崩。1.22.5 只加固了启动路径，收尾路径这次补齐，`QuickWidgetProvider.sendUpdateBroadcast` 自身也加了 null 与 Throwable 保护。
+- **设置里改端口后首页仍显示 53317**：首页状态行、点击复制、二维码/大字地址、IPv6 显示此前写死默认端口，服务按真实端口起、界面却给旧地址，照着连必然失败。统一改为读取设置里的 `port`。
+
+### Changed
+- `/web/log/export` 在日志文件尚未落盘（刚开机就崩、或落盘开关关闭）时退回内存环形缓冲，不再 404。
+- 网页端新增 `window.onerror` 红条：同类脚本故障以后会在页面底部直接显示异常与文件行号，方便截图反馈。
+
+### Notes
+- 对应 HiWear 资源 2537 用户 hongbao 的 1.22.6 反馈（评价 #321）。
+- 无新增权限、无新增依赖、无新增后台服务；`dependencies {}` 仍为空。
+- 编译：`gradle assembleRelease --no-daemon` 通过；网页脚本抽出后 `node --check` 全部通过。
+- 无真机/KVM，均为编译级与静态级验证。
+- PATCH，`versionCode` 12207。
+
 ## [1.22.6] - 2026-12-06
 
 ### Changed
