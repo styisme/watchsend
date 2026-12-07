@@ -85,10 +85,18 @@ public class QuickWidgetProvider extends AppWidgetProvider {
     }
 
     public static void sendUpdateBroadcast(Context context) {
-        Intent intent = new Intent(context, QuickWidgetProvider.class);
-        intent.setAction(AppWidgetManager.ACTION_APPWIDGET_UPDATE);
-        int[] ids = AppWidgetManager.getInstance(context).getAppWidgetIds(new ComponentName(context, QuickWidgetProvider.class));
-        intent.putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, ids);
-        context.sendBroadcast(intent);
+        // 1.22.7：部分定制 ROM（小天才一类）把 AppWidget 服务裁掉了，
+        // getInstance() 返回 null 或 getAppWidgetIds 抛 IllegalArgumentException，
+        // 而这里原来是在 Service.onDestroy 里被调用的，抛出去就等于「关服务必闪退」。
+        try {
+            android.appwidget.AppWidgetManager awm = AppWidgetManager.getInstance(context);
+            if (awm == null) return;
+            Intent intent = new Intent(context, QuickWidgetProvider.class);
+            intent.setAction(AppWidgetManager.ACTION_APPWIDGET_UPDATE);
+            int[] ids = awm.getAppWidgetIds(new ComponentName(context, QuickWidgetProvider.class));
+            if (ids == null) return;
+            intent.putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, ids);
+            context.sendBroadcast(intent);
+        } catch (Throwable ignored) {}
     }
 }

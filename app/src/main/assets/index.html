@@ -4,6 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <title>WatchSend WebShare</title>
+    <!-- 1.22.7：错误兜底。主脚本一旦语法错或运行异常，浏览器只会静默失效（按钮点了没反应、
+         上传进度不出），用户以为手表坏了。这里单独一小段先注册 window.onerror，
+         任何异常都在页面顶部显示红条，方便用户截图反馈，也避免"死按钮"无迹可寻。 -->
+    <script>
+        window.addEventListener('error', function (e) {
+            try {
+                var box = document.getElementById('ws-err');
+                if (!box) {
+                    box = document.createElement('div');
+                    box.id = 'ws-err';
+                    box.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:9999;' +
+                        'background:#b3261e;color:#fff;font-size:12px;line-height:1.4;padding:8px 10px;' +
+                        'word-break:break-all;max-height:40vh;overflow:auto;';
+                    (document.body || document.documentElement).appendChild(box);
+                }
+                box.textContent = '脚本异常：' + (e.message || e.type) +
+                    (e.filename ? ' @' + e.filename + ':' + e.lineno : '');
+            } catch (ignored) {}
+        });
+    </script>
+
     <style>
         :root { --bg: #f4f6f8; --card: #ffffff; --text: #1c1b1f; --text-sec: #666; --primary: #388e3c; --primary-light: #c8e6c9; --border: #e0e0e0; --shadow: 0 4px 20px rgba(0,0,0,0.05); }
         @media (prefers-color-scheme: dark) { :root { --bg: #121212; --card: #1e1e1e; --text: #e0e0e0; --text-sec: #aaa; --primary: #4caf50; --primary-light: #2c3e35; --border: #3e3e3e; --shadow: 0 4px 20px rgba(0,0,0,0.3); } }
@@ -108,7 +129,8 @@
                 <div id="text-history"></div>
             </div>
             <div style="margin-top:12px; text-align:center;">
-                <a id="log-link" style="font-size:12px; color:var(--text-sec);" data-i18n="log_title" href="#">📄 手表日志</a>
+                <!-- 1.22.7：href 直接写死导出地址，脚本挂掉也能点；有 PIN 时脚本会补 ?pin= -->
+                <a id="log-link" style="font-size:12px; color:var(--text-sec);" data-i18n="log_title" href="/web/log/export">📄 手表日志</a>
             </div>
         </div>
     </div>
@@ -383,7 +405,10 @@
             const ids = Array.prototype.slice.call(document.querySelectorAll('.zip-ck:checked')).map(function (c) { return c.value; });
             if (ids.length === 0) { showToast(t('web_select')); return; }
             if (ids.length > 60) { showToast('max 60'); return; }
-            location.href = withPin('/web/download/zip?ids=' + encodeURIComponent(ids.join(','));
+            // 1.22.7：这里少了收尾括号，导致整个 <script> 语法错误——
+            // 浏览器直接放弃执行整段脚本，页面上「发文件 / 收文件」两个 tab、
+            // 选文件、日志链接全部变成死按钮（点了没反应，也看不到任何报错）。
+            location.href = withPin('/web/download/zip?ids=' + encodeURIComponent(ids.join(',')));
         }
 
         // 1.15.0：手表上的文本历史（最多 20 条），点一条填回输入框重发

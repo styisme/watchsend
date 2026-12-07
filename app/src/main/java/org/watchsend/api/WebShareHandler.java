@@ -119,7 +119,22 @@ public class WebShareHandler implements Router.Handler {
         }
         if (req.path.equals("/web/log/export") && req.method.equalsIgnoreCase("GET")) {
             File lf = org.watchsend.util.LogRing.file(OldSendService.getContext());
-            if (lf == null || !lf.exists() || !lf.isFile()) return HttpResponse.status(404);
+            if (lf == null || !lf.exists() || !lf.isFile() || lf.length() == 0) {
+                // 1.22.7：日志文件还没落盘（刚开机就崩、或落盘开关被关掉）时改成直接吐内存里
+                // 最近 2000 行，保证「导出日志」这个按钮任何情况下都不是 404。
+                String dump = org.watchsend.util.LogRing.dump(OldSendService.getContext());
+                if (dump == null || dump.length() == 0) return HttpResponse.status(404);
+                byte[] bytes;
+                try { bytes = dump.getBytes("UTF-8"); } catch (Exception e) { bytes = new byte[0]; }
+                HttpResponse resp = new HttpResponse();
+                resp.contentType = "text/plain; charset=utf-8";
+                resp.headers.put("Content-Disposition",
+                        "attachment; filename=\"watchsend-log-" + new java.text.SimpleDateFormat(
+                                "yyyyMMdd-HHmm", java.util.Locale.US).format(new java.util.Date()) + ".txt\"");
+                resp.body = bytes;
+                resp.contentLength = bytes.length;
+                return resp;
+            }
             HttpResponse resp = new HttpResponse();
             resp.contentType = "text/plain; charset=utf-8";
             resp.headers.put("Content-Disposition",

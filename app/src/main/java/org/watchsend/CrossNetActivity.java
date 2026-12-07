@@ -352,9 +352,10 @@ public class CrossNetActivity extends Activity {
         container.addView(btnAdv);
         container.addView(advancedBox);
         
-        // 初始化 IP 显示
+        // 1.22.7：端口跟设置里的实际监听端口走，不写死 53317
         String ipv6 = OldSendService.getIpv6();
-        if (ipv6 != null) tvIpv6Info.setText("[" + ipv6 + "]:53317");
+        int p = getSharedPreferences("oldsend", MODE_PRIVATE).getInt("port", Protocol.DEFAULT_PORT);
+        if (ipv6 != null) tvIpv6Info.setText("[" + ipv6 + "]:" + p);
         else tvIpv6Info.setText(I18nManager.get("ipv6_not_found"));
     }
 

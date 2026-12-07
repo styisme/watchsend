@@ -745,23 +745,28 @@ public class OldSendService extends Service {
 
     @Override
     public void onDestroy() {
+        // 1.22.7：关服务时闪退的根因就在这里——下面每一步都可能抛（定制 ROM 裁掉广播组件、
+        // TileService 不可用、MulticastLock 已被回收、网络回调已注销），而 onDestroy
+        // 是在主线程收尾的，任何一处抛出去就是用户看到的「应用已停止运行」。
+        // 1.22.5 只加固了启动路径，收尾路径漏了，这次逐步兜住，保证一定能关掉。
         destroyed = true;
-        cancelIdleStop();
+        try { cancelIdleStop(); } catch (Throwable t) { logThrow("停止空闲计时", t); }
         if (screenReceiver != null) { try { unregisterReceiver(screenReceiver); } catch (Throwable ignored) {} screenReceiver = null; }
         if (batteryReceiver != null) { try { unregisterReceiver(batteryReceiver); } catch (Throwable ignored) {} batteryReceiver = null; }
         if (timeReceiver != null) { try { unregisterReceiver(timeReceiver); } catch (Throwable ignored) {} timeReceiver = null; }
-        unregisterNetworkWatcher();
+        try { unregisterNetworkWatcher(); } catch (Throwable t) { logThrow("注销网络监听", t); }
         sInstance = null;
         isServiceRunning = false;
         if (getContext() != null) {
-            QuickWidgetProvider.sendUpdateBroadcast(getContext());
-            org.watchsend.watch.QuickScanTileService.requestRefresh(getContext());
+            // 这两步只是顺手刷新磁贴/小部件图标，组件被裁剪时抛异常绝不能把服务收尾带崩
+            try { QuickWidgetProvider.sendUpdateBroadcast(getContext()); } catch (Throwable t) { logThrow("小部件刷新", t); }
+            try { org.watchsend.watch.QuickScanTileService.requestRefresh(getContext()); } catch (Throwable t) { logThrow("磁贴刷新", t); }
         }
-        try { if (httpServer != null) httpServer.stop(); } catch (Exception ignored) {}
-        try { if (multicastListener != null) multicastListener.stop(); } catch (Exception ignored) {}
-        try { if (multicastLock != null) multicastLock.release(); } catch (Exception ignored) {}
+        try { if (httpServer != null) httpServer.stop(); } catch (Throwable ignored) {}
+        try { if (multicastListener != null) multicastListener.stop(); } catch (Throwable ignored) {}
+        try { if (multicastLock != null) multicastLock.release(); } catch (Throwable ignored) {}
         httpServer = null; multicastListener = null;
-        log("服务已停止");
-        super.onDestroy();
+        try { log("服务已停止"); } catch (Throwable ignored) {}
+        try { super.onDestroy(); } catch (Throwable ignored) {}
     }
 }

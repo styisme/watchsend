@@ -139,7 +139,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
                 if (running) {
                     String ip = OldSendService.getLocalIp();
                     ClipboardManager cm = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
-                    cm.setPrimaryClip(ClipData.newPlainText("WatchSend", "http://" + ip + ":53317"));
+                    cm.setPrimaryClip(ClipData.newPlainText("WatchSend", "http://" + ip + ":" + svcPort()));
                     toast(I18nManager.get("copied_hint"));
                     org.watchsend.watch.WatchHardwareUtils.vibrate(MainActivity.this, org.watchsend.watch.WatchHardwareUtils.HAPTIC_LIGHT);
                 }
@@ -399,12 +399,21 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         v.setBackground(sl);
     }
 
-    private void updateStatus() {
-        if (status == null) return;
+    /**
+     * 统一读"服务实际监听的端口"。
+     * 1.22.7：首页 IP 行、点击复制、二维码/大字地址此前都写死 53317，
+     * 用户在设置里把端口改成别的（如 5555）后，服务按新端口起来，界面却仍显示 53317，
+     * 照着这个地址去连必然连不上，还以为服务没启动。
+     */
+    private int svcPort() {
+        return getSharedPreferences("oldsend", MODE_PRIVATE).getInt("port", Protocol.DEFAULT_PORT);
+    }
+
+    private void updateStatus() {        if (status == null) return;
         String ip = OldSendService.getLocalIp();
         if (ip != null && ip.length() > 15) ip = ip.substring(0, 12) + "...";
         status.setText(running ? I18nManager.get("running") : I18nManager.get("stopped"));
-        statusIp.setText(I18nManager.get("ip_prefix") + ip + ":53317");
+        statusIp.setText(I18nManager.get("ip_prefix") + ip + ":" + svcPort());
         if (statusHint != null) statusHint.setText(I18nManager.get("home_hint"));
     }
 
@@ -418,7 +427,9 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         // 1.22.5：startService/stopService 在定制 ROM 上会抛（后台启动被限制、组件被裁剪）。
         // 原来没有兜底，用户点了「启动」看到的就是一次「应用已停止运行」，且没有任何原因提示。
         try {
-            if (running) { stopService(new Intent(this, OldSendService.class)); running = false; }
+            // 1.22.7：停止改走 OldSendService.stopServer()，先标记「用户主动停」再 stopService，
+            // 否则自愈闹钟会把刚关掉的服务 15 分钟内又拉起来，用户以为「关了没反应」。
+            if (running) { OldSendService.stopServer(this); running = false; }
             else { startService(new Intent(this, OldSendService.class)); running = true; }
         } catch (Throwable t) {
             running = false;
@@ -1055,7 +1066,7 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
 
     private void showBigUrlDialog() {
         String ip = OldSendService.getLocalIp();
-        String url = "http://" + ip + ":53317";
+        String url = "http://" + ip + ":" + svcPort();
         // 官方 web_share_page 的二维码：电脑摄像头直接扫，省去在手表上抄地址
         org.watchsend.watch.WebShareQrActivity.show(this, url);
     }
