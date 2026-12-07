@@ -67,7 +67,8 @@ public class WebShareQrActivity extends Activity {
         }
 
         url = getIntent().getStringExtra(EXTRA_URL);
-        if (url == null) url = "http://" + org.watchsend.OldSendService.getLocalIp() + ":53317";
+        if (url == null) url = "http://" + org.watchsend.OldSendService.getLocalIp() + ":"
+                + getSharedPreferences("oldsend", MODE_PRIVATE).getInt("port", org.watchsend.Protocol.DEFAULT_PORT);
 
         // 1.22.0：这一页就是为了让对方扫码，屏幕一灭二维码就白给了。
         // 常亮 + 只在窗口内提亮（不写系统亮度设置），观察者视角也是"屏幕亮着才好扫"。

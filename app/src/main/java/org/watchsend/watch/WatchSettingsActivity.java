@@ -366,8 +366,9 @@ public class WatchSettingsActivity extends Activity {
         addItem("▦ " + I18nManager.get("web_qr"), new View.OnClickListener() {
             public void onClick(View v) {
                 // 网页端二维码：电脑摄像头扫一下就能打开，不必在手表上抄地址
+                // 1.22.7：二维码里的端口必须跟实际监听端口一致（用户可能改过端口）
                 org.watchsend.watch.WebShareQrActivity.show(WatchSettingsActivity.this,
-                        "http://" + OldSendService.getLocalIp() + ":53317");
+                        "http://" + OldSendService.getLocalIp() + ":" + prefs().getInt("port", org.watchsend.Protocol.DEFAULT_PORT));
             }
         });
         addSwitch(I18nManager.get("download_share"), I18nManager.get("download_share_desc"), DownloadShare.isEnabled(), new SwitchHandler() {
