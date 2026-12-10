@@ -139,7 +139,8 @@ public class HttpServer {
                             try { s.close(); } catch (Throwable ignored) {}
                             continue;
                         }
-                        final String ip = s.getInetAddress() == null ? "" : s.getInetAddress().getHostAddress();
+                        // 单 IP 并发上限按规范化后的地址计数，避免同一对端以 ::ffff:a.b.c.d 与 a.b.c.d 两类键各占一份配额
+                        final String ip = s.getInetAddress() == null ? "" : org.watchsend.util.IpUtil.canonical(s.getInetAddress().getHostAddress());
                         if (!acquire(ip)) {
                             reject(s);
                             continue;

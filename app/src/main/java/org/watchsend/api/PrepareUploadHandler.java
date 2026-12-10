@@ -45,7 +45,8 @@ public class PrepareUploadHandler implements Router.Handler {
         // 身份优先级与官方一致：HTTPS 用对端证书指纹；明文用 info.fingerprint；最后退回 IP
         String senderFingerprint = req.peerCertFingerprint;
         if (senderFingerprint == null || senderFingerprint.length() == 0) {
-            senderFingerprint = req.remoteAddress.getHostAddress();
+            // 回退到 IP 时同样要规范化：否则同一设备在双栈/纯 IPv4 两条上报路径下会得到两个身份
+            senderFingerprint = org.watchsend.util.IpUtil.canonical(req.remoteAddress.getHostAddress());
         }
 
         JSONObject info = o.optJSONObject("info");

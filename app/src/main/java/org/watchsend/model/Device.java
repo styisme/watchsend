@@ -2,6 +2,8 @@ package org.watchsend.model;
 
 import org.json.JSONObject;
 
+import org.watchsend.util.IpUtil;
+
 public class Device implements java.io.Serializable {
     public String alias;
     public String version;
@@ -21,7 +23,8 @@ public class Device implements java.io.Serializable {
 
     public static Device fromJson(JSONObject o, String ip) {
         Device d = new Device();
-        d.ip = ip;
+        // 双栈监听下 IPv4 对端会以 ::ffff:a.b.c.d 上报，统一还原成纯 IPv4，保证去重与身份匹配一致
+        d.ip = IpUtil.canonical(ip);
         d.alias = o.optString("alias", "unknown");
         d.version = o.optString("version", "");
         d.deviceModel = o.optString("deviceModel", "");
