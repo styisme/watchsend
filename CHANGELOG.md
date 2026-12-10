@@ -4,7 +4,7 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
-## [Unreleased]
+## [1.22.8] - 2026-12-10
 
 ### Fixed
 - **IPv4 对端在设备列表里出现重复条目**：服务端支持双栈时会直接绑 `::`，内核把 IPv4 连接以 IPv4-mapped IPv6（`::ffff:a.b.c.d`）交上来。HTTP 注册路径存的是映射地址、组播/网段扫描存的是纯 IPv4，`DeviceStore` 按 IP 字符串去重就会把同一台设备记成两条。新增 `util/IpUtil`，在设备入库、单 IP 并发计数、上传会话的身份回退三处统一把映射地址还原为纯 IPv4。
