@@ -83,7 +83,14 @@ public class WebShareHandler implements Router.Handler {
 
         // 剪贴板双向同步 POST
         if (req.path.equals("/web/text") && req.method.equalsIgnoreCase("POST")) {
-            String body = RegisterHandler.readAll(req);
+            // 本机网页端只发一小段文本；同样套上限，避免被篡改的页面把大包塞进剪贴板接口
+            String body;
+            try {
+                body = RegisterHandler.readAll(req, BodyLimit.WEB_JSON);
+            } catch (BodyLimit.TooLarge t) {
+                OldSendService.log("/web/text 请求体超限（> " + t.limit + " B），返回 413");
+                return HttpResponse.status(413);
+            }
             try {
                 JSONObject obj = new JSONObject(body);
                 String text = obj.optString("text", "");

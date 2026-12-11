@@ -28,12 +28,17 @@ public class ShowHandler implements Router.Handler {
         if (!"POST".equalsIgnoreCase(req.method)) return HttpResponse.status(405);
         // 请求体只用来记日志：字段缺失/类型不符都不该让这个「打招呼」端点失败
         try {
-            String body = RegisterHandler.readAll(req);
+            // 对齐上游 internal.rs 的 SHOW_BODY_LIMIT（16MB）：v1 show 可能带启动参数列表
+            String body = RegisterHandler.readAll(req, BodyLimit.SHOW);
             if (body.length() > 0) {
                 JSONObject o = new JSONObject(body);
                 String peer = o.optString("alias", "");
                 if (peer.length() > 0) OldSendService.log("v1 show: " + peer + " 请求发起传输");
             }
+        } catch (BodyLimit.TooLarge t) {
+            // 超限不再当「打招呼」放过去：上游对超限 body 也是 413
+            OldSendService.log("v1 show 请求体超限（> " + t.limit + " B），返回 413");
+            return HttpResponse.status(413);
         } catch (Throwable ignored) {
         }
         // 回自身 info，老客户端拿到后按 v1 流程继续 prepare-upload
