@@ -42,6 +42,25 @@
                     android:textSize="9sp" android:gravity="center" android:layout_marginTop="2dp" />
             </LinearLayout>
 
+            <!-- 1.22.9：升级后的「更新内容」提示行（对齐 LocalSend 上游 what's-new 横幅）。
+                 只在版本号比上次记住的新时出现，默认 gone，点 × 后同版本不再出现。 -->
+            <LinearLayout android:id="@+id/card_whats_new"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:background="@drawable/watch_card" android:paddingLeft="10dp"
+                android:paddingRight="2dp" android:paddingTop="2dp" android:paddingBottom="2dp"
+                android:layout_marginBottom="6dp" android:visibility="gone">
+                <TextView android:id="@+id/whats_new_text"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text=""
+                    android:textColor="#1B5E20" android:textSize="11sp"
+                    android:singleLine="true" android:ellipsize="end" />
+                <TextView android:id="@+id/whats_new_close"
+                    android:layout_width="34dp" android:layout_height="34dp"
+                    android:text="✕" android:textColor="#888888" android:textSize="12sp"
+                    android:gravity="center" android:background="@android:color/transparent" />
+            </LinearLayout>
+
             <Button android:id="@+id/toggle"
                 android:layout_width="match_parent" android:layout_height="52dp"
                 android:text="启动" android:textSize="15sp" android:textColor="#FFFFFF"
