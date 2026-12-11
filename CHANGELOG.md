@@ -4,6 +4,16 @@
 
 > **关于溯源**：项目为 [OldSend](https://github.com/styisme/oldsend) 的专属进化分支。版本号从 `v1.0.0` 重新开始计算。底层协议栈（LocalSend 兼容、跨网穿透、HTTP 服务）完整继承，UI 层已完全重构。
 
+## [1.22.10] - 2026-12-12
+
+### Security
+- **请求体大小上限，超限返回 413**：以前 `HttpRequest` 只记录 `Content-Length`，真正分配内存在读取时发生，同网段任何人声明一个超大 `Content-Length` 或持续发分块数据，就能把手表进程打到 OOM。现在按上游同一组阈值卡住：`register`/`info` 类短字段 JSON 64 KB、`prepare-upload` 64 MB、`v1 show` 16 MB、本机网页端 `/web/text` 64 KB。声明了长度且超限时**一个字节都不读**直接 413；分块请求边读边累计，超限立刻停止读取。文件上传/下载是流式写盘，不受影响。
+
+### Notes
+- 对齐 LocalSend 上游 `packages/core/src/http/server/common/collect_to_json.rs` commit `d73532df`（`security: limit the size of JSON request bodies`）、`v2.rs` / `v3.rs` / `internal.rs` commit `e81861cb`。
+- `docs/LOCALSEND_COMPAT.md` 同步更新上游基线至 `e81861cb`、错误码表新增 413、新增「请求体上限」一节。
+- 无新增权限、无新增依赖、无新增后台服务；`dependencies {}` 仍为空。
+
 ## [1.22.9] - 2026-12-11
 
 ### Added
