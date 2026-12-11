@@ -58,6 +58,8 @@ public class HttpResponse {
         if (status == 204) return "No Content";
         if (status == 206) return "Partial Content";
         if (status == 400) return "Bad Request";
+        // 1.22.10：请求体超过上限（对齐上游 collect_to_json.rs commit d73532df 的 413 语义）
+        if (status == 413) return "Payload Too Large";
         if (status == 403) return "Forbidden";
         if (status == 404) return "Not Found";
         if (status == 405) return "Method Not Allowed";

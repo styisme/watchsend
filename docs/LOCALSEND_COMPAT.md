@@ -1,7 +1,7 @@
 # LocalSend 协议兼容矩阵
 
 本文件记录 WatchSend 对 LocalSend 协议各版本的实现状态，用于每次与上游同步后核对。
-上游基线：`localsend/localsend` commit `44f48f18a5503c43873570ff489d27ff1983e198`（CHANGELOG 最新版 1.19.0 / 2026-11-23）。
+上游基线：`localsend/localsend` commit `e81861cbb444a423a86262b2731c917ba7ed2eaf`（CHANGELOG 最新版 1.19.1 / 2026-12-11）。
 
 ## 一、路由矩阵
 
@@ -58,6 +58,20 @@
 | 存储空间不足 | 507 |
 | 未实现的 endpoint | 404 |
 | 请求体无法解析 | 400 |
+| 请求体超过上限 | 413 Payload Too Large |
+
+**请求体上限（对齐上游 `packages/core/src/http/server/common/collect_to_json.rs` commit `d73532df`，在 1.22.10 落地）**
+
+上游用 `Limited` 包裹 hyper body，超过上限直接 413，避免同网段任何人用超大 Content-Length 打爆内存。WatchSend 按同一组阈值实现（`api/BodyLimit.java`）：
+
+| 端点 | 上限 | 上游常量 |
+|---|---|---|
+| `/v1|v2|v3/register`、`/info` 类短字段 JSON | 64 KB | `SMALL_JSON_BODY_LIMIT` |
+| `/v1/send-request`、`/v1/prepare-upload`、`/v2/prepare-upload` | 64 MB | `PREPARE_UPLOAD_BODY_LIMIT` |
+| `/v1/show` | 16 MB | `SHOW_BODY_LIMIT` |
+| 本机网页端 `/web/text`（非协议端点） | 64 KB | — |
+
+两种请求形态都拦：声明了 `Content-Length` 且超限时不读 body 直接 413；`chunked` 没有声明长度，边读边累计，超限即停。文件上传（`/upload`、`/download`）是流式写盘，不受此限。
 
 ## 五、客户端侧（发送方向）
 

@@ -36,7 +36,15 @@ public class PrepareUploadHandler implements Router.Handler {
             }
         }
 
-        String body = RegisterHandler.readAll(req);
+        // 对齐上游 v2.rs prepare-upload 的 PREPARE_UPLOAD_BODY_LIMIT（64MB）：条目随文件数增长，
+        // 超限说明不是正常客户端，回 413 而不是继续解析（commit e81861cb / d73532df）
+        String body;
+        try {
+            body = RegisterHandler.readAll(req, BodyLimit.PREPARE_UPLOAD);
+        } catch (BodyLimit.TooLarge t) {
+            OldSendService.log("prepare-upload 请求体超限（> " + t.limit + " B），返回 413");
+            return HttpResponse.status(413);
+        }
         JSONObject o = new JSONObject(body);
         JSONObject files = o.optJSONObject("files");
         if (files == null) files = new JSONObject();
