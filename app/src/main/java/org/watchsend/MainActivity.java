@@ -63,10 +63,16 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
 
     private static final int REQ_FILE = 1001;
     private static final int REQ_MEDIA = 1002;
+    /** 1.22.9：更新说明全屏页（只读，回来时不需要做任何事）。 */
+    private static final int REQ_WHATSNEW = 5011;
 
     public static List<Uri> pendingUris = new ArrayList<Uri>();
 
     private TextView status, statusIp, statusHint, emptyHint;
+    /** 1.22.9：升级后的「更新内容」提示行（见 WhatsNewStore / WhatsNewNotes）。 */
+    private LinearLayout cardWhatsNew;
+    private TextView whatsNewText, whatsNewClose;
+    private String whatsNewVersion;
     private LinearLayout layoutSelectedFiles;
     private TextView tvSelectedFile;
     private Button toggleBtn, btnSend, btnHistory, btnCrossNet, btnSettings, btnLog, scanBtn, manualIpBtn, btnAddFilesMore, btnEditFiles;
@@ -123,6 +129,10 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
         if (statusCard != null) {
             statusCard.setBackgroundResource(isDark ? R.drawable.watch_card_dark : R.drawable.watch_card);
         }
+
+        // 1.22.9：升级后提示本次更新内容（对齐 LocalSend 上游 app/lib/pages/tabs/receive_tab.dart
+        // commit e843158c 的 what's-new 横幅）。手表侧不做常驻角落横幅，改为列表顶部一行可关闭提示。
+        setupWhatsNew(isDark);
 
         status = (TextView) findViewById(R.id.status);
         statusIp = (TextView) findViewById(R.id.status_ip);
@@ -1128,6 +1138,65 @@ public class MainActivity extends Activity implements OldSendService.LogSink, De
     }
 
     private void toast(String s) { Toast.makeText(this, s, Toast.LENGTH_SHORT).show(); }
+
+    /**
+     * 1.22.9：升级后的一次性「更新内容」提示。
+     *
+     * 设计取舍：
+     *  - 只比版本号、只提示一次：上次记住的版本 < 当前版本才出现；首次安装只记版本不提示，
+     *    否则新用户第一次打开就多一步要关；
+     *  - 说明文案来自 assets/whatsnew.txt（很短的曲线），不做 Markdown 渲染，
+     *    解析失败就直接不显示，保证主界面启动不受影响；
+     *  - 点整行 = 已读并打开全屏说明（复用 UikitFullTextActivity，单列滚动，圆屏可读）；
+     *  - 点 ✕ = 只关提示，同版本不再出现（写 dismissed 版本号）。
+     */
+    private void setupWhatsNew(boolean isDark) {
+        try {
+            cardWhatsNew = (LinearLayout) findViewById(R.id.card_whats_new);
+            whatsNewText = (TextView) findViewById(R.id.whats_new_text);
+            whatsNewClose = (TextView) findViewById(R.id.whats_new_close);
+            if (cardWhatsNew == null || whatsNewText == null) return;
+            if (isDark) cardWhatsNew.setBackgroundResource(R.drawable.watch_card_dark);
+
+            final String current = BuildConfig.VERSION_NAME;
+            final String pending = org.watchsend.util.WhatsNewStore.pendingVersion(this, current);
+            if (pending == null) return;
+            final String body = org.watchsend.util.WhatsNewNotes.body(this, pending);
+            if (body == null) {
+                // 该版本没有说明条目：直接记为已读，避免以后每次都查一遍
+                org.watchsend.util.WhatsNewStore.markSeen(this, current);
+                return;
+            }
+            whatsNewVersion = pending;
+            whatsNewText.setText(org.watchsend.util.I18nManager.get("whats_new_banner")
+                    + " v" + pending + " \u00b7 "
+                    + org.watchsend.util.I18nManager.get("whats_new_title") + " \u203a");
+            whatsNewText.setTextColor(isDark ? 0xFFA5D6A7 : 0xFF1B5E20);
+            cardWhatsNew.setVisibility(View.VISIBLE);
+
+            cardWhatsNew.setOnClickListener(new View.OnClickListener() {
+                public void onClick(View v) {
+                    org.watchsend.util.WhatsNewStore.dismiss(MainActivity.this, whatsNewVersion);
+                    cardWhatsNew.setVisibility(View.GONE);
+                    UikitFullTextActivity.show(MainActivity.this,
+                            org.watchsend.util.I18nManager.get("whats_new_title") + " v" + whatsNewVersion,
+                            body, org.watchsend.util.I18nManager.get("confirm"), false, REQ_WHATSNEW);
+                }
+            });
+            if (whatsNewClose != null) {
+                whatsNewClose.setOnClickListener(new View.OnClickListener() {
+                    public void onClick(View v) {
+                        org.watchsend.util.WhatsNewStore.dismiss(MainActivity.this, whatsNewVersion);
+                        cardWhatsNew.setVisibility(View.GONE);
+                    }
+                });
+            }
+        } catch (Throwable t) {
+            // 提示条属于锦上添花，任何异常都不该带崩主界面
+            if (cardWhatsNew != null) cardWhatsNew.setVisibility(View.GONE);
+        }
+    }
+
 
     @Override protected void onNewIntent(Intent intent) { super.onNewIntent(intent); setIntent(intent); handleIntent(intent); }
 
